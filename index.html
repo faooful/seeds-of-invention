@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Invention tree</title>
+<meta name="description" content="See 62 inventions on one tree and what each one went on to help invent.">
+<meta property="og:title" content="Invention Tree">
+<meta property="og:description" content="See 62 inventions on one tree and what each one went on to help invent.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://faooful.github.io/invention-tree/">
+<meta property="og:image" content="https://faooful.github.io/invention-tree/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
+<link rel="stylesheet" href="app.css">
+</head><body>
+<main id="view" tabindex="-1"></main>
+<div class="fade" aria-hidden="true"></div>
+<header>
+<button id="title" class="pill title" aria-haspopup="menu" aria-expanded="false">Invention Tree<svg class="i" viewBox="0 0 16 16"><path d="M4 6l4 4 4-4"/></svg></button>
+<div id="mode" class="pill seg" role="group"></div>
+<button id="search" class="pill" aria-label="Search inventions"><svg class="i" viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg><span class="wide">Search</span></button>
+</header>
+<div id="chips"></div>
+<footer>
+<nav class="pill seg" id="tabs" aria-label="Views"></nav>
+<div id="tools"></div>
+</footer>
+<aside id="card" aria-label="Invention" hidden></aside>
+<div id="menu" role="menu" hidden></div>
+<dialog id="finder" aria-label="Search inventions"><input id="find-text" type="search" placeholder="Invention, inventor or place" aria-label="Invention, inventor or place" autocomplete="off"><ul id="found"></ul></dialog>
+<dialog id="box" aria-label="Picture"></dialog>
+<dialog id="about" aria-labelledby="about-h"><h2 id="about-h">About this tree</h2>
+<p>Every invention here is on one tree, placed on the branch it owes most to. Tap one to light up everything behind it and everything it led to. Threads show its other links.</p>
+<p>The menu at the top left shows one kind of invention at a time. Or open a card and choose “Start tree here” to see one invention on its own.</p>
+<p>The facts, places and links were read on Wikipedia and each card lists its pages. Pictures carry their own credit, and <a href="credits/" style="color:inherit">all the credits are on one page</a>. A dashed link is one that people often repeat but nobody has proved.</p>
+<p>A tree started from one invention repeats a name when more than one route reaches it.</p>
+<p><a href="paths/" style="color:inherit">Try the Paths and Trails preview</a></p>
+<button class="dark" data-close>Close</button></dialog>
+<script src="data.js"></script><script src="core.js"></script><script src="fields.js"></script><script src="facts.js"></script><script src="photos.js"></script><script src="places.js"></script><script src="stories.js"></script><script src="app.js"></script>
+</body></html>
