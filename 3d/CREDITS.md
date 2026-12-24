@@ -617,6 +617,32 @@ Models were made smaller for the web. three.js in `vendor/` is MIT licensed, cop
 - Leclanché cell: A Leclanché cell: a carbon plate in a pot, and a zinc rod. Seeds of Invention, made for this site.
 - Petri dish: A Petri dish with colonies growing on the jelly, its lid beside it. Seeds of Invention, made for this site.
 - Milk chocolate: A bar of milk chocolate, half unwrapped, and a jug of milk. Seeds of Invention, made for this site.
+- Cellophane: A roll of cellophane and a chocolate box wrapped in it. Seeds of Invention, made for this site.
+- Bulldozer: A bulldozer: a farm tractor with a blade on the front. Seeds of Invention, made for this site.
+- Safety fuse: A coil of Bickford's safety fuse, one end burning. Seeds of Invention, made for this site.
+- Leblanc process: The Leblanc process: salt, acid, chalk and coal in the furnace. Seeds of Invention, made for this site.
+- Solvay process: A Solvay tower, cut open: brine falls, carbon dioxide bubbles up. Seeds of Invention, made for this site.
+- Three-phase power: Three-phase power: three coils, three wires, three waves out of step. Seeds of Invention, made for this site.
+- Klystron: A two-cavity klystron, cut open: the electron beam bunches up. Seeds of Invention, made for this site.
+- Plasma display: A PLATO terminal, with its orange plasma screen. Seeds of Invention, made for this site.
+- Magellan: The Magellan spacecraft above Venus. Seeds of Invention, made for this site.
+- Surgical gloves: A pair of surgical gloves. Seeds of Invention, made for this site.
+- Implantable defibrillator: An implantable defibrillator and its leads to the heart. Seeds of Invention, made for this site.
+- Canadarm: The Canadarm reaching out of the Shuttle's payload bay. Seeds of Invention, made for this site.
+- Marmite: A jar of yeast extract, and toast. Seeds of Invention, made for this site.
+- Paper coffee filter: Coffee dripping through a paper filter. Seeds of Invention, made for this site.
+- Vending machine: Hero's coin-operated urn, cut open to show the lever. Seeds of Invention, made for this site.
+- Shopping trolley: A shopping trolley like Goldman's first, two baskets on a folding frame. Seeds of Invention, made for this site.
+- Telex: A telex machine, with its dial and paper tape. Seeds of Invention, made for this site.
+- Emoticon: The sideways smile, as it was typed in 1982. Seeds of Invention, made for this site.
+- Emoji: Emoji on a Japanese mobile phone. Seeds of Invention, made for this site.
+- Hypertext: Pages joined by links from word to page. Seeds of Invention, made for this site.
+- Gopher: A Gopher menu, and the animal it was named after. Seeds of Invention, made for this site.
+- Mimeograph: A mimeograph: ink pushed through a stencil on a turning drum. Seeds of Invention, made for this site.
+- Walkie-talkie: A wartime hand-held two-way radio. Seeds of Invention, made for this site.
+- Dictaphone: A Dictaphone, which cut speech into a wax cylinder. Seeds of Invention, made for this site.
+- Podcast: A music player with earphones and a podcast on its screen. Seeds of Invention, made for this site.
+- AltaVista: A search engine: a server, its index cards and a results page. Seeds of Invention, made for this site.
 - Turbinia: Turbinia, the first steam turbine ship. Seeds of Invention, made for this site.
 - HMS Dreadnought: HMS Dreadnought. Seeds of Invention, made for this site.
 - Cutty Sark: The clipper Cutty Sark. Seeds of Invention, made for this site.
