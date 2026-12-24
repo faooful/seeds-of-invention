@@ -4,8 +4,8 @@ A visual explorer of 564 inventions and what they went on to help invent.
 
 A strip along the tree shows 51 historical events and the inventions that had a hand in them. Rest the pointer on one, or tap it, to draw the links.
 
-- Explorer: https://faooful.github.io/seeds-of-invention/
-- Paths and Trails preview: https://faooful.github.io/seeds-of-invention/paths/
+- Explorer: https://seeds-of-invention.josephs.space/
+- Paths and Trails preview: https://seeds-of-invention.josephs.space/paths/
 
 It is a plain static site with no build step. To run it, serve this folder, for example with `python3 -m http.server`, and open the address it prints.
 
