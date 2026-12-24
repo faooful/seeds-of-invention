@@ -1,4 +1,4 @@
-# Invention Tree
+# Seeds of Invention
 
 A visual explorer of 62 inventions and what they went on to help invent.
 

@@ -239,11 +239,11 @@ const render=()=>{
  modeBar.innerHTML=Object.entries(at.view==="tree"&&at.root==="all"?{}:MODES[at.view]||{}).map(([k,l])=>`<button data-mode="${k}" aria-pressed="${mode[at.view]===k}">${l}</button>`).join("");
  const fresh=key!==drawn;
  if(fresh){drawn=key;
-  document.title=at.view==="tree"?at.root==="all"?"Invention tree":`${by[at.root].name} · Invention tree`:`${VIEWS[at.view]} · Invention tree`;
+  document.title=at.view==="tree"?at.root==="all"?"Seeds of Invention":`${by[at.root].name} · Seeds of Invention`:`${VIEWS[at.view]} · Seeds of Invention`;
   const deep=(i,d,s=new Set())=>Math.max(0,...(d==="to"?Tree.after(i):Tree.before(i)).map(e=>1+(e.kind==="myth"?0:deep(d==="to"?e.to:e.from,d))));
   const all=at.view==="tree"&&at.root==="all",pickable=all||at.view==="places";
   $("chips").innerHTML=at.view==="tree"&&!all?`<button class="pill" data-clear>${icon("M9 3L4 8l5 5")}Everything</button>`:"";
-  $("title").firstChild.textContent=field&&(at.view!=="tree"||all)&&at.view!=="summary"?FIELDS[field][0]:"Invention Tree";
+  $("title").firstChild.textContent=field&&(at.view!=="tree"||all)&&at.view!=="summary"?FIELDS[field][0]:"Seeds of Invention";
   tools.innerHTML=at.view==="tree"&&!all?`<button class="pill" id="steps" aria-haspopup="menu">${icon("M8 2l6 3-6 3-6-3zM2 8l6 3 6-3M2 11l6 3 6-3")}${(n=>`${n} step${n===1?"":"s"}`)(Math.min(steps,deep(at.root,mode.tree)))}${icon("M4 6l4 4 4-4")}</button>${zoomPills}`:pickable?`<button class="pill" id="era" aria-haspopup="menu">${ERAS[era][0]}${icon("M4 6l4 4 4-4")}</button>${zoomPills}`:"";
   if(at.view==="tree")drawTree();else if(at.view==="places")drawMap();else{cam?.off();cam=null;view.className="";view.innerHTML=pages[at.view]();view.scrollTop=0}
  }
