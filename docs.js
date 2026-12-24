@@ -12782,6 +12782,496 @@ window.MORE={
 "Commons"
 ]
 ],
+"ciclosporin": [
+[
+"Wikidata record Q367700",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q367700",
+"Wikidata"
+],
+[
+"Ciclosporin",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Ciclosporin",
+"Commons"
+]
+],
+"hepb": [
+[
+"Wikidata record Q117749",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q117749",
+"Wikidata"
+],
+[
+"Hepatitis B vaccine",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Hepatitis_B_vaccine",
+"Commons"
+]
+],
+"measles": [
+[
+"Wikidata record Q6804161",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6804161",
+"Wikidata"
+],
+[
+"Measles vaccine",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Measles_vaccine",
+"Commons"
+]
+],
+"hpv": [
+[
+"Wikidata record Q900189",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q900189",
+"Wikidata"
+],
+[
+"Human papillomavirus vaccines",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Human_papillomavirus_vaccines",
+"Commons"
+]
+],
+"epipen": [
+[
+"Wikidata record Q2736787",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2736787",
+"Wikidata"
+],
+[
+"Epinephrine autoinjector",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Epinephrine_autoinjector",
+"Commons"
+]
+],
+"spam": [
+[
+"Wikidata record Q606132",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q606132",
+"Wikidata"
+],
+[
+"Spam (food)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Spam_%28food%29",
+"Commons"
+]
+],
+"goldenrice": [
+[
+"Wikidata record Q839505",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q839505",
+"Wikidata"
+],
+[
+"Golden rice",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Golden_rice",
+"Commons"
+]
+],
+"centerpivot": [
+[
+"Wikidata record Q2744831",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2744831",
+"Wikidata"
+],
+[
+"Center pivot irrigation",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Center_pivot_irrigation",
+"Commons"
+]
+],
+"polypropylene": [
+[
+"Wikidata record Q146174",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q146174",
+"Wikidata"
+],
+[
+"Polypropylene",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Polypropylene",
+"Commons"
+]
+],
+"halogen": [
+[
+"Wikidata record Q1114190",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1114190",
+"Wikidata"
+],
+[
+"Halogen lamps",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Halogen_lamps",
+"Commons"
+]
+],
+"laserdiode": [
+[
+"Wikidata record Q321098",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q321098",
+"Wikidata"
+],
+[
+"Diode lasers",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Diode_lasers",
+"Commons"
+]
+],
+"thyristor": [
+[
+"Wikidata record Q180805",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q180805",
+"Wikidata"
+],
+[
+"Thyristors",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Thyristors",
+"Commons"
+]
+],
+"nimh": [
+[
+"Wikidata record Q308567",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q308567",
+"Wikidata"
+],
+[
+"NiMH batteries",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:NiMH_batteries",
+"Commons"
+]
+],
+"fracking": [
+[
+"Wikidata record Q890794",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q890794",
+"Wikidata"
+],
+[
+"Hydraulic fracturing",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Hydraulic_fracturing",
+"Commons"
+]
+],
+"postagestamp": [
+[
+"Wikidata record Q37930",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q37930",
+"Wikidata"
+],
+[
+"Postage stamps",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Postage_stamps",
+"Commons"
+]
+],
+"pillarbox": [
+[
+"Wikidata record Q58663",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q58663",
+"Wikidata"
+],
+[
+"Post boxes",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Post_boxes",
+"Commons"
+]
+],
+"headphones": [
+[
+"Wikidata record Q186819",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q186819",
+"Wikidata"
+],
+[
+"Headphones",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Headphones",
+"Commons"
+]
+],
+"jukebox": [
+[
+"Wikidata record Q815249",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q815249",
+"Wikidata"
+],
+[
+"Jukeboxes",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Jukeboxes",
+"Commons"
+]
+],
+"midi": [
+[
+"Wikidata record Q80535",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q80535",
+"Wikidata"
+],
+[
+"MIDI",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:MIDI",
+"Commons"
+]
+],
+"gif": [
+[
+"Wikidata record Q2192",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2192",
+"Wikidata"
+],
+[
+"GIF file format",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:GIF_file_format",
+"Commons"
+]
+],
+"netflix": [
+[
+"Wikidata record Q907311",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q907311",
+"Wikidata"
+],
+[
+"Netflix",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Netflix",
+"Commons"
+]
+],
+"ebay": [
+[
+"Wikidata record Q58024",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q58024",
+"Wikidata"
+],
+[
+"EBay",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:EBay",
+"Commons"
+]
+],
+"paypal": [
+[
+"Wikidata record Q483959",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q483959",
+"Wikidata"
+],
+[
+"PayPal",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:PayPal",
+"Commons"
+]
+],
+"citroen2cv": [
+[
+"Wikidata record Q326015",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q326015",
+"Wikidata"
+],
+[
+"Citroën 2CV",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Citro%C3%ABn_2CV",
+"Commons"
+]
+],
+"tractionavant": [
+[
+"Wikidata record Q867560",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q867560",
+"Wikidata"
+],
+[
+"Citroën Traction Avant",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Citro%C3%ABn_Traction_Avant",
+"Commons"
+]
+],
+"ev1": [
+[
+"Wikidata record Q152013",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q152013",
+"Wikidata"
+],
+[
+"General Motors EV1",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:General_Motors_EV1",
+"Commons"
+]
+],
+"models": [
+[
+"Wikidata record Q1463050",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1463050",
+"Wikidata"
+],
+[
+"Tesla Model S",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Tesla_Model_S",
+"Commons"
+]
+],
+"waymo": [
+[
+"Wikidata record Q15330",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q15330",
+"Wikidata"
+],
+[
+"Waymo",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Waymo",
+"Commons"
+]
+],
+"quattro": [
+[
+"Wikidata record Q679103",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q679103",
+"Wikidata"
+],
+[
+"Audi Quattro",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Audi_Quattro",
+"Commons"
+]
+],
+"cb750": [
+[
+"Wikidata record Q1626541",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1626541",
+"Wikidata"
+],
+[
+"Honda CB750",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Honda_CB750",
+"Commons"
+]
+],
+"schwebebahn": [
+[
+"Wikidata record Q256964",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q256964",
+"Wikidata"
+],
+[
+"Wuppertaler Schwebebahn",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Wuppertaler_Schwebebahn",
+"Commons"
+]
+],
+"bellrock": [
+[
+"Wikidata record Q2305375",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2305375",
+"Wikidata"
+],
+[
+"Bell Rock Lighthouse",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Bell_Rock_Lighthouse",
+"Commons"
+]
+],
+"torpedo": [
+[
+"Wikidata record Q4461275",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4461275",
+"Wikidata"
+],
+[
+"Whitehead torpedoes",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Whitehead_torpedoes",
+"Commons"
+]
+],
+"f13": [
+[
+"Wikidata record Q26172",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q26172",
+"Wikidata"
+],
+[
+"Junkers F 13",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Junkers_F_13",
+"Commons"
+]
+],
+"b2": [
+[
+"Wikidata record Q180285",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q180285",
+"Wikidata"
+],
+[
+"Northrop Grumman B-2 Spirit",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Northrop_Grumman_B-2_Spirit",
+"Commons"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

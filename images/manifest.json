@@ -11904,5 +11904,417 @@
    "page": "https://commons.wikimedia.org/wiki/File:Allef_Vinicius_2016-10-20_%28Unsplash%29_%28cropped%29.jpg",
    "file": "sunglasses.jpg"
   }
+ ],
+ "hepb": [
+  {
+   "w": 960,
+   "h": 509,
+   "caption": "A hepatitis B vaccine in a pre-filled syringe.",
+   "date": "26 August 2020",
+   "author": "Whispyhistory",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Engerix_B_%28Hepatitis_B%29_vaccine.jpg",
+   "file": "hepb.jpg"
+  }
+ ],
+ "measles": [
+  {
+   "w": 960,
+   "h": 535,
+   "caption": "A commercial vaccine against measles, mumps and rubella.",
+   "date": "17 January 2019",
+   "author": "Dctrzl",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Priorix.jpg",
+   "file": "measles.jpg"
+  }
+ ],
+ "hpv": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A box of the Gardasil 9 HPV vaccine.",
+   "date": "18 April 2024",
+   "author": "Aveaoz",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:HPV_Vaccine_Gardasil_9_box.jpg",
+   "file": "hpv.jpg"
+  }
+ ],
+ "epipen": [
+  {
+   "w": 960,
+   "h": 214,
+   "caption": "An EpiPen of 2016.",
+   "date": "23 August 2016",
+   "author": "Tokyogirl79",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Epi-Pen_2016.jpg",
+   "file": "epipen.jpg"
+  }
+ ],
+ "spam": [
+  {
+   "w": 960,
+   "h": 718,
+   "caption": "A wall of Spam cans.",
+   "date": "29 May 2006",
+   "author": "freezelight",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Spam_wall_-_Flickr_-_freezelight.jpg",
+   "file": "spam.jpg"
+  }
+ ],
+ "goldenrice": [
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "Golden rice grain beside white rice grain.",
+   "date": "15 February 2011",
+   "author": "International Rice Research Institute",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Golden_Rice.jpg",
+   "file": "goldenrice.jpg"
+  }
+ ],
+ "centerpivot": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A center-pivot sprinkler in a farm field.",
+   "date": "15 September 2023",
+   "author": "Wikideas1",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Irrigation_Sprinkler.jpg",
+   "file": "centerpivot.jpg"
+  }
+ ],
+ "polypropylene": [
+  {
+   "w": 731,
+   "h": 1000,
+   "caption": "A chair with a polypropylene seat on a steel frame.",
+   "date": "19 July 2009",
+   "author": "Alex Rio Brazil",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Red_Polypropylene_Chair_with_Stainless_Steel_Structure.JPG",
+   "file": "polypropylene.jpg"
+  }
+ ],
+ "thyristor": [
+  {
+   "w": 960,
+   "h": 768,
+   "caption": "A module of thyristors for the Nelson River Bipole power line, rated at 2,000 amperes.",
+   "date": "14 December 2004",
+   "author": "Wtshymanski",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Nelson_Bipole_Thyristors.jpg",
+   "file": "thyristor.jpg"
+  }
+ ],
+ "nimh": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "Modern nickel–metal hydride cells in AA and AAA sizes.",
+   "date": "18 April 2015",
+   "author": "Ashley Pomeroy",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Eneloop_6420.jpg",
+   "file": "nimh.jpg"
+  }
+ ],
+ "fracking": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Fracturing the Bakken Formation in North Dakota.",
+   "date": "11 August 2011",
+   "author": "Joshua Doubek",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Frac_job_in_process.JPG",
+   "file": "fracking.jpg"
+  }
+ ],
+ "postagestamp": [
+  {
+   "w": 859,
+   "h": 1000,
+   "caption": "The Penny Black of 1840.",
+   "date": "May 1840",
+   "author": "General Post Office of the United Kingdom",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Penny_black.jpg",
+   "file": "postagestamp.jpg"
+  }
+ ],
+ "pillarbox": [
+  {
+   "w": 572,
+   "h": 1000,
+   "caption": "A Victorian post box in Guernsey, claimed to be the oldest surviving in the British Isles.",
+   "date": "25 June 2006",
+   "author": "Man vyi",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Victorian_post_box_Guernsey.jpg",
+   "file": "pillarbox.jpg"
+  },
+  {
+   "w": 642,
+   "h": 1000,
+   "caption": "A later pillar box, from the reign of Elizabeth II, in Birkenhead.",
+   "date": "12 September 2018",
+   "author": "Rodhullandemu",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Post_box_on_Wellington_Road%2C_Birkenhead.jpg",
+   "file": "pillarbox-2.jpg"
+  }
+ ],
+ "headphones": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A pair of modern headphones.",
+   "date": "2007",
+   "author": "Adamantios",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Headphones-Sennheiser-HD555.jpg",
+   "file": "headphones.jpg"
+  }
+ ],
+ "jukebox": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A later jukebox: a Wurlitzer 3500 Zodiac of 1971.",
+   "date": "23 September 2005",
+   "author": "Frederic Pasteleurs",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Dscn2823-Wurlitzer-3500-Zodiac-On.jpg",
+   "file": "jukebox.jpg"
+  }
+ ],
+ "midi": [
+  {
+   "w": 960,
+   "h": 657,
+   "caption": "MIDI ports and a cable with its five-pin plug.",
+   "date": "31 January 2005",
+   "author": "Pretzelpaws",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Midi_ports_and_cable.jpg",
+   "file": "midi.jpg"
+  }
+ ],
+ "netflix": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A Netflix envelope from the DVD-by-mail service.",
+   "date": "9 July 2008",
+   "author": "Marit & Toomas Hinnosaar",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Netflix_envelope_%282655128664%29.jpg",
+   "file": "netflix.jpg"
+  }
+ ],
+ "ebay": [
+  {
+   "w": 960,
+   "h": 365,
+   "caption": "eBay's headquarters in San Jose, California.",
+   "date": "14 April 2021",
+   "author": "Cristiano Tomás",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:EBay_Silicon_Valley_Headquarters_in_Willow_Glen%2C_San_Jose%2C_California_1938.jpg",
+   "file": "ebay.jpg"
+  }
+ ],
+ "paypal": [
+  {
+   "w": 960,
+   "h": 698,
+   "caption": "PayPal's headquarters in San Jose, California.",
+   "date": "8 July 2013",
+   "author": "Sagar Savla",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:PayPal_San_Jose_Headquarters.jpg",
+   "file": "paypal.jpg"
+  }
+ ],
+ "citroen2cv": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A Citroën 2CV A of 1950.",
+   "date": "6 February 2013",
+   "author": "Thesupermat",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Paris_-_Bonhams_2013_-_Citro%C3%ABn_2CV_A_-_1950_-_002.jpg",
+   "file": "citroen2cv.jpg"
+  }
+ ],
+ "tractionavant": [
+  {
+   "w": 960,
+   "h": 745,
+   "caption": "A Citroën 11 CV Légère, a Traction Avant model.",
+   "date": "",
+   "author": "Stahlkocher",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_11_CV_Leg%C3%A8re_vl.jpg",
+   "file": "tractionavant.jpg"
+  }
+ ],
+ "ev1": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "An EV1 charging at Walnut Creek station, California.",
+   "date": "11 August 2002",
+   "author": "Dewalttx",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:EV1_charging_at_Walnut_Creek_BART_Station_2002.jpg",
+   "file": "ev1.jpg"
+  }
+ ],
+ "models": [
+  {
+   "w": 960,
+   "h": 572,
+   "caption": "A Tesla Model S at a motor show in São Paulo.",
+   "date": "19 November 2016",
+   "author": "Mario Roberto Durán Ortiz",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Tesla_Model_S_SAO_2016_9184_%28cropped%29.jpg",
+   "file": "models.jpg"
+  }
+ ],
+ "waymo": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A Waymo self-driving car on the road in Mountain View.",
+   "date": "24 February 2017",
+   "author": "Grendelkhan",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Waymo_self-driving_car_front_view.gk.jpg",
+   "file": "waymo.jpg"
+  }
+ ],
+ "quattro": [
+  {
+   "w": 960,
+   "h": 568,
+   "caption": "An Audi Quattro.",
+   "date": "7 January 2024",
+   "author": "Calreyn88",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:1985_Audi_Quattro.jpg",
+   "file": "quattro.jpg"
+  }
+ ],
+ "cb750": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A 1969 Honda CB750.",
+   "date": "27 November 2006",
+   "author": "Slarty-bart-farst",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_CB750.JPG",
+   "file": "cb750.jpg"
+  }
+ ],
+ "schwebebahn": [
+  {
+   "w": 960,
+   "h": 636,
+   "caption": "A train on a test run above the river Wupper.",
+   "date": "8 June 2016",
+   "author": "Max Grobecker",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Schwebebahn_G15.jpg",
+   "file": "schwebebahn.jpg"
+  }
+ ],
+ "bellrock": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "The Bell Rock Lighthouse.",
+   "date": "29 November 2005",
+   "author": "Derek Robertson",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bell_Rock_Lighthouse_01.jpg",
+   "file": "bellrock.jpg"
+  },
+  {
+   "w": 960,
+   "h": 633,
+   "caption": "The Bell Rock Lighthouse, painted by J. M. W. Turner.",
+   "date": "1819",
+   "author": "J. M. W. Turner",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Bell_Rock_Lighthouse_-_Google_Art_Project.jpg",
+   "file": "bellrock-2.jpg"
+  }
+ ],
+ "f13": [
+  {
+   "w": 960,
+   "h": 644,
+   "caption": "A Junkers F 13 at the Musée de l'Air et de l'Espace, Le Bourget.",
+   "date": "23 June 2017",
+   "author": "Marc Lacoste",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_de_l%27air_-_Junkers_F.13.jpg",
+   "file": "f13.jpg"
+  }
+ ],
+ "b2": [
+  {
+   "w": 960,
+   "h": 590,
+   "caption": "A B-2 Spirit in flight.",
+   "date": "18 August 2003",
+   "author": "U.S. Air Force",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:US_Air_Force_B-2_Spirit.jpg",
+   "file": "b2.jpg"
+  }
  ]
 }
