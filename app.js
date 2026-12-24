@@ -81,13 +81,9 @@ const jit=()=>0;
 // a circle drawn in one go with a pencil: not quite round, and it overshoots where it closes
 const loop=(r,s)=>{const out=[];for(let j=0;j<=66;j++){const a=-1.9+j/62*2*Math.PI;out.push(pt(r+jit(s,j>>2)*2.2,a))}return"M"+out.join("L")};
 // each slice is a petal: straight sides, and an outer end rounded like a crayon-drawn petal tip
-const shaky=(r0,r1,a,b)=>{const gap=1.4,h=r1-r0,R=Math.max(r0,20);
- const edge=(r,from,to,d,sign,sweep)=>{const span=Math.abs(to-from),w=span*r,c=Math.min(d,w/2),S=4,dir=to>from?1:-1,ca=c/r,p=e=>{const q=1-e/c;return r-sign*d*(1-Math.sqrt(1-q*q))};let s="";
-  for(let j=0;j<=S;j++){const e=c*j/S;s+=(j?"L":"")+pt(p(e),from+dir*e/r)}
-  if(w>2*c+.5)s+=`A${r.toFixed(2)} ${r.toFixed(2)} 0 ${span-2*ca>Math.PI?1:0} ${sweep} ${pt(r,to-dir*ca)}`;
-  for(let j=S-1;j>=0;j--){const e=c*j/S;s+="L"+pt(p(e),to-dir*e/r)}
-  return s};
- return"M"+edge(r1-gap,a+gap/r1,b-gap/r1,h*.3,1,1)+"L"+edge(r0+gap,b-gap/R,a+gap/R,h*.08,-1,0)+"Z"};
+const shaky=(r0,r1,a,b)=>{const gap=1.4,R=Math.max(r0,20),ro=r1-gap,ri=r0+gap,m=(a+b)/2;
+ const a0=Math.min(a+gap/r1,m),b0=Math.max(b-gap/r1,m),a1=Math.min(a+gap/R,m),b1=Math.max(b-gap/R,m);
+ return`M${pt(ro,a0)}A${ro.toFixed(2)} ${ro.toFixed(2)} 0 ${b0-a0>Math.PI?1:0} 1 ${pt(ro,b0)}L${pt(ri,b1)}A${ri.toFixed(2)} ${ri.toFixed(2)} 0 ${b1-a1>Math.PI?1:0} 0 ${pt(ri,a1)}Z`};
 // a growth ring: a wobbly pencil circle that overshoots where it closes
 const ringLine=r=>`M${pt(r,0)}A${r} ${r} 0 1 1 ${pt(r,Math.PI)}A${r} ${r} 0 1 1 ${pt(r,2*Math.PI)}Z`;
 // labels cost the most to draw, so only the ones on screen and big enough to read are kept
@@ -100,8 +96,10 @@ const wedge=(k,i)=>{
   const arc=(k.b-k.a)*rm,flip=Math.cos(m)<-.001,deg=m*180/Math.PI+(flip?180:0);
   let lines=wrap(n.name,15);const room=Math.max(1,Math.floor((arc-3)/(fan.fs+1)));
   const yr=room>lines.length;if(lines.length>room)lines=[n.name.length>16&&room===1?n.name.slice(0,14).trimEnd()+"…":n.name];
-  const size=arc<14?Math.max(5,arc*.72):fan.fs,step=size+1.5,rows=lines.length+(yr?1:0);
-  const txt=lines.map((l,j)=>`<tspan x="0" y="${((j-(rows-1)/2)*step+size*.34).toFixed(1)}">${esc(l)}</tspan>`).join("")+(yr?`<tspan class="yr" x="0" y="${((rows-1)/2*step+3.5).toFixed(1)}">${esc(n.date)}</tspan>`:"");
+  // a name is never longer than its tile is deep: it shrinks to fit, and the date is left off if it would spill
+  const len=r1-r0-9,longest=Math.max(...lines.map(l=>l.length)),base=arc<14?Math.max(5,arc*.72):fan.fs;
+  const size=Math.max(3.5,Math.min(base,len/(longest*.58))),ds=Math.min(10,size*.85),dated=yr&&n.date.length*ds*.54<=len,step=size+1.5,rows=lines.length+(dated?1:0);
+  const txt=lines.map((l,j)=>`<tspan x="0" y="${((j-(rows-1)/2)*step+size*.34).toFixed(1)}">${esc(l)}</tspan>`).join("")+(dated?`<tspan class="yr" style="font-size:${ds.toFixed(1)}px" x="0" y="${((rows-1)/2*step+3.5).toFixed(1)}">${esc(n.date)}</tspan>`:"");
   return`<path class="w0${k.myth?" myth":""}" style="--d:${k.band??k.depth};--s:${ink(k.id)[2]}" data-i="${i}" data-id="${k.id}" tabindex="0" role="button" aria-label="${esc(n.name)}, ${esc(n.date)}, step ${k.depth}${k.myth?", not proven":""}" d="${shaky(r0,r1,k.a,k.b,i)}" ${k.myth?"":`fill="${k.fill||HUES[k.h]}" fill-opacity="${k.fill?1:Math.max(.42,1-(k.depth-1)*.1).toFixed(2)}"`}/><text style="--d:${k.band??k.depth}" data-t="${i}" text-anchor="middle" font-size="${size}" transform="rotate(${deg.toFixed(2)}) translate(${flip?-rm:rm} 0)">${txt}</text>`};
 const stroke=(id,[a,b,c])=>`<pattern id="${id}" width="80" height="60" patternUnits="userSpaceOnUse" patternTransform="rotate(-33)"><rect width="80" height="60" fill="${a}"/><path d="M-4 1.3h27M30 2.1h20M54 2.0h20M76 1.1h30M-4 6.5h41M41 8.2h36M82 8.2h29M-4 12.5h26M25 13.9h27M55 13.5h34M-4 17.8h20M19 18.6h37M60 18.6h34M-4 24.1h38M40 25.4h33M79 25.6h26M-4 29.2h39M41 30.2h19M67 30.6h34M-4 35.7h35M36 36.5h42M83 34.7h37M-4 41.9h46M46 41.6h29M77 40.6h31M-4 45.2h40M39 46.7h29M71 46.0h31M-4 51.4h42M43 52.6h28M80 51.2h22M-4 57.0h32M31 56.6h18M54 57.7h34" stroke="${b}" stroke-width="3" stroke-linecap="round" opacity=".75"/><path d="M37 40.6h9M54 46.8h20M48 23.5h14M6 38.1h9M4 12.5h10M20 3.2h8M9 6.1h13M2 52.5h17M9 15.1h13M22 7.4h20M60 28.0h15M5 6.1h13M16 49.7h10M1 57.1h15M9 32.6h8M32 58.7h20" stroke="${c}" stroke-width="1.3" stroke-linecap="round" opacity=".5"/><path d="M46 15.7h8M11 46.3h9M51 19.8h7M54 59.1h12M53 49.1h11M15 31.1h8M2 1.7h7M17 41.6h13M30 56.2h13" stroke="#f8f6f0" stroke-width="1" stroke-linecap="round" opacity=".7"/></pattern>`;
 const HATCH=`<defs>${stroke("hatch",["#eceae2","#f6f4ee","#bdbab0"])}${CRAYON.map((c,i)=>stroke("c"+i,c)).join("")}</defs>`;
@@ -223,8 +221,8 @@ const drawCard=()=>{
   body=`<div style="margin-top:18px">${pages.map(u=>`<a class="src" href="${esc(u)}" target="_blank" rel="noopener"><span>${esc(decodeURIComponent(u.split("/").pop()).replace(/_/g," "))}</span><span>Wikipedia</span></a>`).join("")}</div>${[["Original documents",DOCS[n.id]],["Elsewhere",(window.MORE||{})[n.id]]].map(([h,rows])=>(rows||[]).length?`<h3>${h}</h3>${rows.map(([t,sub,u,k])=>`<a class="src" href="${esc(u)}" target="_blank" rel="noopener"><span>${esc(t)}<br><small>${esc(sub)}</small></span><span>${esc(k||"Patent")}</span></a>`).join("")}`:"").join("")}<p class="note">The facts, the place and the links on this card were read on these pages in December 2026.</p>${pics(n).length?`<h3>Pictures</h3>${pics(n).map(p=>`<a class="src" href="${esc(p.page)}" target="_blank" rel="noopener"><span>${esc(p.caption)}<br><small>${esc([p.author,p.licence].filter(Boolean).join(", "))}</small></span></a>`).join("")}`:""}`}
  const top=same?card.scrollTop:0;
  card.innerHTML=`<div class="bar"><button class="x" id="shut" aria-label="Close">${X}</button></div>
- <div class="who${MODELS[n.id]?" has3":""}">${MODELS[n.id]?Models3D.look(n.id,hueOf(n),pics(n)[0]):pics(n).length?`<button data-box="${n.id}" aria-label="See the picture larger">${thumb(n)}</button>`:mono(n)}<div><h2>${esc(n.name)}</h2><p>${esc(n.date)}<br>${esc(n.who)}</p></div></div>${MODELS[n.id]?Models3D.about(n.id,pics(n)[0]):""}
- <div class="acts"><button class="dark" data-root="${n.id}">${icon("M8 14V8M8 8L3 3M8 8l5-5M8 8V2")}Start tree here</button>${MODELS[n.id]?`<button class="light in3" data-stage="${n.id}">${icon("M3 6V3h3M10 3h3v3M13 10v3h-3M6 13H3v-3")}Full screen</button>`:""}${pics(n).length?`<button class="light${MODELS[n.id]?" in2":""}" data-box="${n.id}">${icon("M3 6V3h3M10 3h3v3M13 10v3h-3M6 13H3v-3")}Picture</button>`:""}</div>
+ <div class="who">${pics(n).length?`<button data-box="${n.id}" aria-label="See the picture larger">${thumb(n)}</button>`:mono(n)}<div><h2>${esc(n.name)}</h2><p>${esc(n.date)}<br>${esc(n.who)}</p></div></div>
+ <div class="acts"><button class="dark" data-root="${n.id}">${icon("M8 14V8M8 8L3 3M8 8l5-5M8 8V2")}Start tree here</button>${pics(n).length?`<button class="light" data-box="${n.id}">${icon("M3 6V3h3M10 3h3v3M13 10v3h-3M6 13H3v-3")}Picture</button>`:""}</div>
  <div class="seg" role="group" aria-label="Card sections">${[["story","Story"],["links",`Links ${pre.length+post.length}`],["sources","Sources"]].map(([k,l])=>`<button data-tab="${k}" aria-pressed="${k===tab}">${l}</button>`).join("")}</div>${body}`;
  card.scrollTop=top;
 };

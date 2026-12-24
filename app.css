@@ -248,14 +248,14 @@ body::after{mix-blend-mode:normal;opacity:.32}
 body #card{background:#fbf9f3;color:var(--ink);-webkit-mask:none;mask:none;box-shadow:none;border-radius:0!important;--rule:#dedacd}
 @media(min-width:760px){body #card{inset:0 0 0 auto;width:400px;border-left:1.5px solid var(--ink);padding:24px 22px 40px}.has-card footer,.has-card header{right:414px}}
 @media(max-width:759px){body #card{border-top:1.5px solid var(--ink);padding-top:20px}}
-body #card .who p,body #card .facts dt,body #card .note,body #card .src small,body #card .lk .nm small,body #card .lk .tx b,body #card .route,body #card .chain button,body #card .tx .on,body #card .m3-by,body #card .ev-top p,body #card .ev-nav small,body #card .ev-row small{color:var(--soft)}
+body #card .who p,body #card .facts dt,body #card .note,body #card .src small,body #card .lk .nm small,body #card .lk .tx b,body #card .route,body #card .chain button,body #card .tx .on,body #card .ev-top p,body #card .ev-nav small,body #card .ev-row small{color:var(--soft)}
 body #card .facts dt,body #card .lk,body #card .src,body #card .ev-nav,body #card .ev-row{border-color:var(--rule)}
 body #card .x .i{background:var(--chip);color:var(--ink)}
 body #card .seg,body #card .dim{background:var(--chip)}body #card .seg button,body #card .dim button{color:var(--soft)}
 body #card .seg button[aria-pressed=true],body #card .dim button[aria-pressed=true]{background:var(--ink);color:#fff;box-shadow:none}
 body #card .route{border-color:var(--rule)}body #card .route button{color:var(--ink);text-decoration-color:#bdb9ab}
 body #card .dark{color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}body #card .light{color:var(--soft)}
-body #card .print,body #card .look .m3,body #card .look .flat,body #card .who .thumb{border-color:#fff;box-shadow:0 0 0 1px var(--rule)}
+body #card .print,body #card .who .thumb{border-color:#fff;box-shadow:0 0 0 1px var(--rule)}
 
 /* the bottom of the page is one bar: history on top as a timeline, the views and the tools under it */
 body footer{inset:auto 0 0;height:calc(58px + var(--safe));padding:0 14px var(--safe);align-items:center;background:var(--bg);border-top:1.5px solid var(--ink);pointer-events:auto;flex-direction:row;gap:12px}

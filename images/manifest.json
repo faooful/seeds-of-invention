@@ -12316,5 +12316,456 @@
    "page": "https://commons.wikimedia.org/wiki/File:US_Air_Force_B-2_Spirit.jpg",
    "file": "b2.jpg"
   }
+ ],
+ "normandie": [
+  {
+   "w": 960,
+   "h": 560,
+   "caption": "SS Normandie at sea.",
+   "date": "",
+   "author": "Vick the Viking, Altair78",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:SS_Normandie_at_sea_view.JPG",
+   "file": "normandie.jpg"
+  }
+ ],
+ "lusitania": [
+  {
+   "w": 960,
+   "h": 617,
+   "caption": "RMS Lusitania coming into port, possibly at New York, between 1907 and 1913.",
+   "date": "1907–1913",
+   "author": "George Grantham Bain",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:RMS_Lusitania_coming_into_port%2C_possibly_in_New_York%2C_1907-13-crop.jpg",
+   "file": "lusitania.jpg"
+  }
+ ],
+ "maryrose": [
+  {
+   "w": 960,
+   "h": 660,
+   "caption": "The Mary Rose as drawn in the Anthony Roll, about 1546.",
+   "date": "about 1546",
+   "author": "Anthony Anthony",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:AnthonyRoll-2_Mary_Rose.jpg",
+   "file": "maryrose.jpg"
+  },
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "The raised hull of the Mary Rose in its hall at Portsmouth.",
+   "date": "",
+   "author": "Mary Rose Trust",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:MaryRose-ship_hall.jpg",
+   "file": "maryrose-2.jpg"
+  }
+ ],
+ "glasgowsubway": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Partick station on the Glasgow Subway.",
+   "date": "",
+   "author": "Gary Ferguson",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Particksubway.jpg",
+   "file": "glasgowsubway.jpg"
+  }
+ ],
+ "budapestm1": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A heritage car of the Budapest underground.",
+   "date": "21 June 2025",
+   "author": "Christo",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Budapest%2C_MFAV%2C_Schlick_nosztalgia_j%C3%A1rm%C5%B1%2C_%C3%96reg_H%C3%B6lgy%2C_78.jpg",
+   "file": "budapestm1.jpg"
+  }
+ ],
+ "shanghaimaglev": [
+  {
+   "w": 960,
+   "h": 517,
+   "caption": "A maglev train leaving Pudong International Airport.",
+   "date": "20 May 2006",
+   "author": "Alex Needham",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:A_maglev_train_coming_out%2C_Pudong_International_Airport%2C_Shanghai.jpg",
+   "file": "shanghaimaglev.jpg"
+  }
+ ],
+ "deltic": [
+  {
+   "w": 960,
+   "h": 707,
+   "caption": "Deltic No. D9013, The Black Watch.",
+   "date": "July 1966",
+   "author": "Hugh Llewelyn",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:D9013_The_Black_Watch%288191899366%29.jpg",
+   "file": "deltic.jpg"
+  }
+ ],
+ "gg1": [
+  {
+   "w": 960,
+   "h": 658,
+   "caption": "Pennsylvania Railroad GG1 No. 4899 at Newark.",
+   "date": "",
+   "author": "Roger Puta",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Pennsylvania_Railroad_GG-1_4899_at_Newark%2C_NJ_in_September_1964_%2826556787184%29.jpg",
+   "file": "gg1.jpg"
+  }
+ ],
+ "etype": [
+  {
+   "w": 960,
+   "h": 508,
+   "caption": "A 1961 Jaguar E-Type Series 1, an early production open two-seater.",
+   "date": "4 November 2016",
+   "author": "DeFacto",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Jaguar_E-Type_Series_1_3.8_Litre_1961.jpg",
+   "file": "etype.jpg"
+  }
+ ],
+ "airflow": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A 1934 Chrysler Airflow sedan.",
+   "date": "3 June 2010",
+   "author": "Rex Gray",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:1934_Chrysler_Airflow_sdn_-_blue_-_fvl.jpg",
+   "file": "airflow.jpg"
+  }
+ ],
+ "moulton": [
+  {
+   "w": 960,
+   "h": 734,
+   "caption": "A Moulton bicycle.",
+   "date": "",
+   "author": "G-Man",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Moulton_Standard.jpg",
+   "file": "moulton.jpg"
+  }
+ ],
+ "hurricane": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A Hurricane Mk I that flew in the Battle of Britain, still airworthy.",
+   "date": "7 May 2017",
+   "author": "Alan Wilson",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Hawker_Hurricane_I_%27R4118_UP-W%27_%28G-HUPW%29_%2841455530471%29.jpg",
+   "file": "hurricane.jpg"
+  },
+  {
+   "w": 960,
+   "h": 668,
+   "caption": "The prototype Hurricane, K5083, at Brooklands before its maiden flight.",
+   "date": "6 November 1935",
+   "author": "British official photographer",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Hawker_Hurricane_before_maiden_flight_1935.jpg",
+   "file": "hurricane-2.jpg"
+  }
+ ],
+ "p51": [
+  {
+   "w": 960,
+   "h": 655,
+   "caption": "A P-51D Mustang of the 361st Fighter Group.",
+   "date": "",
+   "author": "USAAF, 361st FG Association",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:P-51-361.jpg",
+   "file": "p51.jpg"
+  }
+ ],
+ "merlin": [
+  {
+   "w": 960,
+   "h": 618,
+   "caption": "A Rolls-Royce Merlin engine.",
+   "date": "19 November 2005",
+   "author": "JAW",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Merlin.jpg",
+   "file": "merlin.jpg"
+  }
+ ],
+ "b17": [
+  {
+   "w": 960,
+   "h": 633,
+   "caption": "The Boeing Model 299, prototype of the B-17.",
+   "date": "1935",
+   "author": "U.S. Air Force",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Boeing_XB-17_%28Model_299%29.jpg",
+   "file": "b17.jpg"
+  }
+ ],
+ "vulcan": [
+  {
+   "w": 960,
+   "h": 617,
+   "caption": "Avro Vulcan XH558 on its last flight over Farnborough.",
+   "date": "11 October 2015",
+   "author": "Alastair Barbour",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:XH558_%28G-VLCN%29_Avro_Vulcan_-_Last_Flight_over_Farnborough_%28cropped%29.jpg",
+   "file": "vulcan.jpg"
+  }
+ ],
+ "dash80": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The Dash 80 in flight over the Olympic Peninsula.",
+   "date": "",
+   "author": "Boeing Dreamscape",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Boeing_367-80_in_flight.jpg",
+   "file": "dash80.jpg"
+  }
+ ],
+ "doubleeagle": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "The gondola of Double Eagle II at the Steven F. Udvar-Hazy Center.",
+   "date": "15 July 2012",
+   "author": "Mike Peel",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Double_Eagle_II.jpg",
+   "file": "doubleeagle.jpg"
+  }
+ ],
+ "f1engine": [
+  {
+   "w": 665,
+   "h": 1000,
+   "caption": "An F-1 engine on display at Kennedy Space Center.",
+   "date": "",
+   "author": "Jud McCranie",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:F-1_rocket_engine_at_KSC.jpg",
+   "file": "f1engine.jpg"
+  }
+ ],
+ "ferranti": [
+  {
+   "w": 960,
+   "h": 739,
+   "caption": "A logic board from a Ferranti Mark 1 of 1951.",
+   "date": "1951",
+   "author": "Ferranti Limited",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Large_1984_0535_0001.jpg",
+   "file": "ferranti.jpg"
+  }
+ ],
+ "ibm701": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "The operator's console of an IBM 701.",
+   "date": "7 April 2009",
+   "author": "Dan",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:IBM_701console.jpg",
+   "file": "ibm701.jpg"
+  }
+ ],
+ "apple1": [
+  {
+   "w": 960,
+   "h": 552,
+   "caption": "An Apple I circuit board.",
+   "date": "2019",
+   "author": "Achim Baqué",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:CopsonApple1_2k_cropped.jpg",
+   "file": "apple1.jpg"
+  }
+ ],
+ "imac": [
+  {
+   "w": 960,
+   "h": 895,
+   "caption": "An iMac G3.",
+   "date": "",
+   "author": "Rama, David Fuchs",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:IMac_G3_Bondi_Blue%2C_three-quarters_view.png",
+   "file": "imac.jpg"
+  }
+ ],
+ "cdrom": [
+  {
+   "w": 960,
+   "h": 719,
+   "caption": "A CD-ROM drive with its tray open.",
+   "date": "27 January 2007",
+   "author": "Marus",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:CD-ROM_Drive_%28Dell%29.jpg",
+   "file": "cdrom.jpg"
+  }
+ ],
+ "minidisc": [
+  {
+   "w": 960,
+   "h": 695,
+   "caption": "A Sony MZ-1 MiniDisc recorder and a disc.",
+   "date": "21 February 2004",
+   "author": "Nixdorf",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sony_MZ-1_and_a_disc_20040221.jpg",
+   "file": "minidisc.jpg"
+  }
+ ],
+ "eighttrack": [
+  {
+   "w": 752,
+   "h": 1000,
+   "caption": "An 8-track cartridge, of the later four-channel kind.",
+   "date": "1 March 2018",
+   "author": "Jason Curtis",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Quad_8_Track_%28white_background%29.jpg",
+   "file": "eighttrack.jpg"
+  }
+ ],
+ "sx70": [
+  {
+   "w": 836,
+   "h": 1000,
+   "caption": "A Polaroid SX-70 Land Camera Model 2.",
+   "date": "21 January 2005",
+   "author": "Cburnett",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Polaroid_SX-70.jpg",
+   "file": "sx70.jpg"
+  }
+ ],
+ "linoleum": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "An American linoleum pattern of about 1950.",
+   "date": "October 2008",
+   "author": "Concord",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Linoleum_003.jpg",
+   "file": "linoleum.jpg"
+  }
+ ],
+ "neoprene": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The neck seal and fittings of a neoprene diving suit.",
+   "date": "27 May 2006",
+   "author": "Mark.murphy",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Diving_suit_neoprene.jpg",
+   "file": "neoprene.jpg"
+  }
+ ],
+ "tbm": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The cutting wheel of the machine that bored a tunnel under the Elbe in Hamburg.",
+   "date": "22 April 2005",
+   "author": "Wolfgang Meinhart",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Hamburg.Trude.wmt.jpg",
+   "file": "tbm.jpg"
+  }
+ ],
+ "carbidelamp": [
+  {
+   "w": 906,
+   "h": 1000,
+   "caption": "A brass carbide lamp, lit.",
+   "date": "10 August 2006",
+   "author": "Scott Ehardt",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Carbide_lamp_lit.jpg",
+   "file": "carbidelamp.jpg"
+  }
+ ],
+ "tivo": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "An early TiVo recorder.",
+   "date": "18 October 2026",
+   "author": "Aidenbliss789",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Thomson%2C_tivo_s1_box.jpg",
+   "file": "tivo.jpg"
+  }
+ ],
+ "amazon": [
+  {
+   "w": 960,
+   "h": 723,
+   "caption": "The house in Bellevue, Washington, that was Amazon's first headquarters.",
+   "date": "27 January 2024",
+   "author": "SounderBruce",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Amazon%27s_founding_site_in_Bellevue%2C_Washington_-_exterior.jpg",
+   "file": "amazon.jpg"
+  }
  ]
 }
