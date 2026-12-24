@@ -566,6 +566,19 @@ Models were made smaller for the web. three.js in `vendor/` is MIT licensed, cop
 - Nitroglycerin: Nitroglycerin in a flask kept cold on ice. Seeds of Invention, made for this site.
 - Guncotton: Guncotton: cotton, acid and a flash of flame. Seeds of Invention, made for this site.
 - Smokeless powder: Smokeless powder and a rifle cartridge, cut open. Seeds of Invention, made for this site.
+- Gyrocompass: A gyrocompass: a fast spinning disc that finds north. Seeds of Invention, made for this site.
+- Autopilot: The idea of Sperry's autopilot: a gyroscope working the controls. Seeds of Invention, made for this site.
+- LORAN: LORAN: timed pulses from a pair of radio masts, and a ship's receiver. Seeds of Invention, made for this site.
+- Geothermal power: Prince Ginori Conti's 1904 test: steam from the ground lights five lamps. Seeds of Invention, made for this site.
+- Alkaline battery: An alkaline battery, whole and cut open. Seeds of Invention, made for this site.
+- Galvanometer: Schweigger's multiplier: a coil that swings a needle. Seeds of Invention, made for this site.
+- Condensed milk: A tin of condensed milk, poured from the can. Seeds of Invention, made for this site.
+- Soda water: Joseph Priestley's bowl of water above a fizzing beer vat. Seeds of Invention, made for this site.
+- Quinine: Quinine: cinchona bark, leaves and the white crystals. Seeds of Invention, made for this site.
+- Variolation: Variolation in China: powdered scabs were blown up the nose through a silver tube. Seeds of Invention, made for this site.
+- Clinical thermometer: A clinical thermometer and its case. Seeds of Invention, made for this site.
+- Heparin: A vial of heparin and its chain-like molecule. Seeds of Invention, made for this site.
+- Insulin pump: Arnold Kadish's backpack insulin pump of 1963. Seeds of Invention, made for this site.
 - Turbinia: Turbinia, the first steam turbine ship. Seeds of Invention, made for this site.
 - HMS Dreadnought: HMS Dreadnought. Seeds of Invention, made for this site.
 - Cutty Sark: The clipper Cutty Sark. Seeds of Invention, made for this site.
@@ -593,3 +606,10 @@ Models were made smaller for the web. three.js in `vendor/` is MIT licensed, cop
 - Harrier jump jet: A Harrier jump jet hovering. Seeds of Invention, made for this site.
 - Boeing 737: An early Boeing 737. Seeds of Invention, made for this site.
 - Airbus A380: The Airbus A380. Seeds of Invention, made for this site.
+- Thames Tunnel: The Thames Tunnel: twin brick arches under the river. Seeds of Invention, made for this site.
+- Forth Bridge: The Forth Bridge. Seeds of Invention, made for this site.
+- Gotthard Tunnel: The Gotthard rail tunnel through the Alps. Seeds of Invention, made for this site.
+- B-29 Superfortress: The B-29 Superfortress. Seeds of Invention, made for this site.
+- Diesel locomotive: The Diesel-Klose-Sulzer locomotive of 1912. Seeds of Invention, made for this site.
+- Seaplane: Henri Fabre's Hydravion on its floats. Seeds of Invention, made for this site.
+- Ejection seat: An early ejection seat riding up its rails. Seeds of Invention, made for this site.
