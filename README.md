@@ -1,6 +1,6 @@
 # Seeds of Invention
 
-A visual explorer of 312 inventions and what they went on to help invent.
+A visual explorer of 359 inventions and what they went on to help invent.
 
 - Explorer: https://faooful.github.io/seeds-of-invention/
 - Paths and Trails preview: https://faooful.github.io/seeds-of-invention/paths/
@@ -9,4 +9,4 @@ It is a plain static site with no build step. To run it, serve this folder, for 
 
 ## Sources and credits
 
-The facts, places and links come mainly from Wikipedia, and each card lists its sources. The 389 pictures come from Wikimedia Commons and keep their own licences, listed in [CREDITS.md](CREDITS.md).
+The facts, places and links come mainly from Wikipedia, and each card lists its sources. The 453 pictures come from Wikimedia Commons and keep their own licences, listed in [CREDITS.md](CREDITS.md).

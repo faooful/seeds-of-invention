@@ -4886,5 +4886,799 @@ window.PHOTOS={
 "page": "https://commons.wikimedia.org/wiki/File:James_Webb_Space_Telescope_2009_top.jpg",
 "file": "jwst-2.jpg"
 }
+],
+"stirrup": [
+{
+"w": 960,
+"h": 640,
+"caption": "A horse with a stirrup, on a tomb figure from Western Jin China.",
+"date": "Made 302 CE",
+"author": "Flickr user Gary Todd",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Western_Jin_cavalry_with_stirrup_302_AD.jpg",
+"file": "stirrup.jpg"
+}
+],
+"chariot": [
+{
+"w": 960,
+"h": 729,
+"caption": "A gold model chariot from the Oxus treasure, Persian.",
+"date": "Made 400s to 300s BCE",
+"author": "BabelStone",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Oxus_chariot_model.jpg",
+"file": "chariot.jpg"
+}
+],
+"crossbow": [
+{
+"w": 960,
+"h": 640,
+"caption": "The parts of a bronze crossbow trigger from Han China.",
+"date": "Photographed 2011",
+"author": "Flickr user Gary Todd",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Han_crossbow_trigger_components.jpg",
+"file": "crossbow.jpg"
+},
+{
+"w": 960,
+"h": 645,
+"caption": "A modern crossbow of the classic shape.",
+"date": "Photographed 2024",
+"author": "L'Arbalétrier",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Une_arbal%C3%A8te_classique.jpg",
+"file": "crossbow-2.jpg"
+}
+],
+"wheelbarrow": [
+{
+"w": 960,
+"h": 752,
+"caption": "Wheelbarrows with sails near Xi'an, China.",
+"date": "Photographed early 1900s",
+"author": "Charlesdrakew",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sail_assisted_wheelbarrows_%282%29.jpg",
+"file": "wheelbarrow.jpg"
+}
+],
+"fresnel": [
+{
+"w": 691,
+"h": 1000,
+"caption": "The lens from Point Arena lighthouse, California.",
+"date": "Photographed 2012",
+"author": "Frank Schulenburg",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fresnel_Lens_at_Point_Arena_Lighthouse_Museum.jpg",
+"file": "fresnel.jpg"
+}
+],
+"submarine": [
+{
+"w": 960,
+"h": 737,
+"caption": "USS Plunger, an early Holland-type boat of the US Navy.",
+"date": "Photographed early 1900s",
+"author": "Unknown author",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:USS_Plunger_-_NH_85735_-_cropped.jpg",
+"file": "submarine.jpg"
+},
+{
+"w": 779,
+"h": 1000,
+"caption": "A full-size model of Bushnell's Turtle of 1775.",
+"date": "Photographed 2008",
+"author": "Flickr user : https://www.flickr.com/photos/divemasterking2000",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bushnell_Turtle_model_US_Navy_Submarine_Museum.jpg",
+"file": "submarine-2.jpg"
+}
+],
+"maxim": [
+{
+"w": 960,
+"h": 541,
+"caption": "A Maxim gun in the Georgian National Museum.",
+"date": "Photographed 2012",
+"author": "Jonathan Cardy",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Maxim_gun%2C_Georgian_national_museum.JPG",
+"file": "maxim.jpg"
+},
+{
+"w": 960,
+"h": 794,
+"caption": "A Maxim gun and its gunner on the USS Vixen.",
+"date": "Photographed about 1898",
+"author": "US Navy",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:USSVixenMaximMachineGun.1898.ws.jpg",
+"file": "maxim-2.jpg"
+}
+],
+"tank": [
+{
+"w": 960,
+"h": 583,
+"caption": "A Mark I tank and its crew.",
+"date": "Photographed 1916",
+"author": "Bain News Service",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Mark_I_series_tank.jpg",
+"file": "tank.jpg"
+}
+],
+"neon": [
+{
+"w": 960,
+"h": 648,
+"caption": "Neon signs at Piccadilly Circus, London.",
+"date": "Photographed 1962",
+"author": "Picadilly_circus_in_london.jpg : Andy Eick derivative work: Ubcule",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Piccadilly_Circus_in_London_1962_Brighter.jpg",
+"file": "neon.jpg"
+},
+{
+"w": 960,
+"h": 960,
+"caption": "A glass tube of glowing neon, bent into the element's symbol.",
+"date": "Photographed 2005",
+"author": "User:Pslawinski",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:NeTube.jpg",
+"file": "neon-2.jpg"
+}
+],
+"trafficlight": [
+{
+"w": 960,
+"h": 946,
+"caption": "Traffic lights in Warrington, England.",
+"date": "Photographed 2005",
+"author": "Velela",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Traffic_lights.jpg",
+"file": "trafficlight.jpg"
+}
+],
+"defib": [
+{
+"w": 960,
+"h": 720,
+"caption": "Claude Beck's defibrillator of 1947, in the National Museum of American History.",
+"date": "Photographed 2021",
+"author": "Brigade Piron",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1947_defibrillator.jpg",
+"file": "defib.jpg"
+}
+],
+"transplant": [
+{
+"w": 665,
+"h": 1000,
+"caption": "Kidney donor cards from England.",
+"date": "Made 1971 to 1981",
+"author": "Wellcome Collection",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Kidney_donor_cards%2C_England%2C_1971-1981_Wellcome_L0060508.jpg",
+"file": "transplant.jpg"
+}
+],
+"dishwasher": [
+{
+"w": 785,
+"h": 1000,
+"caption": "A hand-powered dishwasher, from a magazine.",
+"date": "Printed 1917",
+"author": "Keith's Magazine",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Hand_power_dishwasher%2C_1917.jpg",
+"file": "dishwasher.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A modern dishwasher, loaded.",
+"date": "Photographed 2006",
+"author": "No machine-readable author provided. Piotrus assumed (based on copyright claims).",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Dishwasher_with_dishes.JPG",
+"file": "dishwasher-2.jpg"
+}
+],
+"slicedbread": [
+{
+"w": 960,
+"h": 946,
+"caption": "\"The new electric bread slicing machine\", in Popular Science.",
+"date": "Printed 1930",
+"author": "Unknown author",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:St._Louis_electrical_bread_slicer%2C_1930.png",
+"file": "slicedbread.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "A sliced loaf.",
+"date": "Photographed 2018",
+"author": "FranHogan",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fresh_made_bread_05.jpg",
+"file": "slicedbread-2.jpg"
+}
+],
+"combine": [
+{
+"w": 960,
+"h": 579,
+"caption": "A combine harvester pulled by a large team of animals.",
+"date": "Photographed about 1912",
+"author": "Zechariah Judy from Idaho Falls, ID, USA",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mules_pull_farm_equipment_%283537172980%29.jpg",
+"file": "combine.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "An old Sunshine harvester in New South Wales, Australia.",
+"date": "Photographed 2007",
+"author": "Virtual Steve",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Old_Style_Harvester.jpg",
+"file": "combine-2.jpg"
+}
+],
+"odyssey": [
+{
+"w": 960,
+"h": 487,
+"caption": "The Magnavox Odyssey and one of its controllers.",
+"date": "Photographed 2015",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Magnavox-Odyssey-Console-Set.jpg",
+"file": "odyssey.jpg"
+},
+{
+"w": 904,
+"h": 1000,
+"caption": "A replica of the \"Brown Box\", built by Ralph Baer himself.",
+"date": "Photographed 2021",
+"author": "WMrapids",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ralph_H._Baer_-_%22Brown_Box%22_prototype.png",
+"file": "odyssey-2.jpg"
+}
+],
+"calculator": [
+{
+"w": 587,
+"h": 1000,
+"caption": "A Sinclair Executive pocket calculator of the early 1970s, a later model.",
+"date": "Photographed 2007",
+"author": "MaltaGC at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:SinclairExecutive-01.jpg",
+"file": "calculator.jpg"
+}
+],
+"sms": [
+{
+"w": 960,
+"h": 720,
+"caption": "A text message on a mobile phone.",
+"date": "Photographed 2004",
+"author": "Thomas van de Weerd from Utrecht, The Netherlands",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Party_SMS.jpg",
+"file": "sms.jpg"
+}
+],
+"ipod": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A stack of iPods of several generations.",
+"date": "Photographed 2006",
+"author": "Chris Harrison from Augusta, GA, USA",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Various_iPods.jpg",
+"file": "ipod.jpg"
+}
+],
+"dvd": [
+{
+"w": 960,
+"h": 926,
+"caption": "The data side of a recordable DVD.",
+"date": "Photographed 2004",
+"author": "User:Wanted , User:Ochro",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:DVD-R_bottom-side.jpg",
+"file": "dvd.jpg"
+}
+],
+"alphago": [
+{
+"w": 960,
+"h": 723,
+"caption": "A rack of the computers that ran AlphaGo, now retired.",
+"date": "Photographed 2025",
+"author": "Immigrant laborer",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:AlphaGo_computer_rack.jpg",
+"file": "alphago.jpg"
+}
+],
+"sojourner": [
+{
+"w": 960,
+"h": 880,
+"caption": "Sojourner on Mars, photographed by its lander.",
+"date": "Photographed 1997",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sojourner_on_Mars_PIA01122.jpg",
+"file": "sojourner.jpg"
+}
+],
+"voyager": [
+{
+"w": 823,
+"h": 1000,
+"caption": "Voyager 1 lifts off on a Titan rocket.",
+"date": "Photographed 5 September 1977",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Titan_3E_with_Voyager_1.jpg",
+"file": "voyager.jpg"
+},
+{
+"w": 960,
+"h": 696,
+"caption": "An artist's picture of the Voyager spacecraft.",
+"date": "Drawn about 2016",
+"author": "National Aeronautics and Space Administration (NASA)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Voyager_spacecraft_model.png",
+"file": "voyager-2.jpg"
+}
+],
+"lm": [
+{
+"w": 960,
+"h": 960,
+"caption": "The Apollo 14 lunar module on the Moon.",
+"date": "Photographed 5 February 1971",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Apollo_14_Lunar_Module_%28LM%29_on_the_moon.jpg",
+"file": "lm.jpg"
+},
+{
+"w": 960,
+"h": 918,
+"caption": "Apollo 11's lunar module returning from the Moon, with Earth beyond.",
+"date": "Photographed 1969",
+"author": "NASA / Apollo 11",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Earth%2C_Moon_and_Lunar_Module%2C_AS11-44-6643_c.jpg",
+"file": "lm-2.jpg"
+}
+],
+"vostok": [
+{
+"w": 960,
+"h": 693,
+"caption": "A model of the Vostok spacecraft.",
+"date": "Photographed 2002",
+"author": "The original uploader was HPH at German Wikipedia .",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Vostok_spacecraft.jpg",
+"file": "vostok.jpg"
+},
+{
+"w": 818,
+"h": 1000,
+"caption": "Yuri Gagarin.",
+"date": "Photographed 12 April 1961",
+"author": "ТАСС",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82_%D0%AE%D1%80%D0%B8%D0%B9_%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD_%28cropped%29.jpg",
+"file": "vostok-2.jpg"
+}
+],
+"syncom": [
+{
+"w": 708,
+"h": 1000,
+"caption": "Syncom 2.",
+"date": "Photographed 1963",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Syncom_2_side.jpg",
+"file": "syncom.jpg"
+},
+{
+"w": 960,
+"h": 785,
+"caption": "Drawings of Syncom's launch, from a Dutch news agency.",
+"date": "Dated 7 February 1963",
+"author": "Anefo",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Syncom_launch_sequence.jpg",
+"file": "syncom-2.jpg"
+}
+],
+"cyclotron": [
+{
+"w": 960,
+"h": 857,
+"caption": "Ernest Lawrence's first cyclotron, four inches across.",
+"date": "Photographed 1930",
+"author": "Unknown author",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:4-inch-cyclotron.jpg",
+"file": "cyclotron.jpg"
+},
+{
+"w": 960,
+"h": 771,
+"caption": "The 60-inch cyclotron at Berkeley.",
+"date": "Photographed 1939",
+"author": "Department of Energy. Office of Public Affairs",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Berkeley_60-inch_cyclotron.jpg",
+"file": "cyclotron-2.jpg"
+}
+],
+"bunsen": [
+{
+"w": 715,
+"h": 1000,
+"caption": "A Bunsen burner.",
+"date": "Photographed 2020",
+"author": "Amfeli",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mechero_Bunsen.jpg",
+"file": "bunsen.jpg"
+}
+],
+"cashreg": [
+{
+"w": 636,
+"h": 1000,
+"caption": "A National cash register of the late 1800s, in a museum in Sofia.",
+"date": "Photographed 2021",
+"author": "Biser Todorov",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Old_National_Cash_Register.jpg",
+"file": "cashreg.jpg"
+}
+],
+"soundfilm": [
+{
+"w": 960,
+"h": 758,
+"caption": "A Western Electric engineer demonstrates the Vitaphone system.",
+"date": "Photographed 1926",
+"author": "Unnamed photographer for Vitaphone / ATT",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:VitaphoneDemo.jpg",
+"file": "soundfilm.jpg"
+}
+],
+"record": [
+{
+"w": 960,
+"h": 724,
+"caption": "Emile Berliner with a model of his first gramophone.",
+"date": "Photographed 1910 to 1929",
+"author": "Unknown author",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Emile_Berliner_with_phonograph.jpg",
+"file": "record.jpg"
+},
+{
+"w": 960,
+"h": 375,
+"caption": "Vinyl records of three sizes.",
+"date": "Photographed 2010",
+"author": "Banfield",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Vinilos_distintos_tama%C3%B1os.jpg",
+"file": "record-2.jpg"
+}
+],
+"transradio": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A Regency TR-1.",
+"date": "Date unknown",
+"author": "Cmglee",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Regency_TR-1.jpg",
+"file": "transradio.jpg"
+},
+{
+"w": 960,
+"h": 818,
+"caption": "A Regency TR-1 opened up, in the Deutsches Museum.",
+"date": "Photographed 2013",
+"author": "Theoprakt",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Regency_TR-1_opened_front_Deutsches_Museum.jpg",
+"file": "transradio-2.jpg"
+}
+],
+"superhet": [
+{
+"w": 960,
+"h": 694,
+"caption": "An advertisement for the RCA Radiola AR-812, the first superheterodyne set on sale.",
+"date": "Printed May 1924",
+"author": "Unknown author",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Radiola_AR-812_superheterodyne_ad.jpg",
+"file": "superhet.jpg"
+}
+],
+"videotape": [
+{
+"w": 960,
+"h": 720,
+"caption": "An Ampex VR-1000-B video recorder.",
+"date": "Photographed about 2005",
+"author": "No machine-readable author provided. E23~commonswiki assumed (based on copyright claims).",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ampex_VR_1000-B.JPG",
+"file": "videotape.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A reel of two-inch videotape beside a small modern cassette.",
+"date": "Date unknown",
+"author": "Misternuvistor",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2-inch_Quad_Tape_Reel_with_miniDV_cassette.jpg",
+"file": "videotape-2.jpg"
+}
+],
+"gpt": [
+{
+"w": 960,
+"h": 619,
+"caption": "ChatGPT on a phone.",
+"date": "Photographed 2023",
+"author": "Jernej Furman from Slovenia",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Smartphone_with_ChatGPT_on_the_US_dollar_banknotes_background_%2852917311070%29.jpg",
+"file": "gpt.jpg"
+}
+],
+"comet": [
+{
+"w": 960,
+"h": 589,
+"caption": "The first Comet prototype at Hatfield.",
+"date": "Photographed 1949",
+"author": "Government of the United Kingdom",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Comet_Prototype_at_Hatfield.jpg",
+"file": "comet.jpg"
+}
+],
+"x1": [
+{
+"w": 960,
+"h": 720,
+"caption": "The Bell X-1 in flight.",
+"date": "Photographed about 1947",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Bell_X-1_46-062_%28in_flight%29.jpg",
+"file": "x1.jpg"
+},
+{
+"w": 960,
+"h": 600,
+"caption": "Chuck Yeager beside the X-1, Glamorous Glennis.",
+"date": "Photographed 1940s",
+"author": "U.S. Air Force photo",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Chuck_Yeager.jpg",
+"file": "x1-2.jpg"
+}
+],
+"zeppelin": [
+{
+"w": 960,
+"h": 627,
+"caption": "The first Zeppelin flight, over Lake Constance.",
+"date": "Photographed 2 July 1900",
+"author": "Peter Scherer",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:First_Zeppelin_ascent.jpg",
+"file": "zeppelin.jpg"
+},
+{
+"w": 960,
+"h": 685,
+"caption": "The airship USS Los Angeles, built by Zeppelin, moored to a ship.",
+"date": "Photographed 1931",
+"author": "USN",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:ZR3_USS_Los_Angeles_an_Kriegsschiff.jpg",
+"file": "zeppelin-2.jpg"
+}
+],
+"motorcycle": [
+{
+"w": 960,
+"h": 699,
+"caption": "The Daimler Reitwagen at an exhibition.",
+"date": "Photographed 1899",
+"author": "Jules Beau",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Original_Daimler_Reitwagen.jpg",
+"file": "motorcycle.jpg"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "The \"grandfather clock\" engine.",
+"date": "Photographed 2006",
+"author": "Mohan S from Dublin, Ireland",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Daimler_Maybach_Grandfather_Clock_Engine.jpg",
+"file": "motorcycle-2.jpg"
+}
+],
+"seatbelt": [
+{
+"w": 667,
+"h": 1000,
+"caption": "Buckling a three-point seat belt.",
+"date": "Photographed 2012",
+"author": "State Farm",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Female_driver_buckling_seatbelt.jpg",
+"file": "seatbelt.jpg"
+}
+],
+"shield": [
+{
+"w": 960,
+"h": 661,
+"caption": "A drawing of Brunel's shield at work in the Thames Tunnel.",
+"date": "Date unknown",
+"author": "Unknown",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Thames_tunnel_shield.png",
+"file": "shield.jpg"
+}
+],
+"nautilus": [
+{
+"w": 960,
+"h": 761,
+"caption": "USS Nautilus on sea trials.",
+"date": "Photographed about 1955",
+"author": "USN official photo # 199068",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:USS_Nautilus_SSN-571_-underway.jpg",
+"file": "nautilus.jpg"
+}
+],
+"npp": [
+{
+"w": 960,
+"h": 637,
+"caption": "The Obninsk power station, now a museum.",
+"date": "Photographed 2009",
+"author": "Pavel Bykov / Павел Быков",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:RIAN_archive_409173_World%27s_first_nuclear_power_plant_in_Obninsk.jpg",
+"file": "npp.jpg"
+}
+],
+"r7": [
+{
+"w": 630,
+"h": 1000,
+"caption": "A Soyuz, the R-7's descendant, lifts off from Baikonur.",
+"date": "Photographed 18 September 2006",
+"author": "NASA/Bill Ingalls Bill Ingalls",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sojuz_TMA-9_into_flight.jpg",
+"file": "r7.jpg"
+}
+],
+"hydro": [
+{
+"w": 960,
+"h": 596,
+"caption": "The Three Gorges Dam on the Yangtze, China.",
+"date": "Photographed 2009",
+"author": "Source file : Le Grand Portage Derivative work: Rehman",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:ThreeGorgesDam-China2009.jpg",
+"file": "hydro.jpg"
+}
 ]
 };

@@ -635,6 +635,208 @@ window.DOCS={
 "Patent"
 ]
 ],
+"phone": [
+[
+"Improvement in telegraphy",
+"Alexander Graham Bell, granted 7 March 1876",
+"https://patents.google.com/patent/US174465A/en",
+"Patent"
+],
+[
+"The Telephone: Researches in Electric Telephony",
+"Alexander Graham Bell, 1878",
+"https://archive.org/details/telephonelecture00bellrich",
+"Book"
+]
+],
+"valve": [
+[
+"Instrument for converting alternating electric currents into continuous currents",
+"John Ambrose Fleming, granted 7 November 1905",
+"https://patents.google.com/patent/US803684A/en",
+"Patent"
+],
+[
+"The Thermionic Valve and Its Developments",
+"John Ambrose Fleming, 1919",
+"https://archive.org/details/thermionicvalvei00flemrich",
+"Book"
+]
+],
+"ccd": [
+[
+"Buried channel charge coupled devices",
+"Willard Boyle and George Smith, granted 12 February 1974",
+"https://patents.google.com/patent/US3792322A/en",
+"Patent"
+]
+],
+"guitar": [
+[
+"Electrical stringed musical instrument",
+"George Beauchamp, granted 10 August 1937",
+"https://patents.google.com/patent/US2089171A/en",
+"Patent"
+]
+],
+"led": [
+[
+"Semiconductor radiant diode",
+"James Biard and Gary Pittman, granted 20 December 1966",
+"https://patents.google.com/patent/US3293513A/en",
+"Patent"
+]
+],
+"jet": [
+[
+"Aircraft propulsion system and power unit",
+"Frank Whittle, granted 16 July 1946",
+"https://patents.google.com/patent/US2404334A/en",
+"Patent"
+]
+],
+"search": [
+[
+"Method for node ranking in a linked database",
+"Lawrence Page, granted 4 September 2001",
+"https://patents.google.com/patent/US6285999B1/en",
+"Patent"
+]
+],
+"washer": [
+[
+"Drive mechanism for washing machines",
+"Alva Fisher, granted 9 August 1910",
+"https://patents.google.com/patent/US966677A/en",
+"Patent"
+]
+],
+"stainless": [
+[
+"Cutlery",
+"Harry Brearley, granted 5 September 1916",
+"https://patents.google.com/patent/US1197256A/en",
+"Patent"
+]
+],
+"supermarket": [
+[
+"Self-serving store",
+"Clarence Saunders of Piggly Wiggly, granted 9 October 1917",
+"https://patents.google.com/patent/US1242872A/en",
+"Patent"
+]
+],
+"epaper": [
+[
+"Twisting ball panel display",
+"Nicholas Sheridon, granted 21 November 1978",
+"https://patents.google.com/patent/US4126854A/en",
+"Patent"
+]
+],
+"laptop": [
+[
+"Portable computer",
+"GRiD Systems, granted 18 February 1986",
+"https://patents.google.com/patent/US4571456A/en",
+"Patent"
+]
+],
+"photolith": [
+[
+"Semiconductor construction",
+"Jay Lathrop and James Nall, granted 9 June 1959",
+"https://patents.google.com/patent/US2890395A/en",
+"Patent"
+]
+],
+"perceptron": [
+[
+"Audio signal pattern perception device",
+"Frank Rosenblatt, granted 22 November 1966",
+"https://patents.google.com/patent/US3287649A/en",
+"Patent"
+]
+],
+"heartlung": [
+[
+"Oxygenating unit for extracorporeal circulation devices",
+"John Gibbon and others, granted 15 February 1955",
+"https://patents.google.com/patent/US2702035A/en",
+"Patent"
+]
+],
+"mic": [
+[
+"Speaking telegraph",
+"Thomas Edison, filed 1877, granted 3 May 1892",
+"https://patents.google.com/patent/US474230A/en",
+"Patent"
+]
+],
+"drycell": [
+[
+"Galvanic battery",
+"Carl Gassner, granted 15 November 1887",
+"https://patents.google.com/patent/US373064A/en",
+"Patent"
+]
+],
+"calculator": [
+[
+"Miniature electronic calculator",
+"Jack Kilby, Jerry Merryman and James Van Tassel, granted 25 June 1974",
+"https://patents.google.com/patent/US3819921A/en",
+"Patent"
+]
+],
+"cyclotron": [
+[
+"Method and apparatus for the acceleration of ions",
+"Ernest Lawrence, granted 20 February 1934",
+"https://patents.google.com/patent/US1948384A/en",
+"Patent"
+]
+],
+"odyssey": [
+[
+"Television gaming and training apparatus",
+"Ralph Baer, granted 17 April 1973",
+"https://patents.google.com/patent/US3728480A/en",
+"Patent"
+]
+],
+"slicedbread": [
+[
+"Machine for slicing an entire loaf of bread at a single operation",
+"Otto Rohwedder, granted 12 July 1932",
+"https://patents.google.com/patent/US1867377A/en",
+"Patent"
+]
+],
+"zeppelin": [
+[
+"Navigable balloon",
+"Ferdinand von Zeppelin, granted 14 March 1899",
+"https://patents.google.com/patent/US621195A/en",
+"Patent"
+],
+[
+"Zeppelin: The Story of a Great Achievement",
+"Harry Vissering, 1922",
+"https://archive.org/details/zeppelinstoryofg00vissrich",
+"Book"
+]
+],
+"dishwasher": [
+[
+"Dish-washing machine",
+"Josephine Cochran, granted 28 December 1886",
+"https://patents.google.com/patent/US355139A/en",
+"Patent"
+]
+],
 "logs": [
 [
 "The Construction of the Wonderful Canon of Logarithms",
@@ -761,14 +963,6 @@ window.DOCS={
 "Wilhelm Röntgen, in English, 1896",
 "https://archive.org/details/jstor-1623595",
 "Paper"
-]
-],
-"phone": [
-[
-"The Telephone: Researches in Electric Telephony",
-"Alexander Graham Bell, 1878",
-"https://archive.org/details/telephonelecture00bellrich",
-"Book"
 ]
 ],
 "daguerre": [
@@ -1019,14 +1213,6 @@ window.DOCS={
 "Paper"
 ]
 ],
-"valve": [
-[
-"The Thermionic Valve and Its Developments",
-"John Ambrose Fleming, 1919",
-"https://archive.org/details/thermionicvalvei00flemrich",
-"Book"
-]
-],
 "spectro": [
 [
 "Prismatic and Diffraction Spectra",
@@ -1136,6 +1322,78 @@ window.DOCS={
 "Elementary Mechanical Refrigeration",
 "Fred Matthews, 1912",
 "https://archive.org/details/elementarymechan00mattrich",
+"Book"
+]
+],
+"fresnel": [
+[
+"Lighthouse Construction and Illumination",
+"Thomas Stevenson, 1881",
+"https://archive.org/details/lighthouseconstr00stev",
+"Book"
+]
+],
+"submarine": [
+[
+"The Submarine Boat and Its Future",
+"John P. Holland, 1900",
+"https://archive.org/details/jstor-25105099",
+"Paper"
+]
+],
+"maxim": [
+[
+"My Life",
+"Hiram Maxim, 1915",
+"https://archive.org/details/mylifehiram00maxirich",
+"Book"
+]
+],
+"tank": [
+[
+"Tanks, 1914-1918: The Log-Book of a Pioneer",
+"Albert Stern, 1919",
+"https://archive.org/details/tankslogbookofpi00ster",
+"Book"
+]
+],
+"exchange": [
+[
+"The Practical Telephone Handbook and Guide to the Telephonic Exchange",
+"Joseph Poole, 1892",
+"https://archive.org/details/practicaltelepho00poolrich",
+"Book"
+]
+],
+"bunsen": [
+[
+"Gasometry",
+"Robert Bunsen, in English, 1857",
+"https://archive.org/details/gasometrycompri00bunsgoog",
+"Book"
+]
+],
+"shield": [
+[
+"A Description of the Thames Tunnel",
+"Published 1827",
+"https://archive.org/details/descriptionoftha00newy",
+"Book"
+]
+],
+"combine": [
+[
+"Official Retrospective Exhibition of the Development of Harvesting Machinery",
+"Deering Harvester Company, 1900",
+"https://archive.org/details/officialretrospe00deer",
+"Book"
+]
+],
+"crossbow": [
+[
+"Appendix to The Book of the Crossbow and Ancient Projectile Engines",
+"Ralph Payne-Gallwey, 1907",
+"https://archive.org/details/cu31924102030891",
 "Book"
 ]
 ]
@@ -1348,6 +1606,12 @@ window.MORE={
 ],
 "spinwheel": [
 [
+"Spinning Wheel",
+"1700–1800. The Metropolitan Museum of Art",
+"https://www.metmuseum.org/art/collection/search/7748",
+"Museum"
+],
+[
 "Wikidata record Q58966",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q58966",
@@ -1361,6 +1625,12 @@ window.MORE={
 ]
 ],
 "gun": [
+[
+"Hand Cannon (Chong)",
+"Chinese, dated 1424. The Metropolitan Museum of Art",
+"https://www.metmuseum.org/art/collection/search/26591",
+"Museum"
+],
 [
 "Wikidata record Q81103",
 "Structured data, free to reuse",
@@ -1473,6 +1743,12 @@ window.MORE={
 ]
 ],
 "balloon": [
+[
+"Knob depicting a balloon ascent",
+"ca. 1783. The Metropolitan Museum of Art",
+"https://www.metmuseum.org/art/collection/search/191564",
+"Museum"
+],
 [
 "Wikidata record Q193751",
 "Structured data, free to reuse",
@@ -1644,6 +1920,12 @@ window.MORE={
 ],
 "daguerre": [
 [
+"Fountain, Place du Château d’Eau, Paris",
+"Joseph-Philibert Girault de Prangey, 1841–42. The Metropolitan Museum of Art",
+"https://www.metmuseum.org/art/collection/search/726484",
+"Museum"
+],
+[
 "Wikidata record Q179744",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q179744",
@@ -1657,6 +1939,12 @@ window.MORE={
 ]
 ],
 "calotype": [
+[
+"The Fruit Sellers",
+"William Henry Fox Talbot, ca. 1845. The Metropolitan Museum of Art",
+"https://www.metmuseum.org/art/collection/search/283067",
+"Museum"
+],
 [
 "Wikidata record Q372431",
 "Structured data, free to reuse",
@@ -2500,6 +2788,12 @@ window.MORE={
 ],
 "writing": [
 [
+"Cuneiform tablet: letter",
+"Babylonian or Achaemenid, ca. 7th–4th century BCE. The Metropolitan Museum of Art",
+"https://www.metmuseum.org/art/collection/search/321699",
+"Museum"
+],
+[
 "Wikidata record Q401",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q401",
@@ -2838,6 +3132,12 @@ window.MORE={
 ],
 "waterclock": [
 [
+"Clepsydra or water clock with squatting baboon",
+"4th century BCE. The Metropolitan Museum of Art",
+"https://www.metmuseum.org/art/collection/search/549190",
+"Museum"
+],
+[
 "Wikidata record Q194173",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q194173",
@@ -2879,6 +3179,12 @@ window.MORE={
 ]
 ],
 "chrono": [
+[
+"Pocket chronometer",
+"François Czapek, ca. 1850–55. The Metropolitan Museum of Art",
+"https://www.metmuseum.org/art/collection/search/207365",
+"Museum"
+],
 [
 "Wikidata record Q2307829",
 "Structured data, free to reuse",
@@ -3286,6 +3592,12 @@ window.MORE={
 ],
 "bow": [
 [
+"Two Sections of a Composite Bow",
+"ca. 1550–1295 B.C.. The Metropolitan Museum of Art",
+"https://www.metmuseum.org/art/collection/search/545561",
+"Museum"
+],
+[
 "Wikidata record Q19827042",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q19827042",
@@ -3299,6 +3611,12 @@ window.MORE={
 ]
 ],
 "bread": [
+[
+"Model of Brewers, Bakers, and Butchers",
+"ca. 2030–1640 B.C.. The Metropolitan Museum of Art",
+"https://www.metmuseum.org/art/collection/search/555953",
+"Museum"
+],
 [
 "Wikidata record Q7802",
 "Structured data, free to reuse",
@@ -3328,6 +3646,12 @@ window.MORE={
 ],
 "brick": [
 [
+"Stamped Brick of Userhat",
+"ca. 1550–1300 BCE. The Metropolitan Museum of Art",
+"https://www.metmuseum.org/art/collection/search/555008",
+"Museum"
+],
+[
 "Wikidata record Q40089",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q40089",
@@ -3356,6 +3680,12 @@ window.MORE={
 ],
 "silk": [
 [
+"Figured woven silk textile fragment with birds",
+"Byzantine, 5th–6th century. The Metropolitan Museum of Art",
+"https://www.metmuseum.org/art/collection/search/473278",
+"Museum"
+],
+[
 "Wikidata record Q37681",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q37681",
@@ -3370,6 +3700,12 @@ window.MORE={
 ],
 "beer": [
 [
+"Bakers and Brewers from Meketre's Model Bakery and Brewery",
+"ca. 1981–1975 B.C.. The Metropolitan Museum of Art",
+"https://www.metmuseum.org/art/collection/search/685331",
+"Museum"
+],
+[
 "Wikidata record Q44",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q44",
@@ -3383,6 +3719,12 @@ window.MORE={
 ]
 ],
 "bronze": [
+[
+"Ritual Wine Vessel (Jue)",
+"China, late 11th century BCE. The Metropolitan Museum of Art",
+"https://www.metmuseum.org/art/collection/search/42172",
+"Museum"
+],
 [
 "Wikidata record Q34095",
 "Structured data, free to reuse",
@@ -3412,6 +3754,12 @@ window.MORE={
 ],
 "papyrus": [
 [
+"Nesiamun's Book of the Dead",
+"ca. 1080–945 BCE. The Metropolitan Museum of Art",
+"https://www.metmuseum.org/art/collection/search/550820",
+"Museum"
+],
+[
 "Wikidata record Q125576",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q125576",
@@ -3440,6 +3788,12 @@ window.MORE={
 ],
 "sundial": [
 [
+"Sundial",
+"Isaac Johnson, 1731. The Metropolitan Museum of Art",
+"https://www.metmuseum.org/art/collection/search/17560",
+"Museum"
+],
+[
 "Wikidata record Q80793",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q80793",
@@ -3453,6 +3807,12 @@ window.MORE={
 ]
 ],
 "coins": [
+[
+"Gold stater",
+"Lydian, ca. 560–546 BCE. The Metropolitan Museum of Art",
+"https://www.metmuseum.org/art/collection/search/252454",
+"Museum"
+],
 [
 "Wikidata record Q41207",
 "Structured data, free to reuse",
@@ -3481,6 +3841,12 @@ window.MORE={
 ]
 ],
 "kite": [
+[
+"Kite Flying",
+"Suzuki Harunobu, ca. 1766. The Metropolitan Museum of Art",
+"https://www.metmuseum.org/art/collection/search/54541",
+"Museum"
+],
 [
 "Wikidata record Q42861",
 "Structured data, free to reuse",
@@ -3524,6 +3890,12 @@ window.MORE={
 ],
 "astrolabe": [
 [
+"Astrolabe of ‘Umar ibn Yusuf ibn ‘Umar ibn ‘Ali ibn Rasul al-Muzaffari",
+"‘Umar ibn Yusuf ibn ‘Umar ibn ‘Ali ibn Rasul al-Muzaffari, dated 690 AH/1291 CE. The Metropolitan Museum of Art",
+"https://www.metmuseum.org/art/collection/search/444408",
+"Museum"
+],
+[
 "Wikidata record Q164992",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q164992",
@@ -3566,6 +3938,12 @@ window.MORE={
 ],
 "glassblow": [
 [
+"Glass bottle",
+"Roman, 1st–early 2nd century CE. The Metropolitan Museum of Art",
+"https://www.metmuseum.org/art/collection/search/239656",
+"Museum"
+],
+[
 "Wikidata record Q12185286",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q12185286",
@@ -3579,6 +3957,12 @@ window.MORE={
 ]
 ],
 "distil": [
+[
+"Alembic",
+"9th–11th century. The Metropolitan Museum of Art",
+"https://www.metmuseum.org/art/collection/search/449405",
+"Museum"
+],
 [
 "Wikidata record Q101017",
 "Structured data, free to reuse",
@@ -3692,6 +4076,12 @@ window.MORE={
 ],
 "barometer": [
 [
+"Portable barometer",
+"Daniel Quare, ca. 1695. The Metropolitan Museum of Art",
+"https://www.metmuseum.org/art/collection/search/203684",
+"Museum"
+],
+[
 "Wikidata record Q79757",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q79757",
@@ -3733,6 +4123,12 @@ window.MORE={
 ]
 ],
 "piano": [
+[
+"Grand Piano",
+"Bartolomeo Cristofori, 1720. The Metropolitan Museum of Art",
+"https://www.metmuseum.org/art/collection/search/501788",
+"Museum"
+],
 [
 "Wikidata record Q5994",
 "Structured data, free to reuse",
@@ -3859,6 +4255,12 @@ window.MORE={
 ]
 ],
 "morse": [
+[
+"Telegraph Instrument",
+"ca. 1837–44. The Metropolitan Museum of Art",
+"https://www.metmuseum.org/art/collection/search/8484",
+"Museum"
+],
 [
 "Wikidata record Q79897",
 "Structured data, free to reuse",
@@ -4696,6 +5098,12 @@ window.MORE={
 ],
 "micro": [
 [
+"Microscope",
+"Claude-Siméon Passemant, ca. 1750. The Metropolitan Museum of Art",
+"https://www.metmuseum.org/art/collection/search/207549",
+"Museum"
+],
+[
 "Wikidata record Q196538",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q196538",
@@ -4859,6 +5267,12 @@ window.MORE={
 ]
 ],
 "specs": [
+[
+"Eyeglasses",
+"European, first quarter 19th century. The Metropolitan Museum of Art",
+"https://www.metmuseum.org/art/collection/search/117455",
+"Museum"
+],
 [
 "Wikidata record Q37501",
 "Structured data, free to reuse",
@@ -5347,6 +5761,638 @@ window.MORE={
 "Barcode",
 "More pictures on Wikimedia Commons",
 "https://commons.wikimedia.org/wiki/Category:Barcode",
+"Commons"
+]
+],
+"stirrup": [
+[
+"Stirrup",
+"North European, possibly northern Germany, 10th century. The Metropolitan Museum of Art",
+"https://www.metmuseum.org/art/collection/search/26546",
+"Museum"
+],
+[
+"Wikidata record Q191657",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q191657",
+"Wikidata"
+],
+[
+"Stirrups",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Stirrups",
+"Commons"
+]
+],
+"chariot": [
+[
+"Chariot wheel",
+"Cypriot, ca. 750–600 BCE. The Metropolitan Museum of Art",
+"https://www.metmuseum.org/art/collection/search/240076",
+"Museum"
+],
+[
+"Wikidata record Q203788",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q203788",
+"Wikidata"
+],
+[
+"War chariots",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:War_chariots",
+"Commons"
+]
+],
+"crossbow": [
+[
+"Crossbow",
+"Central European, possibly Austria, ca. 1425–75. The Metropolitan Museum of Art",
+"https://www.metmuseum.org/art/collection/search/23336",
+"Museum"
+],
+[
+"Wikidata record Q181947",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q181947",
+"Wikidata"
+],
+[
+"Crossbows",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Crossbows",
+"Commons"
+]
+],
+"wheelbarrow": [
+[
+"Wikidata record Q175334",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q175334",
+"Wikidata"
+],
+[
+"Wheelbarrows",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Wheelbarrows",
+"Commons"
+]
+],
+"fresnel": [
+[
+"Wikidata record Q14672",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q14672",
+"Wikidata"
+],
+[
+"Fresnel lenses",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Fresnel_lenses",
+"Commons"
+]
+],
+"submarine": [
+[
+"Wikidata record Q2811",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2811",
+"Wikidata"
+],
+[
+"Submarines",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Submarines",
+"Commons"
+]
+],
+"maxim": [
+[
+"Wikidata record Q282352",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q282352",
+"Wikidata"
+],
+[
+"Maxim machine gun",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Maxim_machine_gun",
+"Commons"
+]
+],
+"tank": [
+[
+"Wikidata record Q12876",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12876",
+"Wikidata"
+],
+[
+"Tanks",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Tanks",
+"Commons"
+]
+],
+"neon": [
+[
+"Wikidata record Q12177156",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12177156",
+"Wikidata"
+]
+],
+"trafficlight": [
+[
+"Wikidata record Q8004",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q8004",
+"Wikidata"
+],
+[
+"Traffic signals",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Traffic_signals",
+"Commons"
+]
+],
+"defib": [
+[
+"Wikidata record Q954202",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q954202",
+"Wikidata"
+],
+[
+"Defibrillation",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Defibrillation",
+"Commons"
+]
+],
+"transplant": [
+[
+"Wikidata record Q740909",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q740909",
+"Wikidata"
+],
+[
+"Kidney transplantation",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Kidney_transplantation",
+"Commons"
+]
+],
+"dishwasher": [
+[
+"Wikidata record Q186263",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q186263",
+"Wikidata"
+],
+[
+"Dishwashers",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Dishwashers",
+"Commons"
+]
+],
+"slicedbread": [
+[
+"Wikidata record Q27645375",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q27645375",
+"Wikidata"
+],
+[
+"Sliced bread",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Sliced_bread",
+"Commons"
+]
+],
+"combine": [
+[
+"Wikidata record Q26886",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q26886",
+"Wikidata"
+],
+[
+"Combine harvesters",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Combine_harvesters",
+"Commons"
+]
+],
+"odyssey": [
+[
+"Wikidata record Q744987",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q744987",
+"Wikidata"
+],
+[
+"Magnavox Odyssey",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Magnavox_Odyssey",
+"Commons"
+]
+],
+"calculator": [
+[
+"Wikidata record Q31087",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q31087",
+"Wikidata"
+],
+[
+"Calculators",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Calculators",
+"Commons"
+]
+],
+"sms": [
+[
+"Wikidata record Q43024",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q43024",
+"Wikidata"
+],
+[
+"SMS",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:SMS",
+"Commons"
+]
+],
+"ipod": [
+[
+"Wikidata record Q9479",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q9479",
+"Wikidata"
+],
+[
+"IPod",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:IPod",
+"Commons"
+]
+],
+"dvd": [
+[
+"Wikidata record Q5294",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5294",
+"Wikidata"
+],
+[
+"DVD",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:DVD",
+"Commons"
+]
+],
+"alphago": [
+[
+"Wikidata record Q22329209",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q22329209",
+"Wikidata"
+],
+[
+"AlphaGo",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:AlphaGo",
+"Commons"
+]
+],
+"sojourner": [
+[
+"Wikidata record Q1770537",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1770537",
+"Wikidata"
+],
+[
+"Mars Pathfinder rover",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Mars_Pathfinder_rover",
+"Commons"
+]
+],
+"voyager": [
+[
+"Wikidata record Q48469",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q48469",
+"Wikidata"
+],
+[
+"Voyager 1",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Voyager_1",
+"Commons"
+]
+],
+"lm": [
+[
+"Wikidata record Q208382",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q208382",
+"Wikidata"
+],
+[
+"Apollo Lunar Modules",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Apollo_Lunar_Modules",
+"Commons"
+]
+],
+"vostok": [
+[
+"Wikidata record Q182524",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q182524",
+"Wikidata"
+]
+],
+"syncom": [
+[
+"Wikidata record Q545738",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q545738",
+"Wikidata"
+],
+[
+"Syncom satellites",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Syncom_satellites",
+"Commons"
+]
+],
+"cyclotron": [
+[
+"Wikidata record Q204469",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q204469",
+"Wikidata"
+],
+[
+"Cyclotrons",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Cyclotrons",
+"Commons"
+]
+],
+"bunsen": [
+[
+"Wikidata record Q221262",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q221262",
+"Wikidata"
+],
+[
+"Bunsen burners",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Bunsen_burners",
+"Commons"
+]
+],
+"exchange": [
+[
+"Wikidata record Q256132",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q256132",
+"Wikidata"
+],
+[
+"Telephone exchanges",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Telephone_exchanges",
+"Commons"
+]
+],
+"cashreg": [
+[
+"Wikidata record Q235041",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q235041",
+"Wikidata"
+],
+[
+"Cash registers",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Cash_registers",
+"Commons"
+]
+],
+"soundfilm": [
+[
+"Wikidata record Q848512",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q848512",
+"Wikidata"
+],
+[
+"Sound film",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Sound_film",
+"Commons"
+]
+],
+"record": [
+[
+"Wikidata record Q16629185",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q16629185",
+"Wikidata"
+],
+[
+"Gramophone records",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Gramophone_records",
+"Commons"
+]
+],
+"transradio": [
+[
+"Wikidata record Q655085",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q655085",
+"Wikidata"
+],
+[
+"Regency TR-1",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Regency_TR-1",
+"Commons"
+]
+],
+"superhet": [
+[
+"Wikidata record Q332683",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q332683",
+"Wikidata"
+],
+[
+"Superheterodyne circuits",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Superheterodyne_circuits",
+"Commons"
+]
+],
+"videotape": [
+[
+"Wikidata record Q2121997",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2121997",
+"Wikidata"
+]
+],
+"gpt": [
+[
+"Wikidata record Q116777014",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q116777014",
+"Wikidata"
+]
+],
+"comet": [
+[
+"Wikidata record Q26159",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q26159",
+"Wikidata"
+],
+[
+"De Havilland DH.106 Comet",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:De_Havilland_DH.106_Comet",
+"Commons"
+]
+],
+"x1": [
+[
+"Wikidata record Q223365",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q223365",
+"Wikidata"
+],
+[
+"Bell X-1",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Bell_X-1",
+"Commons"
+]
+],
+"zeppelin": [
+[
+"Wikidata record Q191413",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q191413",
+"Wikidata"
+],
+[
+"Zeppelin",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Zeppelin",
+"Commons"
+]
+],
+"motorcycle": [
+[
+"Wikidata record Q474502",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q474502",
+"Wikidata"
+],
+[
+"Daimler Reitwagen",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Daimler_Reitwagen",
+"Commons"
+]
+],
+"seatbelt": [
+[
+"Wikidata record Q200403",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q200403",
+"Wikidata"
+],
+[
+"Seat belts",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Seat_belts",
+"Commons"
+]
+],
+"shield": [
+[
+"Wikidata record Q2016868",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2016868",
+"Wikidata"
+]
+],
+"nautilus": [
+[
+"Wikidata record Q827360",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q827360",
+"Wikidata"
+],
+[
+"USS Nautilus (SSN-571)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:USS_Nautilus_%28SSN-571%29",
+"Commons"
+]
+],
+"npp": [
+[
+"Wikidata record Q1739453",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1739453",
+"Wikidata"
+],
+[
+"Obninsk Nuclear Power Plant",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Obninsk_Nuclear_Power_Plant",
+"Commons"
+]
+],
+"r7": [
+[
+"Wikidata record Q221675",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q221675",
+"Wikidata"
+],
+[
+"R-7 (rocket)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:R-7_%28rocket%29",
+"Commons"
+]
+],
+"hydro": [
+[
+"Wikidata record Q80638",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q80638",
+"Wikidata"
+],
+[
+"Hydroelectricity",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Hydroelectricity",
 "Commons"
 ]
 ]
