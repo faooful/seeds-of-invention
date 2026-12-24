@@ -9182,6 +9182,296 @@ window.MORE={
 "Commons"
 ]
 ],
+"i8086": [
+[
+"Wikidata record Q207539",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q207539",
+"Wikidata"
+],
+[
+"Intel 8086",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Intel_8086",
+"Commons"
+]
+],
+"msdos": [
+[
+"Wikidata record Q47604",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q47604",
+"Wikidata"
+],
+[
+"MS-DOS",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:MS-DOS",
+"Commons"
+]
+],
+"netscape": [
+[
+"Wikidata record Q235419",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q235419",
+"Wikidata"
+]
+],
+"rsa": [
+[
+"Wikidata record Q181551",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q181551",
+"Wikidata"
+]
+],
+"tls": [
+[
+"Wikidata record Q206494",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q206494",
+"Wikidata"
+],
+[
+"SSL and TLS",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:SSL_and_TLS",
+"Commons"
+]
+],
+"lp": [
+[
+"Wikidata record Q841983",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q841983",
+"Wikidata"
+],
+[
+"LP records",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:LP_records",
+"Commons"
+]
+],
+"trinitron": [
+[
+"Wikidata record Q337538",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q337538",
+"Wikidata"
+],
+[
+"Trinitron",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Trinitron",
+"Commons"
+]
+],
+"oled": [
+[
+"Wikidata record Q209593",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q209593",
+"Wikidata"
+],
+[
+"OLED",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:OLED",
+"Commons"
+]
+],
+"selectric": [
+[
+"Wikidata record Q429066",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q429066",
+"Wikidata"
+],
+[
+"IBM Selectric",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:IBM_Selectric",
+"Commons"
+]
+],
+"cdc6600": [
+[
+"Wikidata record Q683851",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q683851",
+"Wikidata"
+],
+[
+"CDC 6600",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:CDC_6600",
+"Commons"
+]
+],
+"he178": [
+[
+"Wikidata record Q161540",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q161540",
+"Wikidata"
+],
+[
+"Heinkel He 178",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Heinkel_He_178",
+"Commons"
+]
+],
+"me262": [
+[
+"Wikidata record Q140254",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q140254",
+"Wikidata"
+],
+[
+"Messerschmitt Me 262",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Messerschmitt_Me_262",
+"Commons"
+]
+],
+"perseverance": [
+[
+"Wikidata record Q87749354",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q87749354",
+"Wikidata"
+],
+[
+"Perseverance rover",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Perseverance_rover",
+"Commons"
+]
+],
+"falconheavy": [
+[
+"Wikidata record Q1093627",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1093627",
+"Wikidata"
+],
+[
+"Falcon Heavy",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Falcon_Heavy",
+"Commons"
+]
+],
+"vanguard1": [
+[
+"Wikidata record Q676802",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q676802",
+"Wikidata"
+],
+[
+"Vanguard I",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Vanguard_I",
+"Commons"
+]
+],
+"intelsat1": [
+[
+"Wikidata record Q1250614",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1250614",
+"Wikidata"
+]
+],
+"landsat1": [
+[
+"Wikidata record Q1816481",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1816481",
+"Wikidata"
+],
+[
+"Landsat 1",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Landsat_1",
+"Commons"
+]
+],
+"luna2": [
+[
+"Wikidata record Q1159927",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1159927",
+"Wikidata"
+],
+[
+"Luna 2",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Luna_2",
+"Commons"
+]
+],
+"luna9": [
+[
+"Wikidata record Q1159933",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1159933",
+"Wikidata"
+],
+[
+"Luna 9",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Luna_9",
+"Commons"
+]
+],
+"mariner2": [
+[
+"Wikidata record Q208984",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q208984",
+"Wikidata"
+],
+[
+"Mariner 2",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Mariner_2",
+"Commons"
+]
+],
+"gemini": [
+[
+"Wikidata record Q214996",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q214996",
+"Wikidata"
+],
+[
+"Gemini program",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Gemini_program",
+"Commons"
+]
+],
+"chandra": [
+[
+"Wikidata record Q49002",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q49002",
+"Wikidata"
+],
+[
+"Chandra X-ray Observatory",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Chandra_X-ray_Observatory",
+"Commons"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

@@ -7911,5 +7911,265 @@ window.PHOTOS={
 "page": "https://commons.wikimedia.org/wiki/File:2017_Aerial_view_Hoover_Dam_4774.jpg",
 "file": "hoover.jpg"
 }
+],
+"i8086": [
+{
+"w": 960,
+"h": 640,
+"caption": "An Intel C8086 processor, the 5 MHz version.",
+"date": "16 September 2016",
+"author": "Thomas Nguyen",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Intel_C8086.jpg",
+"file": "i8086.jpg"
+}
+],
+"msdos": [
+{
+"w": 960,
+"h": 863,
+"caption": "MS-DOS version 1.12, on a disk for the Compaq Personal Computer.",
+"date": "29 May 2009",
+"author": "Brian R. Lueck",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Compaq_mddos_ver1-12.jpg",
+"file": "msdos.jpg"
+}
+],
+"netscape": [
+{
+"w": 960,
+"h": 987,
+"caption": "An install disk for Netscape Navigator 1.1 for Macintosh, marked \"US and Canada only, not for export\".",
+"date": "1 September 2023",
+"author": "Kevin van Haaren",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Netscape_Navigator_1.1_for_Macintosh_Install_Disk.jpg",
+"file": "netscape.jpg"
+}
+],
+"lp": [
+{
+"w": 960,
+"h": 960,
+"caption": "A 12-inch vinyl LP.",
+"date": "12 November 2016",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:12in-Vinyl-LP-Record-Angle.jpg",
+"file": "lp.jpg"
+}
+],
+"trinitron": [
+{
+"w": 960,
+"h": 724,
+"caption": "A Sony Trinitron colour television, model KV-1320UB, made in 1969 or 1970.",
+"date": "",
+"author": "The Science Museum UK",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Trinitron_KV-1320UB_front.jpg",
+"file": "trinitron.jpg"
+}
+],
+"oled": [
+{
+"w": 960,
+"h": 640,
+"caption": "A curved Samsung OLED television.",
+"date": "9 May 2013",
+"author": "Samsung Belgium",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Samsung_OLED_TV.jpg",
+"file": "oled.jpg"
+}
+],
+"selectric": [
+{
+"w": 960,
+"h": 741,
+"caption": "An IBM Selectric typewriter.",
+"date": "30 January 2010",
+"author": "steve lodefink",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:IBM_Selectric_I_%284%29.jpg",
+"file": "selectric.jpg"
+}
+],
+"cdc6600": [
+{
+"w": 960,
+"h": 668,
+"caption": "A CDC 6600, with its console in front.",
+"date": "21 January 2010",
+"author": "Jitze Couperus",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:CDC_6600.jc.jpg",
+"file": "cdc6600.jpg"
+}
+],
+"he178": [
+{
+"w": 960,
+"h": 439,
+"caption": "The Heinkel He 178.",
+"date": "About 1939",
+"author": "Unknown author",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ohain_USAF_He_178_page61.jpg",
+"file": "he178.jpg"
+}
+],
+"me262": [
+{
+"w": 960,
+"h": 434,
+"caption": "An Me 262A at the National Museum of the United States Air Force.",
+"date": "",
+"author": "USAF museum",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Messerschmitt_Me_262A_at_the_National_Museum_of_the_USAF_%28cropped%29.jpg",
+"file": "me262.jpg"
+}
+],
+"perseverance": [
+{
+"w": 960,
+"h": 640,
+"caption": "Perseverance on its first test drive, in a clean room at the Jet Propulsion Laboratory.",
+"date": "17 December 2019",
+"author": "NASA/JPL-Caltech",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:PIA23499-Mars2020Rover-FirstTestDrive-20191217a.jpg",
+"file": "perseverance.jpg"
+}
+],
+"falconheavy": [
+{
+"w": 960,
+"h": 640,
+"caption": "Falcon Heavy lifting off on its first launch.",
+"date": "6 February 2018",
+"author": "SpaceX",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Falcon_Heavy_Demo_Mission_%2840126461851%29.jpg",
+"file": "falconheavy.jpg"
+}
+],
+"vanguard1": [
+{
+"w": 960,
+"h": 830,
+"caption": "The Vanguard 1 satellite. NASA photograph, retouched.",
+"date": "",
+"author": "NASA photo (retouched)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Vanguard_1.jpg",
+"file": "vanguard1.jpg"
+}
+],
+"intelsat1": [
+{
+"w": 960,
+"h": 743,
+"caption": "Engineers Stanley Peterson and Ray Bowerman check Early Bird before launch.",
+"date": "",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:INTELSAT_I_%28Early_Bird%29.jpg",
+"file": "intelsat1.jpg"
+}
+],
+"landsat1": [
+{
+"w": 768,
+"h": 1000,
+"caption": "Landsat 1 with its solar panels deployed, after tests at the General Electric plant in Valley Forge.",
+"date": "About 1972",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Landsat_1.jpg",
+"file": "landsat1.jpg"
+}
+],
+"luna2": [
+{
+"w": 960,
+"h": 720,
+"caption": "A copy of the pennant sphere carried by Luna 2, at the Kansas Cosmosphere.",
+"date": "3 July 2013",
+"author": "Patrick Pelletier",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Kansas_Cosmosphere_Luna_2_Pennant_2013.JPG",
+"file": "luna2.jpg"
+}
+],
+"luna9": [
+{
+"w": 663,
+"h": 1000,
+"caption": "A mock-up of Luna 9 at the air and space museum at Le Bourget, Paris.",
+"date": "February 2009",
+"author": "Pline",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Luna_9_Musee_du_Bourget_P1010505.JPG",
+"file": "luna9.jpg"
+}
+],
+"mariner2": [
+{
+"w": 960,
+"h": 686,
+"caption": "The Mariner 2 engineering model at the Smithsonian.",
+"date": "21 December 2015",
+"author": "Eric Long/Smithsonian",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mariner_2_Engineering_Model.jpg",
+"file": "mariner2.jpg"
+}
+],
+"gemini": [
+{
+"w": 749,
+"h": 1000,
+"caption": "The Gemini VII capsule after conservation at the National Air and Space Museum.",
+"date": "11 February 2019",
+"author": "National Air and Space Museum",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:NASM-A19680273000-NASM2019-10008.jpg",
+"file": "gemini.jpg"
+}
+],
+"chandra": [
+{
+"w": 960,
+"h": 758,
+"caption": "Space Shuttle Columbia lifts off with Chandra aboard.",
+"date": "23 July 1999",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:STS-93_launch.jpg",
+"file": "chandra.jpg"
+}
 ]
 };
