@@ -171,7 +171,7 @@ Models were made smaller for the web. three.js in `vendor/` is MIT licensed, cop
 - Steam turbine: A steam turbine rotor in the lower half of its casing. Seeds of Invention, made for this site.
 - Lilienthal's gliders: Otto Lilienthal's glider. Seeds of Invention, made for this site.
 - Liquid-fuel rocket: Robert Goddard's 1926 liquid-fuel rocket in its launch frame. Seeds of Invention, made for this site.
-- Helicopter: Igor Sikorsky's VS-300 helicopter. Seeds of Invention, made for this site.
+- Helicopter: The Focke-Wulf Fw 61, the first fully controllable helicopter. Seeds of Invention, made for this site.
 - Jet engine: Frank Whittle's jet engine, cut to show the shaft. Seeds of Invention, made for this site.
 - V-2 rocket: A V-2 rocket on its launch table. Seeds of Invention, made for this site.
 - Diesel engine: Rudolf Diesel's engine. Seeds of Invention, made for this site.
@@ -667,6 +667,12 @@ Models were made smaller for the web. three.js in `vendor/` is MIT licensed, cop
 - Atlas computer: The Atlas computer: control desk and cabinets. Seeds of Invention, made for this site.
 - HP-35: The HP-35, a scientific calculator for the pocket. Seeds of Invention, made for this site.
 - Apple Newton: The Apple Newton, written on with a pen. Seeds of Invention, made for this site.
+- Paris Métro: A Métro entrance of 1900, in cast iron. Seeds of Invention, made for this site.
+- BlackBerry: The BlackBerry 850, an email pager with a keyboard. Seeds of Invention, made for this site.
+- Oculus Rift: The Oculus Rift development kit. Seeds of Invention, made for this site.
+- ThinkPad: The IBM ThinkPad, with its red pointing stick. Seeds of Invention, made for this site.
+- QWERTY keyboard: The QWERTY keys of an early typewriter. Seeds of Invention, made for this site.
+- Mass-produced sunglasses: Celluloid sunglasses of the 1930s. Seeds of Invention, made for this site.
 - Turbinia: Turbinia, the first steam turbine ship. Seeds of Invention, made for this site.
 - HMS Dreadnought: HMS Dreadnought. Seeds of Invention, made for this site.
 - Cutty Sark: The clipper Cutty Sark. Seeds of Invention, made for this site.
@@ -746,3 +752,39 @@ Models were made smaller for the web. three.js in `vendor/` is MIT licensed, cop
 - B-52 Stratofortress: The B-52 Stratofortress, with eight engines. Seeds of Invention, made for this site.
 - Clipper ship: An extreme clipper ship under full sail. Seeds of Invention, made for this site.
 - Airmail by aeroplane: The biplane that flew the first airmail by aeroplane. Seeds of Invention, made for this site.
+- RMS Queen Mary: The liner Queen Mary. Seeds of Invention, made for this site.
+- HMS Warrior: HMS Warrior, the first iron-hulled ironclad. Seeds of Invention, made for this site.
+- Fram: The polar ship Fram, frozen into the ice. Seeds of Invention, made for this site.
+- Queen Elizabeth 2: The liner QE2. Seeds of Invention, made for this site.
+- PS Comet: Henry Bell's paddle steamer Comet. Seeds of Invention, made for this site.
+- SS Archimedes: SS Archimedes, driven by a screw under the stern. Seeds of Invention, made for this site.
+- Turtle: Bushnell's Turtle, cut open to show the one-man crew. Seeds of Invention, made for this site.
+- H. L. Hunley: The submarine H. L. Hunley, cut open to show the crew at the crank. Seeds of Invention, made for this site.
+- USS Enterprise (CVN-65): USS Enterprise, the first nuclear-powered aircraft carrier. Seeds of Invention, made for this site.
+- John Bull: The John Bull, with the pilot wheels added in America. Seeds of Invention, made for this site.
+- Catch Me Who Can: Catch Me Who Can on its circle of track, with a paying carriage. Seeds of Invention, made for this site.
+- Flying Hamburger: The Flying Hamburger, a two-car diesel train. Seeds of Invention, made for this site.
+- Tower Subway: The Tower Subway's cable car in its iron tube. Seeds of Invention, made for this site.
+- Planet locomotive: The Planet locomotive of 1830. Seeds of Invention, made for this site.
+- Land Rover: The first Land Rover, with its canvas top. Seeds of Invention, made for this site.
+- Lohner–Porsche: The Lohner-Porsche, with a motor in each front wheel. Seeds of Invention, made for this site.
+- La Jamais Contente: La Jamais Contente, the first car past 100 km/h. Seeds of Invention, made for this site.
+- AEC Routemaster: The London Routemaster bus. Seeds of Invention, made for this site.
+- Rickshaw: A rickshaw and its puller. Seeds of Invention, made for this site.
+- Auto rickshaw: An auto rickshaw, or tuk-tuk. Seeds of Invention, made for this site.
+- VéloSoleX: The VéloSolex, its engine sitting on the front wheel. Seeds of Invention, made for this site.
+- Roller skate: A four-wheeled roller skate of the 1860s. Seeds of Invention, made for this site.
+- Skateboard: A home-made skateboard: roller skate wheels on a plank. Seeds of Invention, made for this site.
+- Dornier Do X: The Dornier Do X, with twelve engines above its wing. Seeds of Invention, made for this site.
+- Sikorsky VS-300: Igor Sikorsky at the controls of his VS-300. Seeds of Invention, made for this site.
+- Sikorsky R-4: The Sikorsky R-4, the first helicopter built in numbers. Seeds of Invention, made for this site.
+- V-1 flying bomb: A V-1 flying bomb on its launching ramp. Seeds of Invention, made for this site.
+- Tupolev Tu-104: The Tupolev Tu-104, its two engines set into the wing roots. Seeds of Invention, made for this site.
+- Sud Aviation Caravelle: The Sud Aviation Caravelle, with its engines at the back. Seeds of Invention, made for this site.
+- Learjet 23: The Learjet 23, a small jet for business. Seeds of Invention, made for this site.
+- Antonov An-225 Mriya: The Antonov An-225 carrying the shuttle Buran. Seeds of Invention, made for this site.
+- Rutan Voyager: The Rutan Voyager, which flew round the world without refuelling. Seeds of Invention, made for this site.
+- Airship R34: The airship R34, first to cross the Atlantic both ways. Seeds of Invention, made for this site.
+- Santos-Dumont 14-bis: Santos-Dumont's 14-bis, which flew tail first. Seeds of Invention, made for this site.
+- Boeing 314 Clipper: The Boeing 314 Clipper, a flying boat. Seeds of Invention, made for this site.
+- Breitling Orbiter 3: Breitling Orbiter 3, a helium and hot-air balloon. Seeds of Invention, made for this site.
