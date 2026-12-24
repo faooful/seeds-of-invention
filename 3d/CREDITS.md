@@ -673,6 +673,30 @@ Models were made smaller for the web. three.js in `vendor/` is MIT licensed, cop
 - ThinkPad: The IBM ThinkPad, with its red pointing stick. Seeds of Invention, made for this site.
 - QWERTY keyboard: The QWERTY keys of an early typewriter. Seeds of Invention, made for this site.
 - Mass-produced sunglasses: Celluloid sunglasses of the 1930s. Seeds of Invention, made for this site.
+- Ciclosporin: Ciclosporin: a soil fungus, and the capsules made from it. Seeds of Invention, made for this site.
+- Hepatitis B vaccine: The first hepatitis B vaccine, and the virus it stops. Seeds of Invention, made for this site.
+- Measles vaccine: Measles vaccine, and the virus with its coat of spikes. Seeds of Invention, made for this site.
+- HPV vaccine: HPV vaccine: its shell looks like the virus, with nothing inside. Seeds of Invention, made for this site.
+- EpiPen: An EpiPen: orange end to the thigh, blue cap off. Seeds of Invention, made for this site.
+- Spam: A tin of SPAM, opened with its key. Seeds of Invention, made for this site.
+- Golden rice: Golden rice beside ordinary white rice. Seeds of Invention, made for this site.
+- Center-pivot irrigation: Centre-pivot irrigation, wheeling round its field. Seeds of Invention, made for this site.
+- Polypropylene: A stacking chair moulded in polypropylene. Seeds of Invention, made for this site.
+- Halogen lamp: A halogen capsule bulb and the reflector lamp it fits. Seeds of Invention, made for this site.
+- Laser diode: A laser diode in its metal can, cut open. Seeds of Invention, made for this site.
+- Thyristor: Thyristors: a stud type with its braided lead, and a disc. Seeds of Invention, made for this site.
+- Nickel–metal hydride battery: A nickel-metal hydride AA cell, with one unrolled. Seeds of Invention, made for this site.
+- Hydraulic fracturing: Hydraulic fracturing: the well runs down, then along the shale. Seeds of Invention, made for this site.
+- Postage stamp: The Penny Black, the first stamp stuck on a letter. Seeds of Invention, made for this site.
+- Pillar box: A red pillar box, and the six-sided first design from Jersey. Seeds of Invention, made for this site.
+- Headphones: Over-ear headphones. Seeds of Invention, made for this site.
+- Jukebox: A glowing jukebox of the 1940s. Seeds of Invention, made for this site.
+- MIDI: MIDI: five-pin plugs joining two keyboards. Seeds of Invention, made for this site.
+- GIF: A GIF: 256 colours, and frames that loop. Seeds of Invention, made for this site.
+- Netflix: A red DVD envelope, as posted to subscribers. Seeds of Invention, made for this site.
+- eBay: An online auction: a listing, and the gavel. Seeds of Invention, made for this site.
+- PayPal: Money sent by email: a card slipping into an envelope. Seeds of Invention, made for this site.
+- Bell Rock Lighthouse: The Bell Rock Lighthouse, on its reef in the North Sea. Seeds of Invention, made for this site.
 - Turbinia: Turbinia, the first steam turbine ship. Seeds of Invention, made for this site.
 - HMS Dreadnought: HMS Dreadnought. Seeds of Invention, made for this site.
 - Cutty Sark: The clipper Cutty Sark. Seeds of Invention, made for this site.
@@ -788,3 +812,14 @@ Models were made smaller for the web. three.js in `vendor/` is MIT licensed, cop
 - Santos-Dumont 14-bis: Santos-Dumont's 14-bis, which flew tail first. Seeds of Invention, made for this site.
 - Boeing 314 Clipper: The Boeing 314 Clipper, a flying boat. Seeds of Invention, made for this site.
 - Breitling Orbiter 3: Breitling Orbiter 3, a helium and hot-air balloon. Seeds of Invention, made for this site.
+- Citroën 2CV: The Citroën 2CV, with its rolled canvas roof. Seeds of Invention, made for this site.
+- Citroën Traction Avant: The Citroën Traction Avant, low because its front wheels pull it. Seeds of Invention, made for this site.
+- General Motors EV1: The General Motors EV1, shaped like a teardrop. Seeds of Invention, made for this site.
+- Tesla Model S: The Tesla Model S. Seeds of Invention, made for this site.
+- Waymo: A small driverless car, its sensors in the dome on the roof. Seeds of Invention, made for this site.
+- Audi Quattro: The Audi Quattro, driving all four wheels. Seeds of Invention, made for this site.
+- Honda CB750: The Honda CB750 and its four cylinders. Seeds of Invention, made for this site.
+- Wuppertal Schwebebahn: The Wuppertal Schwebebahn, hanging from its rail over the river. Seeds of Invention, made for this site.
+- Whitehead torpedo: A Whitehead torpedo, cut open to show how it runs. Seeds of Invention, made for this site.
+- Junkers F 13: The Junkers F 13, the first all-metal airliner. Seeds of Invention, made for this site.
+- B-2 Spirit: The B-2 Spirit, a flying wing. Seeds of Invention, made for this site.
