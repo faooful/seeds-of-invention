@@ -2202,6 +2202,12 @@ window.MORE={
 ],
 "sewing": [
 [
+"1846 - Elias Howe Jr.'s Sewing Machine Patent Model",
+"Howe, Jr., Elias. before 1846-09-10. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746ab-d427-704b-e053-15f76fa0b4fa",
+"Museum"
+],
+[
 "Wikidata record Q49013",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q49013",
@@ -2342,6 +2348,12 @@ window.MORE={
 ],
 "tabulator": [
 [
+"Hollerith Tabulating Machine",
+"Hollerith, Herman. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746a5-34c5-704b-e053-15f76fa0b4fa",
+"Museum"
+],
+[
 "Wikidata record Q1413513",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q1413513",
@@ -2454,6 +2466,12 @@ window.MORE={
 ],
 "kodak": [
 [
+"Original Kodak Camera, Serial No. 540",
+"Eastman Dry Plate and Film Company. 1888. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746a5-b9d2-704b-e053-15f76fa0b4fa",
+"Museum"
+],
+[
 "Wikidata record Q189147",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q189147",
@@ -2509,6 +2527,12 @@ window.MORE={
 ]
 ],
 "liquid": [
+[
+"Rocket, Liquid Fuel, 4 May 1926, Goddard",
+"Dr. Robert H. Goddard. 1926. Smithsonian National Air and Space Museum",
+"https://n2t.net/ark:/65665/nv9c41fe215-917c-469e-8786-2371a867e44e",
+"Museum"
+],
 [
 "Wikidata record Q182546",
 "Structured data, free to reuse",
@@ -2607,6 +2631,12 @@ window.MORE={
 ]
 ],
 "xerox": [
+[
+"Xerox 914 Plain Paper Copier",
+"Haloid Xerox Corporation. 1960. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746a9-2ee4-704b-e053-15f76fa0b4fa",
+"Museum"
+],
 [
 "Wikidata record Q1753339",
 "Structured data, free to reuse",
@@ -2826,6 +2856,12 @@ window.MORE={
 ],
 "cell": [
 [
+"Dynatac Cellular Telephone",
+"Motorola Inc. ca 1990. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746aa-56f3-704b-e053-15f76fa0b4fa",
+"Museum"
+],
+[
 "Wikidata record Q17517",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q17517",
@@ -2924,6 +2960,12 @@ window.MORE={
 ],
 "gin": [
 [
+"Reproduction of Eli Whitney's Cotton Gin Model",
+"Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746a4-55a6-704b-e053-15f76fa0b4fa",
+"Museum"
+],
+[
 "Wikidata record Q1136790",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q1136790",
@@ -2938,6 +2980,12 @@ window.MORE={
 ],
 "nylon": [
 [
+"Experimental stockings",
+"Union Hosiery Co. ca 1937. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746aa-7ae9-704b-e053-15f76fa0b4fa",
+"Museum"
+],
+[
 "Wikidata record Q177941",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q177941",
@@ -2951,6 +2999,12 @@ window.MORE={
 ]
 ],
 "bakelite": [
+[
+"Bakelite sample case",
+"Baekeland, L. H. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746a0-e568-704b-e053-15f76fa0b4fa",
+"Museum"
+],
 [
 "Wikidata record Q146578",
 "Structured data, free to reuse",
@@ -2979,6 +3033,12 @@ window.MORE={
 ]
 ],
 "typewriter": [
+[
+"Sholes, Glidden, & Soule Typewriter Patent Model",
+"Sholes, C. Latham; Glidden, Carlos. 1868-06. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746a6-8c59-704b-e053-15f76fa0b4fa",
+"Museum"
+],
 [
 "Wikidata record Q46335",
 "Structured data, free to reuse",
@@ -3050,6 +3110,12 @@ window.MORE={
 ],
 "hdd": [
 [
+"IBM 305/355 Selector Assembly, RAMAC",
+"IBM. ca 1956. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746a1-3512-704b-e053-15f76fa0b4fa",
+"Museum"
+],
+[
 "Wikidata record Q4439",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q4439",
@@ -3077,6 +3143,12 @@ window.MORE={
 ]
 ],
 "mouse": [
+[
+"Replica of Douglas Engelbart's First Computer Mouse Prototype",
+"SRI International. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746a6-cc2b-704b-e053-15f76fa0b4fa",
+"Museum"
+],
 [
 "Wikidata record Q7987",
 "Structured data, free to reuse",
@@ -3106,6 +3178,12 @@ window.MORE={
 ],
 "pascaline": [
 [
+"Pascal Adding Machine Section (Replica)",
+"Search Corporation. 1964. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746a5-079a-704b-e053-15f76fa0b4fa",
+"Museum"
+],
+[
 "Wikidata record Q873501",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q873501",
@@ -3119,6 +3197,12 @@ window.MORE={
 ]
 ],
 "difference": [
+[
+"Model of Babbage's Difference Engine No. 1 - Replica",
+"Daniel I. Hadley & Associates. ca 1963. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746a7-6d56-704b-e053-15f76fa0b4fa",
+"Museum"
+],
 [
 "Wikidata record Q628007",
 "Structured data, free to reuse",
@@ -3218,6 +3302,12 @@ window.MORE={
 ],
 "pc": [
 [
+"Microcomputer Component, Altair 8800 Front Panel",
+"Micro Instrumentation and Telemetry Systems. ca 1975. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746ae-20e1-704b-e053-15f76fa0b4fa",
+"Museum"
+],
+[
 "Wikidata record Q223493",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q223493",
@@ -3231,6 +3321,12 @@ window.MORE={
 ]
 ],
 "pong": [
+[
+"Electronic Game, Telegames Super-Pong",
+"Atari, Inc.; Sears, Roebuck and Co. 1976. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746ac-212f-704b-e053-15f76fa0b4fa",
+"Museum"
+],
 [
 "Wikidata record Q216293",
 "Structured data, free to reuse",
@@ -3259,6 +3355,12 @@ window.MORE={
 ]
 ],
 "dram": [
+[
+"Intel 1103 1K Bit pMOS Dynamic Random Access Memory (DRAM)",
+"Intel Corporation. 1970. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746a5-4c35-704b-e053-15f76fa0b4fa",
+"Museum"
+],
 [
 "Wikidata record Q189396",
 "Structured data, free to reuse",
@@ -3462,6 +3564,12 @@ window.MORE={
 ],
 "hubble": [
 [
+"Structural Dynamic Test Vehicle, Hubble Space Telescope",
+"Lockheed Martin Missile and Space Corporation. Smithsonian National Air and Space Museum",
+"https://n2t.net/ark:/65665/nv99dafc18b-3c51-4de1-82e5-2f4302cb52f4",
+"Museum"
+],
+[
 "Wikidata record Q2513",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q2513",
@@ -3489,6 +3597,12 @@ window.MORE={
 ]
 ],
 "stetho": [
+[
+"Laennec Stethoscope (replica), Limited Edition Made by Sharp & Dohme",
+"Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746b3-4a1f-704b-e053-15f76fa0b4fa",
+"Museum"
+],
 [
 "Wikidata record Q162339",
 "Structured data, free to reuse",
@@ -3518,6 +3632,12 @@ window.MORE={
 ],
 "anaes": [
 [
+"Original Morton Inhaler for Ether",
+"Dr. W.G.T. Morton. 1846. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746aa-5fda-704b-e053-15f76fa0b4fa",
+"Museum"
+],
+[
 "Wikidata record Q40029",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q40029",
@@ -3539,6 +3659,12 @@ window.MORE={
 ]
 ],
 "penicillin": [
+[
+"Penicillin Mold Medallion made by Alexander Fleming",
+"Fleming, Alexander. mid-1940's to 1953. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746a5-4ece-704b-e053-15f76fa0b4fa",
+"Museum"
+],
 [
 "Wikidata record Q3042914",
 "Structured data, free to reuse",
@@ -3620,6 +3746,12 @@ window.MORE={
 ],
 "ultra": [
 [
+"B-Mode Breast prototype echo-graph",
+"University of Minnesota; National Cancer Institute. 1953. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746b2-6b11-704b-e053-15f76fa0b4fa",
+"Museum"
+],
+[
 "Wikidata record Q234904",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q234904",
@@ -3661,6 +3793,12 @@ window.MORE={
 ]
 ],
 "pcr": [
+[
+"Mr. Cycle, Thermal Cycler",
+"1985-1986. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746a8-8a58-704b-e053-15f76fa0b4fa",
+"Museum"
+],
 [
 "Wikidata record Q176996",
 "Structured data, free to reuse",
@@ -4476,6 +4614,12 @@ window.MORE={
 ],
 "morse": [
 [
+"Morse-Vail Telegraph Key",
+"Morse, Samuel Finley Breese; Vail, Alfred. 1844. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746a9-46b1-704b-e053-15f76fa0b4fa",
+"Museum"
+],
+[
 "Telegraph Instrument",
 "ca. 1837–44. The Metropolitan Museum of Art",
 "https://www.metmuseum.org/art/collection/search/8484",
@@ -4523,6 +4667,12 @@ window.MORE={
 ]
 ],
 "barbed": [
+[
+"Glidden Fence Making Patent Model",
+"Glidden, Joseph F.; Vaughan, Phineas W. 1870 - 1874. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746a6-8a87-704b-e053-15f76fa0b4fa",
+"Museum"
+],
 [
 "Wikidata record Q192065",
 "Structured data, free to reuse",
@@ -4762,6 +4912,12 @@ window.MORE={
 ],
 "dialysis": [
 [
+"Twin Coil Artificial Kidney",
+"Kolff Laboratory. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746a4-1d74-704b-e053-15f76fa0b4fa",
+"Museum"
+],
+[
 "Wikidata record Q202301",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q202301",
@@ -4818,6 +4974,12 @@ window.MORE={
 ],
 "heartlung": [
 [
+"Mayo-Gibbon Heart-Lung Machine",
+"ca 1960s. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746aa-af3c-704b-e053-15f76fa0b4fa",
+"Museum"
+],
+[
 "Wikidata record Q552304",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q552304",
@@ -4831,6 +4993,12 @@ window.MORE={
 ]
 ],
 "polio": [
+[
+"Salk Polio Vaccine, Mahoney Strain",
+"Salk, Jonas E. 1952. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746ac-02f3-704b-e053-15f76fa0b4fa",
+"Museum"
+],
 [
 "Wikidata record Q1519099",
 "Structured data, free to reuse",
@@ -5170,6 +5338,12 @@ window.MORE={
 ],
 "triode": [
 [
+"De Forest spherical \"Audion\" triode",
+"De Forest Radio Telephone & Telegraph Co. 1908. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746a5-1d12-704b-e053-15f76fa0b4fa",
+"Museum"
+],
+[
 "Wikidata record Q1066433",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q1066433",
@@ -5198,6 +5372,12 @@ window.MORE={
 ],
 "phono": [
 [
+"Edison Tin Foil Phonograph",
+"1878. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746a6-afac-704b-e053-15f76fa0b4fa",
+"Museum"
+],
+[
 "Wikidata record Q116434",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q116434",
@@ -5225,6 +5405,12 @@ window.MORE={
 ]
 ],
 "phone": [
+[
+"Bell telephone set, patent #174,465",
+"Bell, Alexander Graham. 1876. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746b3-18f8-704b-e053-15f76fa0b4fa",
+"Museum"
+],
 [
 "Wikidata record Q13443401",
 "Structured data, free to reuse",
@@ -5338,6 +5524,12 @@ window.MORE={
 ],
 "loco": [
 [
+"Steam Locomotive, John Bull",
+"Camden and Amboy Railroad; Stevens, Robert. 1831. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746b3-4fa3-704b-e053-15f76fa0b4fa",
+"Museum"
+],
+[
 "Wikidata record Q217157",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q217157",
@@ -5373,6 +5565,12 @@ window.MORE={
 ]
 ],
 "scope": [
+[
+"Galileo's Telescope (Replica)",
+"Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746aa-4077-704b-e053-15f76fa0b4fa",
+"Museum"
+],
 [
 "Wikidata record Q2530956",
 "Structured data, free to reuse",
@@ -5418,6 +5616,12 @@ window.MORE={
 ],
 "car": [
 [
+"Duryea Motor Carriage, 1893",
+"Duryea, Charles E.; Duryea, J. Frank. 1893-1894. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746a5-4124-704b-e053-15f76fa0b4fa",
+"Museum"
+],
+[
 "Wikidata record Q326248",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q326248",
@@ -5431,6 +5635,12 @@ window.MORE={
 ]
 ],
 "xray": [
+[
+"Roentgen X-Ray Tube",
+"Roentgen, W. C. ca 1896. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746b2-9168-704b-e053-15f76fa0b4fa",
+"Museum"
+],
 [
 "Wikidata record Q34777",
 "Structured data, free to reuse",
@@ -5460,6 +5670,12 @@ window.MORE={
 ],
 "tv": [
 [
+"Experimental Farnsworth image dissector",
+"Farnsworth, Philo T. 1927. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746ab-a06b-704b-e053-15f76fa0b4fa",
+"Museum"
+],
+[
 "Wikidata record Q360098",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q360098",
@@ -5473,6 +5689,12 @@ window.MORE={
 ]
 ],
 "radio": [
+[
+"Marconi wireless magnetic detector",
+"Marconi Wireless Telegraph Co. Ltd.; Marconi Wireless Telegraph Co. of America. ca 1912. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746b3-39e5-704b-e053-15f76fa0b4fa",
+"Museum"
+],
 [
 "Wikidata record Q36488",
 "Structured data, free to reuse",
@@ -5521,6 +5743,12 @@ window.MORE={
 ]
 ],
 "valve": [
+[
+"Experimental Fleming valve",
+"Fleming, John Ambrose. ca 1905. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746ab-a90a-704b-e053-15f76fa0b4fa",
+"Museum"
+],
 [
 "Wikidata record Q41593454",
 "Structured data, free to reuse",
@@ -5606,6 +5834,12 @@ window.MORE={
 ],
 "bulb": [
 [
+"Edison \"Stopper\" lamp",
+"Edison, Thomas Alva. 1881. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746ab-65cf-704b-e053-15f76fa0b4fa",
+"Museum"
+],
+[
 "Wikidata record Q47616",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q47616",
@@ -5647,6 +5881,12 @@ window.MORE={
 ]
 ],
 "telegraph": [
+[
+"Telegraph Register",
+"Morse, Samuel Finley Breese. 1849. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746a5-3380-704b-e053-15f76fa0b4fa",
+"Museum"
+],
 [
 "Wikidata record Q6501061",
 "Structured data, free to reuse",
@@ -5690,6 +5930,12 @@ window.MORE={
 ],
 "plane": [
 [
+"1903 Wright Flyer",
+"1903. Smithsonian National Air and Space Museum",
+"https://n2t.net/ark:/65665/nv9aa91e7c2-85b2-4904-aff0-d990694b6f1d",
+"Museum"
+],
+[
 "Wikidata record Q688605",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q688605",
@@ -5703,6 +5949,12 @@ window.MORE={
 ]
 ],
 "cpu": [
+[
+"Intel 4004 Microprocessor",
+"Intel Corporation. 1971-11-15. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746a5-4c34-704b-e053-15f76fa0b4fa",
+"Museum"
+],
 [
 "Wikidata record Q205509",
 "Structured data, free to reuse",
@@ -5782,6 +6034,12 @@ window.MORE={
 ],
 "eniac": [
 [
+"ENIAC Accumulator #2",
+"University of Pennsylvania. 1947-02-12. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746ac-29eb-704b-e053-15f76fa0b4fa",
+"Museum"
+],
+[
 "Wikidata record Q169399",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q169399",
@@ -5860,6 +6118,12 @@ window.MORE={
 ],
 "laser": [
 [
+"Head Piece from Maiman Laser",
+"Maiman, Theodore H.; Hughes Aircraft Company. 1960. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746a5-354d-704b-e053-15f76fa0b4fa",
+"Museum"
+],
+[
 "Wikidata record Q315399",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q315399",
@@ -5916,6 +6180,12 @@ window.MORE={
 ],
 "maser": [
 [
+"Maser Focusing Assembly",
+"Townes, Charles H. 1954. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746a5-53bc-704b-e053-15f76fa0b4fa",
+"Museum"
+],
+[
 "Wikidata record Q487875",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q487875",
@@ -5957,6 +6227,12 @@ window.MORE={
 ]
 ],
 "ic": [
+[
+"Integrated Circuit by Jack Kilby",
+"Texas Instruments; Kilby, Jack S. 1958. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746a4-f256-704b-e053-15f76fa0b4fa",
+"Museum"
+],
 [
 "Wikidata record Q80831",
 "Structured data, free to reuse",
@@ -6222,6 +6498,18 @@ window.MORE={
 ],
 "calculator": [
 [
+"Hewlett-Packard HP-35 Handheld Electronic Calculator",
+"Hewlett-Packard Company. 1972. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746ae-2235-704b-e053-15f76fa0b4fa",
+"Museum"
+],
+[
+"Handheld Electronic Calculator Prototype - Texas Instruments Cal Tech",
+"Texas Instruments. 1967. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746ac-3669-704b-e053-15f76fa0b4fa",
+"Museum"
+],
+[
 "Wikidata record Q31087",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q31087",
@@ -6320,6 +6608,12 @@ window.MORE={
 ],
 "lm": [
 [
+"Lunar Module #2, Apollo",
+"Grumman Aircraft Engineering Corporation. Smithsonian National Air and Space Museum",
+"https://n2t.net/ark:/65665/nv950f30cee-381e-4341-ad61-757e6416e7ac",
+"Museum"
+],
+[
 "Wikidata record Q208382",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q208382",
@@ -6398,6 +6692,12 @@ window.MORE={
 ],
 "cashreg": [
 [
+"Ritty Model 1 Cash Register, Possibly a Replica",
+"National Cash Register Company. 1879? - by 1904. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746a5-3702-704b-e053-15f76fa0b4fa",
+"Museum"
+],
+[
 "Wikidata record Q235041",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q235041",
@@ -6426,6 +6726,12 @@ window.MORE={
 ],
 "record": [
 [
+"Berliner Gramophone",
+"Berliner Gramophone Company. 1893. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746a6-aae8-704b-e053-15f76fa0b4fa",
+"Museum"
+],
+[
 "Wikidata record Q16629185",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q16629185",
@@ -6439,6 +6745,12 @@ window.MORE={
 ]
 ],
 "transradio": [
+[
+"Regency model TR-1 transistor radio",
+"Texas Instruments. 1954. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746a5-0bde-704b-e053-15f76fa0b4fa",
+"Museum"
+],
 [
 "Wikidata record Q655085",
 "Structured data, free to reuse",
@@ -6497,6 +6809,12 @@ window.MORE={
 ]
 ],
 "x1": [
+[
+"Bell X-1",
+"Bell Aircraft Corp. 1946. Smithsonian National Air and Space Museum",
+"https://n2t.net/ark:/65665/nv99a205dd3-3969-43d2-971c-d3d3e6c6b1f2",
+"Museum"
+],
 [
 "Wikidata record Q223365",
 "Structured data, free to reuse",
@@ -6814,6 +7132,12 @@ window.MORE={
 ],
 "mac": [
 [
+"Apple Macintosh Microcomputer",
+"Apple Computer. 1984. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746a1-384c-704b-e053-15f76fa0b4fa",
+"Museum"
+],
+[
 "Wikidata record Q1137478",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q1137478",
@@ -6841,6 +7165,12 @@ window.MORE={
 ]
 ],
 "ticker": [
+[
+"Stock Ticker",
+"Edison, Thomas Alva. 1873. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746ab-8256-704b-e053-15f76fa0b4fa",
+"Museum"
+],
 [
 "Wikidata record Q2424449",
 "Structured data, free to reuse",
@@ -6883,6 +7213,12 @@ window.MORE={
 ]
 ],
 "ironlung": [
+[
+"Emerson Iron Lung",
+"Drinker, Philip; Shaw, Louis Agassiz. ca 1931. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746ab-61dc-704b-e053-15f76fa0b4fa",
+"Museum"
+],
 [
 "Wikidata record Q1313477",
 "Structured data, free to reuse",
@@ -7010,6 +7346,12 @@ window.MORE={
 ],
 "apple2": [
 [
+"Apple II computer",
+"Apple Computer, Inc. 1977. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng4a36f07e8-532c-591d-e053-15f76fa0428f",
+"Museum"
+],
+[
 "Wikidata record Q3017175",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q3017175",
@@ -7037,6 +7379,12 @@ window.MORE={
 ]
 ],
 "modelt": [
+[
+"1913 Ford Model T Touring Car",
+"Ford Motor Company. 1913. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746ab-6487-704b-e053-15f76fa0b4fa",
+"Museum"
+],
 [
 "Wikidata record Q182323",
 "Structured data, free to reuse",
@@ -7325,6 +7673,12 @@ window.MORE={
 ]
 ],
 "ibmpc": [
+[
+"IBM PC 5150 Microcomputer Processor",
+"IBM. 1981. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746ac-44b3-704b-e053-15f76fa0b4fa",
+"Museum"
+],
 [
 "Wikidata record Q202712",
 "Structured data, free to reuse",
@@ -7638,6 +7992,14 @@ window.MORE={
 "More pictures on Wikimedia Commons",
 "https://commons.wikimedia.org/wiki/Category:Adams_Power_Plant_Transformer_House",
 "Commons"
+]
+],
+"crt": [
+[
+"Braun-type CRT with external field",
+"Braun, Ferdinand. Smithsonian National Museum of American History",
+"https://n2t.net/ark:/65665/ng49ca746ab-87f0-704b-e053-15f76fa0b4fa",
+"Museum"
 ]
 ]
 };
