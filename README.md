@@ -2,8 +2,8 @@
 
 A visual explorer of 62 inventions and what they went on to help invent.
 
-- Explorer: https://faooful.github.io/invention-tree/
-- Paths and Trails preview: https://faooful.github.io/invention-tree/paths/
+- Explorer: https://faooful.github.io/seeds-of-invention/
+- Paths and Trails preview: https://faooful.github.io/seeds-of-invention/paths/
 
 It is a plain static site with no build step. To run it, serve this folder, for example with `python3 -m http.server`, and open the address it prints.
 
