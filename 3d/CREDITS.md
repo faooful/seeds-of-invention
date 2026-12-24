@@ -609,6 +609,14 @@ Models were made smaller for the web. three.js in `vendor/` is MIT licensed, cop
 - Smart card: A smart card and the chip beneath its gold contacts. Seeds of Invention, made for this site.
 - RISC: A RISC processor: few instructions, simple blocks, one per tick. Seeds of Invention, made for this site.
 - Suspension bridge: James Finley's chain suspension bridge of 1801. Seeds of Invention, made for this site.
+- Pelton wheel: A Pelton wheel and the jet that strikes its split cups. Seeds of Invention, made for this site.
+- Francis turbine: A Francis turbine: water spirals in and leaves down the middle. Seeds of Invention, made for this site.
+- Corliss steam engine: A Corliss engine, with its great flywheel and four valves. Seeds of Invention, made for this site.
+- Turbocharger: A turbocharger, cut open to show its two wheels. Seeds of Invention, made for this site.
+- Daniell cell: A Daniell cell: zinc and copper, kept apart by a porous pot. Seeds of Invention, made for this site.
+- Leclanché cell: A Leclanché cell: a carbon plate in a pot, and a zinc rod. Seeds of Invention, made for this site.
+- Petri dish: A Petri dish with colonies growing on the jelly, its lid beside it. Seeds of Invention, made for this site.
+- Milk chocolate: A bar of milk chocolate, half unwrapped, and a jug of milk. Seeds of Invention, made for this site.
 - Turbinia: Turbinia, the first steam turbine ship. Seeds of Invention, made for this site.
 - HMS Dreadnought: HMS Dreadnought. Seeds of Invention, made for this site.
 - Cutty Sark: The clipper Cutty Sark. Seeds of Invention, made for this site.
@@ -646,3 +654,21 @@ Models were made smaller for the web. three.js in `vendor/` is MIT licensed, cop
 - X-15: The X-15 rocket plane. Seeds of Invention, made for this site.
 - Buran: The Soviet space shuttle Buran. Seeds of Invention, made for this site.
 - Starship: Starship on its Super Heavy booster. Seeds of Invention, made for this site.
+- Locomotion No. 1: Locomotion No. 1, built for the Stockton and Darlington Railway. Seeds of Invention, made for this site.
+- Puffing Billy: Puffing Billy, with its beams above the boiler. Seeds of Invention, made for this site.
+- Pioneer Zephyr: The Pioneer Zephyr, a streamlined train of stainless steel. Seeds of Invention, made for this site.
+- SS Great Western: The paddle steamer Great Western. Seeds of Invention, made for this site.
+- Charlotte Dundas: The steam tug Charlotte Dundas, her wheel set in the stern. Seeds of Invention, made for this site.
+- Vespa: The Vespa scooter. Seeds of Invention, made for this site.
+- Honda Super Cub: The Honda Super Cub. Seeds of Invention, made for this site.
+- Austin 7: The Austin 7. Seeds of Invention, made for this site.
+- Mercedes 35 hp: The Mercedes 35 hp of 1901. Seeds of Invention, made for this site.
+- Mountain bike: An early mountain bike, with fat tyres and wide bars. Seeds of Invention, made for this site.
+- Brompton folding bicycle: A Brompton, ready to ride and folded. Seeds of Invention, made for this site.
+- Hub gear: A three-speed hub, cut open to show its sun and planet gears. Seeds of Invention, made for this site.
+- Junkers J 1: The Junkers J 1, a monoplane all of metal. Seeds of Invention, made for this site.
+- Ford Trimotor: The Ford Trimotor, the Tin Goose. Seeds of Invention, made for this site.
+- Boeing 787 Dreamliner: The Boeing 787 Dreamliner. Seeds of Invention, made for this site.
+- Gossamer Albatross: The Gossamer Albatross, pedalled across the Channel. Seeds of Invention, made for this site.
+- Giffard airship: Henri Giffard's steam airship. Seeds of Invention, made for this site.
+- Graf Zeppelin: The airship Graf Zeppelin. Seeds of Invention, made for this site.
