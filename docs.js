@@ -14184,6 +14184,492 @@ window.MORE={
 "Commons"
 ]
 ],
+"nitrousoxide": [
+[
+"Wikidata record Q905750",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q905750",
+"Wikidata"
+],
+[
+"Nitrous oxide",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Nitrous_oxide",
+"Commons"
+]
+],
+"genetherapy": [
+[
+"Wikidata record Q213901",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q213901",
+"Wikidata"
+],
+[
+"Gene therapy",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Gene_therapy",
+"Commons"
+]
+],
+"oxfordvaccine": [
+[
+"Wikidata record Q95042269",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q95042269",
+"Wikidata"
+],
+[
+"AZD1222",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:AZD1222",
+"Commons"
+]
+],
+"triphammer": [
+[
+"Wikidata record Q2121955",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2121955",
+"Wikidata"
+],
+[
+"Trip hammers",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Trip_hammers",
+"Commons"
+]
+],
+"oillamp": [
+[
+"Wikidata record Q821952",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q821952",
+"Wikidata"
+],
+[
+"Oil lamps",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Oil_lamps",
+"Commons"
+]
+],
+"plc": [
+[
+"Wikidata record Q188674",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q188674",
+"Wikidata"
+],
+[
+"Programmable logic controller",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Programmable_logic_controller",
+"Commons"
+]
+],
+"lidar": [
+[
+"Wikidata record Q504027",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q504027",
+"Wikidata"
+],
+[
+"LIDAR",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:LIDAR",
+"Commons"
+]
+],
+"gopro": [
+[
+"Wikidata record Q733482",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q733482",
+"Wikidata"
+],
+[
+"GoPro",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:GoPro",
+"Commons"
+]
+],
+"mercuryarc": [
+[
+"Wikidata record Q972168",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q972168",
+"Wikidata"
+],
+[
+"Mercury arc rectifiers",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Mercury_arc_rectifiers",
+"Commons"
+]
+],
+"breeder": [
+[
+"Wikidata record Q1384384",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1384384",
+"Wikidata"
+],
+[
+"Experimental Breeder Reactor I",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Experimental_Breeder_Reactor_I",
+"Commons"
+]
+],
+"iter": [
+[
+"Wikidata record Q191788",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q191788",
+"Wikidata"
+],
+[
+"ITER",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:ITER",
+"Commons"
+]
+],
+"nif": [
+[
+"Wikidata record Q1431014",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1431014",
+"Wikidata"
+],
+[
+"National Ignition Facility",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:National_Ignition_Facility",
+"Commons"
+]
+],
+"pumpedstorage": [
+[
+"Wikidata record Q339353",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q339353",
+"Wikidata"
+],
+[
+"Pumped-storage hydroelectric power plants",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Pumped-storage_hydroelectric_power_plants",
+"Commons"
+]
+],
+"electricitymeter": [
+[
+"Wikidata record Q622756",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q622756",
+"Wikidata"
+],
+[
+"Electricity meters (kWh)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Electricity_meters_%28kWh%29",
+"Commons"
+]
+],
+"offset": [
+[
+"Wikidata record Q190408",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q190408",
+"Wikidata"
+],
+[
+"Offset printing",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Offset_printing",
+"Commons"
+]
+],
+"yahoo": [
+[
+"Wikidata record Q37093",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q37093",
+"Wikidata"
+],
+[
+"Yahoo!",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Yahoo%21",
+"Commons"
+]
+],
+"linkedin": [
+[
+"Wikidata record Q213660",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q213660",
+"Wikidata"
+],
+[
+"LinkedIn",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:LinkedIn",
+"Commons"
+]
+],
+"compuserve": [
+[
+"Wikidata record Q1122074",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1122074",
+"Wikidata"
+],
+[
+"CompuServe",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:CompuServe",
+"Commons"
+]
+],
+"streetview": [
+[
+"Wikidata record Q213602",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q213602",
+"Wikidata"
+],
+[
+"Google Street View",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Google_Street_View",
+"Commons"
+]
+],
+"siri": [
+[
+"Wikidata record Q582159",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q582159",
+"Wikidata"
+],
+[
+"Siri (assistant)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Siri_%28assistant%29",
+"Commons"
+]
+],
+"algol": [
+[
+"Wikidata record Q188436",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q188436",
+"Wikidata"
+],
+[
+"Algol (programming language)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Algol_%28programming_language%29",
+"Commons"
+]
+],
+"multics": [
+[
+"Wikidata record Q739186",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q739186",
+"Wikidata"
+],
+[
+"Multics",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Multics",
+"Commons"
+]
+],
+"bsd": [
+[
+"Wikidata record Q34264",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q34264",
+"Wikidata"
+],
+[
+"Berkeley Software Distribution",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Berkeley_Software_Distribution",
+"Commons"
+]
+],
+"gnu": [
+[
+"Wikidata record Q44571",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q44571",
+"Wikidata"
+],
+[
+"GNU Project",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:GNU_Project",
+"Commons"
+]
+],
+"minix": [
+[
+"Wikidata record Q187906",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q187906",
+"Wikidata"
+],
+[
+"MINIX",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:MINIX",
+"Commons"
+]
+],
+"next": [
+[
+"Wikidata record Q4045099",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4045099",
+"Wikidata"
+],
+[
+"NeXT",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:NeXT",
+"Commons"
+]
+],
+"windows95": [
+[
+"Wikidata record Q83370",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q83370",
+"Wikidata"
+],
+[
+"Microsoft Windows 95",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Microsoft_Windows_95",
+"Commons"
+]
+],
+"magstripe": [
+[
+"Wikidata record Q22907797",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q22907797",
+"Wikidata"
+]
+],
+"mpesa": [
+[
+"Wikidata record Q252382",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q252382",
+"Wikidata"
+],
+[
+"M-Pesa",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:M-Pesa",
+"Commons"
+]
+],
+"ethereum": [
+[
+"Wikidata record Q16783523",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q16783523",
+"Wikidata"
+],
+[
+"Ethereum",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Ethereum",
+"Commons"
+]
+],
+"alohanet": [
+[
+"Wikidata record Q294502",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q294502",
+"Wikidata"
+],
+[
+"ALOHAnet",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:ALOHAnet",
+"Commons"
+]
+],
+"cyclades": [
+[
+"Wikidata record Q1024621",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1024621",
+"Wikidata"
+],
+[
+"CYCLADES",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:CYCLADES",
+"Commons"
+]
+],
+"tat8": [
+[
+"Wikidata record Q4050570",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4050570",
+"Wikidata"
+]
+],
+"internetarchive": [
+[
+"Wikidata record Q461",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q461",
+"Wikidata"
+],
+[
+"Internet Archive",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Internet_Archive",
+"Commons"
+]
+],
+"williamstube": [
+[
+"Wikidata record Q1424528",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1424528",
+"Wikidata"
+],
+[
+"Williams tubes",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Williams_tubes",
+"Commons"
+]
+],
+"delayline": [
+[
+"Wikidata record Q1778158",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1778158",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

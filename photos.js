@@ -14608,5 +14608,571 @@ window.PHOTOS={
 "page": "https://commons.wikimedia.org/wiki/File:Artemis_II_Preflight_%28NHQ202603300013%29.jpg",
 "file": "sls-2.jpg"
 }
+],
+"genetherapy": [
+{
+"w": 960,
+"h": 722,
+"caption": "A diagram of gene therapy done outside the body: cells are taken out, given the gene and returned.",
+"date": "2 December 2009",
+"author": "Lizanne Koch",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:ExVivoGeneTherapy.jpg",
+"file": "genetherapy.jpg"
+}
+],
+"oxfordvaccine": [
+{
+"w": 918,
+"h": 1000,
+"caption": "A vial of the Oxford–AstraZeneca vaccine.",
+"date": "28 February 2021",
+"author": "Arne Müseler",
+"licence": "CC BY-SA 3.0 de",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+"page": "https://commons.wikimedia.org/wiki/File:Oxford_AstraZeneca_COVID-19_vaccine_AZD1222_-_4.jpg",
+"file": "oxfordvaccine.jpg"
+},
+{
+"w": 960,
+"h": 961,
+"caption": "A vial of the version made in India, 2021.",
+"date": "24 January 2021",
+"author": "Agência Brasília",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Oxford_AstraZeneca_vaccine_%28Indian_version%29_2021_C.jpg",
+"file": "oxfordvaccine-2.jpg"
+}
+],
+"triphammer": [
+{
+"w": 960,
+"h": 778,
+"caption": "A Chinese drawing of trip hammers worked by a waterwheel.",
+"date": "",
+"author": "PericlesofAthens (scan of a historical drawing)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Hydraulic-Powdered_Trip_Hammers.jpg",
+"file": "triphammer.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "A later, European example: a water-driven tail hammer in a forge that ran until 1960.",
+"date": "7 September 2019",
+"author": "Isiwal",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hammer_und_Schleiferei_zum_Kini_Schwanzhammer-9546.jpg",
+"file": "triphammer-2.jpg"
+}
+],
+"oillamp": [
+{
+"w": 960,
+"h": 669,
+"caption": "Later examples: Hellenistic and Roman clay oil lamps.",
+"date": "22 January 2006",
+"author": "Combirom2",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Group_of_ancient_hellenistic_an_roan_oil_lamps.jpg",
+"file": "oillamp.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A Korean oil lamp, alight.",
+"date": "17 October 2007",
+"author": "neochicle",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Korea-Horongbul-01.jpg",
+"file": "oillamp-2.jpg"
+}
+],
+"plc": [
+{
+"w": 960,
+"h": 507,
+"caption": "A later programmable logic controller installed in a control cabinet.",
+"date": "16 August 2007",
+"author": "Cmarcante",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:PLC_AB_InstaladoV1.JPG",
+"file": "plc.jpg"
+},
+{
+"w": 647,
+"h": 1000,
+"caption": "A later Siemens controller, with its modules in a rack.",
+"date": "",
+"author": "Mixabest",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Siemens_Simatic_S7-416-3.jpg",
+"file": "plc-2.jpg"
+}
+],
+"lidar": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A lidar scanner on a tripod, used to survey buildings and land.",
+"date": "28 February 2007",
+"author": "David Monniaux",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Lidar_P1270901.jpg",
+"file": "lidar.jpg"
+},
+{
+"w": 960,
+"h": 754,
+"caption": "A mobile robot that maps its surroundings with a lidar sensor.",
+"date": "3 March 2008",
+"author": "S. Winkvist",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:LIDAR_equipped_mobile_robot.jpg",
+"file": "lidar-2.jpg"
+}
+],
+"gopro": [
+{
+"w": 960,
+"h": 720,
+"caption": "The first GoPro Hero, a waterproof 35 mm film camera.",
+"date": "30 November 2021",
+"author": "Mliu92",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:GoPro_Hero_%28film_camera%29%2C_front.jpg",
+"file": "gopro.jpg"
+},
+{
+"w": 960,
+"h": 696,
+"caption": "A later digital model, the GoPro HERO Wide.",
+"date": "15 October 2009",
+"author": "Remko van Dokkum",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:GoPro_HERO_Wide.jpg",
+"file": "gopro-2.jpg"
+}
+],
+"mercuryarc": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A mercury-arc rectifier at work, glowing blue.",
+"date": "11 October 2008",
+"author": "Timberwind",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Quecksilberdampfgleichrichter_in_Betrieb.JPG",
+"file": "mercuryarc.jpg"
+},
+{
+"w": 960,
+"h": 633,
+"caption": "A mercury-arc rectifier in a London deep-level shelter.",
+"date": "9 October 2005",
+"author": "C Ford (Secretlondon)",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mercury_Arc_Rectifier.jpg",
+"file": "mercuryarc-2.jpg"
+}
+],
+"breeder": [
+{
+"w": 771,
+"h": 1000,
+"caption": "Assembling the core of Experimental Breeder Reactor I in 1951.",
+"date": "1951",
+"author": "US Department of Energy",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ebr1core.png",
+"file": "breeder.jpg"
+}
+],
+"iter": [
+{
+"w": 960,
+"h": 640,
+"caption": "The ITER site under construction in 2018.",
+"date": "26 March 2018",
+"author": "Oak Ridge National Laboratory",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:ITER_site_2018_aerial_view_%2841809720041%29.jpg",
+"file": "iter.jpg"
+},
+{
+"w": 956,
+"h": 1000,
+"caption": "A cutaway model of the ITER tokamak.",
+"date": "2 December 2013",
+"author": "IAEA Imagebank",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:ITER_Exhibit_%2801810402%29_%2812219071813%29_%28cropped%29.jpg",
+"file": "iter-2.jpg"
+}
+],
+"nif": [
+{
+"w": 960,
+"h": 742,
+"caption": "Inside the target chamber of the National Ignition Facility.",
+"date": "23 August 2006",
+"author": "Lawrence Livermore National Laboratory",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:NIF_target_chamber_2.jpg",
+"file": "nif.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "The outside of the National Ignition Facility.",
+"date": "June 2010",
+"author": "Lawrence Livermore National Security",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Exterior_patio_of_the_National_Ignition_Facility.jpg",
+"file": "nif-2.jpg"
+}
+],
+"pumpedstorage": [
+{
+"w": 960,
+"h": 618,
+"caption": "A later plant: the upper reservoir and dam of the Ffestiniog scheme in Wales.",
+"date": "2 June 2003",
+"author": "Arpingstone",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Stwlan.dam.jpg",
+"file": "pumpedstorage.jpg"
+},
+{
+"w": 960,
+"h": 672,
+"caption": "The Kruonis pumped-storage plant in Lithuania.",
+"date": "2006",
+"author": "Shimatonis",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Kruonis_Pumped_Storage_Plant.Lithuania.jpg",
+"file": "pumpedstorage-2.jpg"
+}
+],
+"electricitymeter": [
+{
+"w": 960,
+"h": 640,
+"caption": "A related object: a direct-current meter that counts ampere-hours.",
+"date": "17 November 2012",
+"author": "I B Wright",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:DC_Electric_Meter.JPG",
+"file": "electricitymeter.jpg"
+},
+{
+"w": 476,
+"h": 1000,
+"caption": "An early electricity meter with its dials.",
+"date": "April 2013",
+"author": "Geni",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Reason_electricity_meter.JPG",
+"file": "electricitymeter-2.jpg"
+}
+],
+"offset": [
+{
+"w": 960,
+"h": 640,
+"caption": "A modern web offset press for newspapers.",
+"date": "1 December 2007",
+"author": "Sven Teschke",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:DE-Zeitungsrollenoffsetdruck_by_Steschke.jpg",
+"file": "offset.jpg"
+}
+],
+"yahoo": [
+{
+"w": 960,
+"h": 723,
+"caption": "Jerry Yang and David Filo, the founders of Yahoo, in 2007.",
+"date": "7 May 2007",
+"author": "Mitchell Aidelbaum",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Jerry_Yang_and_David_Filo.jpg",
+"file": "yahoo.jpg"
+}
+],
+"linkedin": [
+{
+"w": 960,
+"h": 640,
+"caption": "LinkedIn's headquarters in Mountain View in 2015.",
+"date": "29 November 2015",
+"author": "LPS.1",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:LinkedIn_Headquarters_Mountain_View.jpg",
+"file": "linkedin.jpg"
+}
+],
+"streetview": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A Street View camera with its ring of lenses.",
+"date": "October 2010",
+"author": "Kowloonese",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:GoogleStreetViewCameraCloseup.JPG",
+"file": "streetview.jpg"
+},
+{
+"w": 960,
+"h": 639,
+"caption": "A Street View tricycle for places cars cannot go.",
+"date": "22 April 2010",
+"author": "Javi info",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Google_Street_View_trike_April_2010_United_Kingdom.jpg",
+"file": "streetview-2.jpg"
+}
+],
+"siri": [
+{
+"w": 960,
+"h": 640,
+"caption": "A later use: the Siri remote of an Apple TV, 2016.",
+"date": "24 January 2016",
+"author": "Andreas Lakso",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Apple_tv_gen_4_remote.jpeg",
+"file": "siri.jpg"
+}
+],
+"algol": [
+{
+"w": 774,
+"h": 1000,
+"caption": "A 1965 manual for ALGOL-20, one version of the language.",
+"date": "1965",
+"author": "Zvezdica2816",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1965_ALGOL-20_A_Language_Manual%2C_Fierst_et_al_-_cover.jpg",
+"file": "algol.jpg"
+}
+],
+"bsd": [
+{
+"w": 742,
+"h": 1000,
+"caption": "A DEC VAX-11/780, a computer of the kind Berkeley's Unix ran on.",
+"date": "18 September 2008",
+"author": "Emiliano Russo",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:VAX_11-780_intero.jpg",
+"file": "bsd.jpg"
+}
+],
+"gnu": [
+{
+"w": 667,
+"h": 1000,
+"caption": "Richard Stallman, who started GNU, speaking in 2014.",
+"date": "12 September 2014",
+"author": "Thesupermat",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Richard_Stallman_-_F%C3%AAte_de_l%27Humanit%C3%A9_2014_-_010.jpg",
+"file": "gnu.jpg"
+}
+],
+"minix": [
+{
+"w": 960,
+"h": 635,
+"caption": "MINIX 2.0.4 starting up.",
+"date": "12 January 2014",
+"author": "Huihermit",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:MINIX_2.0.4_Startup_Login.png",
+"file": "minix.jpg"
+}
+],
+"next": [
+{
+"w": 960,
+"h": 720,
+"caption": "The NeXT machine that Tim Berners-Lee used at CERN as the first web server.",
+"date": "10 August 2005",
+"author": "Coolcaesar",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:First_Web_Server.jpg",
+"file": "next.jpg"
+}
+],
+"magstripe": [
+{
+"w": 960,
+"h": 720,
+"caption": "The front of the first plastic credit card encoded with a magnetic stripe.",
+"date": "",
+"author": "Arthahn",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2._Front_of_first_mag_striped_encoded_plastic_card.JPG",
+"file": "magstripe.jpg"
+},
+{
+"w": 960,
+"h": 600,
+"caption": "The first prototype magnetic stripe card, made at IBM.",
+"date": "",
+"author": "Jerome Svigals",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Magnetic_stripe_prototype.jpg",
+"file": "magstripe-2.jpg"
+}
+],
+"mpesa": [
+{
+"w": 960,
+"h": 640,
+"caption": "Paying with M-Pesa on a mobile phone in Kenya, 2012.",
+"date": "30 April 2012",
+"author": "Rosenfeld Media",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:M-Pesa_on_Nokia_1100_20120430.jpg",
+"file": "mpesa.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The M-Pesa menu on a Nokia phone.",
+"date": "10 July 2013",
+"author": "Ivan Small",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:M-Pesa_service_screen_on_a_feature_phone.jpg",
+"file": "mpesa-2.jpg"
+}
+],
+"ethereum": [
+{
+"w": 896,
+"h": 1000,
+"caption": "Vitalik Buterin, who conceived Ethereum, in 2015.",
+"date": "8 December 2015",
+"author": "John Phillips",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Vitalik_Buterin_TechCrunch_London_2015_%28cropped%29.jpg",
+"file": "ethereum.jpg"
+}
+],
+"alohanet": [
+{
+"w": 960,
+"h": 662,
+"caption": "The plaque at the University of Hawaii marking ALOHAnet as an engineering milestone.",
+"date": "18 November 2024",
+"author": "Ron Hashiro",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Holmes_Hall_Manoa_ALOHAnet_IEEE_Milestone.jpg",
+"file": "alohanet.jpg"
+}
+],
+"internetarchive": [
+{
+"w": 960,
+"h": 641,
+"caption": "The Internet Archive's headquarters in San Francisco in 2010.",
+"date": "8 October 2010",
+"author": "Beatrice Murch",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Internet_Archive_-_5079018246.jpg",
+"file": "internetarchive.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The Internet Archive's earlier headquarters in 2008.",
+"date": "19 February 2008",
+"author": "WikiLeon",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Internet_Archive_headquarters_exterior_February_2008.jpg",
+"file": "internetarchive-2.jpg"
+}
+],
+"williamstube": [
+{
+"w": 960,
+"h": 566,
+"caption": "A Williams tube memory unit on display.",
+"date": "14 October 2024",
+"author": "BadgersCP",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Williams_Tube_memory_TNMOC-CP.jpg",
+"file": "williamstube.jpg"
+},
+{
+"w": 960,
+"h": 694,
+"caption": "A Williams tube.",
+"date": "11 February 2007",
+"author": "Sk2k52",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Williams-tube.jpg",
+"file": "williamstube-2.jpg"
+}
+],
+"delayline": [
+{
+"w": 960,
+"h": 963,
+"caption": "A later delay line, from a 1980s colour television, which delays a signal by bouncing sound through glass.",
+"date": "17 August 2007",
+"author": "Ulfbastel",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ultrasonicdelayline.jpg",
+"file": "delayline.jpg"
+}
 ]
 };
