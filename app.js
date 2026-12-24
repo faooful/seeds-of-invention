@@ -304,7 +304,7 @@ const fill=()=>{const t=$("find-text").value.trim().toLowerCase();const hit=olde
  $("found").innerHTML=hit.map(n=>`<li><button data-root="${n.id}">${thumb(n)}<span>${esc(n.name)}<br><small>${esc(n.who)}</small></span><small>${esc(n.date)}</small></button></li>`).join("")||"<li><p>Nothing here by that name yet.</p></li>"};
 let shown=0;
 const link=(u,t)=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`;
-const credit=p=>[esc(p.date),esc(p.author),p.licence_url?link(p.licence_url,p.licence):esc(p.licence),link(p.page,"Wikimedia Commons")].filter(Boolean).join(" · ");
+const credit=p=>[esc(p.date),esc(p.author),p.licence_url?link(p.licence_url,p.licence):esc(p.licence),link(p.page,p.page.includes("commons.wikimedia.org")?"Wikimedia Commons":"Smithsonian")].filter(Boolean).join(" · ");
 const drawBox=()=>{const{n,p}=shots[shown];$("box").innerHTML=`<div class="hd"><span>${shown+1} / ${shots.length}</span><button class="x" data-close aria-label="Close">${X}</button></div>${print(n,p).replace('loading="lazy"',"")}<div class="cap"><b>${esc(n.name)}</b><span>${esc(p.caption)}</span><span class="cr">${credit(p)}</span><div class="nav"><button data-step="-1">Previous</button><button data-open="${n.id}">Read its story</button><button data-step="1">Next</button></div></div>`};
 const step=d=>{const keep=ofKind(shots[shown].n);do shown=(shown+d+shots.length)%shots.length;while(keep&&!ofKind(shots[shown].n));drawBox();$("box").querySelector(`[data-step="${d}"]`).focus()};
 $("box").addEventListener("keydown",e=>{if(e.key==="ArrowRight")step(1);if(e.key==="ArrowLeft")step(-1)});

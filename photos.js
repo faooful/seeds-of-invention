@@ -386,6 +386,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Morse_Telegraph_1837.jpg",
 "file": "telegraph-2.jpg"
+},
+{
+"w": 1000,
+"h": 998,
+"caption": "Morse's patent model of 1849 for a register that marked its dots and dashes chemically on paper tape.",
+"date": "1849",
+"author": "Smithsonian National Museum of American History",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/ng49ca746a5-3380-704b-e053-15f76fa0b4fa",
+"file": "telegraph-si.jpg"
 }
 ],
 "mauve": [
@@ -569,6 +580,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Phonograph_sketch.jpg",
 "file": "phono-2.jpg"
+},
+{
+"w": 1000,
+"h": 595,
+"caption": "An Edison tinfoil phonograph of 1878.",
+"date": "1878",
+"author": "Smithsonian National Museum of American History",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/ng49ca746a6-afac-704b-e053-15f76fa0b4fa",
+"file": "phono-si.jpg"
 }
 ],
 "bulb": [
@@ -593,6 +615,17 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Edison_Trial_Light_Bulbs,_1893,_used_in_the_Edison_vs._Infringers_trial_in_Chicago_-_Museum_of_Science_and_Industry_(Chicago)_-_DSC06456.JPG",
 "file": "bulb-2.jpg"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "Edison's patent model for an electric lamp with a bamboo filament, filed in 1880 and granted in 1881.",
+"date": "1881",
+"author": "Smithsonian National Museum of American History",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/ng49ca746ab-65cf-704b-e053-15f76fa0b4fa",
+"file": "bulb-si.jpg"
 }
 ],
 "bicycle": [
@@ -774,6 +807,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
 "page": "https://commons.wikimedia.org/wiki/File:1903_Wright_Flyer_front_view.jpg",
 "file": "plane-2.jpg"
+},
+{
+"w": 1000,
+"h": 537,
+"caption": "The 1903 Wright Flyer itself, in the National Air and Space Museum.",
+"date": "1903",
+"author": "Smithsonian National Air and Space Museum",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/nv9aa91e7c2-85b2-4904-aff0-d990694b6f1d",
+"file": "plane-si.jpg"
 }
 ],
 "valve": [
@@ -1771,6 +1815,17 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:George_Eastman_founder_of_Eastman_Kodak_Company.jpg",
 "file": "kodak.jpg"
+},
+{
+"w": 1000,
+"h": 766,
+"caption": "An original Kodak camera of 1888, serial number 540.",
+"date": "1888",
+"author": "Smithsonian National Museum of American History",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/ng49ca746a5-b9d2-704b-e053-15f76fa0b4fa",
+"file": "kodak-si.jpg"
 }
 ],
 "lathe": [
@@ -1845,6 +1900,17 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Goddard_and_Rocket.jpg",
 "file": "liquid.jpg"
+},
+{
+"w": 542,
+"h": 1000,
+"caption": "Goddard's rocket of 4 May 1926, the oldest liquid-fuel rocket that survives. The first to fly went up on 16 March.",
+"date": "1926",
+"author": "Smithsonian National Air and Space Museum",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/nv9c41fe215-917c-469e-8786-2371a867e44e",
+"file": "liquid-si.jpg"
 }
 ],
 "litho": [
@@ -2080,6 +2146,17 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Elias_Howe_sewing_machine.png",
 "file": "sewing.jpg"
+},
+{
+"w": 791,
+"h": 1000,
+"caption": "Elias Howe's patent model for his sewing machine, 1846.",
+"date": "1846",
+"author": "Smithsonian National Museum of American History",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/ng49ca746ab-d427-704b-e053-15f76fa0b4fa",
+"file": "sewing-si.jpg"
 }
 ],
 "sky": [
@@ -2423,6 +2500,17 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Patent_for_Cotton_Gin_%281794%29_-_hi_res.jpg",
 "file": "gin.jpg"
+},
+{
+"w": 1000,
+"h": 670,
+"caption": "A reproduction of Eli Whitney's cotton gin model.",
+"date": "",
+"author": "Smithsonian National Museum of American History",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/ng49ca746a4-55a6-704b-e053-15f76fa0b4fa",
+"file": "gin-si.jpg"
 }
 ],
 "helicopter": [
@@ -2566,6 +2654,17 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:The_worn_out_nylon_stockings_in_this_barrel_full_of_salvaged_stockings_will_be_reprocessed_and_made_into_parachutes..._-_NARA_-_196427.jpg",
 "file": "nylon.jpg"
+},
+{
+"w": 1000,
+"h": 671,
+"caption": "The first pair of experimental nylon stockings, made by Union Hosiery for Du Pont in 1937.",
+"date": "1937",
+"author": "Smithsonian National Museum of American History",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/ng49ca746aa-7ae9-704b-e053-15f76fa0b4fa",
+"file": "nylon-si.jpg"
 }
 ],
 "perceptron": [
@@ -3073,6 +3172,17 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Hubble_2009_close-up_2.jpg",
 "file": "hubble.jpg"
+},
+{
+"w": 667,
+"h": 1000,
+"caption": "The full-scale Hubble test vehicle that Lockheed began as a mockup in 1975, now in the National Air and Space Museum.",
+"date": "",
+"author": "Smithsonian National Air and Space Museum",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/nv99dafc18b-3c51-4de1-82e5-2f4302cb52f4",
+"file": "hubble-si.jpg"
 }
 ],
 "linux": [
@@ -3344,6 +3454,17 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Sholes_typewriter.jpg",
 "file": "typewriter.jpg"
+},
+{
+"w": 1000,
+"h": 750,
+"caption": "The patent model of the Sholes, Glidden and Soule typewriter, June 1868.",
+"date": "1868",
+"author": "Smithsonian National Museum of American History",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/ng49ca746a6-8c59-704b-e053-15f76fa0b4fa",
+"file": "typewriter-si.jpg"
 }
 ],
 "ultra": [
@@ -4168,6 +4289,17 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Telegraph_key_and_sounder%2C_L.C.T._%28L._C._Tillotson%29_and_Co.%2C_8_Dey_Street%2C_NY_-_Bennington_Museum_-_Bennington%2C_VT_-_DSC08636.JPG",
 "file": "morse.jpg"
+},
+{
+"w": 1000,
+"h": 656,
+"caption": "A key made by Alfred Vail, believed to be from the first Baltimore to Washington line of 1844.",
+"date": "1844",
+"author": "Smithsonian National Museum of American History",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/ng49ca746a9-46b1-704b-e053-15f76fa0b4fa",
+"file": "morse-si.jpg"
 }
 ],
 "endoscope": [
@@ -4218,6 +4350,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Glidden_wire_the_Winner2.jpg",
 "file": "barbed-2.jpg"
+},
+{
+"w": 1000,
+"h": 750,
+"caption": "Patent model of the machine for making barbed wire fence that Joseph Glidden and Phineas Vaughan patented in December 1874.",
+"date": "1874",
+"author": "Smithsonian National Museum of American History",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/ng49ca746a6-8a87-704b-e053-15f76fa0b4fa",
+"file": "barbed-si.jpg"
 }
 ],
 "aluminium": [
@@ -4511,6 +4654,17 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Salk_headlines.jpg",
 "file": "polio.jpg"
+},
+{
+"w": 1000,
+"h": 650,
+"caption": "Vials with residue of Jonas Salk's polio vaccine from his first tests on people in 1952.",
+"date": "1952",
+"author": "Smithsonian National Museum of American History",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/ng49ca746ac-02f3-704b-e053-15f76fa0b4fa",
+"file": "polio-si.jpg"
 }
 ],
 "velcro": [
@@ -5307,6 +5461,17 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Earth%2C_Moon_and_Lunar_Module%2C_AS11-44-6643_c.jpg",
 "file": "lm-2.jpg"
+},
+{
+"w": 1000,
+"h": 749,
+"caption": "Lunar Module 2, built for an Earth-orbit test that was not needed and used for ground testing instead.",
+"date": "",
+"author": "Smithsonian National Air and Space Museum",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/nv950f30cee-381e-4341-ad61-757e6416e7ac",
+"file": "lm-si.jpg"
 }
 ],
 "vostok": [
@@ -5553,6 +5718,17 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Chuck_Yeager.jpg",
 "file": "x1-2.jpg"
+},
+{
+"w": 1000,
+"h": 648,
+"caption": "The Bell X-1 \"Glamorous Glennis\", first to fly faster than sound on 14 October 1947.",
+"date": "1946",
+"author": "Smithsonian National Air and Space Museum",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/nv99a205dd3-3969-43d2-971c-d3d3e6c6b1f2",
+"file": "x1-si.jpg"
 }
 ],
 "zeppelin": [
@@ -6021,6 +6197,17 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Women_in_Waldorf-Astoria.jpg",
 "file": "ticker-2.jpg"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "An Edison stock ticker of 1873.",
+"date": "1873",
+"author": "Smithsonian National Museum of American History",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/ng49ca746ab-8256-704b-e053-15f76fa0b4fa",
+"file": "ticker-si.jpg"
 }
 ],
 "pet": [
