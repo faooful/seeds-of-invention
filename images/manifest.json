@@ -7663,5 +7663,252 @@
    "page": "https://commons.wikimedia.org/wiki/File:Arecibo_Observatory_Aerial_View.jpg",
    "file": "arecibo.jpg"
   }
+ ],
+ "enigma": [
+  {
+   "w": 917,
+   "h": 1000,
+   "caption": "A military Enigma I, in use from 1930, at the science museum in Milan.",
+   "date": "23 April 2012",
+   "author": "Alessandro Nassiri",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Enigma_%28crittografia%29_-_Museo_scienza_e_tecnologia_Milano.jpg",
+   "file": "enigma.jpg"
+  }
+ ],
+ "bombe": [
+  {
+   "w": 960,
+   "h": 852,
+   "caption": "A wartime photograph of a Bletchley Park Bombe.",
+   "date": "1945",
+   "author": "Unknown author",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Wartime_picture_of_a_Bletchley_Park_Bombe.jpg",
+   "file": "bombe.jpg"
+  }
+ ],
+ "edvac": [
+  {
+   "w": 770,
+   "h": 1000,
+   "caption": "EDVAC as installed at the Ballistic Research Laboratory. U.S. Army photograph.",
+   "date": "",
+   "author": "U.S. Army",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Edvac.jpg",
+   "file": "edvac.jpg"
+  }
+ ],
+ "edsac": [
+  {
+   "w": 960,
+   "h": 480,
+   "caption": "EDSAC I in June 1948, during construction.",
+   "date": "June 1948",
+   "author": "Computer Laboratory, University of Cambridge",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:EDSAC_%2819%29.jpg",
+   "file": "edsac.jpg"
+  }
+ ],
+ "whirlwind": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Parts of Whirlwind, with core memory and controls, at the Museum of Science, Boston.",
+   "date": "2 January 2010",
+   "author": "Daderot",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Museum_of_Science%2C_Boston%2C_MA_-_IMG_3168.JPG",
+   "file": "whirlwind.jpg"
+  }
+ ],
+ "tradic": [
+  {
+   "w": 722,
+   "h": 1000,
+   "caption": "The TRADIC prototype at Bell Labs.",
+   "date": "May 1955",
+   "author": "Unknown author",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:TRADIC_computer.jpg",
+   "file": "tradic.jpg"
+  }
+ ],
+ "i8080": [
+  {
+   "w": 960,
+   "h": 680,
+   "caption": "Two Intel 8080 chips, one with its lid removed.",
+   "date": "",
+   "author": "The Science Museum UK",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Intel_8080_open-closed.jpg",
+   "file": "i8080.jpg"
+  }
+ ],
+ "m6502": [
+  {
+   "w": 960,
+   "h": 349,
+   "caption": "A MOS 6502 processor made at the end of 1985.",
+   "date": "",
+   "author": "Dirk Oppelt",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:MOS_6502AD_4585_top.jpg",
+   "file": "m6502.jpg"
+  }
+ ],
+ "c64": [
+  {
+   "w": 960,
+   "h": 543,
+   "caption": "A Commodore 64.",
+   "date": "14 February 2017",
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Commodore-64-Computer-FL.jpg",
+   "file": "c64.jpg"
+  }
+ ],
+ "cray1": [
+  {
+   "w": 960,
+   "h": 938,
+   "caption": "A Cray-1 on display at the Science Museum, London.",
+   "date": "27 February 2018",
+   "author": "Irid Escent",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Science_Museum_20180227_132902_%2849362732462%29.jpg",
+   "file": "cray1.jpg"
+  }
+ ],
+ "hindenburg": [
+  {
+   "w": 960,
+   "h": 753,
+   "caption": "The Hindenburg at Lakehurst, New Jersey, on an earlier visit.",
+   "date": "",
+   "author": "U.S. Department of the Navy. Bureau of Aeronautics. Naval Aircraft Factory, Philadelphia, Pennsylvania (USA).",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Hindenburg_at_lakehurst.jpg",
+   "file": "hindenburg.jpg"
+  }
+ ],
+ "b707": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The Dash 80 prototype in flight over the Olympic Peninsula.",
+   "date": "",
+   "author": "Boeing Dreamscape",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Boeing_367-80_in_flight.jpg",
+   "file": "b707.jpg"
+  }
+ ],
+ "sdr": [
+  {
+   "w": 960,
+   "h": 641,
+   "caption": "The opening of the railway, with crowds watching the first train cross the Skerne Bridge in Darlington. Watercolour by John Dobbin, painted decades later.",
+   "date": "About 1875",
+   "author": "John Dobbin Description English painter Landscape painting",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:StocktonDarlingtonOpening.jpg",
+   "file": "sdr.jpg"
+  }
+ ],
+ "lmr": [
+  {
+   "w": 960,
+   "h": 776,
+   "caption": "The railway crossing the Bridgewater Canal at Patricroft. Lithograph by A. B. Clayton.",
+   "date": "1830",
+   "author": "A.B. Clayton",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Opening_Liverpool_and_Manchester_Railway.jpg",
+   "file": "lmr.jpg"
+  }
+ ],
+ "ironbridge": [
+  {
+   "w": 960,
+   "h": 488,
+   "caption": "The east side of the Iron Bridge, in the dark red paint restored in 2018.",
+   "date": "23 February 2019",
+   "author": "Tk420",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Iron_Bridge_east_side_in_February_2019_%28cropped%29.jpg",
+   "file": "ironbridge.jpg"
+  }
+ ],
+ "greateastern": [
+  {
+   "w": 960,
+   "h": 449,
+   "caption": "Great Eastern at Heart's Content, Newfoundland, after laying the Atlantic cable.",
+   "date": "July 1866",
+   "author": "most likely Robert Edward Holloway (d. 1904) according to source",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Great_Eastern_1866-crop.jpg",
+   "file": "greateastern.jpg"
+  }
+ ],
+ "hale": [
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "The Hale Telescope inside its dome at Palomar Observatory.",
+   "date": "1 July 2019",
+   "author": "Sebastian Wallroth",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Hale_Telescope%2C_Palomar_Observatory_026.jpg",
+   "file": "hale.jpg"
+  }
+ ],
+ "vla": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Dishes of the Very Large Array near Socorro, New Mexico.",
+   "date": "8 August 2004",
+   "author": "user:Hajor",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:USA.NM.VeryLargeArray.02.jpg",
+   "file": "vla.jpg"
+  }
+ ],
+ "hoover": [
+  {
+   "w": 960,
+   "h": 768,
+   "caption": "Hoover Dam from the air.",
+   "date": "22 September 2017",
+   "author": "Mariordo (Mario Roberto Durán Ortiz)",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:2017_Aerial_view_Hoover_Dam_4774.jpg",
+   "file": "hoover.jpg"
+  }
  ]
 }

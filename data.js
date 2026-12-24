@@ -505,7 +505,27 @@ window.NODES=[
 ["rosetta","Rosetta and Philae",2004,"Launched 2 March 2004","European Space Agency","The probe that orbited a comet and put the first lander on one."],
 ["ingenuity","Ingenuity Mars helicopter",2021,"19 April 2021","NASA Jet Propulsion Laboratory","The first aircraft to make a powered, controlled flight on another planet."],
 ["apollo11","Apollo 11",1969,"20 July 1969","NASA","The flight that first landed people on the Moon."],
-["arecibo","Arecibo Telescope",1963,"November 1963","Cornell University","A 305-metre radio dish built into a natural sinkhole."]
+["arecibo","Arecibo Telescope",1963,"November 1963","Cornell University","A 305-metre radio dish built into a natural sinkhole."],
+["enigma","Enigma machine",1918,"1918","Arthur Scherbius","A typewriter that scrambled every letter differently. Germany trusted it with its most secret messages."],
+["bombe","Bombe",1940,"March 1940","Alan Turing, Gordon Welchman and Harold Keen","A machine built to find the day's Enigma settings, so the messages could be read."],
+["edvac","EDVAC",1945,"1945","John Mauchly, J. Presper Eckert and John von Neumann","The design that followed ENIAC: binary, with its program held in memory."],
+["edsac","EDSAC",1949,"6 May 1949","Maurice Wilkes","A Cambridge computer built to serve the whole university."],
+["whirlwind","Whirlwind I",1951,"1951","Jay Forrester and Robert Everett, MIT","A computer fast enough to respond as things happened."],
+["tradic","TRADIC",1954,"1954","Jean Howard Felker, Bell Labs","The first computer in the United States built with transistors in place of valves."],
+["i8080","Intel 8080",1974,"April 1974","Federico Faggin, Intel","The chip inside the first popular home computer kits."],
+["m6502","MOS 6502",1975,"September 1975","Chuck Peddle's team, MOS Technology","A cheap processor that put computers and game consoles within reach of ordinary homes."],
+["c64","Commodore 64",1982,"January 1982","Commodore International","The best-selling desktop computer model of all time."],
+["cray1","Cray-1",1976,"1976","Seymour Cray, Cray Research","A supercomputer shaped like a C, with a ring of benches around it."],
+["nsfnet","NSFNET",1985,"1985","National Science Foundation","The network that tied American researchers to supercomputers, over nationwide backbones."],
+["hindenburg","LZ 129 Hindenburg",1936,"March 1936","Zeppelin Company","The largest airship by volume. Its fire in 1937 was the last of the great airship disasters."],
+["b707","Boeing 707",1957,"20 December 1957","Boeing","Boeing's first jet airliner, which made long-distance jet travel ordinary."],
+["sdr","Stockton and Darlington Railway",1825,"27 September 1825","Edward Pease and other backers, County Durham","The first public railway to use steam locomotives."],
+["lmr","Liverpool and Manchester Railway",1830,"15 September 1830","George Stephenson","The first railway between two cities, run entirely by steam."],
+["ironbridge","The Iron Bridge",1781,"1781","Thomas Farnolls Pritchard and Abraham Darby III","The first major bridge in the world made of cast iron."],
+["greateastern","SS Great Eastern",1858,"1858","Isambard Kingdom Brunel","By far the largest ship of its day, built to reach Australia without refuelling."],
+["hale","Hale Telescope",1949,"26 January 1949","George Ellery Hale","A 200-inch mirror on a California mountain, the largest telescope in the world for a generation."],
+["vla","Very Large Array",1980,"1980","United States","Twenty-eight dishes on railway tracks, 27 at work at a time, acting together as one radio telescope."],
+["hoover","Hoover Dam",1936,"1936","Six Companies, for the U.S. government","A concrete dam across the Colorado River, built to control floods, water farms and make power."]
 ].map(([id,name,year,date,who,line])=>({id,name,year,date,who,line}));
 // from, to, kind, what happened, Wikipedia page checked in Dec 2026
 window.EDGES=[
@@ -1229,7 +1249,30 @@ window.EDGES=[
 ["lm","apollo11","part","Armstrong and Aldrin went down to the surface in the lunar module Eagle.","Apollo_11"],
 ["agc","apollo11","part","The guidance computer fired the engine to slow the descent.","Apollo_11"],
 ["radiotel","arecibo","grew","It was built mainly for radio astronomy, with one fixed dish 305 metres across.","Arecibo_Telescope"],
-["radar","arecibo","part","It carried radar transmitters for radar astronomy.","Arecibo_Telescope"]
+["radar","arecibo","part","It carried radar transmitters for radar astronomy.","Arecibo_Telescope"],
+["enigma","bombe","need","The bombe was designed to discover the daily settings of the Enigma machines on German military networks.","Bombe"],
+["eniac","edvac","grew","EDVAC was a successor to ENIAC, proposed by ENIAC's inventors. Unlike ENIAC it was binary and designed to store its program.","EDVAC"],
+["edvac","edsac","idea","EDSAC was inspired by von Neumann's First Draft of a Report on the EDVAC.","EDSAC"],
+["whirlwind","core","need","Whirlwind required a fast memory for real-time aircraft tracking. Its Williams tubes proved temperamental, and core memory was installed in the summer of 1953.","Magnetic-core_memory"],
+["transistor","tradic","part","TRADIC was the first transistorized computer in the United States.","TRADIC"],
+["cpu","i8080","grew","Federico Faggin, who led the design of the 4004, became the primary architect of the 8080.","Intel_8080"],
+["i8080","pc","part","The 8080 was used in the MITS Altair 8800.","Intel_8080"],
+["m6502","apple2","part","The Apple II was among the devices that adopted the 6502.","MOS_Technology_6502"],
+["m6502","atari","part","The Atari 2600 was among the devices that used the 6502 or a processor based on it.","MOS_Technology_6502"],
+["m6502","nes","part","The Nintendo Entertainment System was among the devices that used the 6502 or a processor based on it.","MOS_Technology_6502"],
+["m6502","c64","part","The C64 uses a MOS 6510, almost identical to the 6502.","Commodore_64"],
+["ic","cray1","part","The Cray-1 was the first Cray design to use integrated circuits, which had only reached the needed performance in the early 1970s.","Cray-1"],
+["tcpip","nsfnet","part","Sites were linked over the backbone using the open TCP/IP protocols first deployed on the ARPANET.","National_Science_Foundation_Network"],
+["zeppelin","hindenburg","grew","The Hindenburg was designed and built by the Zeppelin Company at Friedrichshafen.","LZ_129_Hindenburg"],
+["jet","b707","part","The first 707-120 was powered by Pratt & Whitney JT3C turbojet engines.","Boeing_707"],
+["b707","b747","need","The 747 was conceived in response to Pan Am's demand for a jet two and a half times the size of the 707.","Boeing_747"],
+["loco","sdr","grew","It was the world's first public railway to use steam locomotives.","Stockton_and_Darlington_Railway"],
+["rocketloco","lmr","made","Rocket was built for, and won, the Rainhill Trials of the Liverpool and Manchester Railway.","Stephenson's_Rocket"],
+["cokeiron","ironbridge","made","Abraham Darby I first smelted iron with coke at Coalbrookdale in 1709. Abraham Darby III was responsible for the bridge's ironwork.","The_Iron_Bridge"],
+["propeller","greateastern","part","She was powered by both sidewheels and a screw propeller.","SS_Great_Eastern"],
+["reflector","hale","grew","The Hale is a 200-inch reflecting telescope.","Hale_Telescope"],
+["radiotel","vla","grew","The array's dishes are radio telescopes working together as an interferometer.","Very_Large_Array"],
+["hydro","hoover","grew","The canyon was studied for a dam to control floods, provide irrigation water and produce hydroelectric power.","Hoover_Dam"]
 ].map(([from,to,kind,text,page])=>({from,to,kind,text,src:"https://en.wikipedia.org/wiki/"+page}));
 // the same kinds worded for the page of one invention ("this"), looking back or forward ("it")
 window.KIND_TEXT={

@@ -8908,6 +8908,280 @@ window.MORE={
 "Commons"
 ]
 ],
+"enigma": [
+[
+"Wikidata record Q150758",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q150758",
+"Wikidata"
+],
+[
+"Enigma machine",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Enigma_machine",
+"Commons"
+]
+],
+"bombe": [
+[
+"Wikidata record Q480476",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q480476",
+"Wikidata"
+],
+[
+"Bombe",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Bombe",
+"Commons"
+]
+],
+"edvac": [
+[
+"Wikidata record Q834849",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q834849",
+"Wikidata"
+],
+[
+"EDVAC",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:EDVAC",
+"Commons"
+]
+],
+"edsac": [
+[
+"Wikidata record Q863565",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q863565",
+"Wikidata"
+],
+[
+"EDSAC",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:EDSAC",
+"Commons"
+]
+],
+"whirlwind": [
+[
+"Wikidata record Q1413683",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1413683",
+"Wikidata"
+],
+[
+"Project Whirlwind",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Project_Whirlwind",
+"Commons"
+]
+],
+"tradic": [
+[
+"Wikidata record Q1428282",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1428282",
+"Wikidata"
+]
+],
+"i8080": [
+[
+"Wikidata record Q324610",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q324610",
+"Wikidata"
+],
+[
+"Intel 8080",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Intel_8080",
+"Commons"
+]
+],
+"m6502": [
+[
+"Wikidata record Q255528",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q255528",
+"Wikidata"
+],
+[
+"6502 microprocessor",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:6502_microprocessor",
+"Commons"
+]
+],
+"c64": [
+[
+"Wikidata record Q99775",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q99775",
+"Wikidata"
+],
+[
+"Commodore 64",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Commodore_64",
+"Commons"
+]
+],
+"cray1": [
+[
+"Wikidata record Q1093705",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1093705",
+"Wikidata"
+],
+[
+"Cray-1",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Cray-1",
+"Commons"
+]
+],
+"nsfnet": [
+[
+"Wikidata record Q1093567",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1093567",
+"Wikidata"
+],
+[
+"National Science Foundation Network",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:National_Science_Foundation_Network",
+"Commons"
+]
+],
+"hindenburg": [
+[
+"Wikidata record Q217964",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q217964",
+"Wikidata"
+],
+[
+"LZ 129 Hindenburg",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:LZ_129_Hindenburg",
+"Commons"
+]
+],
+"b707": [
+[
+"Wikidata record Q6394",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6394",
+"Wikidata"
+],
+[
+"Boeing 707",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Boeing_707",
+"Commons"
+]
+],
+"sdr": [
+[
+"Wikidata record Q375044",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q375044",
+"Wikidata"
+],
+[
+"Stockton and Darlington Railway",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Stockton_and_Darlington_Railway",
+"Commons"
+]
+],
+"lmr": [
+[
+"Wikidata record Q1398696",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1398696",
+"Wikidata"
+],
+[
+"Liverpool and Manchester Railway",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Liverpool_and_Manchester_Railway",
+"Commons"
+]
+],
+"ironbridge": [
+[
+"Wikidata record Q99200",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q99200",
+"Wikidata"
+],
+[
+"The Iron Bridge",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:The_Iron_Bridge",
+"Commons"
+]
+],
+"greateastern": [
+[
+"Wikidata record Q733293",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q733293",
+"Wikidata"
+],
+[
+"Great Eastern (ship, 1858)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Great_Eastern_%28ship%2C_1858%29",
+"Commons"
+]
+],
+"hale": [
+[
+"Wikidata record Q2471197",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2471197",
+"Wikidata"
+],
+[
+"Hale Telescope",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Hale_Telescope",
+"Commons"
+]
+],
+"vla": [
+[
+"Wikidata record Q461382",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q461382",
+"Wikidata"
+],
+[
+"Very Large Array",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Very_Large_Array",
+"Commons"
+]
+],
+"hoover": [
+[
+"Wikidata record Q172822",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q172822",
+"Wikidata"
+],
+[
+"Hoover Dam",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Hoover_Dam",
+"Commons"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
