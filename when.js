@@ -627,7 +627,5 @@ window.WHEN={
 "keck":{"name": "Keck telescopes", "year": 1993, "shown": "1993", "who": "Jerry Nelson and Terry Mast", "people": ["Jerry Nelson", "Terry Mast"], "precision": "year", "source": "https://en.wikipedia.org/wiki/W._M._Keck_Observatory"},
 "dart":{"name": "DART", "year": 2022, "shown": "26 September 2022", "who": "NASA and the Johns Hopkins University Applied Physics Laboratory", "people": [], "date": "2022-09-26", "precision": "day", "source": "https://en.wikipedia.org/wiki/Double_Asteroid_Redirection_Test"},
 "starship":{"name": "Starship", "year": 2023, "shown": "2023", "who": "SpaceX", "people": [], "precision": "year", "source": "https://en.wikipedia.org/wiki/SpaceX_Starship"},
-"altair":{"name": "Altair 8800", "year": 1974, "shown": "19 December 1974", "who": "Ed Roberts and MITS", "people": ["Ed Roberts"], "date": "1974-12-19", "precision": "day", "source": "https://en.wikipedia.org/wiki/Altair_8800"},
-"bbcmicro":{"name": "BBC Micro", "year": 1981, "shown": "1 December 1981", "who": "Acorn Computers", "people": [], "date": "1981-12-01", "precision": "day", "source": "https://en.wikipedia.org/wiki/BBC_Micro"},
-"visicalc":{"name": "VisiCalc", "year": 1979, "shown": "17 October 1979", "who": "Dan Bricklin and Bob Frankston", "people": ["Dan Bricklin", "Bob Frankston"], "date": "1979-10-17", "precision": "day", "source": "https://en.wikipedia.org/wiki/VisiCalc"}
+"bbcmicro":{"name": "BBC Micro", "year": 1981, "shown": "1 December 1981", "who": "Acorn Computers", "people": [], "date": "1981-12-01", "precision": "day", "source": "https://en.wikipedia.org/wiki/BBC_Micro"}
 };

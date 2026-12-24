@@ -10556,20 +10556,6 @@ window.MORE={
 "Commons"
 ]
 ],
-"altair": [
-[
-"Wikidata record Q223493",
-"Structured data, free to reuse",
-"https://www.wikidata.org/wiki/Q223493",
-"Wikidata"
-],
-[
-"Altair 8800",
-"More pictures on Wikimedia Commons",
-"https://commons.wikimedia.org/wiki/Category:Altair_8800",
-"Commons"
-]
-],
 "bbcmicro": [
 [
 "Wikidata record Q749976",
@@ -10581,20 +10567,6 @@ window.MORE={
 "BBC Micro",
 "More pictures on Wikimedia Commons",
 "https://commons.wikimedia.org/wiki/Category:BBC_Micro",
-"Commons"
-]
-],
-"visicalc": [
-[
-"Wikidata record Q725401",
-"Structured data, free to reuse",
-"https://www.wikidata.org/wiki/Q725401",
-"Wikidata"
-],
-[
-"VisiCalc",
-"More pictures on Wikimedia Commons",
-"https://commons.wikimedia.org/wiki/Category:VisiCalc",
 "Commons"
 ]
 ],

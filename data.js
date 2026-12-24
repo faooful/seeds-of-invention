@@ -628,9 +628,7 @@ window.NODES=[
 ["keck","Keck telescopes",1993,"1993","Jerry Nelson and Terry Mast","Twin telescopes whose 10-metre mirrors are each made of 36 pieces working as one."],
 ["dart","DART",2022,"26 September 2022","NASA and the Johns Hopkins University Applied Physics Laboratory","A spacecraft flown into an asteroid on purpose, to see if its path could be changed."],
 ["starship","Starship",2023,"2023","SpaceX","A two-stage rocket meant to be reused whole, with the largest payload of any launcher."],
-["altair","Altair 8800",1974,"19 December 1974","Ed Roberts and MITS","A computer sold as a kit by mail, and the first commercially successful personal computer."],
-["bbcmicro","BBC Micro",1981,"1 December 1981","Acorn Computers","The computer that taught a generation of British schoolchildren."],
-["visicalc","VisiCalc",1979,"17 October 1979","Dan Bricklin and Bob Frankston","The first spreadsheet for personal computers."]
+["bbcmicro","BBC Micro",1981,"1 December 1981","Acorn Computers","The computer that taught a generation of British schoolchildren."]
 ].map(([id,name,year,date,who,line])=>({id,name,year,date,who,line}));
 // from, to, kind, what happened, Wikipedia page checked in Dec 2026
 window.EDGES=[
@@ -1498,11 +1496,8 @@ window.EDGES=[
 ["falcon","dart","part","A SpaceX Falcon 9 was used to launch DART.","Double_Asteroid_Redirection_Test"],
 ["falcon","starship","grew","Starship is intended as the successor to SpaceX's Falcon 9 and Falcon Heavy rockets.","SpaceX_Starship"],
 ["falconheavy","starship","grew","Starship is intended as the successor to SpaceX's Falcon 9 and Falcon Heavy rockets.","SpaceX_Starship"],
-["i8080","altair","part","The Altair 8800 is based on the Intel 8080 CPU.","Altair_8800"],
-["basic","altair","part","Allen flew to Albuquerque to deliver Altair BASIC on a paper tape.","Altair_8800"],
 ["m6502","bbcmicro","part","It had a 2 MHz MOS Technology 6502 processor.","BBC_Micro"],
-["bbcmicro","arm","made","Acorn's engineers used the BBC Micro as a development platform to simulate their ARM architecture.","BBC_Micro"],
-["apple2","visicalc","made","VisiCalc was first released for the Apple II, and is considered its killer application.","VisiCalc"]
+["bbcmicro","arm","made","Acorn's engineers used the BBC Micro as a development platform to simulate their ARM architecture.","BBC_Micro"]
 ].map(([from,to,kind,text,page])=>({from,to,kind,text,src:"https://en.wikipedia.org/wiki/"+page}));
 // the same kinds worded for the page of one invention ("this"), looking back or forward ("it")
 window.KIND_TEXT={
