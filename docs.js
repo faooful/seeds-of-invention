@@ -9722,6 +9722,378 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"turbinia": [
+[
+"Wikidata record Q1188138",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1188138",
+"Wikidata"
+],
+[
+"Turbinia (ship, 1894)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Turbinia_%28ship%2C_1894%29",
+"Commons"
+]
+],
+"dreadnought": [
+[
+"Wikidata record Q308909",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q308909",
+"Wikidata"
+],
+[
+"HMS Dreadnought (ship, 1906)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:HMS_Dreadnought_%28ship%2C_1906%29",
+"Commons"
+]
+],
+"cuttysark": [
+[
+"Wikidata record Q171255",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q171255",
+"Wikidata"
+],
+[
+"Cutty Sark (ship, 1869)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Cutty_Sark_%28ship%2C_1869%29",
+"Commons"
+]
+],
+"caravel": [
+[
+"Wikidata record Q169560",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q169560",
+"Wikidata"
+],
+[
+"Caravels",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Caravels",
+"Commons"
+]
+],
+"longship": [
+[
+"Wikidata record Q897611",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q897611",
+"Wikidata"
+],
+[
+"Longships",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Longships",
+"Commons"
+]
+],
+"junk": [
+[
+"Wikidata record Q205011",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q205011",
+"Wikidata"
+],
+[
+"Junk (ship)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Junk_%28ship%29",
+"Commons"
+]
+],
+"gloire": [
+[
+"Wikidata record Q1347693",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1347693",
+"Wikidata"
+],
+[
+"La Gloire (ship, 1859)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:La_Gloire_%28ship%2C_1859%29",
+"Commons"
+]
+],
+"monitor": [
+[
+"Wikidata record Q857891",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q857891",
+"Wikidata"
+],
+[
+"USS Monitor (ship, 1862)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:USS_Monitor_%28ship%2C_1862%29",
+"Commons"
+]
+],
+"argus": [
+[
+"Wikidata record Q656745",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q656745",
+"Wikidata"
+],
+[
+"HMS Argus (I49)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:HMS_Argus_%28I49%29",
+"Commons"
+]
+],
+"titanic": [
+[
+"Wikidata record Q25173",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q25173",
+"Wikidata"
+],
+[
+"Titanic (ship, 1912)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Titanic_%28ship%2C_1912%29",
+"Commons"
+]
+],
+"sirius": [
+[
+"Wikidata record Q2067040",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2067040",
+"Wikidata"
+],
+[
+"Sirius (ship, 1837)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Sirius_%28ship%2C_1837%29",
+"Commons"
+]
+],
+"eddystone": [
+[
+"Wikidata record Q546122",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q546122",
+"Wikidata"
+],
+[
+"Eddystone Light",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Eddystone_Light",
+"Commons"
+]
+],
+"bridgewater": [
+[
+"Wikidata record Q913932",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q913932",
+"Wikidata"
+],
+[
+"Bridgewater Canal",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Bridgewater_Canal",
+"Commons"
+]
+],
+"omnibus": [
+[
+"Wikidata record Q750164",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q750164",
+"Wikidata"
+],
+[
+"Horse-drawn buses",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Horse-drawn_buses",
+"Commons"
+]
+],
+"velocipede": [
+[
+"Wikidata record Q595658",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q595658",
+"Wikidata"
+],
+[
+"Cycles",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Cycles",
+"Commons"
+]
+],
+"derailleur": [
+[
+"Wikidata record Q1156860",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1156860",
+"Wikidata"
+],
+[
+"Bicycle derailleur gears",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Bicycle_derailleur_gears",
+"Commons"
+]
+],
+"catseye": [
+[
+"Wikidata record Q2864",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2864",
+"Wikidata"
+]
+],
+"discbrake": [
+[
+"Wikidata record Q755174",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q755174",
+"Wikidata"
+],
+[
+"Disk brakes",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Disk_brakes",
+"Commons"
+]
+],
+"citroends": [
+[
+"Wikidata record Q465966",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q465966",
+"Wikidata"
+],
+[
+"Citroën DS",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Citro%C3%ABn_DS",
+"Commons"
+]
+],
+"mini": [
+[
+"Wikidata record Q36024",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q36024",
+"Wikidata"
+],
+[
+"Mini",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Mini",
+"Commons"
+]
+],
+"electricloco": [
+[
+"Wikidata record Q625151",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q625151",
+"Wikidata"
+],
+[
+"Electrically-powered locomotives",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Electrically-powered_locomotives",
+"Commons"
+]
+],
+"tgv": [
+[
+"Wikidata record Q129337",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q129337",
+"Wikidata"
+],
+[
+"TGV",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:TGV",
+"Commons"
+]
+],
+"mallard": [
+[
+"Wikidata record Q1070761",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1070761",
+"Wikidata"
+],
+[
+"LNER Class A4 4468 Mallard",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:LNER_Class_A4_4468_Mallard",
+"Commons"
+]
+],
+"vimy": [
+[
+"Wikidata record Q431538",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q431538",
+"Wikidata"
+],
+[
+"Transatlantic flight of Alcock and Brown",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Transatlantic_flight_of_Alcock_and_Brown",
+"Commons"
+]
+],
+"harrier": [
+[
+"Wikidata record Q725313",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q725313",
+"Wikidata"
+],
+[
+"Hawker Siddeley Harrier",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Hawker_Siddeley_Harrier",
+"Commons"
+]
+],
+"b737": [
+[
+"Wikidata record Q6387",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6387",
+"Wikidata"
+],
+[
+"Boeing 737",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Boeing_737",
+"Commons"
+]
+],
+"a380": [
+[
+"Wikidata record Q5830",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5830",
+"Wikidata"
+],
+[
+"Airbus A380",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Airbus_A380",
+"Commons"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

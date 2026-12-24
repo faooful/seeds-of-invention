@@ -8481,5 +8481,440 @@
    "page": "https://commons.wikimedia.org/wiki/File:Nitrocellulose_01.JPG",
    "file": "guncotton.jpg"
   }
+ ],
+ "turbinia": [
+  {
+   "w": 960,
+   "h": 676,
+   "caption": "Turbinia at speed.",
+   "date": "1897",
+   "author": "Alfred John West",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Turbinia_At_Speed.jpg",
+   "file": "turbinia.jpg"
+  }
+ ],
+ "dreadnought": [
+  {
+   "w": 960,
+   "h": 722,
+   "caption": "HMS Dreadnought under way.",
+   "date": "About 1906",
+   "author": "U.S. Navy, restored by Adam Cuerden",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:HMS_Dreadnought_1906_H61017.jpg",
+   "file": "dreadnought.jpg"
+  }
+ ],
+ "cuttysark": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Cutty Sark under full sail.",
+   "date": "Before 1916",
+   "author": "Allan C. Green",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Cutty_Sark_%28ship%2C_1869%29_-_SLV_H91.250-164.jpg",
+   "file": "cuttysark.jpg"
+  },
+  {
+   "w": 960,
+   "h": 721,
+   "caption": "Cutty Sark on display at Greenwich.",
+   "date": "14 June 2021",
+   "author": "Ethan Doyle White",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Northeast_View_of_the_Cutty_Sark_in_Greenwich.jpg",
+   "file": "cuttysark-2.jpg"
+  }
+ ],
+ "caravel": [
+  {
+   "w": 645,
+   "h": 1000,
+   "caption": "A model of a Portuguese caravel. Musée national de la Marine, Paris.",
+   "date": "2007",
+   "author": "PHGCOM",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Portuguese_Caravel.jpg",
+   "file": "caravel.jpg"
+  },
+  {
+   "w": 960,
+   "h": 704,
+   "caption": "The replica caravel Boa Esperança.",
+   "date": "",
+   "author": "Lacobrigo",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Boa_Esperan%C3%A7a_Caravel_-_Lagos%2C_Portugal.jpg",
+   "file": "caravel-2.jpg"
+  }
+ ],
+ "longship": [
+  {
+   "w": 960,
+   "h": 554,
+   "caption": "A drawing of a Viking longship.",
+   "date": "2006",
+   "author": "Ningyou",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Viking_longship.png",
+   "file": "longship.jpg"
+  }
+ ],
+ "junk": [
+  {
+   "w": 960,
+   "h": 734,
+   "caption": "Chinese boats at Guangzhou, photographed by Lai Afong.",
+   "date": "About 1880",
+   "author": "Lai Afong",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Guangzhou%2C_Chinese_Boats_by_Lai_Afong%2C_c%D0%B0_1880.jpg",
+   "file": "junk.jpg"
+  }
+ ],
+ "gloire": [
+  {
+   "w": 960,
+   "h": 609,
+   "caption": "Gloire, photographed in 1860.",
+   "date": "1860",
+   "author": "Unknown",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:LaGloirePhotograph.jpg",
+   "file": "gloire.jpg"
+  },
+  {
+   "w": 960,
+   "h": 474,
+   "caption": "The launch of Gloire, from a print of 1860.",
+   "date": "1860",
+   "author": "Unknown",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:LaGloireLaunch.jpg",
+   "file": "gloire-2.jpg"
+  }
+ ],
+ "monitor": [
+  {
+   "w": 960,
+   "h": 549,
+   "caption": "USS Monitor at sea, from an artwork.",
+   "date": "",
+   "author": "U.S. Naval History and Heritage Command",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:USS_Monitor_at_sea.jpg",
+   "file": "monitor.jpg"
+  }
+ ],
+ "argus": [
+  {
+   "w": 960,
+   "h": 537,
+   "caption": "HMS Argus in harbour in 1918, in dazzle camouflage.",
+   "date": "1918",
+   "author": "Unknown Navy personnel",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:HMS_Argus_%281917%29_crop.jpg",
+   "file": "argus.jpg"
+  }
+ ],
+ "titanic": [
+  {
+   "w": 960,
+   "h": 588,
+   "caption": "Titanic leaving Southampton.",
+   "date": "10 April 1912",
+   "author": "Francis Godolphin Osbourne Stuart",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:RMS_Titanic_3_%28cropped_to_ship%29.jpg",
+   "file": "titanic.jpg"
+  },
+  {
+   "w": 960,
+   "h": 717,
+   "caption": "The only known picture of Titanic's wireless room.",
+   "date": "11 April 1912",
+   "author": "Francis Browne",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Titanic_Marconi_Wireless_Radio_Room.jpg",
+   "file": "titanic-2.jpg"
+  }
+ ],
+ "sirius": [
+  {
+   "w": 960,
+   "h": 633,
+   "caption": "Sirius arriving in New York on 22 April 1838, from a later print.",
+   "date": "1919",
+   "author": "Unknown",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:SS-Sirius-New-York-Arrival-corkitstradecomm00corkrich_0178.jpg",
+   "file": "sirius.jpg"
+  }
+ ],
+ "bridgewater": [
+  {
+   "w": 960,
+   "h": 639,
+   "caption": "Brindley's aqueduct at Barton.",
+   "date": "1891",
+   "author": "Unknown author",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Bridgewater_Canal_at_Barton_1891.jpg",
+   "file": "bridgewater.jpg"
+  },
+  {
+   "w": 960,
+   "h": 633,
+   "caption": "The Packet House at Worsley, on the canal.",
+   "date": "22 January 2009",
+   "author": "Parrot of Doom",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Worsley_packet_house_closeup_large_image.jpg",
+   "file": "bridgewater-2.jpg"
+  }
+ ],
+ "omnibus": [
+  {
+   "w": 960,
+   "h": 614,
+   "caption": "George Shillibeer's first omnibus, from a 1902 book.",
+   "date": "1902",
+   "author": "Unknown",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Shillibeer%27s_first_omnibus.png",
+   "file": "omnibus.jpg"
+  }
+ ],
+ "velocipede": [
+  {
+   "w": 960,
+   "h": 832,
+   "caption": "The American Velocipede, a wood engraving from Harper's Weekly.",
+   "date": "19 December 1868",
+   "author": "Theodore Russel Davis (–1894)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:The_American_Velocipede.jpg",
+   "file": "velocipede.jpg"
+  },
+  {
+   "w": 632,
+   "h": 1000,
+   "caption": "Velocipedes of many kinds, from a German encyclopedia.",
+   "date": "1887",
+   "author": "F. A. Brockhaus",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Velocipedes.png",
+   "file": "velocipede-2.jpg"
+  }
+ ],
+ "derailleur": [
+  {
+   "w": 944,
+   "h": 1000,
+   "caption": "A Campagnolo Super Record rear derailleur from 1983.",
+   "date": "13 July 2007",
+   "author": "LDHan at English Wikipedia",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Campagnolo_Super_Record_rear_derailleur_1983.jpg",
+   "file": "derailleur.jpg"
+  }
+ ],
+ "catseye": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A cat's eye in a road near Bewdley, England.",
+   "date": "3 April 2006",
+   "author": "Loganberry",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Catseye_closeup.jpg",
+   "file": "catseye.jpg"
+  },
+  {
+   "w": 960,
+   "h": 696,
+   "caption": "Cat's eyes at night on the A31 in England.",
+   "date": "13 June 2022",
+   "author": "Bellezzilla Solo",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:UK_Cats_Eyes_at_Picket_Post_Hampshire.jpg",
+   "file": "catseye-2.jpg"
+  }
+ ],
+ "discbrake": [
+  {
+   "w": 960,
+   "h": 805,
+   "caption": "A disc brake on a cutaway Renault.",
+   "date": "5 June 2005",
+   "author": "David Monniaux",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Disk_brake_dsc03682.jpg",
+   "file": "discbrake.jpg"
+  }
+ ],
+ "citroends": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A Citroën DS at Le Mans.",
+   "date": "9 August 2014",
+   "author": "Klaus Nahr",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_DS%2C_EuroCitro_2014.jpg",
+   "file": "citroends.jpg"
+  }
+ ],
+ "mini": [
+  {
+   "w": 960,
+   "h": 601,
+   "caption": "The first Mini badged as a Morris, built in 1959.",
+   "date": "24 June 2007",
+   "author": "DeFacto",
+   "licence": "CC BY-SA 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Morris_Mini-Minor_1959_%28621_AOK%29.jpg",
+   "file": "mini.jpg"
+  },
+  {
+   "w": 960,
+   "h": 613,
+   "caption": "A Mini cut open to show its layout. Science Museum, London.",
+   "date": "September 2008",
+   "author": "geni",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mini_cross_section.jpg",
+   "file": "mini-2.jpg"
+  }
+ ],
+ "electricloco": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Werner von Siemens's first electric locomotive of 1879. Deutsches Museum.",
+   "date": "23 August 2007",
+   "author": "User:Mattes",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:1879_Siemens_%26_Halske_Wernerwerk_Electric_locomotive.jpg",
+   "file": "electricloco.jpg"
+  }
+ ],
+ "tgv": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The first TGV Sud-Est trainset, in orange, beside a newer TGV at Paris Gare de Lyon.",
+   "date": "2019",
+   "author": "S23725",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Deux_TGV_%C3%A0_Paris-Lyon.jpg",
+   "file": "tgv.jpg"
+  }
+ ],
+ "mallard": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Mallard at the National Railway Museum, York.",
+   "date": "22 June 2010",
+   "author": "PTG Dudva",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Number_4468_Mallard_in_York.jpg",
+   "file": "mallard.jpg"
+  },
+  {
+   "w": 960,
+   "h": 985,
+   "caption": "The plaque on Mallard recording its speed record.",
+   "date": "22 June 2010",
+   "author": "Dudva",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mallard_Record_Plate_01.jpg",
+   "file": "mallard-2.jpg"
+  }
+ ],
+ "vimy": [
+  {
+   "w": 960,
+   "h": 709,
+   "caption": "John Alcock stowing provisions aboard the Vimy before the flight.",
+   "date": "14 June 1919",
+   "author": "Elsie Holloway (signed)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Captain_John_Alcock_stowing_provisions_aboard_Vickers_Vimy_aircraft_before_trans-Atlantic_flight_Jun_14_1919.jpg",
+   "file": "vimy.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A Vickers Vimy.",
+   "date": "",
+   "author": "Canadian Forces",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Vickers_Vimy_ExCC.jpg",
+   "file": "vimy-2.jpg"
+  }
+ ],
+ "harrier": [
+  {
+   "w": 960,
+   "h": 738,
+   "caption": "A Harrier GR.1A on loan to the US Marine Corps for trials.",
+   "date": "February 1971",
+   "author": "PH1 Bob Woods",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:AV-8A_VMA-513_NAN2-71.jpg",
+   "file": "harrier.jpg"
+  }
+ ],
+ "a380": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "An Emirates A380 near New York JFK.",
+   "date": "31 January 2013",
+   "author": "Maarten Visser from Capelle aan den IJssel, Nederland",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:A6-EDY_A380_Emirates_31_jan_2013_jfk_%288442269364%29_%28cropped%29.jpg",
+   "file": "a380.jpg"
+  }
  ]
 }
