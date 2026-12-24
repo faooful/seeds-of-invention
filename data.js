@@ -594,7 +594,27 @@ window.NODES=[
 ["vimy","First non-stop Atlantic flight",1919,"15 June 1919","John Alcock and Arthur Brown","Two airmen in a converted bomber, from Newfoundland to an Irish bog."],
 ["harrier","Harrier jump jet",1967,"28 December 1967","Hawker Siddeley, from work by Sydney Camm, Ralph Hooper and Stanley Hooker","A jet that can take off and land vertically."],
 ["b737","Boeing 737",1967,"April 1967","Boeing","The twin-engined short-haul jet that became the best-selling airliner."],
-["a380","Airbus A380",2005,"27 April 2005","Airbus","The world's largest passenger airliner, with two full decks."]
+["a380","Airbus A380",2005,"27 April 2005","Airbus","The world's largest passenger airliner, with two full decks."],
+["thamestunnel","Thames Tunnel",1843,"25 March 1843","Marc Brunel and Isambard Kingdom Brunel","The first tunnel known to have been built under a navigable river."],
+["forthbridge","Forth Bridge",1890,"4 March 1890","John Fowler and Benjamin Baker","A cantilever railway bridge over the Firth of Forth."],
+["gotthard","Gotthard Tunnel",1882,"1 January 1882","Louis Favre","A 15-kilometre railway tunnel under the Alps."],
+["gyrocompass","Gyrocompass",1906,"1906","Hermann Anschütz-Kaempfe","A compass that finds north from a spinning disc and the turning of the Earth, with no magnet."],
+["autopilot","Autopilot",1912,"1912","Lawrence Sperry and the Sperry Corporation","A system that holds an aircraft on its path without constant attention from the pilot."],
+["b29","B-29 Superfortress",1942,"21 September 1942","Boeing","A long-range bomber with pressurised crew compartments."],
+["dieselloco","Diesel locomotive",1912,"Summer 1912","Rudolf Diesel, Adolf Klose and Gebrüder Sulzer","A locomotive driven by a diesel engine."],
+["ejection","Ejection seat",1940,"1940","Heinkel, and independently SAAB","A seat that throws the pilot clear of a stricken aircraft."],
+["seaplane","Seaplane",1910,"28 March 1910","Henri Fabre","An aeroplane that takes off from water and lands on it."],
+["loran","LORAN",1942,"June 1942","Alfred Loomis and the MIT Radiation Laboratory","A radio system that let ships and aircraft fix their position far out at sea."],
+["larderello","Geothermal power",1904,"4 July 1904","Piero Ginori Conti","Electricity made from steam that rises out of the ground."],
+["alkaline","Alkaline battery",1957,"9 October 1957","Lewis Urry","The long-lasting household battery."],
+["galvanometer","Galvanometer",1820,"16 September 1820","Johann Schweigger","An instrument that shows an electric current by the swing of a pointer."],
+["condensedmilk","Condensed milk",1856,"1856","Gail Borden","Milk with most of its water removed, which keeps without a refrigerator."],
+["sodawater","Soda water",1767,"1767","Joseph Priestley","Water made fizzy with carbon dioxide."],
+["quinine","Quinine",1820,"1820","Pierre Joseph Pelletier and Joseph Bienaimé Caventou","The malaria drug in cinchona bark, isolated and named."],
+["variolation","Variolation",1550,"16th century","Practitioners in China","Giving people a mild case of smallpox on purpose, to protect them from a deadly one."],
+["medthermo","Clinical thermometer",1867,"1867","Thomas Clifford Allbutt","A thermometer small and quick enough for the bedside."],
+["heparin","Heparin",1916,"1916","Jay McLean and William Henry Howell","A drug that stops blood from clotting."],
+["insulinpump","Insulin pump",1963,"1963","Arnold Kadish","A device that delivers insulin steadily."]
 ].map(([id,name,year,date,who,line])=>({id,name,year,date,who,line}));
 // from, to, kind, what happened, Wikipedia page checked in Dec 2026
 window.EDGES=[
@@ -1421,7 +1441,30 @@ window.EDGES=[
 ["plane","vimy","grew","Alcock and Brown flew a modified Vickers Vimy, a bomber of the First World War.","Transatlantic_flight_of_Alcock_and_Brown"],
 ["jet","harrier","part","The Harrier line used a vectored-thrust turbofan engine, the Pegasus.","Hawker_Siddeley_Harrier"],
 ["b707","b737","grew","The 737 kept the Boeing 707's fuselage width and six-abreast seating.","Boeing_737"],
-["b747","a380","need","The A380 project was announced in 1990 to challenge the dominance of the Boeing 747 in the long-haul market.","Airbus_A380"]
+["b747","a380","need","The A380 project was announced in 1990 to challenge the dominance of the Boeing 747 in the long-haul market.","Airbus_A380"],
+["shield","thamestunnel","made","The tunnel was built using the tunnelling shield newly invented by the elder Brunel.","Thames_Tunnel"],
+["loco","forthbridge","need","The Forth Bridge is a railway bridge, built to carry the line north from Edinburgh.","Forth_Bridge"],
+["dynamite","gotthard","made","The boring involved the first large-scale use of dynamite, patented only in 1867.","Gotthard_Tunnel"],
+["compass","gyrocompass","need","A gyrocompass is unaffected by a ship's steel hull, which distorts the magnetic field.","Gyrocompass"],
+["gyrocompass","autopilot","grew","The US Navy also began using Sperry's \"Metal Mike\", the first gyroscope-guided autopilot steering system.","Gyrocompass"],
+["plane","autopilot","need","The first gyroscopic autopilot for aircraft was developed by the Sperry Corporation in 1912.","Autopilot"],
+["b29","bomb","part","From November 1943 the B-29 was modified to carry the atomic bomb. Enola Gay dropped the first on Hiroshima on 6 August 1945.","Boeing_B-29_Superfortress"],
+["diesel","dieselloco","grew","A diesel locomotive is a railway locomotive whose power source is a diesel engine.","Diesel_locomotive"],
+["loco","dieselloco","grew","Rudolf Diesel helped found a company in 1906 to build diesel-powered locomotives.","Diesel_locomotive"],
+["jet","ejection","need","The first aircraft fitted with an ejection seat was the Heinkel He 280 prototype jet fighter.","Ejection_seat"],
+["plane","seaplane","grew","A seaplane is a powered fixed-wing aircraft that can take off and land on water.","Seaplane"],
+["radio","loran","grew","LORAN was a hyperbolic radio navigation system, timing radio pulses from pairs of transmitters.","LORAN"],
+["dynamo","larderello","part","Conti's small generator, driven by steam from the ground, lit four light bulbs.","Larderello"],
+["drycell","alkaline","grew","Alkaline batteries have the same voltage as zinc-carbon batteries, but higher energy density and longer shelf life.","Alkaline_battery"],
+["galvanometer","cable","made","Galvanometers enabled long-range communication through submarine cables, such as the earliest transatlantic telegraph cables.","Galvanometer"],
+["galvanometer","ecg","made","The string galvanometer was so sensitive that it made the first electrocardiogram of the human heart.","Galvanometer"],
+["canning","condensedmilk","idea","Nicolas Appert condensed milk in France in 1820.","Condensed_milk"],
+["sodawater","cocacola","part","Drugstore soda fountains were popular because carbonated water was believed to be good for the health.","Coca-Cola"],
+["quinine","mauve","need","Perkin discovered mauveine in 1856 while attempting to synthesise quinine.","Quinine"],
+["variolation","vaccine","grew","Jenner published evidence that cowpox protected against smallpox and was safer than variolation.","Variolation"],
+["thermometer","medthermo","grew","Allbutt designed a medical thermometer that was much more portable.","Medical_thermometer"],
+["heparin","dialysis","part","Unfractionated heparin is used in hemodialysis.","Heparin"],
+["insulin","insulinpump","need","An insulin pump administers insulin in the treatment of diabetes.","Insulin_pump"]
 ].map(([from,to,kind,text,page])=>({from,to,kind,text,src:"https://en.wikipedia.org/wiki/"+page}));
 // the same kinds worded for the page of one invention ("this"), looking back or forward ("it")
 window.KIND_TEXT={

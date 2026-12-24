@@ -10094,6 +10094,286 @@ window.MORE={
 "Commons"
 ]
 ],
+"thamestunnel": [
+[
+"Wikidata record Q1190691",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1190691",
+"Wikidata"
+],
+[
+"Thames Tunnel",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Thames_Tunnel",
+"Commons"
+]
+],
+"forthbridge": [
+[
+"Wikidata record Q275",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q275",
+"Wikidata"
+],
+[
+"Forth Bridge",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Forth_Bridge",
+"Commons"
+]
+],
+"gotthard": [
+[
+"Wikidata record Q688618",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q688618",
+"Wikidata"
+],
+[
+"Gotthard rail tunnel",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Gotthard_rail_tunnel",
+"Commons"
+]
+],
+"gyrocompass": [
+[
+"Wikidata record Q921229",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q921229",
+"Wikidata"
+],
+[
+"Gyrocompasses",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Gyrocompasses",
+"Commons"
+]
+],
+"autopilot": [
+[
+"Wikidata record Q220858",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q220858",
+"Wikidata"
+],
+[
+"Autopilots",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Autopilots",
+"Commons"
+]
+],
+"b29": [
+[
+"Wikidata record Q184870",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q184870",
+"Wikidata"
+],
+[
+"Boeing B-29 Superfortress",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Boeing_B-29_Superfortress",
+"Commons"
+]
+],
+"dieselloco": [
+[
+"Wikidata record Q34336",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q34336",
+"Wikidata"
+],
+[
+"Diesel locomotives",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Diesel_locomotives",
+"Commons"
+]
+],
+"ejection": [
+[
+"Wikidata record Q623544",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q623544",
+"Wikidata"
+],
+[
+"Ejector seats",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Ejector_seats",
+"Commons"
+]
+],
+"seaplane": [
+[
+"Wikidata record Q115940",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q115940",
+"Wikidata"
+],
+[
+"Seaplanes",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Seaplanes",
+"Commons"
+]
+],
+"loran": [
+[
+"Wikidata record Q596529",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q596529",
+"Wikidata"
+],
+[
+"LORAN",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:LORAN",
+"Commons"
+]
+],
+"larderello": [
+[
+"Wikidata record Q1805895",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1805895",
+"Wikidata"
+],
+[
+"Larderello",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Larderello",
+"Commons"
+]
+],
+"alkaline": [
+[
+"Wikidata record Q861345",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q861345",
+"Wikidata"
+],
+[
+"Alkaline batteries",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Alkaline_batteries",
+"Commons"
+]
+],
+"galvanometer": [
+[
+"Wikidata record Q179472",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q179472",
+"Wikidata"
+],
+[
+"Galvanometers",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Galvanometers",
+"Commons"
+]
+],
+"condensedmilk": [
+[
+"Wikidata record Q2830455",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2830455",
+"Wikidata"
+],
+[
+"Condensed milk",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Condensed_milk",
+"Commons"
+]
+],
+"sodawater": [
+[
+"Wikidata record Q264554",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q264554",
+"Wikidata"
+],
+[
+"Carbonated water",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Carbonated_water",
+"Commons"
+]
+],
+"quinine": [
+[
+"Wikidata record Q189522",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q189522",
+"Wikidata"
+],
+[
+"Quinine",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Quinine",
+"Commons"
+]
+],
+"variolation": [
+[
+"Wikidata record Q1899096",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1899096",
+"Wikidata"
+],
+[
+"Variolation",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Variolation",
+"Commons"
+]
+],
+"medthermo": [
+[
+"Wikidata record Q621414",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q621414",
+"Wikidata"
+],
+[
+"Medical thermometers",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Medical_thermometers",
+"Commons"
+]
+],
+"heparin": [
+[
+"Wikidata record Q190016",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q190016",
+"Wikidata"
+],
+[
+"Heparins",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Heparins",
+"Commons"
+]
+],
+"insulinpump": [
+[
+"Wikidata record Q941674",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q941674",
+"Wikidata"
+],
+[
+"Insulin pumps",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Insulin_pumps",
+"Commons"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

@@ -8916,5 +8916,375 @@
    "page": "https://commons.wikimedia.org/wiki/File:A6-EDY_A380_Emirates_31_jan_2013_jfk_%288442269364%29_%28cropped%29.jpg",
    "file": "a380.jpg"
   }
+ ],
+ "thamestunnel": [
+  {
+   "w": 960,
+   "h": 450,
+   "caption": "The Thames Tunnel, in a print of about 1840.",
+   "date": "About 1840",
+   "author": "Taulman after Bonisch",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Thamestunnel1840.jpg",
+   "file": "thamestunnel.jpg"
+  },
+  {
+   "w": 960,
+   "h": 661,
+   "caption": "The tunnelling shield used to build the Thames Tunnel.",
+   "date": "",
+   "author": "Unknown",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Thames_tunnel_shield.png",
+   "file": "thamestunnel-2.jpg"
+  }
+ ],
+ "forthbridge": [
+  {
+   "w": 960,
+   "h": 495,
+   "caption": "The Forth Bridge, seen from Dalmeny.",
+   "date": "30 July 2022",
+   "author": "MrMasterKeyboard",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Forth_Bridge_2022.jpg",
+   "file": "forthbridge.jpg"
+  },
+  {
+   "w": 960,
+   "h": 735,
+   "caption": "Benjamin Baker's human model of the cantilever principle.",
+   "date": "Between 1882 and 1904",
+   "author": "Unknown",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Cantilever_bridge_human_model.jpg",
+   "file": "forthbridge-2.jpg"
+  }
+ ],
+ "gotthard": [
+  {
+   "w": 960,
+   "h": 738,
+   "caption": "Tunnel workers at Airolo.",
+   "date": "1880",
+   "author": "Unknown photographer",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Gotthardtunnel_Bauarbeiter.jpg",
+   "file": "gotthard.jpg"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Inside the Gotthard Tunnel.",
+   "date": "12 October 2015",
+   "author": "Kecko",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Gotthard_Inside_%2822033706419%29.jpg",
+   "file": "gotthard-2.jpg"
+  }
+ ],
+ "gyrocompass": [
+  {
+   "w": 858,
+   "h": 1000,
+   "caption": "An Anschütz gyrocompass, cut open.",
+   "date": "2005",
+   "author": "Stahlkocher",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Kreiselkompass_Schnitt_Ansch%C3%BCtz.jpg",
+   "file": "gyrocompass.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A gyrocompass on the bridge of the Canadian destroyer Algonquin.",
+   "date": "17 June 2007",
+   "author": "KenWalker",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Algonquin_gyro_compass2.jpg",
+   "file": "gyrocompass-2.jpg"
+  }
+ ],
+ "autopilot": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The control panel of a Honeywell C-1 autopilot, as used in American bombers of the Second World War.",
+   "date": "28 December 2017",
+   "author": "Sanjay Acharya",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Honeywell_C-1_Autopilot_Control_Panel.jpg",
+   "file": "autopilot.jpg"
+  }
+ ],
+ "b29": [
+  {
+   "w": 960,
+   "h": 750,
+   "caption": "Two early YB-29s in olive drab.",
+   "date": "",
+   "author": "U.S. Army Air Corps",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Olive-drab_painted_B-29_superfortress.jpg",
+   "file": "b29.jpg"
+  },
+  {
+   "w": 960,
+   "h": 734,
+   "caption": "A B-29 assembly line.",
+   "date": "1944",
+   "author": "United States Army Air Forces",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Boeing-Whichata_B-29_Assembly_Line_-_1944.jpg",
+   "file": "b29-2.jpg"
+  }
+ ],
+ "dieselloco": [
+  {
+   "w": 960,
+   "h": 627,
+   "caption": "A diesel InterCity 125 between Dawlish Warren and Dawlish, England.",
+   "date": "1970s",
+   "author": "Mike Powell",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Dawlish_Warren_1970s_-_5.jpg",
+   "file": "dieselloco.jpg"
+  }
+ ],
+ "ejection": [
+  {
+   "w": 739,
+   "h": 1000,
+   "caption": "A Martin-Baker ejection seat. South African Air Force Museum.",
+   "date": "20 September 2007",
+   "author": "NJR ZA",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Martin_Baker-WY6AM-Ejection_Seat%28Impala_Mk2%2901.jpg",
+   "file": "ejection.jpg"
+  }
+ ],
+ "seaplane": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A US Navy Vought Kingfisher floatplane.",
+   "date": "About 1944",
+   "author": "U.S. Navy",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Vought_OS2U_Kingfisher_in_flight%2C_circa_in_1944_%2880-G-K-15959%29.jpg",
+   "file": "seaplane.jpg"
+  },
+  {
+   "w": 960,
+   "h": 562,
+   "caption": "A Short S.23 flying boat of Qantas.",
+   "date": "",
+   "author": "Yellowspacehopper",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Short_S-23.jpg",
+   "file": "seaplane-2.jpg"
+  }
+ ],
+ "loran": [
+  {
+   "w": 960,
+   "h": 808,
+   "caption": "An AN/APN-4 receiver set for LORAN.",
+   "date": "1945",
+   "author": "US Navy",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:LORAN_AN-APN-4_receiver_set.jpg",
+   "file": "loran.jpg"
+  },
+  {
+   "w": 788,
+   "h": 1000,
+   "caption": "LORAN in a Royal Canadian Air Force Canso aircraft.",
+   "date": "20 May 1944",
+   "author": "Unknown Royal Canadian Air Force photographer",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:LORAN_display_in_Canso.jpg",
+   "file": "loran-2.jpg"
+  }
+ ],
+ "larderello": [
+  {
+   "w": 960,
+   "h": 627,
+   "caption": "Larderello, seen across Montecerboli.",
+   "date": "August 2009",
+   "author": "Janericloebe",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Larderello_001.JPG",
+   "file": "larderello.jpg"
+  }
+ ],
+ "alkaline": [
+  {
+   "w": 960,
+   "h": 481,
+   "caption": "Alkaline batteries in several sizes.",
+   "date": "20 August 2005",
+   "author": "Aney",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Alkali_battery_5.jpg",
+   "file": "alkaline.jpg"
+  }
+ ],
+ "galvanometer": [
+  {
+   "w": 960,
+   "h": 779,
+   "caption": "William Thomson's mirror galvanometer of 1858. Science Museum, London.",
+   "date": "28 August 2013",
+   "author": "Science Museum London / Science and Society Picture Library",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Thomsons_mirror_galvanometer%2C_1858._%289663806048%29.jpg",
+   "file": "galvanometer.jpg"
+  },
+  {
+   "w": 960,
+   "h": 849,
+   "caption": "An early D'Arsonval moving-coil galvanometer.",
+   "date": "",
+   "author": "Wellcome Collection",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:A_moving_coil_galvanometer._Wellcome_M0016397.jpg",
+   "file": "galvanometer-2.jpg"
+  }
+ ],
+ "condensedmilk": [
+  {
+   "w": 666,
+   "h": 1000,
+   "caption": "Sweetened condensed milk from a tube.",
+   "date": "26 March 2016",
+   "author": "Superbass",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:2016-03-26-Gezuckerte_Kondensmilch-4699.jpg",
+   "file": "condensedmilk.jpg"
+  }
+ ],
+ "sodawater": [
+  {
+   "w": 735,
+   "h": 1000,
+   "caption": "Joseph Priestley, by James Sharples.",
+   "date": "1797",
+   "author": "James Sharples",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Joseph_Priestley_%28NPG%29.jpg",
+   "file": "sodawater.jpg"
+  },
+  {
+   "w": 960,
+   "h": 790,
+   "caption": "Priestley's pneumatic trough and other apparatus.",
+   "date": "1775",
+   "author": "Joseph Priestley",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Priestley_Joseph_pneumatic_trough.jpg",
+   "file": "sodawater-2.jpg"
+  }
+ ],
+ "quinine": [
+  {
+   "w": 713,
+   "h": 1000,
+   "caption": "The cinchona tree, from Köhler's Medicinal Plants.",
+   "date": "1897",
+   "author": "Köhler's Medizinal-Pflanzen",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Cinchona_calisaya_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-179.jpg",
+   "file": "quinine.jpg"
+  },
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "Tonic water in ordinary and ultraviolet light. The quinine glows.",
+   "date": "24 September 2005",
+   "author": "Splarka",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Tonic_water_uv.jpg",
+   "file": "quinine-2.jpg"
+  }
+ ],
+ "variolation": [
+  {
+   "w": 773,
+   "h": 1000,
+   "caption": "Lady Mary Wortley Montagu, engraved by Samuel Freeman.",
+   "date": "19th century",
+   "author": "Samuel Freeman",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Lady_Mary_Wortley_Montagu.jpg",
+   "file": "variolation.jpg"
+  }
+ ],
+ "medthermo": [
+  {
+   "w": 960,
+   "h": 284,
+   "caption": "A mercury clinical thermometer.",
+   "date": "20 March 2012",
+   "author": "Gelegenheitsautor",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Quecksilber-Fieberthermometer.jpg",
+   "file": "medthermo.jpg"
+  }
+ ],
+ "heparin": [
+  {
+   "w": 926,
+   "h": 1000,
+   "caption": "A sample of heparin sodium for injection.",
+   "date": "2 March 2012",
+   "author": "LHcheM",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Heparin_Sodium_sample.jpg",
+   "file": "heparin.jpg"
+  }
+ ],
+ "insulinpump": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "An insulin pump with its infusion set.",
+   "date": "22 January 2007",
+   "author": "David-i98",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Insulin_pump_and_infusion_set.JPG",
+   "file": "insulinpump.jpg"
+  }
  ]
 }
