@@ -11200,6 +11200,352 @@ window.MORE={
 "Commons"
 ]
 ],
+"cellophane": [
+[
+"Wikidata record Q193841",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q193841",
+"Wikidata"
+],
+[
+"Cellophane",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Cellophane",
+"Commons"
+]
+],
+"bulldozer": [
+[
+"Wikidata record Q131677",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q131677",
+"Wikidata"
+],
+[
+"Bulldozers",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Bulldozers",
+"Commons"
+]
+],
+"safetyfuse": [
+[
+"Wikidata record Q674860",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q674860",
+"Wikidata"
+]
+],
+"leblanc": [
+[
+"Wikidata record Q8903754",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q8903754",
+"Wikidata"
+],
+[
+"Leblanc process",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Leblanc_process",
+"Commons"
+]
+],
+"solvay": [
+[
+"Wikidata record Q795619",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q795619",
+"Wikidata"
+],
+[
+"Solvay process",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Solvay_process",
+"Commons"
+]
+],
+"threephase": [
+[
+"Wikidata record Q471846",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q471846",
+"Wikidata"
+],
+[
+"Three-phase electric power",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Three-phase_electric_power",
+"Commons"
+]
+],
+"klystron": [
+[
+"Wikidata record Q863109",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q863109",
+"Wikidata"
+],
+[
+"Klystrons",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Klystrons",
+"Commons"
+]
+],
+"plasmadisplay": [
+[
+"Wikidata record Q185146",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q185146",
+"Wikidata"
+],
+[
+"Plasma displays",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Plasma_displays",
+"Commons"
+]
+],
+"magellan": [
+[
+"Wikidata record Q466932",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q466932",
+"Wikidata"
+],
+[
+"Magellan (spacecraft)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Magellan_%28spacecraft%29",
+"Commons"
+]
+],
+"medicalglove": [
+[
+"Wikidata record Q178541",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q178541",
+"Wikidata"
+],
+[
+"Medical gloves",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Medical_gloves",
+"Commons"
+]
+],
+"icd": [
+[
+"Wikidata record Q594446",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q594446",
+"Wikidata"
+],
+[
+"Implantable cardioverter-defibrillator",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Implantable_cardioverter-defibrillator",
+"Commons"
+]
+],
+"canadarm": [
+[
+"Wikidata record Q44468",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q44468",
+"Wikidata"
+],
+[
+"Canadarm",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Canadarm",
+"Commons"
+]
+],
+"marmite": [
+[
+"Wikidata record Q1331998",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1331998",
+"Wikidata"
+],
+[
+"Marmite",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Marmite",
+"Commons"
+]
+],
+"coffeefilter": [
+[
+"Wikidata record Q1541241",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1541241",
+"Wikidata"
+],
+[
+"Coffee filters",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Coffee_filters",
+"Commons"
+]
+],
+"vendingmachine": [
+[
+"Wikidata record Q211584",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q211584",
+"Wikidata"
+],
+[
+"Vending machines",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Vending_machines",
+"Commons"
+]
+],
+"shoppingcart": [
+[
+"Wikidata record Q796894",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q796894",
+"Wikidata"
+],
+[
+"Shopping carts",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Shopping_carts",
+"Commons"
+]
+],
+"telex": [
+[
+"Wikidata record Q66175",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q66175",
+"Wikidata"
+],
+[
+"Telex",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Telex",
+"Commons"
+]
+],
+"emoticon": [
+[
+"Wikidata record Q31963",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q31963",
+"Wikidata"
+],
+[
+"Emoticons",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Emoticons",
+"Commons"
+]
+],
+"emoji": [
+[
+"Wikidata record Q1049294",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1049294",
+"Wikidata"
+],
+[
+"Emoji",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Emoji",
+"Commons"
+]
+],
+"hypertext": [
+[
+"Wikidata record Q93241",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q93241",
+"Wikidata"
+],
+[
+"Hypertext",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Hypertext",
+"Commons"
+]
+],
+"gopher": [
+[
+"Wikidata record Q322654",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q322654",
+"Wikidata"
+]
+],
+"mimeograph": [
+[
+"Wikidata record Q877869",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q877869",
+"Wikidata"
+],
+[
+"Mimeograph",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Mimeograph",
+"Commons"
+]
+],
+"walkietalkie": [
+[
+"Wikidata record Q938319",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q938319",
+"Wikidata"
+],
+[
+"Walkie-talkie",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Walkie-talkie",
+"Commons"
+]
+],
+"dictaphone": [
+[
+"Wikidata record Q17088327",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q17088327",
+"Wikidata"
+],
+[
+"Dictaphone",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Dictaphone",
+"Commons"
+]
+],
+"podcast": [
+[
+"Wikidata record Q20899",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q20899",
+"Wikidata"
+],
+[
+"Podcasting",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Podcasting",
+"Commons"
+]
+],
+"altavista": [
+[
+"Wikidata record Q433505",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q433505",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
