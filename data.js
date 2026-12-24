@@ -486,7 +486,20 @@ window.NODES=[
 ["napster","Napster",1999,"June 1999","Shawn Fanning and Sean Parker","A program that let people swap music files directly between their computers."],
 ["facebook","Facebook",2004,"2004","Mark Zuckerberg and fellow students","A social network that began as a site for the students of one university."],
 ["skype","Skype",2003,"29 August 2003","Niklas Zennström, Janus Friis and four Estonian developers","Free voice and video calls over the Internet."],
-["stanley","Stanley, the self-driving car",2005,"2005","Stanford Racing Team","A car that drove itself to win a race for driverless vehicles."]
+["stanley","Stanley, the self-driving car",2005,"2005","Stanford Racing Team","A car that drove itself to win a race for driverless vehicles."],
+["hgp","Human Genome Project",2003,"1990 to 2003","International consortium","The reading of nearly the whole sequence of human DNA."],
+["artheart","Artificial heart",1982,"2 December 1982","Willem Kolff, Robert Jarvik and William DeVries","A pump that replaces the heart, first implanted to stay."],
+["tetrapak","Tetra Pak carton",1951,"1951","Erik Wallenberg and Ruben Rausing","A paper carton coated in plastic, first shaped as a four-sided pyramid."],
+["refcar","Refrigerator car",1878,"1878","Gustavus Swift and Andrew Chase","An insulated rail wagon cooled with ice, so meat can travel instead of live cattle."],
+["arcwelding","Arc welding",1881,"1881","Nikolay Benardos","Joining metal by melting it with an electric arc."],
+["synthrubber","Synthetic rubber",1909,"1909","Fritz Hofmann, Bayer","Rubber made in a factory instead of tapped from trees."],
+["pvc","PVC",1872,"1872","Eugen Baumann","A plastic that can be rigid like a pipe or soft and flexible."],
+["safetyglass","Laminated glass",1903,"1903","Édouard Bénédictus","Glass with a plastic layer that holds the pieces together when it breaks."],
+["prius","Toyota Prius",1997,"1997","Toyota","The first mass-produced car to combine a petrol engine with an electric motor."],
+["maglev","Maglev train",1984,"1984","People mover at Birmingham","A train held above its track by magnets instead of wheels."],
+["catconv","Catalytic converter",1973,"1973","Eugene Houdry, then Engelhard Corporation","A canister in the exhaust that turns a car's worst fumes into less harmful gases."],
+["airbag","Airbag",1952,"5 August 1952","John W. Hetrick","A bag that inflates in a crash to cushion the people in a car."],
+["cablecar","Cable car",1873,"2 August 1873","Andrew Smith Hallidie","Street cars hauled up steep hills by a moving cable under the road."]
 ].map(([id,name,year,date,who,line])=>({id,name,year,date,who,line}));
 // from, to, kind, what happened, Wikipedia page checked in Dec 2026
 window.EDGES=[
@@ -1185,7 +1198,22 @@ window.EDGES=[
 ["mp3","napster","part","Napster specialised in sharing MP3 files.","Napster"],
 ["web","facebook","part","Facebook began as a website for Harvard students.","Facebook"],
 ["tcpip","skype","part","Skype was best known for calls carried over the Internet Protocol.","Skype"],
-["gps","stanley","part","GPS gave the car its position.","Stanley_(vehicle)"]
+["gps","stanley","part","GPS gave the car its position.","Stanley_(vehicle)"],
+["sequence","hgp","grew","The project set out to sequence all the genes of the human genome.","Human_Genome_Project"],
+["dialysis","artheart","idea","Willem Kolff, who built the dialysis machine, went on to lead work on the artificial heart.","Artificial_heart"],
+["paper","tetrapak","part","The package is a paper carton coated in plastic.","Tetra_Pak"],
+["meat","refcar","need","Chicago's meat packers wanted to send dressed meat east instead of live animals.","Refrigerator_car"],
+["arc","arcwelding","grew","Benardos welded metals with an electric arc from a carbon electrode.","Arc_welding"],
+["tyre","synthrubber","need","Air-filled tyres, from the 1890s, raised the demand for rubber.","Synthetic_rubber"],
+["pvc","record","part","Softened PVC is used for phonograph records.","Polyvinyl_chloride"],
+["glass","safetyglass","grew","It is glass that holds together when it shatters.","Laminated_glass"],
+["celluloid","safetyglass","idea","The idea came from a flask coated with cellulose nitrate, the plastic of celluloid.","Laminated_glass"],
+["car","prius","grew","It is a car whose drive combines an internal combustion engine and an electric motor.","Toyota_Prius"],
+["motor","prius","part","An electric motor shares the work with the engine.","Toyota_Prius"],
+["magnet","maglev","part","The train is levitated by magnets rather than rolled on wheels.","Maglev"],
+["car","catconv","need","Smog studies in Los Angeles pointed to car exhaust, and stricter rules followed.","Catalytic_converter"],
+["car","airbag","part","It was invented specifically for use in cars.","Airbag"],
+["watt","cablecar","part","The cables were first driven by stationary steam engines.","San_Francisco_cable_car_system"]
 ].map(([from,to,kind,text,page])=>({from,to,kind,text,src:"https://en.wikipedia.org/wiki/"+page}));
 // the same kinds worded for the page of one invention ("this"), looking back or forward ("it")
 window.KIND_TEXT={

@@ -7442,5 +7442,161 @@
    "page": "https://commons.wikimedia.org/wiki/File:Stanley2.JPG",
    "file": "stanley.jpg"
   }
+ ],
+ "artheart": [
+  {
+   "w": 716,
+   "h": 1000,
+   "caption": "A prototype of the Jarvik-7 artificial heart at the National Museum of American History.",
+   "date": "Photographed 2023",
+   "author": "Votpuske",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Jarvik-7_artificial_heart_prototype.jpg",
+   "file": "artheart.jpg"
+  }
+ ],
+ "tetrapak": [
+  {
+   "w": 960,
+   "h": 880,
+   "caption": "A classic tetrahedron milk carton in Sweden's National Museum of Science and Technology.",
+   "date": "Photographed 2008",
+   "author": "Holger.Ellgaard",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:TetraPak_klassic_mj%C3%B6lk_Tekniska_museet_2008.jpg",
+   "file": "tetrapak.jpg"
+  }
+ ],
+ "refcar": [
+  {
+   "w": 960,
+   "h": 517,
+   "caption": "A refrigerator car built in 1899 for the Swift Refrigerator Line.",
+   "date": "1899",
+   "author": "Unknown author",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Swift_Refrigerator_Line_car%2C_1899.jpg",
+   "file": "refcar.jpg"
+  }
+ ],
+ "arcwelding": [
+  {
+   "w": 960,
+   "h": 685,
+   "caption": "A US Navy hull technician arc welding.",
+   "date": "",
+   "author": "U.S. Navy, Justin McGarry",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:SMAW.welding.navy.ncs.jpg",
+   "file": "arcwelding.jpg"
+  }
+ ],
+ "synthrubber": [
+  {
+   "w": 960,
+   "h": 738,
+   "caption": "A sheet of synthetic rubber coming off the rolling mill at B.F. Goodrich in Akron, Ohio.",
+   "date": "1941",
+   "author": "Alfred T. Palmer",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Sheet_of_synthetic_rubber_coming_off_the_rolling_mill_at_the_plant_of_Goodrich.jpg",
+   "file": "synthrubber.jpg"
+  }
+ ],
+ "pvc": [
+  {
+   "w": 737,
+   "h": 1000,
+   "caption": "Pure PVC powder, without any plasticiser.",
+   "date": "Photographed 2012",
+   "author": "LHcheM",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Pure_Polyvinyl_Chloride_powder.jpg",
+   "file": "pvc.jpg"
+  }
+ ],
+ "safetyglass": [
+  {
+   "w": 960,
+   "h": 466,
+   "caption": "A laminated windscreen cracked in a \"spiderweb\" but still in one piece.",
+   "date": "Photographed 2005",
+   "author": "Tysto",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Windshield-spiderweb.jpg",
+   "file": "safetyglass.jpg"
+  }
+ ],
+ "prius": [
+  {
+   "w": 960,
+   "h": 517,
+   "caption": "A 1998 Toyota Prius of the first generation.",
+   "date": "Photographed 2022",
+   "author": "Damian B Oh",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:1998_Toyota_Prius_NHW10_Silver_Strara_Metallic_%281%29_%28cropped%29.jpg",
+   "file": "prius.jpg"
+  }
+ ],
+ "maglev": [
+  {
+   "w": 960,
+   "h": 623,
+   "caption": "The low-speed maglev shuttle at Birmingham International Airport.",
+   "date": "",
+   "author": "MaltaGC",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Birmingham_International_Maglev.jpg",
+   "file": "maglev.jpg"
+  }
+ ],
+ "catconv": [
+  {
+   "w": 960,
+   "h": 565,
+   "caption": "A catalytic converter from a Peugeot 106, showing the honeycomb inside.",
+   "date": "Photographed 2007",
+   "author": "The RedBurn",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Pot_catalytique_vue_de_la_structure.jpg",
+   "file": "catconv.jpg"
+  }
+ ],
+ "airbag": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Deployed airbags in a Peugeot 306.",
+   "date": "Photographed 2008",
+   "author": "Janipewter",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Peugeot_306_airbags_deployed.jpg",
+   "file": "airbag.jpg"
+  }
+ ],
+ "cablecar": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Cable car 19 on Hyde Street, San Francisco.",
+   "date": "July 2023",
+   "author": "Pi.1415926535",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Cable_car_19_on_Hyde_Street%2C_July_2023.JPG",
+   "file": "cablecar.jpg"
+  }
  ]
 }

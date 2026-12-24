@@ -8492,6 +8492,12 @@ window.MORE={
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q910194",
 "Wikidata"
+],
+[
+"Rayon",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Rayon",
+"Commons"
 ]
 ],
 "floatglass": [
@@ -8522,6 +8528,12 @@ window.MORE={
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q15003",
 "Wikidata"
+],
+[
+"Escalators",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Escalators",
+"Commons"
 ]
 ],
 "nes": [
@@ -8633,6 +8645,182 @@ window.MORE={
 "Stanley (vehicle)",
 "More pictures on Wikimedia Commons",
 "https://commons.wikimedia.org/wiki/Category:Stanley_%28vehicle%29",
+"Commons"
+]
+],
+"hgp": [
+[
+"Wikidata record Q192446",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q192446",
+"Wikidata"
+],
+[
+"Human Genome Project",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Human_Genome_Project",
+"Commons"
+]
+],
+"artheart": [
+[
+"Wikidata record Q126888",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q126888",
+"Wikidata"
+],
+[
+"Artificial heart",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Artificial_heart",
+"Commons"
+]
+],
+"tetrapak": [
+[
+"Wikidata record Q659200",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q659200",
+"Wikidata"
+],
+[
+"Tetra Pak",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Tetra_Pak",
+"Commons"
+]
+],
+"refcar": [
+[
+"Wikidata record Q3016145",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3016145",
+"Wikidata"
+],
+[
+"UIC class I railway wagons",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:UIC_class_I_railway_wagons",
+"Commons"
+]
+],
+"arcwelding": [
+[
+"Wikidata record Q422937",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q422937",
+"Wikidata"
+],
+[
+"Arc welding",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Arc_welding",
+"Commons"
+]
+],
+"synthrubber": [
+[
+"Wikidata record Q6714735",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6714735",
+"Wikidata"
+]
+],
+"pvc": [
+[
+"Wikidata record Q146368",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q146368",
+"Wikidata"
+],
+[
+"Polyvinyl chloride",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Polyvinyl_chloride",
+"Commons"
+]
+],
+"safetyglass": [
+[
+"Wikidata record Q2086307",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2086307",
+"Wikidata"
+],
+[
+"Laminated glass",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Laminated_glass",
+"Commons"
+]
+],
+"prius": [
+[
+"Wikidata record Q213115",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q213115",
+"Wikidata"
+],
+[
+"Toyota Prius",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Toyota_Prius",
+"Commons"
+]
+],
+"maglev": [
+[
+"Wikidata record Q160047",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q160047",
+"Wikidata"
+],
+[
+"Magnetic levitation trains",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Magnetic_levitation_trains",
+"Commons"
+]
+],
+"catconv": [
+[
+"Wikidata record Q653807",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q653807",
+"Wikidata"
+],
+[
+"Catalytic converters",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Catalytic_converters",
+"Commons"
+]
+],
+"airbag": [
+[
+"Wikidata record Q99905",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q99905",
+"Wikidata"
+],
+[
+"Air bags",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Air_bags",
+"Commons"
+]
+],
+"cablecar": [
+[
+"Wikidata record Q374956",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q374956",
+"Wikidata"
+],
+[
+"Cable cars in San Francisco",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Cable_cars_in_San_Francisco",
 "Commons"
 ]
 ],
