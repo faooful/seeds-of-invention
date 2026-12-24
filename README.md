@@ -13,4 +13,4 @@ It is a plain static site with no build step. To run it, serve this folder, for 
 
 ## Sources and credits
 
-The facts, places and links come mainly from Wikipedia, and each card lists its sources. The 1015 pictures come from Wikimedia Commons and from the Smithsonian and keep their own licences, listed in [CREDITS.md](CREDITS.md).
+The facts, places and links come mainly from Wikipedia, and each card lists its sources. The 1067 pictures come from Wikimedia Commons and from the Smithsonian and keep their own licences, listed in [CREDITS.md](CREDITS.md).

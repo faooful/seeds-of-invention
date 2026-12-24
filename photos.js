@@ -3963,7 +3963,7 @@ window.PHOTOS={
 "date": "Made in the 800s",
 "author": "Khalili Collections",
 "licence": "CC BY-SA 3.0 igo",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/ig/",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
 "page": "https://commons.wikimedia.org/wiki/File:Khalili_Collection_Islamic_Art_sci_0430_back.jpg",
 "file": "astrolabe.jpg"
 }
@@ -12767,6 +12767,662 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Amazon%27s_founding_site_in_Bellevue%2C_Washington_-_exterior.jpg",
 "file": "amazon.jpg"
+}
+],
+"zip": [
+{
+"w": 960,
+"h": 720,
+"caption": "Zip fasteners with coil, plastic and metal teeth.",
+"date": "12 November 2020",
+"author": "Woodbine9",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Coil_plastic_and_metal_zippers.jpg",
+"file": "zip.jpg"
+}
+],
+"epaper": [
+{
+"w": 960,
+"h": 720,
+"caption": "An iRex iLiad e-reader in sunlight, its electronic paper screen still readable.",
+"date": "2 April 2010",
+"author": "Martouf",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Bouquin_%C3%A9lectronique_iLiad_en_plein_soleil.jpg",
+"file": "epaper.jpg"
+}
+],
+"blueled": [
+{
+"w": 667,
+"h": 1000,
+"caption": "Shuji Nakamura, one of the three inventors.",
+"date": "",
+"author": "Ministry of Education, Culture, Sports, Science and Technology, Japan",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Shuji_Nakamura_Nobel.jpg",
+"file": "blueled.jpg"
+}
+],
+"exchange": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A telephone switchboard of about 1924 at the Atlanta History Center.",
+"date": "",
+"author": "Valerie Renee",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Switchboardof1924.jpg",
+"file": "exchange.jpg"
+},
+{
+"w": 803,
+"h": 1000,
+"caption": "Bristol's telephone exchange in 1894, drawn by Samuel Loxton.",
+"date": "1894",
+"author": "Samuel Loxton",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Bristol_Telephone_Exchange_1894.jpg",
+"file": "exchange-2.jpg"
+}
+],
+"lock": [
+{
+"w": 896,
+"h": 1000,
+"caption": "An older European iron lock of the 15th or 16th century, the kind of lock that came before Bramah's.",
+"date": "",
+"author": "The Metropolitan Museum of Art",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Lock_MET_cdi55-61-5.jpg",
+"file": "lock.jpg"
+}
+],
+"chatgpt": [
+{
+"w": 960,
+"h": 715,
+"caption": "Books about ChatGPT in a bookshop in Osaka.",
+"date": "28 April 2024",
+"author": "Artem.G",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Books_about_ChatGPT_in_Osaka_bookstore.jpg",
+"file": "chatgpt.jpg"
+}
+],
+"pianola": [
+{
+"w": 960,
+"h": 720,
+"caption": "A player piano roll being played.",
+"date": "",
+"author": "Draconichiaro",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:PlayerPianoRoll.jpg",
+"file": "pianola.jpg"
+},
+{
+"w": 681,
+"h": 1000,
+"caption": "The keys of a player piano moving by themselves.",
+"date": "27 April 2006",
+"author": "JazzNZ",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Player_piano_keyboard.jpg",
+"file": "pianola-2.jpg"
+}
+],
+"basic": [
+{
+"w": 960,
+"h": 459,
+"caption": "A later home version: the Family BASIC keyboard and cartridge for the Nintendo Famicom.",
+"date": "",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Nintendo-Famicom-Family-Basic-Keyboard-wCart.jpg",
+"file": "basic.jpg"
+}
+],
+"javascript": [
+{
+"w": 960,
+"h": 639,
+"caption": "JavaScript code that lists the days of the week in a browser.",
+"date": "",
+"author": "Lionel Rowe",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:JavaScript_code.png",
+"file": "javascript.jpg"
+}
+],
+"bloodtype": [
+{
+"w": 707,
+"h": 1000,
+"caption": "Karl Landsteiner.",
+"date": "",
+"author": "Bachrach Studios",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Karl_Landsteiner_nobel.jpg",
+"file": "bloodtype.jpg"
+}
+],
+"minitel": [
+{
+"w": 849,
+"h": 1000,
+"caption": "A Minitel 1 terminal built in 1982.",
+"date": "26 August 2013",
+"author": "Tieum",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Minitel1.jpg",
+"file": "minitel.jpg"
+}
+],
+"facebook": [
+{
+"w": 960,
+"h": 820,
+"caption": "Mark Zuckerberg in 2005.",
+"date": "2005",
+"author": "Elaine Chan and Priscilla Chan",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:MarkZuckerberg-crop.jpg",
+"file": "facebook.jpg"
+}
+],
+"hgp": [
+{
+"w": 960,
+"h": 839,
+"caption": "The first printout of the human genome as a series of books, at the Wellcome Collection.",
+"date": "12 March 2010",
+"author": "Russ London",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Wellcome_genome_bookcase.png",
+"file": "hgp.jpg"
+}
+],
+"rosetta": [
+{
+"w": 767,
+"h": 1000,
+"caption": "An artist's impression of Rosetta releasing the Philae lander at the comet.",
+"date": "",
+"author": "European Space Agency",
+"licence": "CC BY-SA 3.0 igo",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+"page": "https://commons.wikimedia.org/wiki/File:Rosetta_and_Philae_at_comet_%2811206660686%29.jpg",
+"file": "rosetta.jpg"
+}
+],
+"rsa": [
+{
+"w": 960,
+"h": 960,
+"caption": "Ron Rivest, the R in RSA.",
+"date": "",
+"author": "Ronald L. Rivest",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ronald_L_Rivest_photo.jpg",
+"file": "rsa.jpg"
+}
+],
+"smokeless": [
+{
+"w": 960,
+"h": 720,
+"caption": "A modern smokeless powder.",
+"date": "",
+"author": "Halen",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:N110_ruuti.jpg",
+"file": "smokeless.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "Strands of cordite, a later smokeless powder, from a .303 rifle cartridge.",
+"date": "26 June 2014",
+"author": "Forrest H. Barfield",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cordite_Filled_Cartridge.JPG",
+"file": "smokeless-2.jpg"
+}
+],
+"eddystone": [
+{
+"w": 960,
+"h": 707,
+"caption": "Smeaton's Eddystone Lighthouse, painted by John Lynn.",
+"date": "",
+"author": "John Lynn",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:John_Lynn_-_Smeaton%27s_Eddystone_Lighthouse.jpg",
+"file": "eddystone.jpg"
+}
+],
+"b737": [
+{
+"w": 960,
+"h": 620,
+"caption": "A Lufthansa Boeing 737-100, the first version.",
+"date": "August 1981",
+"author": "Eduard Marmet",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Lufthansa_Boeing_737-100_in_Zurich_1981.jpg",
+"file": "b737.jpg"
+}
+],
+"emoji": [
+{
+"w": 960,
+"h": 720,
+"caption": "Choosing emoji on a phone keyboard.",
+"date": "26 March 2013",
+"author": "Intel Free Press",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Texting_Emoji.jpg",
+"file": "emoji.jpg"
+}
+],
+"skateboard": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A skateboard wheel.",
+"date": "",
+"author": "Suyash Dwivedi",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Skateboard_Wheel_001.jpg",
+"file": "skateboard.jpg"
+}
+],
+"learjet": [
+{
+"w": 960,
+"h": 640,
+"caption": "A NASA Learjet 23, flying with a Cessna T-37.",
+"date": "",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:NASA_701_Learjet_23_chase_aircraft.jpg",
+"file": "learjet.jpg"
+}
+],
+"ciclosporin": [
+{
+"w": 960,
+"h": 720,
+"caption": "Tolypocladium inflatum, the fungus ciclosporin was isolated from.",
+"date": "21 June 2026",
+"author": "SiphonophoreSlinger",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tolypocladium_inflatum_-_SiphonophoreSlinger_-_684171010.jpeg",
+"file": "ciclosporin.jpg"
+},
+{
+"w": 960,
+"h": 510,
+"caption": "A model of the ciclosporin A molecule.",
+"date": "",
+"author": "Ben Mills",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ciclosporin-A-from-xtal-3D-bs-17.png",
+"file": "ciclosporin-2.jpg"
+}
+],
+"halogen": [
+{
+"w": 960,
+"h": 720,
+"caption": "A halogen lamp alight.",
+"date": "",
+"author": "CoolKoon",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Halogen_lamp_operating.jpg",
+"file": "halogen.jpg"
+}
+],
+"laserdiode": [
+{
+"w": 914,
+"h": 1000,
+"caption": "A laser diode in its metal can, switched on.",
+"date": "",
+"author": "Mar11",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Metal_covered_Laser_diode_switched_on.jpg",
+"file": "laserdiode.jpg"
+},
+{
+"w": 960,
+"h": 856,
+"caption": "A laser diode with its case removed.",
+"date": "19 June 2012",
+"author": "John Maushammer",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Laser_diode_with_the_case_and_window_removed-powered_off.jpg",
+"file": "laserdiode-2.jpg"
+}
+],
+"gif": [
+{
+"w": 960,
+"h": 960,
+"caption": "A 256-colour palette in a GIF image.",
+"date": "",
+"author": "Cuddlyable3",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:GIFPAL.png",
+"file": "gif.jpg"
+}
+],
+"torpedo": [
+{
+"w": 960,
+"h": 708,
+"caption": "The mechanism of a Whitehead torpedo, drawn by Louis Poyet in 1891.",
+"date": "1891",
+"author": "Louis Poyet",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Torpille_Whitehead.jpg",
+"file": "torpedo.jpg"
+},
+{
+"w": 960,
+"h": 448,
+"caption": "A Mark III Whitehead torpedo fired from the dock at Goat Island, Newport.",
+"date": "",
+"author": "United States Navy",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Mark_III_Whitehead_Torpedo_fired_from_East_Dock%2C_Goat_Island%2C_Newport_Torpedo_Station%2C_Rhode_Island%2C_1894..jpg",
+"file": "torpedo-2.jpg"
+}
+],
+"tatra77": [
+{
+"w": 960,
+"h": 729,
+"caption": "A Tatra 77 at the Berlin motor show.",
+"date": "8 March 1934",
+"author": "Josef Ganz",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Tatra_77_at_motorshow.jpg",
+"file": "tatra77.jpg"
+},
+{
+"w": 960,
+"h": 576,
+"caption": "A Tatra 77A.",
+"date": "",
+"author": "AlfvanBeem",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tatra_77A_dutch_licence_registration_AM-44-01_pic10.JPG",
+"file": "tatra77-2.jpg"
+}
+],
+"zero": [
+{
+"w": 960,
+"h": 640,
+"caption": "A wrecked Zero in the jungle on Peleliu.",
+"date": "1 April 2016",
+"author": "Luka Peternel",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mitsubishi-A6M-Zero-Peleliu-2016-Luka-Peternel.jpg",
+"file": "zero.jpg"
+}
+],
+"mercurylamp": [
+{
+"w": 960,
+"h": 582,
+"caption": "A later mercury-vapor lamp of 125 watts with a phosphor coating.",
+"date": "29 August 2009",
+"author": "Kukdide",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mercury_vapor_lamp_125_watts.jpg",
+"file": "mercurylamp.jpg"
+},
+{
+"w": 583,
+"h": 1000,
+"caption": "A 175-watt mercury-vapor lamp.",
+"date": "",
+"author": "Tylercat5",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:MV_Lamp_175_W.JPG",
+"file": "mercurylamp-2.jpg"
+}
+],
+"uber": [
+{
+"w": 960,
+"h": 640,
+"caption": "An Uber taxi in Tomsk, Russia.",
+"date": "1 May 2020",
+"author": "Ilya Plekhanov",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Uber_taxi_in_Tomsk_01.jpg",
+"file": "uber.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Uber's offices in San Francisco.",
+"date": "17 July 2020",
+"author": "HaeB",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Uber_offices%2C_Mission_Bay_%28July_2020%29_-2.jpg",
+"file": "uber-2.jpg"
+}
+],
+"scanner": [
+{
+"w": 960,
+"h": 588,
+"caption": "The circuit boards of a later handheld barcode scanner.",
+"date": "3 October 2008",
+"author": "Martin Camenzind",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:CCD-Barcode-Scanner.jpg",
+"file": "scanner.jpg"
+}
+],
+"packet": [
+{
+"w": 483,
+"h": 1000,
+"caption": "The first Interface Message Processor, the packet switch of the ARPANET.",
+"date": "",
+"author": "Steve Jurvetson",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:ARPANET_first_router_2.jpg",
+"file": "packet.jpg"
+},
+{
+"w": 960,
+"h": 643,
+"caption": "The front panel of the first Interface Message Processor.",
+"date": "",
+"author": "FastLizard4",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Interface_Message_Processor_Front_Panel.jpg",
+"file": "packet-2.jpg"
+}
+],
+"mrna": [
+{
+"w": 649,
+"h": 1000,
+"caption": "A vial of the Pfizer–BioNTech COVID-19 vaccine.",
+"date": "",
+"author": "Arne Müseler",
+"licence": "CC BY-SA 3.0 de",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+"page": "https://commons.wikimedia.org/wiki/File:Covid19_vaccine_biontech_pfizer_3.jpg",
+"file": "mrna.jpg"
+}
+],
+"nipkow": [
+{
+"w": 960,
+"h": 852,
+"caption": "A later mechanical television set built around a spinning disc.",
+"date": "14 June 2009",
+"author": "G1MFG",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Colour_Televisor.JPG",
+"file": "nipkow.jpg"
+}
+],
+"imagenet": [
+{
+"w": 673,
+"h": 1000,
+"caption": "Fei-Fei Li speaking in 2017.",
+"date": "8 June 2017",
+"author": "ITU Pictures",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fei-Fei_Li_at_AI_for_Good_2017.jpg",
+"file": "imagenet.jpg"
+}
+],
+"dns": [
+{
+"w": 960,
+"h": 720,
+"caption": "Paul Mockapetris.",
+"date": "",
+"author": "Jordiipa",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Paul_Mockapetris.JPG",
+"file": "dns.jpg"
+}
+],
+"napster": [
+{
+"w": 938,
+"h": 1000,
+"caption": "Shawn Fanning.",
+"date": "",
+"author": "Joi Ito",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:ShawnFanningJI3.jpg",
+"file": "napster.jpg"
+}
+],
+"whatsapp": [
+{
+"w": 750,
+"h": 1000,
+"caption": "Jan Koum in 2014.",
+"date": "25 February 2014",
+"author": "Dan Taylor, Tech.eu",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Jan_Koum_-_Whatsapp_-_4_Years_from_Now_%2812791516533%29.jpg",
+"file": "whatsapp.jpg"
+}
+],
+"leblanc": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A statue of Nicolas Leblanc at the Conservatoire national des arts et métiers, Paris.",
+"date": "",
+"author": "MOSSOT",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Nicolas_Leblanc_-_CNAM.jpg",
+"file": "leblanc.jpg"
+}
+],
+"mark1": [
+{
+"w": 960,
+"h": 634,
+"caption": "A replica of the Manchester Baby, the machine the Mark 1 grew from.",
+"date": "",
+"author": "Parrot of Doom",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:SSEM_Manchester_museum.jpg",
+"file": "mark1.jpg"
+}
+],
+"skype": [
+{
+"w": 960,
+"h": 640,
+"caption": "Niklas Zennström in 2016.",
+"date": "5 December 2016",
+"author": "TechCrunch",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Niklas_Zennstrom_TC_2016.jpg",
+"file": "skype.jpg"
+}
+],
+"search": [
+{
+"w": 960,
+"h": 668,
+"caption": "Larry Page and Sergey Brin in 2003.",
+"date": "September 2003",
+"author": "Ehud Kenan",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Google_page_brin.jpg",
+"file": "search.jpg"
 }
 ]
 };
