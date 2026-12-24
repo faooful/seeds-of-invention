@@ -13984,5 +13984,628 @@
    "page": "https://commons.wikimedia.org/wiki/File:Freewheelandhub.jpg",
    "file": "freewheel.jpg"
   }
+ ],
+ "bismarck": [
+  {
+   "w": 960,
+   "h": 634,
+   "caption": "Bismarck at sea in May 1941, seen from the cruiser Prinz Eugen.",
+   "date": "May 1941",
+   "author": "Lagemann, Bundesarchiv",
+   "licence": "CC BY-SA 3.0 de",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1989-012-03%2C_Schlachtschiff_Bismarck_in_der_Ostsee.jpg",
+   "file": "bismarck.jpg"
+  }
+ ],
+ "hood": [
+  {
+   "w": 960,
+   "h": 612,
+   "caption": "HMS Hood on 17 March 1924.",
+   "date": "17 March 1924",
+   "author": "Allan C. Green",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:HMS_Hood_%2851%29_-_March_17%2C_1924.jpg",
+   "file": "hood.jpg"
+  }
+ ],
+ "nimitz": [
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "USS Nimitz with her air wing on deck, 2009.",
+   "date": "29 July 2009",
+   "author": "United States Navy",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:USS_Nimitz_%28CVN-68%29.jpg",
+   "file": "nimitz.jpg"
+  },
+  {
+   "w": 960,
+   "h": 773,
+   "caption": "Nimitz and the British carrier HMS Ark Royal at Norfolk, Virginia, in 1978.",
+   "date": "1978",
+   "author": "U.S. Navy",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:HMS_Ark_Royal_USS_Nimitz_Norfolk1_1978.jpeg",
+   "file": "nimitz-2.jpg"
+  }
+ ],
+ "beagle": [
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "HMS Beagle at Tierra del Fuego, painted by Conrad Martens, the ship's artist.",
+   "date": "1832–1836",
+   "author": "Conrad Martens",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:HMS_Beagle_by_Conrad_Martens.jpg",
+   "file": "beagle.jpg"
+  }
+ ],
+ "garratt": [
+  {
+   "w": 960,
+   "h": 254,
+   "caption": "A later Garratt: a South African class NG G16, in a Beyer, Peacock works picture.",
+   "date": "about 1939",
+   "author": "Beyer, Peacock and Company",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Class_NG_G16_no._NG115.jpg",
+   "file": "garratt.jpg"
+  }
+ ],
+ "shay": [
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "A later Shay, the Sonora, at work on a tourist line in California in 2006.",
+   "date": "6 October 2006",
+   "author": "lmcelhiney",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:-7_Shay_Sonora_Class_C.JPG",
+   "file": "shay.jpg"
+  },
+  {
+   "w": 960,
+   "h": 639,
+   "caption": "A preserved Shay at Williams, Arizona. The row of upright cylinders drives a geared shaft along one side.",
+   "date": "17 August 2017",
+   "author": "NearEMPTiness",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Shay_No_5_steam_locomotive_in_Williams%2C_Arizona_%2804%29.jpg",
+   "file": "shay-2.jpg"
+  }
+ ],
+ "l0": [
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "A five-car L0 train on test at Yamanashi in 2013.",
+   "date": "5 September 2013",
+   "author": "Saruno Hirobano",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Series_L0.JPG",
+   "file": "l0.jpg"
+  },
+  {
+   "w": 960,
+   "h": 648,
+   "caption": "A seven-car L0 train on the Yamanashi test track in 2014.",
+   "date": "8 August 2014",
+   "author": "Hisagi",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:JR_Central_SCMaglev_L0_Series_Shinkansen_201408081002.jpg",
+   "file": "l0-2.jpg"
+  }
+ ],
+ "ktx": [
+  {
+   "w": 960,
+   "h": 553,
+   "caption": "A later KTX train, the Korean-built KTX-Sancheon, in 2014.",
+   "date": "2 December 2014",
+   "author": "Minseong Kim",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:KTX-Sancheon.jpg",
+   "file": "ktx.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A KTX-Sancheon on the line in 2009.",
+   "date": "1 July 2009",
+   "author": "G43",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Korail_KTX-2.jpg",
+   "file": "ktx-2.jpg"
+  }
+ ],
+ "simplon": [
+  {
+   "w": 960,
+   "h": 679,
+   "caption": "The entrance on the Swiss side at Brig, with both tubes, in 2010.",
+   "date": "18 July 2010",
+   "author": "Armin Kübelbeck",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Simplontunnel_01.jpg",
+   "file": "simplon.jpg"
+  }
+ ],
+ "hoosac": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The east portal of the Hoosac Tunnel in 2024.",
+   "date": "18 May 2024",
+   "author": "Ilia2011",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Hoosac_Tunnel_2024.jpg",
+   "file": "hoosac.jpg"
+  }
+ ],
+ "pontcysyllte": [
+  {
+   "w": 960,
+   "h": 708,
+   "caption": "A narrowboat crossing the aqueduct in its iron trough.",
+   "date": "30 June 2008",
+   "author": "Adrian Pingstone",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Pontcysyllte_aqueduct_arp.jpg",
+   "file": "pontcysyllte.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The piers seen from the valley floor.",
+   "date": "14 May 2005",
+   "author": "Akke Monasso",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:WalesC0047.jpg",
+   "file": "pontcysyllte-2.jpg"
+  }
+ ],
+ "modela": [
+  {
+   "w": 960,
+   "h": 718,
+   "caption": "A 1928 Ford Model A phaeton.",
+   "date": "8 June 2024",
+   "author": "MercurySable99",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:1928_Ford_Phaeton%2C_front_right%2C_06-08-2024.jpg",
+   "file": "modela.jpg"
+  },
+  {
+   "w": 960,
+   "h": 796,
+   "caption": "A 1928 Model A Tudor sedan.",
+   "date": "11 July 2004",
+   "author": "Richard Smith",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:1928_Model_A_Ford.jpg",
+   "file": "modela-2.jpg"
+  }
+ ],
+ "rangerover": [
+  {
+   "w": 960,
+   "h": 580,
+   "caption": "A 1973 Range Rover.",
+   "date": "1 July 2018",
+   "author": "Vauxford",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:1973_Land_Rover_Range_Rover_3.5.jpg",
+   "file": "rangerover.jpg"
+  },
+  {
+   "w": 960,
+   "h": 543,
+   "caption": "A 1972 Range Rover.",
+   "date": "2 October 2010",
+   "author": "OSX",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:1972_Range_Rover_3-door_wagon_%282010-10-02%29_02.jpg",
+   "file": "rangerover-2.jpg"
+  }
+ ],
+ "model3": [
+  {
+   "w": 960,
+   "h": 439,
+   "caption": "A 2019 Tesla Model 3.",
+   "date": "2 November 2019",
+   "author": "Vauxford",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:2019_Tesla_Model_3_Performance_AWD_Front.jpg",
+   "file": "model3.jpg"
+  },
+  {
+   "w": 960,
+   "h": 639,
+   "caption": "The revised Model 3 of 2023.",
+   "date": "28 April 2024",
+   "author": "Alexander-93",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Tesla_Model_3_%282023%29_Autofr%C3%BChling_Ulm_IMG_9282.jpg",
+   "file": "model3-2.jpg"
+  }
+ ],
+ "hondainsight": [
+  {
+   "w": 960,
+   "h": 490,
+   "caption": "A first-generation Honda Insight from 2000.",
+   "date": "30 July 2021",
+   "author": "Vauxford",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:2000_Honda_Insight_1.0_Front.jpg",
+   "file": "hondainsight.jpg"
+  },
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "The first-generation Insight from the side.",
+   "date": "2 June 2008",
+   "author": "dave_7",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:HondaInsight.jpg",
+   "file": "hondainsight-2.jpg"
+  }
+ ],
+ "mirai": [
+  {
+   "w": 960,
+   "h": 474,
+   "caption": "A first-generation Toyota Mirai in 2018.",
+   "date": "11 November 2018",
+   "author": "M 93",
+   "licence": "CC BY-SA 3.0 de",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+   "page": "https://commons.wikimedia.org/wiki/File:Toyota_Mirai_%E2%80%93_Frontansicht%2C_11._November_2018%2C_D%C3%BCsseldorf.jpg",
+   "file": "mirai.jpg"
+  },
+  {
+   "w": 960,
+   "h": 490,
+   "caption": "The later second-generation Mirai, 2021.",
+   "date": "26 September 2021",
+   "author": "Alexander Migl",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Toyota_Mirai_%28JPD20%29_IMG_5303.jpg",
+   "file": "mirai-2.jpg"
+  }
+ ],
+ "lambretta": [
+  {
+   "w": 960,
+   "h": 702,
+   "caption": "A later model: a 1966 Lambretta Li 125 Special.",
+   "date": "4 February 2018",
+   "author": "hongsta",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:1966_Innocenti_Lambretta_Li125_Special_Metallic_Blue_1.jpg",
+   "file": "lambretta.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A Lambretta 150 of the 1960s.",
+   "date": "19 June 2012",
+   "author": "Tprof",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Innocenti-Lambretta-150LI-1963.jpg",
+   "file": "lambretta-2.jpg"
+  }
+ ],
+ "bf109": [
+  {
+   "w": 960,
+   "h": 664,
+   "caption": "A Bf 109 in flight in 1943.",
+   "date": "1943",
+   "author": "Hebenstreit, Bundesarchiv",
+   "licence": "CC BY-SA 3.0 de",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-662-6659-37%2C_Flugzeug_Messerschmitt_Me_109.jpg",
+   "file": "bf109.jpg"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A Bf 109 E in the RAF Museum, 2016.",
+   "date": "28 May 2016",
+   "author": "Alan Wilson",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Messerschmitt_Bf109E-4-B_%E2%80%984101_-_Black_12%E2%80%99_%28DG200%29_%2833115891765%29.jpg",
+   "file": "bf109-2.jpg"
+  }
+ ],
+ "dc10": [
+  {
+   "w": 960,
+   "h": 576,
+   "caption": "A Continental Airlines DC-10.",
+   "date": "",
+   "author": "Danielkang7744",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Continental_Airlines_DC-10.jpg",
+   "file": "dc10.jpg"
+  }
+ ],
+ "tristar": [
+  {
+   "w": 960,
+   "h": 648,
+   "caption": "A Delta Air Lines TriStar landing in 1998.",
+   "date": "30 January 1998",
+   "author": "Aero Icarus",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:11df_-_Delta_Air_Lines_Lockheed_L-1011_TriStar_1%3B_N1732D%40FLL%3B30.01.1998_%285016025629%29.jpg",
+   "file": "tristar.jpg"
+  },
+  {
+   "w": 960,
+   "h": 523,
+   "caption": "A new TriStar at the Palmdale plant in 1974, before delivery.",
+   "date": "August 1974",
+   "author": "Piergiuliano Chesi",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Pacific_Southwest_Airlines_L-1011_N1079.jpg",
+   "file": "tristar-2.jpg"
+  }
+ ],
+ "a350": [
+  {
+   "w": 960,
+   "h": 630,
+   "caption": "The first A350 makes a low pass over Toulouse on the day of its first flight.",
+   "date": "14 June 2013",
+   "author": "Don-vip",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:A350_First_Flight_-_Low_pass_02.jpg",
+   "file": "a350.jpg"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "An A350 at the Farnborough air show in 2014.",
+   "date": "16 July 2014",
+   "author": "Steve Lynes",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:EGLF_-_Airbus_A350-941_-_F-WZNW.jpg",
+   "file": "a350-2.jpg"
+  }
+ ],
+ "bac111": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A British United One-Eleven at Gatwick in 1966.",
+   "date": "14 May 1966",
+   "author": "Ken Fielding",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:G-ASJI_1_One-Eleven_201_British_United_LGW_14MAY66_%286785552209%29.jpg",
+   "file": "bac111.jpg"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A later One-Eleven 500 of TAROM, 1995.",
+   "date": "2 October 1995",
+   "author": "Aero Icarus",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:TAROM_BAC_1-11-500%3B_YR-BCI%40ZRH%3B02.10.1995_%288353902456%29.jpg",
+   "file": "bac111-2.jpg"
+  }
+ ],
+ "f35": [
+  {
+   "w": 960,
+   "h": 689,
+   "caption": "An F-35A of the US Air Force in 2013.",
+   "date": "15 May 2013",
+   "author": "US Air Force, Master Sgt. Donald R. Allen",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:F-35A_flight_%28cropped%29.jpg",
+   "file": "f35.jpg"
+  },
+  {
+   "w": 960,
+   "h": 768,
+   "caption": "The X-35B demonstrator in 2001, which showed the vertical landing system.",
+   "date": "11 July 2001",
+   "author": "US Air Force, Tom Reynolds",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:X-35B_Edwards.jpg",
+   "file": "f35-2.jpg"
+  }
+ ],
+ "nc4": [
+  {
+   "w": 960,
+   "h": 730,
+   "caption": "The NC-4 being taken apart for shipment home after the crossing.",
+   "date": "2 June 1919",
+   "author": "G.F.Matthews",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:NC-4_Dismantling_landscape.jpg",
+   "file": "nc4.jpg"
+  }
+ ],
+ "globalflyer": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "GlobalFlyer coming in to land at the Kennedy Space Center in 2006.",
+   "date": "12 January 2006",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Globalflyer_landing_cropped.jpg",
+   "file": "globalflyer.jpg"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "GlobalFlyer on display in 2015.",
+   "date": "7 May 2015",
+   "author": "Alan Wilson",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Scaled_Composites_Virgin_Atlantic_Global_Flyer_%E2%80%98N277SF%E2%80%99_%2851219806695%29.jpg",
+   "file": "globalflyer-2.jpg"
+  }
+ ],
+ "helios": [
+  {
+   "w": 960,
+   "h": 634,
+   "caption": "Helios over the Pacific on a test flight in 2001.",
+   "date": "14 July 2001",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Helios_in_flight.jpg",
+   "file": "helios.jpg"
+  },
+  {
+   "w": 960,
+   "h": 676,
+   "caption": "Pathfinder Plus and the Helios Prototype on the ramp at NASA Dryden.",
+   "date": "14 October 1999",
+   "author": "NASA/Tom Tschida",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Pathfinder_Plus_and_Helios_Prototype_at_Dryden.jpg",
+   "file": "helios-2.jpg"
+  }
+ ],
+ "redstone": [
+  {
+   "w": 781,
+   "h": 1000,
+   "caption": "A Redstone lifts off from Cape Canaveral in 1958.",
+   "date": "17 September 1958",
+   "author": "US Army",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Redstone_09.jpg",
+   "file": "redstone.jpg"
+  },
+  {
+   "w": 780,
+   "h": 1000,
+   "caption": "A Redstone on the pad at Cape Canaveral.",
+   "date": "16 May 1958",
+   "author": "NASA Marshall Space Flight Center",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:PGM-11_Redstone_RS-1002.jpg",
+   "file": "redstone-2.jpg"
+  }
+ ],
+ "atlasrocket": [
+  {
+   "w": 309,
+   "h": 1000,
+   "caption": "A later Atlas E missile on display near San Diego.",
+   "date": "13 October 2009",
+   "author": "EricDBier",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Atlas_2E_Ballistic_Missile.jpg",
+   "file": "atlasrocket.jpg"
+  }
+ ],
+ "proton": [
+  {
+   "w": 687,
+   "h": 1000,
+   "caption": "A Proton-K launches the Zvezda module of the International Space Station.",
+   "date": "12 July 2000",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Proton_Zvezda_crop.jpg",
+   "file": "proton.jpg"
+  }
+ ],
+ "ariane5": [
+  {
+   "w": 800,
+   "h": 1000,
+   "caption": "The Ariane 5 that launched the James Webb Space Telescope, on the pad.",
+   "date": "23 December 2021",
+   "author": "NASA / Chris Gunn",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Ariane_5_with_James_Webb_Space_Telescope_Prelaunch_%2851773093465%29.jpg",
+   "file": "ariane5.jpg"
+  }
+ ],
+ "sls": [
+  {
+   "w": 667,
+   "h": 1000,
+   "caption": "The Space Launch System lifts off with Artemis II.",
+   "date": "1 April 2026",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Artemis_II_launch_%28SLS_MAF_20260401_ArtemisIILaunch_02%29_crop.jpg",
+   "file": "sls.jpg"
+  },
+  {
+   "w": 757,
+   "h": 1000,
+   "caption": "The Artemis II rocket on its mobile launcher.",
+   "date": "30 March 2026",
+   "author": "NASA / Bill Ingalls",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Artemis_II_Preflight_%28NHQ202603300013%29.jpg",
+   "file": "sls-2.jpg"
+  }
  ]
 }

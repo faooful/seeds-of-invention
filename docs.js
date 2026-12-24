@@ -13750,6 +13750,440 @@ window.MORE={
 "Commons"
 ]
 ],
+"bismarck": [
+[
+"Wikidata record Q150857",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q150857",
+"Wikidata"
+],
+[
+"Bismarck (ship, 1939)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Bismarck_%28ship%2C_1939%29",
+"Commons"
+]
+],
+"hood": [
+[
+"Wikidata record Q220239",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q220239",
+"Wikidata"
+],
+[
+"HMS Hood (ship, 1920)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:HMS_Hood_%28ship%2C_1920%29",
+"Commons"
+]
+],
+"nimitz": [
+[
+"Wikidata record Q463161",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q463161",
+"Wikidata"
+],
+[
+"USS Nimitz (CVN-68)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:USS_Nimitz_%28CVN-68%29",
+"Commons"
+]
+],
+"beagle": [
+[
+"Wikidata record Q35926",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q35926",
+"Wikidata"
+],
+[
+"HMS Beagle (ship, 1820)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:HMS_Beagle_%28ship%2C_1820%29",
+"Commons"
+]
+],
+"garratt": [
+[
+"Wikidata record Q376055",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q376055",
+"Wikidata"
+],
+[
+"Garratt locomotives",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Garratt_locomotives",
+"Commons"
+]
+],
+"shay": [
+[
+"Wikidata record Q2070019",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2070019",
+"Wikidata"
+],
+[
+"Shay locomotives",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Shay_locomotives",
+"Commons"
+]
+],
+"l0": [
+[
+"Wikidata record Q197658",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q197658",
+"Wikidata"
+],
+[
+"Shinkansen L0",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Shinkansen_L0",
+"Commons"
+]
+],
+"ktx": [
+[
+"Wikidata record Q167674",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q167674",
+"Wikidata"
+],
+[
+"Korea Train Express",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Korea_Train_Express",
+"Commons"
+]
+],
+"simplon": [
+[
+"Wikidata record Q599515",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q599515",
+"Wikidata"
+],
+[
+"Simplon tunnel",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Simplon_tunnel",
+"Commons"
+]
+],
+"hoosac": [
+[
+"Wikidata record Q1466913",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1466913",
+"Wikidata"
+],
+[
+"Hoosac Tunnel",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Hoosac_Tunnel",
+"Commons"
+]
+],
+"pontcysyllte": [
+[
+"Wikidata record Q158822",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q158822",
+"Wikidata"
+],
+[
+"Pontcysyllte Aqueduct",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Pontcysyllte_Aqueduct",
+"Commons"
+]
+],
+"modela": [
+[
+"Wikidata record Q515001",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q515001",
+"Wikidata"
+],
+[
+"Ford Model A (1928-1929)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Ford_Model_A_%281928-1929%29",
+"Commons"
+]
+],
+"rangerover": [
+[
+"Wikidata record Q5257063",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5257063",
+"Wikidata"
+],
+[
+"Range Rover Classic",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Range_Rover_Classic",
+"Commons"
+]
+],
+"model3": [
+[
+"Wikidata record Q7705507",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7705507",
+"Wikidata"
+],
+[
+"Tesla Model 3",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Tesla_Model_3",
+"Commons"
+]
+],
+"hondainsight": [
+[
+"Wikidata record Q853280",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q853280",
+"Wikidata"
+],
+[
+"Honda Insight",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Honda_Insight",
+"Commons"
+]
+],
+"mirai": [
+[
+"Wikidata record Q18353760",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q18353760",
+"Wikidata"
+],
+[
+"Toyota Mirai",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Toyota_Mirai",
+"Commons"
+]
+],
+"lambretta": [
+[
+"Wikidata record Q1412490",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1412490",
+"Wikidata"
+],
+[
+"Lambretta scooters",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Lambretta_scooters",
+"Commons"
+]
+],
+"bf109": [
+[
+"Wikidata record Q155639",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q155639",
+"Wikidata"
+],
+[
+"Messerschmitt Bf 109",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Messerschmitt_Bf_109",
+"Commons"
+]
+],
+"dc10": [
+[
+"Wikidata record Q208075",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q208075",
+"Wikidata"
+],
+[
+"McDonnell Douglas DC-10",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:McDonnell_Douglas_DC-10",
+"Commons"
+]
+],
+"tristar": [
+[
+"Wikidata record Q852",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q852",
+"Wikidata"
+],
+[
+"Lockheed TriStar",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Lockheed_TriStar",
+"Commons"
+]
+],
+"a350": [
+[
+"Wikidata record Q6484",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6484",
+"Wikidata"
+],
+[
+"Airbus A350",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Airbus_A350",
+"Commons"
+]
+],
+"bac111": [
+[
+"Wikidata record Q6504",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6504",
+"Wikidata"
+],
+[
+"BAC 1-11",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:BAC_1-11",
+"Commons"
+]
+],
+"f35": [
+[
+"Wikidata record Q29261",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q29261",
+"Wikidata"
+],
+[
+"Lockheed Martin F-35 Lightning II",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Lockheed_Martin_F-35_Lightning_II",
+"Commons"
+]
+],
+"nc4": [
+[
+"Wikidata record Q13458934",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13458934",
+"Wikidata"
+],
+[
+"Curtiss NC-4",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Curtiss_NC-4",
+"Commons"
+]
+],
+"globalflyer": [
+[
+"Wikidata record Q1500715",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1500715",
+"Wikidata"
+],
+[
+"GlobalFlyer",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:GlobalFlyer",
+"Commons"
+]
+],
+"helios": [
+[
+"Wikidata record Q1353965",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1353965",
+"Wikidata"
+],
+[
+"AeroVironment Helios Prototype",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:AeroVironment_Helios_Prototype",
+"Commons"
+]
+],
+"redstone": [
+[
+"Wikidata record Q400515",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q400515",
+"Wikidata"
+],
+[
+"PGM-11 Redstone",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:PGM-11_Redstone",
+"Commons"
+]
+],
+"atlasrocket": [
+[
+"Wikidata record Q7578232",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7578232",
+"Wikidata"
+],
+[
+"SM-65 Atlas",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:SM-65_Atlas",
+"Commons"
+]
+],
+"proton": [
+[
+"Wikidata record Q249231",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q249231",
+"Wikidata"
+],
+[
+"Proton (rocket)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Proton_%28rocket%29",
+"Commons"
+]
+],
+"ariane5": [
+[
+"Wikidata record Q18532",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q18532",
+"Wikidata"
+],
+[
+"Ariane 5",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Ariane_5",
+"Commons"
+]
+],
+"sls": [
+[
+"Wikidata record Q64127",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q64127",
+"Wikidata"
+],
+[
+"Space Launch System",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Space_Launch_System",
+"Commons"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
