@@ -590,6 +590,25 @@ Models were made smaller for the web. three.js in `vendor/` is MIT licensed, cop
 - Keck telescopes: The Keck telescopes: twin domes and one 36-piece mirror. Seeds of Invention, made for this site.
 - DART: DART about to strike the moonlet Dimorphos. Seeds of Invention, made for this site.
 - BBC Micro: The BBC Micro. Seeds of Invention, made for this site.
+- Osborne 1: The Osborne 1, a portable computer the size of a suitcase. Seeds of Invention, made for this site.
+- Apple Lisa: The Apple Lisa and its mouse. Seeds of Invention, made for this site.
+- Tetris: Tetris, on a Soviet computer terminal, with its falling pieces. Seeds of Invention, made for this site.
+- Raspberry Pi: The Raspberry Pi Model B. Seeds of Invention, made for this site.
+- Google Maps: A web map on a screen, and the pin that marks a place. Seeds of Invention, made for this site.
+- Twitter: A short public post, sent out from a phone. Seeds of Invention, made for this site.
+- WhatsApp: A phone chat, with ticks to show a message has arrived. Seeds of Invention, made for this site.
+- Internet Relay Chat: A chat channel on a university terminal. Seeds of Invention, made for this site.
+- Bulletin board system: A home computer answering calls as a bulletin board. Seeds of Invention, made for this site.
+- Ceefax: A teletext page on a 1970s television. Seeds of Invention, made for this site.
+- Touch-tone dialling: A push-button telephone. Seeds of Invention, made for this site.
+- Automatic telephone exchange: A Strowger switch: it climbs and turns to find a line. Seeds of Invention, made for this site.
+- Baudot code: Baudot's five-key telegraph keyboard. Seeds of Invention, made for this site.
+- Heliograph: Mance's heliograph, flashing sunlight in Morse. Seeds of Invention, made for this site.
+- Pneumatic tube: A pneumatic tube station and its message capsules. Seeds of Invention, made for this site.
+- RFID tag: An RFID tag answering a reader. Seeds of Invention, made for this site.
+- Smart card: A smart card and the chip beneath its gold contacts. Seeds of Invention, made for this site.
+- RISC: A RISC processor: few instructions, simple blocks, one per tick. Seeds of Invention, made for this site.
+- Suspension bridge: James Finley's chain suspension bridge of 1801. Seeds of Invention, made for this site.
 - Turbinia: Turbinia, the first steam turbine ship. Seeds of Invention, made for this site.
 - HMS Dreadnought: HMS Dreadnought. Seeds of Invention, made for this site.
 - Cutty Sark: The clipper Cutty Sark. Seeds of Invention, made for this site.
