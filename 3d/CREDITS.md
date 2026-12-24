@@ -566,3 +566,30 @@ Models were made smaller for the web. three.js in `vendor/` is MIT licensed, cop
 - Nitroglycerin: Nitroglycerin in a flask kept cold on ice. Seeds of Invention, made for this site.
 - Guncotton: Guncotton: cotton, acid and a flash of flame. Seeds of Invention, made for this site.
 - Smokeless powder: Smokeless powder and a rifle cartridge, cut open. Seeds of Invention, made for this site.
+- Turbinia: Turbinia, the first steam turbine ship. Seeds of Invention, made for this site.
+- HMS Dreadnought: HMS Dreadnought. Seeds of Invention, made for this site.
+- Cutty Sark: The clipper Cutty Sark. Seeds of Invention, made for this site.
+- Caravel: A Portuguese caravel with lateen sails. Seeds of Invention, made for this site.
+- Viking longship: A Viking longship under sail. Seeds of Invention, made for this site.
+- Junk: A Chinese junk. Seeds of Invention, made for this site.
+- Gloire: Gloire, the first ocean-going ironclad. Seeds of Invention, made for this site.
+- USS Monitor: USS Monitor and its turning gun turret. Seeds of Invention, made for this site.
+- HMS Argus: HMS Argus, the first flat-topped aircraft carrier. Seeds of Invention, made for this site.
+- RMS Titanic: RMS Titanic. Seeds of Invention, made for this site.
+- SS Sirius: The paddle steamer Sirius. Seeds of Invention, made for this site.
+- Smeaton's lighthouse: Smeaton's Eddystone Lighthouse. Seeds of Invention, made for this site.
+- Bridgewater Canal: The Bridgewater Canal crossing the Irwell on its aqueduct. Seeds of Invention, made for this site.
+- Omnibus: A horse-drawn omnibus. Seeds of Invention, made for this site.
+- Pedal velocipede: A Michaux velocipede, pedalled at the front wheel. Seeds of Invention, made for this site.
+- Derailleur gears: A rear derailleur moving the chain between cogs. Seeds of Invention, made for this site.
+- Cat's eye: A cat's eye road stud. Seeds of Invention, made for this site.
+- Disc brake: A disc brake: pads squeeze a spinning steel disc. Seeds of Invention, made for this site.
+- Citroën DS: The Citroën DS. Seeds of Invention, made for this site.
+- Mini: The first Mini. Seeds of Invention, made for this site.
+- Electric locomotive: Siemens's electric locomotive of 1879 and its benches. Seeds of Invention, made for this site.
+- TGV: The first TGV, in its orange livery. Seeds of Invention, made for this site.
+- Mallard: The locomotive Mallard, the fastest under steam. Seeds of Invention, made for this site.
+- First non-stop Atlantic flight: Alcock and Brown's Vickers Vimy. Seeds of Invention, made for this site.
+- Harrier jump jet: A Harrier jump jet hovering. Seeds of Invention, made for this site.
+- Boeing 737: An early Boeing 737. Seeds of Invention, made for this site.
+- Airbus A380: The Airbus A380. Seeds of Invention, made for this site.
