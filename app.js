@@ -29,7 +29,7 @@ const read=()=>{
  const[v,r,s]=location.hash.slice(1).split("-");
  at.view=v==="roots"?"tree":VIEWS[v]?v:"tree";
  if(v==="roots")mode.tree="from";else if(v==="tree")mode.tree="to";
- at.root=by[r]?r:"all";at.sel=by[s]?s:null;
+ at.root=by[r]?r:"all";at.sel=by[s]||Past.by[s]?s:null;
  render();
 };
 
@@ -108,7 +108,7 @@ const HATCH=`<defs>${stroke("hatch",["#eceae2","#f6f4ee","#bdbab0"])}${CRAYON.ma
 // taps, for either kind of tree
 const listen=svg=>{
  const hub=()=>go({sel:at.root==="all"?null:at.root});
- cam?.off();cam=camera(svg,$("cam"),{min:.06,max:5,onZoom:k=>{fan?.zoomed?.(k);cull(svg)}});
+ cam?.off();cam=camera(svg,$("cam"),{min:.06,max:5,onZoom:k=>{fan?.zoomed?.(k);cull(svg);Past.follow()}});
  svg.addEventListener("click",e=>{const w=e.target.closest("[data-i]");if(w)return pick(fan.list[w.dataset.i]);if(e.target.closest(".hub"))return hub();if(at.sel)go({sel:null})});
  svg.addEventListener("keydown",e=>{if(e.key!=="Enter"&&e.key!==" ")return;const w=e.target.closest("[data-i]");if(w){e.preventDefault();pick(fan.list[w.dataset.i])}else if(e.target.closest(".hub")){e.preventDefault();hub()}});
 };
@@ -178,9 +178,9 @@ let chosen=null;
 const pick=k=>{chosen=k;go({sel:k.id})};
 // opening view: labels at reading size. Fit view: the whole fan
 const home=(fly,all)=>{
- const f=fan,W=innerWidth-(at.sel&&!narrow()?414:0),H=innerHeight,put=fly?cam.fly:cam.set;
+ const f=fan,ev=Past.showing(),W=innerWidth-(at.sel&&!narrow()?414:0),H=innerHeight*(ev&&narrow()?.4:1),put=fly?cam.fly:cam.set;
  if(f.all){const pts=[[-96,-96],[96,96],[0,-f.R],...f.list.flatMap(k=>{const r=radii(k)[1];return[k.a,(k.a+k.b)/2,k.b].map(a=>[r*Math.cos(a),r*Math.sin(a)])})],xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]);
-  const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys),top=70,low=narrow()?130:76;
+  const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys),top=70,low=ev&&narrow()?16:f.all?narrow()?194:164:narrow()?130:76;
   const k=Math.min(1.15,(W-20)/(x1-x0),(H-top-low)/(y1-y0));return put(W/2-(x0+x1)/2*k,top+(H-top-low)/2-(y0+y1)/2*k,k)}
  if(f.wide){const xs=[-HUB,HUB,...f.list.flatMap(k=>{const r=HUB+8+k.depth*RING;return[k.a,k.b].map(a=>r*Math.cos(a))})],tall=Math.max(HUB,...f.list.map(k=>HUB+8+k.depth*RING));
   const lo=Math.min(...xs),hi=Math.max(...xs),k=Math.min(1.25,(W-60)/(hi-lo),(H-190)/(tall+HUB));put(W/2-(lo+hi)/2*k,H-100-HUB*k,k)}
@@ -188,13 +188,15 @@ const home=(fly,all)=>{
   if(all){const k=Math.min(1,(W-24)/(f.R+HUB),(H-190)/(2*f.R*Math.sin(Math.min(1.4,(f.list.length?Math.max(...f.list.map(q=>Math.abs(Math.sin(q.a))),...f.list.map(q=>Math.abs(Math.sin(q.b)))):1)))));put(side+s*(12+HUB*k),cy,k)}
   else put(f.list.length?side+s*(10+HUB):W/2,cy,1)}
 };
-const mark=()=>{
- const svg=$("fan");if(!svg)return;
+const mark=still=>{
+ const svg=$("fan");if(!svg)return;svg.classList.remove("by-event");
+ if(Past.showing()){chosen=null;threads();return}
  if(!at.sel||at.sel===at.root){svg.classList.remove("picked");chosen=null;threads();return}
  if(!chosen||chosen.id!==at.sel||!fan.list.includes(chosen))chosen=fan.list.find(k=>k.id===at.sel&&!k.myth)||fan.list.find(k=>k.id===at.sel)||null;
  svg.classList.toggle("picked",!!chosen);threads();if(!chosen)return;
  const key=chosen.trail.join(),kin=fan.all&&new Set([at.sel,...Tree.reach(at.sel,"before"),...Tree.reach(at.sel)]);
  const ps=parts(svg);fan.list.forEach((k,i)=>{const on=kin?kin.has(k.id):key===k.trail.join()||key.startsWith(k.trail.join()+","),p=ps[i];p.w.classList.toggle("off",!on);p.t.classList.toggle("off",!on);p.s?.classList.toggle("off",!on)});
+ if(still===true)return;
  // bring the chosen part into the space the card leaves free
  const a=(chosen.a+chosen.b)/2,r=radii(chosen)[0]+fan.ring/2,k=Math.max(cam.k,narrow()?.9:.8);
  const fx=narrow()?innerWidth/2:(innerWidth-414)/2,fy=narrow()?innerHeight*.23+16:innerHeight*.45;
@@ -204,6 +206,7 @@ const mark=()=>{
 /* ---- detail card ---- */
 const linkRow=(e,other,side)=>{const n=by[other];return`<div class="lk${e.kind==="myth"?" un":""}"><button data-sel="${n.id}" aria-hidden="true" tabindex="-1">${thumb(n)}</button><button class="nm" data-sel="${n.id}">${esc(n.name)}<small>${esc(n.date)}</small></button><p class="tx"><b>${KIND_TEXT[side][e.kind]}</b>${esc(e.text)}</p></div>`};
 const drawCard=()=>{
+ if(Past.showing()){card.hidden=false;if(card.dataset.id!==at.sel){card.innerHTML=Past.card(at.sel);card.scrollTop=0;card.dataset.id=at.sel}return}
  const n=at.sel&&by[at.sel];card.hidden=!n;if(!n){card.dataset.id="";return}
  const same=card.dataset.id===n.id;if(!same)tab="story";card.dataset.id=n.id;
  const pre=Tree.before(n.id),post=Tree.after(n.id);
@@ -214,7 +217,7 @@ const drawCard=()=>{
   const fwd=at.root==="all"||mode.tree==="to";if(t&&(at.root!=="all"||t.trail.length>1)){const ids=at.root==="all"?t.trail:[at.root,...t.trail],seq=fwd?ids:[...ids].reverse();route=`<div class="route" aria-label="The route">${seq.map(i=>i===n.id?`<strong>${esc(by[i].name)}</strong>`:`<button data-sel="${i}">${esc(by[i].name)}</button>`).join(`<span aria-hidden="true">›</span>`)}</div>`}
   const e=t?.edge;
   body=route+`${pics(n).length?`<div class="strip">${pics(n).map((p,i)=>`<button data-box="${n.id}" data-i2="${i}" aria-label="See larger: ${esc(p.caption)}">${print(n,p)}</button>`).join("")}</div>`:""}<p class="tale">${esc(n.line)}</p><dl class="facts">${FACTS[n.id][2].map(([l,t])=>`<dt>${esc(l)}</dt><dd>${esc(t)}</dd>`).join("")}<dt>On the map</dt><dd>${esc(place(n))}. ${esc(FACTS[n.id][1][1])}.</dd></dl>`+(e?`<h3>${fwd?"How "+esc(by[e.from].name)+" led here":"How it led to "+esc(by[e.to].name)}</h3><p>${esc(e.text)}</p>${e.kind==="myth"?'<p class="note">Often linked, not proven.</p>':""}`:"")
-  +(post.length?`<h3>What came next</h3><div class="chain">${post.map(q=>`<button data-sel="${q.to}">${thumb(by[q.to])}${esc(by[q.to].name)}</button>`).join("")}</div>`:"");
+  +Past.part(n.id)+(post.length?`<h3>What came next</h3><div class="chain">${post.map(q=>`<button data-sel="${q.to}">${thumb(by[q.to])}${esc(by[q.to].name)}</button>`).join("")}</div>`:"");
  }else if(tab==="links")body=(pre.length?`<h3>What led to it</h3>${pre.map(e=>linkRow(e,e.from,"before")).join("")}`:"")+(post.length?`<h3>What it led to</h3>${post.map(e=>linkRow(e,e.to,"after")).join("")}`:"");
  else{const F=FACTS[n.id],pages=[...new Set([wiki(F[0]),...F[2].filter(f=>f[2]).map(f=>wiki(f[2])),...(F[1][2]?[wiki(F[1][2])]:[]),...pre.map(e=>e.src),...post.map(e=>e.src)])];
   body=`<div style="margin-top:18px">${pages.map(u=>`<a class="src" href="${esc(u)}" target="_blank" rel="noopener"><span>${esc(decodeURIComponent(u.split("/").pop()).replace(/_/g," "))}</span><span>Wikipedia</span></a>`).join("")}</div>${[["Original documents",DOCS[n.id]],["Elsewhere",(window.MORE||{})[n.id]]].map(([h,rows])=>(rows||[]).length?`<h3>${h}</h3>${rows.map(([t,sub,u,k])=>`<a class="src" href="${esc(u)}" target="_blank" rel="noopener"><span>${esc(t)}<br><small>${esc(sub)}</small></span><span>${esc(k||"Patent")}</span></a>`).join("")}`:"").join("")}<p class="note">The facts, the place and the links on this card were read on these pages in December 2026.</p>${pics(n).length?`<h3>Pictures</h3>${pics(n).map(p=>`<a class="src" href="${esc(p.page)}" target="_blank" rel="noopener"><span>${esc(p.caption)}<br><small>${esc([p.author,p.licence].filter(Boolean).join(", "))}</small></span></a>`).join("")}`:""}`}
@@ -273,6 +276,7 @@ const home2=(fly,all)=>{const W=innerWidth,H=innerHeight,put=fly?cam.fly:cam.set
  else{const k=all||W/H<2.08?Math.min(W/1000,H/480)*1:W/1000;const q=narrow()?k:Math.max(W/1000,H/480);put((W-1000*q)/2,(H-480*q)/2,q)}};
 
 /* ---- frame ---- */
+let wasEvent=false;
 const render=()=>{
  closeMenu();
  const key=[at.view,at.view==="tree"?at.root+(at.root==="all"?[era,field]:steps):at.view==="places"?[era,field]:at.view==="summary"?"":field,mode[at.view],narrow()].join();
@@ -288,9 +292,11 @@ const render=()=>{
   tools.innerHTML=at.view==="tree"&&!all?`<button class="pill" id="steps" aria-haspopup="menu">${icon("M8 2l6 3-6 3-6-3zM2 8l6 3 6-3M2 11l6 3 6-3")}${(n=>`${n} step${n===1?"":"s"}`)(Math.min(steps,deep(at.root,mode.tree)))}${icon("M4 6l4 4 4-4")}</button>${zoomPills}`:pickable?`<button class="pill" id="era" aria-haspopup="menu">${ERAS[era][0]}${icon("M4 6l4 4 4-4")}</button>${zoomPills}`:"";
   if(at.view==="tree")drawTree();else if(at.view==="places")drawMap();else{cam?.off();cam=null;view.className="";view.innerHTML=pages[at.view]();view.scrollTop=0}
  }
- if(at.view==="tree"){const had=!!chosen;mark();if(!at.sel&&had&&!fresh)home(true)}else{chosen=null;if(at.view==="places"&&!fresh)cam.redo()}
+ if(at.view==="tree"){const had=!!chosen||wasEvent;mark();if(Past.showing()&&at.root==="all"||!at.sel&&had&&!fresh)home(!fresh)}else{chosen=null;if(at.view==="places"&&!fresh)cam.redo()}
+ wasEvent=Past.showing();
  drawCard();
  document.body.classList.toggle("has-card",!!at.sel);
+ Past.sync();
 };
 
 /* ---- menus, search, drawings ---- */
@@ -340,6 +346,7 @@ addEventListener("keydown",e=>{
  if((e.metaKey||e.ctrlKey)&&e.key==="k"){e.preventDefault();showFinder()}
  if(e.key==="Escape"&&!document.querySelector("dialog[open]")){if(!menu.hidden){closeMenu();opener?.focus?.()}else if(at.sel)go({sel:null})}
 });
+Past.ready({at,go,by,esc,icon,X,ink,rings:RINGS,thumb,narrow,parts,fan:()=>fan,cam:()=>cam,remark:()=>mark(true),moved:()=>!!cam?.moved});
 addEventListener("hashchange",read);
 let was=innerWidth;addEventListener("resize",()=>{if(innerWidth===was)return;was=innerWidth;drawn="";render()});
 read();

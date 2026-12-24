@@ -2,6 +2,8 @@
 
 A visual explorer of 502 inventions and what they went on to help invent.
 
+A strip along the tree shows 51 historical events and the inventions that had a hand in them. Rest the pointer on one, or tap it, to draw the links.
+
 - Explorer: https://faooful.github.io/seeds-of-invention/
 - Paths and Trails preview: https://faooful.github.io/seeds-of-invention/paths/
 
