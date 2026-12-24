@@ -11398,5 +11398,512 @@ window.PHOTOS={
 "page": "https://commons.wikimedia.org/wiki/File:Apple_Newton_MessagePad_100_with_stylus.jpg",
 "file": "newton.jpg"
 }
+],
+"queenmary": [
+{
+"w": 960,
+"h": 720,
+"caption": "A model of RMS Queen Mary at the Glasgow Transport Museum.",
+"date": "2 March 2007",
+"author": "Hugh Llewelyn",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:RMS_Queen_Mary_%281936%29_%2851022313917%29.jpg",
+"file": "queenmary.jpg"
+}
+],
+"warrior": [
+{
+"w": 960,
+"h": 621,
+"caption": "HMS Warrior with the tide in.",
+"date": "June 2009",
+"author": "Geni",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:HMS_warriorjune20092.jpg",
+"file": "warrior.jpg"
+}
+],
+"fram": [
+{
+"w": 960,
+"h": 736,
+"caption": "Fram under sail in Antarctic waters on Amundsen's South Pole expedition.",
+"date": "December 1911",
+"author": "Unknown author",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Amundsen-Fram.jpg",
+"file": "fram.jpg"
+}
+],
+"qe2": [
+{
+"w": 960,
+"h": 640,
+"caption": "Queen Elizabeth 2 as a floating hotel in Dubai.",
+"date": "5 March 2020",
+"author": "Balou46, cropped by HefePine23",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:VAE-dubai-QE_II_cropped.jpg",
+"file": "qe2.jpg"
+}
+],
+"pscomet": [
+{
+"w": 874,
+"h": 1000,
+"caption": "A replica of PS Comet in Port Glasgow town centre.",
+"date": "25 October 2005",
+"author": "Dave Souza",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:PS_Comet_replica.jpg",
+"file": "pscomet.jpg"
+}
+],
+"archimedes": [
+{
+"w": 960,
+"h": 779,
+"caption": "Archimedes with Smith's screw propeller, on her trip from Gravesend to Portsmouth.",
+"date": "1839",
+"author": "Charles Rosenberg, after William John Huggins",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:The_Archimedes%2C_fitted_with_Mr._F.P._Smith%27s_Patent_Screw_Propeller_-_off_The_Nore%2C_on_her_trip_from_Gravesend_to_Portsmouth_-_May_14th_1839_RMG_PY8879.jpg",
+"file": "archimedes.jpg"
+}
+],
+"turtle": [
+{
+"w": 755,
+"h": 1000,
+"caption": "A full-size cutaway model of Turtle at the Royal Navy Submarine Museum.",
+"date": "May 2008",
+"author": "Geni",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Turtle_model_at_the_Royal_navy_submarine_museum.jpg",
+"file": "turtle.jpg"
+}
+],
+"hunley": [
+{
+"w": 960,
+"h": 344,
+"caption": "H. L. Hunley, painted by Conrad Wise Chapman.",
+"date": "1864",
+"author": "Conrad Wise Chapman",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Conrad_Wise_Chapman_-_Submarine_Torpedo_Boat_H.L._Hunley%2C_Dec._6%2C_1863_%28cropped%29.jpg",
+"file": "hunley.jpg"
+}
+],
+"enterprise": [
+{
+"w": 960,
+"h": 686,
+"caption": "USS Enterprise under way in the Atlantic.",
+"date": "14 June 2004",
+"author": "U.S. Navy, Rob Gaston",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:USS_Enterprise_%28CVN-65%29_underway_in_the_Atlantic_Ocean_on_14_June_2004_%28040614-N-0119G-020%29.jpg",
+"file": "enterprise.jpg"
+}
+],
+"johnbull": [
+{
+"w": 960,
+"h": 528,
+"caption": "John Bull, photographed in the 1920s.",
+"date": "1925",
+"author": "National Photo Company Collection",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:%22John_Bull%22_first_locomotive_LCCN2016839120_%28cropped%29.tif",
+"file": "johnbull.jpg"
+}
+],
+"catchme": [
+{
+"w": 960,
+"h": 540,
+"caption": "A replica of Catch Me Who Can at the Dutch railway museum in Utrecht.",
+"date": "30 July 2014",
+"author": "Maurits90",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Catch_Me_Who_Can_Nederlands_Spoorwegmuseum.jpg",
+"file": "catchme.jpg"
+}
+],
+"flyinghamburger": [
+{
+"w": 960,
+"h": 672,
+"caption": "The Flying Hamburger at a Berlin station.",
+"date": "1933",
+"author": "Unknown author",
+"licence": "CC BY-SA 3.0 de",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+"page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-14151%2C_%22Fliegender_Hamburger%22%2C_DRG_778.jpg",
+"file": "flyinghamburger.jpg"
+}
+],
+"parismetro": [
+{
+"w": 960,
+"h": 640,
+"caption": "The Art Nouveau entrance to Abbesses station.",
+"date": "15 July 2022",
+"author": "Arthur Weidmann",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Edicule_Abbesses_1.jpg",
+"file": "parismetro.jpg"
+}
+],
+"towersubway": [
+{
+"w": 960,
+"h": 699,
+"caption": "Inside the Tower Subway carriage, in an engraving of the time.",
+"date": "1870",
+"author": "Unknown author",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Tower_subway_carriage.jpg",
+"file": "towersubway.jpg"
+}
+],
+"planet": [
+{
+"w": 960,
+"h": 930,
+"caption": "A working replica of Planet in Manchester.",
+"date": "9 November 2006",
+"author": "G-Man",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Planet_replica.jpg",
+"file": "planet.jpg"
+}
+],
+"landrover": [
+{
+"w": 960,
+"h": 666,
+"caption": "HUE 166, the first pre-production Land Rover, of 1948.",
+"date": "15 December 2017",
+"author": "DeFacto",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Land_Rover_Series_I_1948_%28HUE_166%29.jpg",
+"file": "landrover.jpg"
+}
+],
+"lohnerporsche": [
+{
+"w": 960,
+"h": 641,
+"caption": "A Lohner–Porsche racing car with Ferdinand Porsche in the passenger seat.",
+"date": "1902",
+"author": "Unknown author",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Lohner_Porsche.jpg",
+"file": "lohnerporsche.jpg"
+}
+],
+"jamaiscontente": [
+{
+"w": 960,
+"h": 640,
+"caption": "A replica of La Jamais Contente at the Paris Motor Show.",
+"date": "2 October 2018",
+"author": "Alexander Migl",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Jamais_Contente_%281899%29_Replique%2C_Paris_Motor_Show_2018%2C_IMG_0467.jpg",
+"file": "jamaiscontente.jpg"
+}
+],
+"routemaster": [
+{
+"w": 960,
+"h": 626,
+"caption": "RM8, the first production Routemaster, at a bus rally.",
+"date": "18 June 1995",
+"author": "Murgatroyd49",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:RM8_AEC_Routemaster.jpg",
+"file": "routemaster.jpg"
+}
+],
+"rickshaw": [
+{
+"w": 960,
+"h": 620,
+"caption": "A rickshaw puller in Hanoi, from an early postcard.",
+"date": "early 20th century",
+"author": "Unknown author",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Hano%C3%AF_-_Conducteur_de_Pousse-Pousse.jpg",
+"file": "rickshaw.jpg"
+}
+],
+"autorickshaw": [
+{
+"w": 960,
+"h": 638,
+"caption": "An auto rickshaw in New Delhi.",
+"date": "6 May 2014",
+"author": "Biswarup Ganguly",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bajaj_RE_4S_CNG_-_Three-wheeler_-_New_Delhi_2014-05-06_0889_%28cropped%29.JPG",
+"file": "autorickshaw.jpg"
+}
+],
+"rollerskate": [
+{
+"w": 960,
+"h": 583,
+"caption": "James Plimpton's four-wheeled roller skate prototype, made between 1863 and 1866, a century after Merlin's.",
+"date": "8 November 2019",
+"author": "Bruce McArthur DDS",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Plimpton_Roller_Skate_prototype-between_1863_and_1866-at_National_Museum_of_Roller_Skating-by_Bruce_McArthur.jpg",
+"file": "rollerskate.jpg"
+}
+],
+"dox": [
+{
+"w": 960,
+"h": 562,
+"caption": "The Dornier Do X flying boat.",
+"date": "January 1932",
+"author": "Unknown author",
+"licence": "CC BY-SA 3.0 de",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+"page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-12963%2C_Flugboot_%22Do_X%22.jpg",
+"file": "dox.jpg"
+}
+],
+"vs300": [
+{
+"w": 960,
+"h": 714,
+"caption": "The Sikorsky VS-300 in flight, on floats.",
+"date": "",
+"author": "Unknown author",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Igor_Sikorsky_300.jpg",
+"file": "vs300.jpg"
+}
+],
+"r4": [
+{
+"w": 960,
+"h": 586,
+"caption": "A Sikorsky R-4 hovering.",
+"date": "about 1946",
+"author": "United States Army Air Forces",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sikorsky_R-4_USAAF.jpg",
+"file": "r4.jpg"
+}
+],
+"v1": [
+{
+"w": 960,
+"h": 596,
+"caption": "A cutaway drawing of a V-1 showing fuel tanks, warhead and engine.",
+"date": "",
+"author": "U.S. Air Force",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:V-1_cutaway.jpg",
+"file": "v1.jpg"
+}
+],
+"tu104": [
+{
+"w": 960,
+"h": 609,
+"caption": "An Aeroflot Tupolev Tu-104A at Arlanda airport, Stockholm.",
+"date": "July 1972",
+"author": "Lars Söderström",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Aeroflot_Tupolev_Tu-104A_at_Arlanda%2C_July_1972.jpg",
+"file": "tu104.jpg"
+}
+],
+"caravelle": [
+{
+"w": 669,
+"h": 1000,
+"caption": "A Caravelle of Air Toulouse at Dublin airport.",
+"date": "February 1993",
+"author": "Ardfern",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Air_Toulouse_%28F-BMKS%29%2C_Dublin%2C_February_1993_%2802%29.jpg",
+"file": "caravelle.jpg"
+}
+],
+"an225": [
+{
+"w": 960,
+"h": 684,
+"caption": "The An-225 carrying the Soviet shuttle Buran on its back.",
+"date": "1989",
+"author": "Vasiliy Koba",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Antonov_An-225_with_Soviet_space_shuttle_Buran_on_top.jpeg",
+"file": "an225.jpg"
+}
+],
+"rutanvoyager": [
+{
+"w": 960,
+"h": 753,
+"caption": "Voyager circling before landing at Edwards Air Force Base at the end of its flight round the world.",
+"date": "23 December 1986",
+"author": "NASA, Thomas Harrop",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Voyager_aircraft_return_from_non-stop_trip_around_the_world_%28EC87-0029-02%29.jpg",
+"file": "rutanvoyager.jpg"
+}
+],
+"r34": [
+{
+"w": 960,
+"h": 663,
+"caption": "R34 at Roosevelt Field, New York, after crossing the Atlantic.",
+"date": "July 1919",
+"author": "U.S. Department of the Army",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:R-34_Roosevelt_Field.jpg",
+"file": "r34.jpg"
+}
+],
+"quatorzebis": [
+{
+"w": 960,
+"h": 662,
+"caption": "The 14-bis of Alberto Santos-Dumont.",
+"date": "1906",
+"author": "Jules Beau",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:14-bis_de_Alberto_Santos_Dumont.jpg",
+"file": "quatorzebis.jpg"
+}
+],
+"b314": [
+{
+"w": 960,
+"h": 540,
+"caption": "A Boeing 314 Clipper in flight.",
+"date": "about 1941",
+"author": "Boeing Aircraft",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Boeing_314_Clipper-cropped.jpg",
+"file": "b314.jpg"
+}
+],
+"breitling": [
+{
+"w": 750,
+"h": 1000,
+"caption": "The Breitling Orbiter 3 balloon on show in the Gasometer Oberhausen.",
+"date": "8 August 2004",
+"author": "Raimond Spekking",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Breitling_Orbiter_3.jpg",
+"file": "breitling.jpg"
+}
+],
+"blackberry": [
+{
+"w": 960,
+"h": 691,
+"caption": "A BlackBerry 950, an early model introduced in 1998 as the Inter@ctive Pager 950.",
+"date": "8 April 2019",
+"author": "Ruben de Rijcke",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:RIM_BlackBerry_950.jpg",
+"file": "blackberry.jpg"
+}
+],
+"oculus": [
+{
+"w": 960,
+"h": 641,
+"caption": "The Oculus Rift development kit.",
+"date": "9 December 2013",
+"author": "Sebastian Stabinger",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Oculus_Rift_-_Developer_Version_-_Front.jpg",
+"file": "oculus.jpg"
+}
+],
+"thinkpad": [
+{
+"w": 960,
+"h": 720,
+"caption": "Two later ThinkPads, closed.",
+"date": "5 December 2011",
+"author": "Robert Kloosterhuis",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:ThinkPad_X220_closed%2C_x201_on_top.jpg",
+"file": "thinkpad.jpg"
+}
+],
+"qwerty": [
+{
+"w": 960,
+"h": 943,
+"caption": "A Remington No. 2 typewriter of 1878, the machine that made the layout popular.",
+"date": "27 March 2024",
+"author": "Martin Howard",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Remington_2_typewriter_%28Martin_Howard_Collection%29.jpg",
+"file": "qwerty.jpg"
+}
+],
+"sunglasses": [
+{
+"w": 960,
+"h": 720,
+"caption": "A woman wearing sunglasses.",
+"date": "20 October 2016",
+"author": "Allef Vinicius seteales",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Allef_Vinicius_2016-10-20_%28Unsplash%29_%28cropped%29.jpg",
+"file": "sunglasses.jpg"
+}
 ]
 };

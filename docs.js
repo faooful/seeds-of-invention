@@ -12200,6 +12200,588 @@ window.MORE={
 "Commons"
 ]
 ],
+"queenmary": [
+[
+"Wikidata record Q752939",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q752939",
+"Wikidata"
+],
+[
+"IMO 5287938",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:IMO_5287938",
+"Commons"
+]
+],
+"warrior": [
+[
+"Wikidata record Q609925",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q609925",
+"Wikidata"
+],
+[
+"HMS Warrior (ship, 1860)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:HMS_Warrior_%28ship%2C_1860%29",
+"Commons"
+]
+],
+"fram": [
+[
+"Wikidata record Q110283",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q110283",
+"Wikidata"
+],
+[
+"Fram (ship, 1892)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Fram_%28ship%2C_1892%29",
+"Commons"
+]
+],
+"qe2": [
+[
+"Wikidata record Q1244204",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1244204",
+"Wikidata"
+],
+[
+"IMO 6725418",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:IMO_6725418",
+"Commons"
+]
+],
+"pscomet": [
+[
+"Wikidata record Q7120817",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7120817",
+"Wikidata"
+],
+[
+"Comet (ship, 1812)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Comet_%28ship%2C_1812%29",
+"Commons"
+]
+],
+"archimedes": [
+[
+"Wikidata record Q4070765",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4070765",
+"Wikidata"
+],
+[
+"Archimedes (ship, 1838)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Archimedes_%28ship%2C_1838%29",
+"Commons"
+]
+],
+"turtle": [
+[
+"Wikidata record Q758540",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q758540",
+"Wikidata"
+],
+[
+"Bushnell Turtle (submarine, 1775)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Bushnell_Turtle_%28submarine%2C_1775%29",
+"Commons"
+]
+],
+"hunley": [
+[
+"Wikidata record Q539614",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q539614",
+"Wikidata"
+],
+[
+"H. L. Hunley (submarine, 1863)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:H._L._Hunley_%28submarine%2C_1863%29",
+"Commons"
+]
+],
+"enterprise": [
+[
+"Wikidata record Q204342",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q204342",
+"Wikidata"
+],
+[
+"USS Enterprise (CVN-65)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:USS_Enterprise_%28CVN-65%29",
+"Commons"
+]
+],
+"johnbull": [
+[
+"Wikidata record Q1081474",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1081474",
+"Wikidata"
+],
+[
+"John Bull locomotive",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:John_Bull_locomotive",
+"Commons"
+]
+],
+"catchme": [
+[
+"Wikidata record Q440620",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q440620",
+"Wikidata"
+]
+],
+"flyinghamburger": [
+[
+"Wikidata record Q638825",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q638825",
+"Wikidata"
+],
+[
+"DRG Class 877",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:DRG_Class_877",
+"Commons"
+]
+],
+"parismetro": [
+[
+"Wikidata record Q50716",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q50716",
+"Wikidata"
+],
+[
+"Paris Metro",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Paris_Metro",
+"Commons"
+]
+],
+"towersubway": [
+[
+"Wikidata record Q1726282",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1726282",
+"Wikidata"
+],
+[
+"Tower Subway",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Tower_Subway",
+"Commons"
+]
+],
+"planet": [
+[
+"Wikidata record Q2295942",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2295942",
+"Wikidata"
+],
+[
+"Planet (locomotive)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Planet_%28locomotive%29",
+"Commons"
+]
+],
+"landrover": [
+[
+"Wikidata record Q1000300",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1000300",
+"Wikidata"
+],
+[
+"Land Rover Series",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Land_Rover_Series",
+"Commons"
+]
+],
+"lohnerporsche": [
+[
+"Wikidata record Q1042023",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1042023",
+"Wikidata"
+],
+[
+"Lohner Porsche",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Lohner_Porsche",
+"Commons"
+]
+],
+"jamaiscontente": [
+[
+"Wikidata record Q256146",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q256146",
+"Wikidata"
+],
+[
+"La Jamais Contente",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:La_Jamais_Contente",
+"Commons"
+]
+],
+"routemaster": [
+[
+"Wikidata record Q938552",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q938552",
+"Wikidata"
+],
+[
+"AEC Routemaster",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:AEC_Routemaster",
+"Commons"
+]
+],
+"rickshaw": [
+[
+"Wikidata record Q182634",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q182634",
+"Wikidata"
+],
+[
+"Rickshaws",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Rickshaws",
+"Commons"
+]
+],
+"autorickshaw": [
+[
+"Wikidata record Q59720",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q59720",
+"Wikidata"
+],
+[
+"Auto-rickshaws",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Auto-rickshaws",
+"Commons"
+]
+],
+"solex": [
+[
+"Wikidata record Q1499891",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1499891",
+"Wikidata"
+],
+[
+"Velosolex",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Velosolex",
+"Commons"
+]
+],
+"rollerskate": [
+[
+"Wikidata record Q1031639",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1031639",
+"Wikidata"
+],
+[
+"Roller skates",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Roller_skates",
+"Commons"
+]
+],
+"skateboard": [
+[
+"Wikidata record Q15783",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q15783",
+"Wikidata"
+],
+[
+"Skateboards",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Skateboards",
+"Commons"
+]
+],
+"dox": [
+[
+"Wikidata record Q1245922",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1245922",
+"Wikidata"
+],
+[
+"Dornier Do X",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Dornier_Do_X",
+"Commons"
+]
+],
+"vs300": [
+[
+"Wikidata record Q976840",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q976840",
+"Wikidata"
+],
+[
+"Vought-Sikorsky VS-300",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Vought-Sikorsky_VS-300",
+"Commons"
+]
+],
+"r4": [
+[
+"Wikidata record Q564179",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q564179",
+"Wikidata"
+],
+[
+"Sikorsky R-4",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Sikorsky_R-4",
+"Commons"
+]
+],
+"v1": [
+[
+"Wikidata record Q153348",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q153348",
+"Wikidata"
+],
+[
+"V-1",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:V-1",
+"Commons"
+]
+],
+"tu104": [
+[
+"Wikidata record Q506090",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q506090",
+"Wikidata"
+],
+[
+"Tupolev Tu-104",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Tupolev_Tu-104",
+"Commons"
+]
+],
+"caravelle": [
+[
+"Wikidata record Q6503",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6503",
+"Wikidata"
+],
+[
+"Sud Aviation Caravelle",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Sud_Aviation_Caravelle",
+"Commons"
+]
+],
+"learjet": [
+[
+"Wikidata record Q1810725",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1810725",
+"Wikidata"
+],
+[
+"Learjet 23",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Learjet_23",
+"Commons"
+]
+],
+"an225": [
+[
+"Wikidata record Q178351",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q178351",
+"Wikidata"
+],
+[
+"Antonov An-225",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Antonov_An-225",
+"Commons"
+]
+],
+"rutanvoyager": [
+[
+"Wikidata record Q1431796",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1431796",
+"Wikidata"
+],
+[
+"Rutan Voyager",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Rutan_Voyager",
+"Commons"
+]
+],
+"r34": [
+[
+"Wikidata record Q2123948",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2123948",
+"Wikidata"
+],
+[
+"R34",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:R34",
+"Commons"
+]
+],
+"quatorzebis": [
+[
+"Wikidata record Q647341",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q647341",
+"Wikidata"
+],
+[
+"Santos-Dumont 14-bis",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Santos-Dumont_14-bis",
+"Commons"
+]
+],
+"b314": [
+[
+"Wikidata record Q890166",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q890166",
+"Wikidata"
+],
+[
+"Boeing 314 Clipper",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Boeing_314_Clipper",
+"Commons"
+]
+],
+"breitling": [
+[
+"Wikidata record Q2924371",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2924371",
+"Wikidata"
+],
+[
+"Breitling Orbiter 3",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Breitling_Orbiter_3",
+"Commons"
+]
+],
+"blackberry": [
+[
+"Wikidata record Q171819",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q171819",
+"Wikidata"
+],
+[
+"BlackBerry hardware",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:BlackBerry_hardware",
+"Commons"
+]
+],
+"oculus": [
+[
+"Wikidata record Q3274429",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3274429",
+"Wikidata"
+],
+[
+"Oculus Rift",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Oculus_Rift",
+"Commons"
+]
+],
+"thinkpad": [
+[
+"Wikidata record Q861126",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q861126",
+"Wikidata"
+],
+[
+"ThinkPad",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:ThinkPad",
+"Commons"
+]
+],
+"qwerty": [
+[
+"Wikidata record Q253",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q253",
+"Wikidata"
+],
+[
+"QWERTY keyboard layouts",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:QWERTY_keyboard_layouts",
+"Commons"
+]
+],
+"sunglasses": [
+[
+"Wikidata record Q217541",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q217541",
+"Wikidata"
+],
+[
+"Sunglasses",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Sunglasses",
+"Commons"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
