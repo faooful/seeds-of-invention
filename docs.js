@@ -875,6 +875,14 @@ window.DOCS={
 "Patent"
 ]
 ],
+"theremin": [
+[
+"Method of and apparatus for the generation of sounds",
+"Leo Theremin, filed 1925, granted 28 February 1928",
+"https://patents.google.com/patent/US1661058A/en",
+"Patent"
+]
+],
 "logs": [
 [
 "The Construction of the Wonderful Canon of Logarithms",
@@ -1528,6 +1536,84 @@ window.DOCS={
 "The Partnership: A History of the Apollo-Soyuz Test Project",
 "NASA, 1978",
 "https://archive.org/details/NASA_NTRS_Archive_19790001903",
+"Book"
+]
+],
+"modelt": [
+[
+"Price List of Parts and Instruction Book, Model T",
+"Ford Motor Company, 1909",
+"https://archive.org/details/ford-price-list-model-t-1909",
+"Book"
+],
+[
+"My Life and Work",
+"Henry Ford, 1922",
+"https://archive.org/details/mylifework00ford",
+"Book"
+]
+],
+"ssgb": [
+[
+"The Life of Isambard Kingdom Brunel, Civil Engineer",
+"Isambard Brunel, his son, 1870",
+"https://archive.org/details/lifeofisambardki00brunuoft",
+"Book"
+]
+],
+"mule": [
+[
+"History of the Cotton Manufacture in Great Britain",
+"Edward Baines, 1835",
+"https://archive.org/details/historyofcottonm00bainrich",
+"Book"
+]
+],
+"cokeiron": [
+[
+"Industrial Biography: Iron Workers and Tool Makers",
+"Samuel Smiles, 1863",
+"https://archive.org/details/industrialbiogra00smiluoft",
+"Book"
+]
+],
+"rabies": [
+[
+"Hydrophobia: An Account of M. Pasteur's System",
+"Louis Pasteur and Renaud Suzor, 1887",
+"https://archive.org/details/b21912117",
+"Book"
+]
+],
+"salvarsan": [
+[
+"Ueber Salvarsan",
+"Paul Ehrlich, 1911, in German",
+"https://archive.org/details/b33443051_0001",
+"Book"
+]
+],
+"reflector": [
+[
+"Opticks",
+"Isaac Newton, 1704",
+"https://archive.org/details/optickstreatise00newta",
+"Book"
+]
+],
+"magiclantern": [
+[
+"The Book of the Lantern",
+"Thomas Cradock Hepworth, 1888",
+"https://archive.org/details/bookoflanternbei00hepwrich",
+"Book"
+]
+],
+"pennyfarthing": [
+[
+"Ten Thousand Miles on a Bicycle",
+"Karl Kron, 1887",
+"https://archive.org/details/tenthousandmiles00kron",
 "Book"
 ]
 ]
@@ -6947,6 +7033,610 @@ window.MORE={
 "Lorenz cipher",
 "More pictures on Wikimedia Commons",
 "https://commons.wikimedia.org/wiki/Category:Lorenz_cipher",
+"Commons"
+]
+],
+"modelt": [
+[
+"Wikidata record Q182323",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q182323",
+"Wikidata"
+],
+[
+"Ford Model T",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Ford_Model_T",
+"Commons"
+]
+],
+"b747": [
+[
+"Wikidata record Q179",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q179",
+"Wikidata"
+],
+[
+"Boeing 747",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Boeing_747",
+"Commons"
+]
+],
+"concorde": [
+[
+"Wikidata record Q6505",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6505",
+"Wikidata"
+],
+[
+"Concorde",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Concorde",
+"Commons"
+]
+],
+"pennyfarthing": [
+[
+"Wikidata record Q1554036",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1554036",
+"Wikidata"
+],
+[
+"Penny-farthings",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Penny-farthings",
+"Commons"
+]
+],
+"ssgb": [
+[
+"Wikidata record Q744086",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q744086",
+"Wikidata"
+],
+[
+"Great Britain (ship, 1843)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Great_Britain_%28ship%2C_1843%29",
+"Commons"
+]
+],
+"canopener": [
+[
+"Wikidata record Q12714",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12714",
+"Wikidata"
+],
+[
+"Can openers",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Can_openers",
+"Commons"
+]
+],
+"flyshuttle": [
+[
+"Wikidata record Q1202252",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1202252",
+"Wikidata"
+],
+[
+"Flying shuttles",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Flying_shuttles",
+"Commons"
+]
+],
+"mule": [
+[
+"Wikidata record Q1413723",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1413723",
+"Wikidata"
+],
+[
+"Mule spinning",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Mule_spinning",
+"Commons"
+]
+],
+"powerloom": [
+[
+"Wikidata record Q1353185",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1353185",
+"Wikidata"
+],
+[
+"Power looms",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Power_looms",
+"Commons"
+]
+],
+"salvarsan": [
+[
+"Wikidata record Q410762",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q410762",
+"Wikidata"
+],
+[
+"Arsphenamine",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Arsphenamine",
+"Commons"
+]
+],
+"rabies": [
+[
+"Wikidata record Q4007169",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4007169",
+"Wikidata"
+],
+[
+"Rabies vaccines",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Rabies_vaccines",
+"Commons"
+]
+],
+"cochlear": [
+[
+"Wikidata record Q724965",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q724965",
+"Wikidata"
+],
+[
+"Cochlear implants",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Cochlear_implants",
+"Commons"
+]
+],
+"contactlens": [
+[
+"Wikidata record Q23797",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q23797",
+"Wikidata"
+],
+[
+"Contact lenses",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Contact_lenses",
+"Commons"
+]
+],
+"theremin": [
+[
+"Wikidata record Q207691",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q207691",
+"Wikidata"
+],
+[
+"Theremin",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Theremin",
+"Commons"
+]
+],
+"nipkow": [
+[
+"Wikidata record Q1137563",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1137563",
+"Wikidata"
+],
+[
+"Nipkow disks",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Nipkow_disks",
+"Commons"
+]
+],
+"phonautograph": [
+[
+"Wikidata record Q959646",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q959646",
+"Wikidata"
+],
+[
+"Phonautographs",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Phonautographs",
+"Commons"
+]
+],
+"fm": [
+[
+"Wikidata record Q1368380",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1368380",
+"Wikidata"
+]
+],
+"kindle": [
+[
+"Wikidata record Q136469",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q136469",
+"Wikidata"
+],
+[
+"Amazon Kindle",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Amazon_Kindle",
+"Commons"
+]
+],
+"ipad": [
+[
+"Wikidata record Q59802",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q59802",
+"Wikidata"
+],
+[
+"IPad (original)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:IPad_%28original%29",
+"Commons"
+]
+],
+"android": [
+[
+"Wikidata record Q94",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q94",
+"Wikidata"
+],
+[
+"Android (operating system)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Android_%28operating_system%29",
+"Commons"
+]
+],
+"arm": [
+[
+"Wikidata record Q16980",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q16980",
+"Wikidata"
+],
+[
+"ARM microprocessors",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:ARM_microprocessors",
+"Commons"
+]
+],
+"ibmpc": [
+[
+"Wikidata record Q202712",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q202712",
+"Wikidata"
+],
+[
+"IBM PC",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:IBM_PC",
+"Commons"
+]
+],
+"spacewar": [
+[
+"Wikidata record Q782919",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q782919",
+"Wikidata"
+],
+[
+"Spacewar!",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Spacewar%21",
+"Commons"
+]
+],
+"sketchpad": [
+[
+"Wikidata record Q1370184",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1370184",
+"Wikidata"
+],
+[
+"Sketchpad",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Sketchpad",
+"Commons"
+]
+],
+"imagenet": [
+[
+"Wikidata record Q24901201",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q24901201",
+"Wikidata"
+]
+],
+"alphafold": [
+[
+"Wikidata record Q60827595",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q60827595",
+"Wikidata"
+],
+[
+"AlphaFold",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:AlphaFold",
+"Commons"
+]
+],
+"chatgpt": [
+[
+"Wikidata record Q115564437",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q115564437",
+"Wikidata"
+],
+[
+"ChatGPT",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:ChatGPT",
+"Commons"
+]
+],
+"bluray": [
+[
+"Wikidata record Q47770",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q47770",
+"Wikidata"
+],
+[
+"Blu-ray Disc",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Blu-ray_Disc",
+"Commons"
+]
+],
+"euv": [
+[
+"Wikidata record Q371965",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q371965",
+"Wikidata"
+],
+[
+"Extreme ultraviolet lithography",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Extreme_ultraviolet_lithography",
+"Commons"
+]
+],
+"ligo": [
+[
+"Wikidata record Q255371",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q255371",
+"Wikidata"
+],
+[
+"LIGO",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:LIGO",
+"Commons"
+]
+],
+"eht": [
+[
+"Wikidata record Q3944788",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3944788",
+"Wikidata"
+],
+[
+"Event Horizon Telescope",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Event_Horizon_Telescope",
+"Commons"
+]
+],
+"explorer1": [
+[
+"Wikidata record Q49901",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q49901",
+"Wikidata"
+],
+[
+"Explorer 1",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Explorer_1",
+"Commons"
+]
+],
+"skylab": [
+[
+"Wikidata record Q190776",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q190776",
+"Wikidata"
+],
+[
+"Skylab (space station)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Skylab_%28space_station%29",
+"Commons"
+]
+],
+"dragon": [
+[
+"Wikidata record Q17122887",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q17122887",
+"Wikidata"
+],
+[
+"SpaceX Dragon 2",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:SpaceX_Dragon_2",
+"Commons"
+]
+],
+"starlink": [
+[
+"Wikidata record Q19867977",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q19867977",
+"Wikidata"
+],
+[
+"Starlink",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Starlink",
+"Commons"
+]
+],
+"curiosity": [
+[
+"Wikidata record Q48485",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q48485",
+"Wikidata"
+],
+[
+"Curiosity rover",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Curiosity_rover",
+"Commons"
+]
+],
+"reflector": [
+[
+"Wikidata record Q1055065",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1055065",
+"Wikidata"
+],
+[
+"Newtonian telescopes",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Newtonian_telescopes",
+"Commons"
+]
+],
+"z3": [
+[
+"Wikidata record Q222419",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q222419",
+"Wikidata"
+],
+[
+"Zuse Z3",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Zuse_Z3",
+"Commons"
+]
+],
+"windows": [
+[
+"Wikidata record Q58378",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q58378",
+"Wikidata"
+],
+[
+"Microsoft Windows 1.0",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Microsoft_Windows_1.0",
+"Commons"
+]
+],
+"magiclantern": [
+[
+"Wikidata record Q654393",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q654393",
+"Wikidata"
+],
+[
+"Magic lanterns",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Magic_lanterns",
+"Commons"
+]
+],
+"atari": [
+[
+"Wikidata record Q206261",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q206261",
+"Wikidata"
+],
+[
+"Atari 2600",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Atari_2600",
+"Commons"
+]
+],
+"gsm": [
+[
+"Wikidata record Q46904",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q46904",
+"Wikidata"
+],
+[
+"GSM Standard",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:GSM_Standard",
+"Commons"
+]
+],
+"modem": [
+[
+"Wikidata record Q5607",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5607",
+"Wikidata"
+],
+[
+"Modems",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Modems",
+"Commons"
+]
+],
+"niagara": [
+[
+"Wikidata record Q4680392",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4680392",
+"Wikidata"
+],
+[
+"Adams Power Plant Transformer House",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Adams_Power_Plant_Transformer_House",
 "Commons"
 ]
 ]

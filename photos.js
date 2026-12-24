@@ -6268,5 +6268,551 @@ window.PHOTOS={
 "page": "https://commons.wikimedia.org/wiki/File:British_Tunny_Rebuild.jpg",
 "file": "lorenz-2.jpg"
 }
+],
+"modelt": [
+{
+"w": 960,
+"h": 423,
+"caption": "The Model T touring car as drawn in Ford's first advertisement for it, in Life magazine.",
+"date": "1 October 1908",
+"author": "Ford Motor Company",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:1908_Ford_Model_T.jpg",
+"file": "modelt.jpg"
+}
+],
+"b747": [
+{
+"w": 960,
+"h": 720,
+"caption": "An Iberia Boeing 747.",
+"date": "April 1980",
+"author": "Iberia Airlines",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:B-747_Iberia.jpg",
+"file": "b747.jpg"
+}
+],
+"concorde": [
+{
+"w": 960,
+"h": 637,
+"caption": "British Airways Concorde G-BOAC.",
+"date": "May 1986",
+"author": "Eduard Marmet",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:British_Airways_Concorde_G-BOAC_03.jpg",
+"file": "concorde.jpg"
+}
+],
+"pennyfarthing": [
+{
+"w": 652,
+"h": 1000,
+"caption": "An advertisement for the Ariel, the high-wheeler patented by James Starley and William Hillman in 1870.",
+"date": "1871 to 1874",
+"author": "Unknown",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ariel_Ordinary_bicycle%2C_c._1871-1874.jpg",
+"file": "pennyfarthing.jpg"
+}
+],
+"ssgb": [
+{
+"w": 960,
+"h": 720,
+"caption": "SS Great Britain in her dry dock in Bristol.",
+"date": "Photographed 18 July 2005",
+"author": "mattbuck",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bristol_MMB_43_SS_Great_Britain.jpg",
+"file": "ssgb.jpg"
+}
+],
+"canopener": [
+{
+"w": 960,
+"h": 512,
+"caption": "A modern can opener with a cutting wheel.",
+"date": "Photographed 2010",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Kitchen-Modern-Can-Opener.jpg",
+"file": "canopener.jpg"
+}
+],
+"mule": [
+{
+"w": 960,
+"h": 758,
+"caption": "A spinning mule.",
+"date": "Photographed 2007",
+"author": "Pezzab",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mule-jenny.jpg",
+"file": "mule.jpg"
+}
+],
+"powerloom": [
+{
+"w": 766,
+"h": 1000,
+"caption": "A calico power loom, from the Textile Mercury of Manchester.",
+"date": "1892",
+"author": "Unknown",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:TM158_Strong_Calico_Loom_with_Planed_Framing_and_Catlow%27s_Patent_Dobby.png",
+"file": "powerloom.jpg"
+}
+],
+"cokeiron": [
+{
+"w": 960,
+"h": 590,
+"caption": "The old furnace at Coalbrookdale, where Abraham Darby first smelted iron with coke, now under a cover.",
+"date": "Photographed 2011",
+"author": "Helen Simonsson",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Darby_furnace_UK.jpg",
+"file": "cokeiron.jpg"
+}
+],
+"salvarsan": [
+{
+"w": 665,
+"h": 1000,
+"caption": "A Salvarsan treatment kit for syphilis, from Germany.",
+"date": "1909 to 1912",
+"author": "Wellcome Collection",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Salvarsan_treatment_kit_for_syphilis%2C_Germany%2C_1909-1912_Wellcome_L0057814.jpg",
+"file": "salvarsan.jpg"
+}
+],
+"rabies": [
+{
+"w": 960,
+"h": 712,
+"caption": "A modern rabies vaccine: powder, solvent and syringe.",
+"date": "Photographed 2021",
+"author": "Whispyhistory",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Rabies_vaccine.png",
+"file": "rabies.jpg"
+}
+],
+"cochlear": [
+{
+"w": 960,
+"h": 960,
+"caption": "How a cochlear implant sits: the sound processor outside, the implant and its electrode inside.",
+"date": "2013",
+"author": "BruceBlaus",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Blausen_0244_CochlearImplant_01.png",
+"file": "cochlear.jpg"
+}
+],
+"contactlens": [
+{
+"w": 960,
+"h": 491,
+"caption": "A contact lens from the 1950s beside one from the 1990s.",
+"date": "Photographed 2011",
+"author": "Bienengasse",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Contact-lenses-old-new.png",
+"file": "contactlens.jpg"
+}
+],
+"theremin": [
+{
+"w": 803,
+"h": 1000,
+"caption": "Alexandra Stepanoff playing the theremin on NBC Radio.",
+"date": "July 1930",
+"author": "What's On the Air Company",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Theramin-Alexandra-Stepanoff-1930.jpg",
+"file": "theremin.jpg"
+}
+],
+"phonautograph": [
+{
+"w": 960,
+"h": 775,
+"caption": "Scott's phonautograph, in its 1859 form.",
+"date": "About 1859",
+"author": "Édouard-Léon Scott de Martinville",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Phonautograph_1859.jpg",
+"file": "phonautograph.jpg"
+}
+],
+"telegraphone": [
+{
+"w": 960,
+"h": 720,
+"caption": "Poulsen's magnetic recorder of 1898, in the Brede Works museum in Denmark.",
+"date": "",
+"author": "Bitman",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Telegrafon_8154.jpg",
+"file": "telegraphone.jpg"
+}
+],
+"fm": [
+{
+"w": 818,
+"h": 1000,
+"caption": "A General Electric publicity demonstration of FM's resistance to static.",
+"date": "November 1940",
+"author": "E. W. Murtfeldt",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:GE_FM_radio_antistatic_demonstration_1940.jpg",
+"file": "fm.jpg"
+}
+],
+"kindle": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A third-generation Kindle.",
+"date": "2010",
+"author": "Jleon",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Kindle_3_by_Jleon.jpg",
+"file": "kindle.jpg"
+}
+],
+"ipad": [
+{
+"w": 818,
+"h": 1000,
+"caption": "A first-generation iPad.",
+"date": "Photographed 2011",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:IPad-WiFi-1stGen.jpg",
+"file": "ipad.jpg"
+}
+],
+"android": [
+{
+"w": 960,
+"h": 662,
+"caption": "The T-Mobile G1, or HTC Dream, running Android.",
+"date": "23 September 2008",
+"author": "Luis Alberto Arjona Chin",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:HTC_Android_T-Mobile_G1.jpg",
+"file": "android.jpg"
+}
+],
+"arm": [
+{
+"w": 960,
+"h": 638,
+"caption": "The ARM1 processor in an Acorn ARM Evaluation System.",
+"date": "Photographed 2011",
+"author": "Flibble",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Acorn-ARM-Evaluation-System.jpg",
+"file": "arm.jpg"
+}
+],
+"ibmpc": [
+{
+"w": 960,
+"h": 720,
+"caption": "Inside an IBM PC, model 5150.",
+"date": "Photographed 2016",
+"author": "okqubit.net",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ibm_5150_inthebox_edit.jpg",
+"file": "ibmpc.jpg"
+}
+],
+"spacewar": [
+{
+"w": 960,
+"h": 646,
+"caption": "Spacewar! running on the Computer History Museum's PDP-1.",
+"date": "Photographed 12 May 2007",
+"author": "Joi Ito from Inbamura, Japan",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Spacewar%21-PDP-1-20070512.jpg",
+"file": "spacewar.jpg"
+}
+],
+"sketchpad": [
+{
+"w": 960,
+"h": 696,
+"caption": "A figure from Ivan Sutherland's Sketchpad thesis: how the program stored a straight line.",
+"date": "",
+"author": "Sutherland, Ivan Edward",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sketchpad_N-Component_Element.png",
+"file": "sketchpad.jpg"
+}
+],
+"alphafold": [
+{
+"w": 960,
+"h": 615,
+"caption": "Figures from the AlphaFold 2 paper: its accuracy in the CASP14 contest, and how the network is laid out.",
+"date": "15 July 2021",
+"author": "John Jumper et al.",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:AlphaFold_2.png",
+"file": "alphafold.jpg"
+}
+],
+"bluray": [
+{
+"w": 960,
+"h": 934,
+"caption": "The data side of a Blu-ray disc.",
+"date": "",
+"author": "Cdnomad",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:BluRayDiscBack_b.jpg",
+"file": "bluray.jpg"
+}
+],
+"euv": [
+{
+"w": 960,
+"h": 815,
+"caption": "An early EUV lithography tool at Lawrence Livermore National Laboratory.",
+"date": "4 March 1998",
+"author": "Lawrence Livermore National Laboratory",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Extreme_ultraviolet_lithography_tool.jpg",
+"file": "euv.jpg"
+}
+],
+"ligo": [
+{
+"w": 960,
+"h": 640,
+"caption": "LIGO's Hanford observatory from the air.",
+"date": "2 May 2008",
+"author": "LIGO Laboratory",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:LIGO_Hanford_aerial_05.jpg",
+"file": "ligo.jpg"
+}
+],
+"eht": [
+{
+"w": 960,
+"h": 717,
+"caption": "The telescopes that made up the Event Horizon Telescope in 2019.",
+"date": "",
+"author": "D. Marrone / University of Arizona",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Event_Horizon_Telescope_Collaboration_%28testing-general-relativity-with-the-event-horizon%29.jpg",
+"file": "eht.jpg"
+}
+],
+"explorer1": [
+{
+"w": 960,
+"h": 615,
+"caption": "Explorer 1.",
+"date": "1958",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Explorer1.jpg",
+"file": "explorer1.jpg"
+}
+],
+"skylab": [
+{
+"w": 960,
+"h": 781,
+"caption": "Skylab, photographed by its last crew as they left.",
+"date": "8 February 1974",
+"author": "NASA, crew of Skylab 4",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Skylab_%28SL-4%29.jpg",
+"file": "skylab.jpg"
+}
+],
+"dragon": [
+{
+"w": 960,
+"h": 640,
+"caption": "Crew Dragon Endeavour backing away from the International Space Station.",
+"date": "2 May 2024",
+"author": "NASA Johnson Space Center",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Iss071e052057.jpg",
+"file": "dragon.jpg"
+}
+],
+"starlink": [
+{
+"w": 960,
+"h": 540,
+"caption": "A stack of Starlink satellites in orbit, before release.",
+"date": "24 May 2019",
+"author": "Official SpaceX Photos",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Starlink_Mission_%2847926144123%29.jpg",
+"file": "starlink.jpg"
+}
+],
+"curiosity": [
+{
+"w": 726,
+"h": 1000,
+"caption": "Curiosity's self-portrait at the \"Big Sky\" drilling site on Mars.",
+"date": "7 October 2015",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg",
+"file": "curiosity.jpg"
+}
+],
+"reflector": [
+{
+"w": 781,
+"h": 1000,
+"caption": "A replica of Newton's first reflecting telescope of 1668.",
+"date": "",
+"author": "The Science Museum UK",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Newton_telescope_replica_1668.jpg",
+"file": "reflector.jpg"
+}
+],
+"z3": [
+{
+"w": 960,
+"h": 720,
+"caption": "A replica of the Z3 at the Deutsches Museum in Munich.",
+"date": "Photographed 2006",
+"author": "Venusianer",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Z3_Deutsches_Museum_b.jpg",
+"file": "z3.jpg"
+}
+],
+"windows": [
+{
+"w": 960,
+"h": 525,
+"caption": "MS-DOS Executive, the main screen of Windows 1.04.",
+"date": "",
+"author": "coldacid",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:MS-DOS_Executive%2C_Windows_1.04.png",
+"file": "windows.jpg"
+}
+],
+"magiclantern": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A magic lantern.",
+"date": "Photographed 2006",
+"author": "Andrei Niemimäki",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Magic_Lantern.jpg",
+"file": "magiclantern.jpg"
+}
+],
+"atari": [
+{
+"w": 960,
+"h": 587,
+"caption": "An Atari 2600 of 1980 to 1982, with its joystick.",
+"date": "Photographed 2011",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Atari-2600-Wood-4Sw-Set.png",
+"file": "atari.jpg"
+}
+],
+"gsm": [
+{
+"w": 960,
+"h": 998,
+"caption": "First-generation GSM phones of 1991, in the Deutsches Museum in Munich.",
+"date": "Photographed 2006",
+"author": "Clemens PFEIFFER",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:GSM-Telefone-1991.jpg",
+"file": "gsm.jpg"
+}
+],
+"modem": [
+{
+"w": 946,
+"h": 1000,
+"caption": "An acoustic coupler modem, which takes a telephone handset.",
+"date": "Photographed 2008",
+"author": "secretlondon123",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Analogue_modem_-_acoustic_coupler.jpg",
+"file": "modem.jpg"
+}
+],
+"niagara": [
+{
+"w": 960,
+"h": 642,
+"caption": "The ten 5,000-horsepower Westinghouse generators at the Adams Power Plant.",
+"date": "1904",
+"author": "Westinghouse Electric & Manufacturing Company",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Westinghouse_Generators_at_Niagara_Falls.jpg",
+"file": "niagara.jpg"
+}
 ]
 };
