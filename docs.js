@@ -8824,6 +8824,90 @@ window.MORE={
 "Commons"
 ]
 ],
+"pioneer10": [
+[
+"Wikidata record Q59103",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q59103",
+"Wikidata"
+],
+[
+"Pioneer 10",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Pioneer_10",
+"Commons"
+]
+],
+"kepler": [
+[
+"Wikidata record Q47272",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q47272",
+"Wikidata"
+],
+[
+"Kepler (spacecraft)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Kepler_%28spacecraft%29",
+"Commons"
+]
+],
+"rosetta": [
+[
+"Wikidata record Q48572",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q48572",
+"Wikidata"
+],
+[
+"Rosetta (spacecraft)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Rosetta_%28spacecraft%29",
+"Commons"
+]
+],
+"ingenuity": [
+[
+"Wikidata record Q48814715",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q48814715",
+"Wikidata"
+],
+[
+"Ingenuity helicopter",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Ingenuity_helicopter",
+"Commons"
+]
+],
+"apollo11": [
+[
+"Wikidata record Q43653",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q43653",
+"Wikidata"
+],
+[
+"Apollo 11",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Apollo_11",
+"Commons"
+]
+],
+"arecibo": [
+[
+"Wikidata record Q44547",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q44547",
+"Wikidata"
+],
+[
+"Arecibo Telescope",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Arecibo_Telescope",
+"Commons"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

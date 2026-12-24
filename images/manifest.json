@@ -7598,5 +7598,70 @@
    "page": "https://commons.wikimedia.org/wiki/File:Cable_car_19_on_Hyde_Street%2C_July_2023.JPG",
    "file": "cablecar.jpg"
   }
+ ],
+ "pioneer10": [
+  {
+   "w": 772,
+   "h": 1000,
+   "caption": "Pioneer 10 in the final stage of construction at the TRW plant in California.",
+   "date": "20 December 1971",
+   "author": "NASA Ames Research Center",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Pioneer_10_Construction.jpg",
+   "file": "pioneer10.jpg"
+  }
+ ],
+ "kepler": [
+  {
+   "w": 898,
+   "h": 1000,
+   "caption": "The Kepler spacecraft being prepared for launch in Titusville, Florida.",
+   "date": "16 February 2009",
+   "author": "NASA/Troy Cryder",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Kepler_in_Astrotech%27s_Hazardous_Processing_Facility_%28KSC-2009-1645%29.jpg",
+   "file": "kepler.jpg"
+  }
+ ],
+ "ingenuity": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "Ingenuity on the surface of Mars.",
+   "date": "6 April 2021",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Mars_helicopter_on_sol_46.png",
+   "file": "ingenuity.jpg"
+  }
+ ],
+ "apollo11": [
+  {
+   "w": 960,
+   "h": 971,
+   "caption": "Buzz Aldrin on the Moon, photographed by Neil Armstrong.",
+   "date": "20 July 1969",
+   "author": "Neil A. Armstrong",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Man_on_the_Moon%2C_AS11-40-5903_%28cropped%29.jpg",
+   "file": "apollo11.jpg"
+  }
+ ],
+ "arecibo": [
+  {
+   "w": 960,
+   "h": 761,
+   "caption": "The Arecibo Observatory from the air.",
+   "date": "19 December 2012",
+   "author": "H. Schweiker/WIYN and NOAO/AURA/NSF",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Arecibo_Observatory_Aerial_View.jpg",
+   "file": "arecibo.jpg"
+  }
  ]
 }

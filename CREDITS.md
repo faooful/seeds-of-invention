@@ -608,3 +608,8 @@ The pictures were scaled down from the originals on Wikimedia Commons and from t
 - `images/catconv.jpg`: The RedBurn, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), [source](https://commons.wikimedia.org/wiki/File:Pot_catalytique_vue_de_la_structure.jpg)
 - `images/airbag.jpg`: Janipewter, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), [source](https://commons.wikimedia.org/wiki/File:Peugeot_306_airbags_deployed.jpg)
 - `images/cablecar.jpg`: Pi.1415926535, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [source](https://commons.wikimedia.org/wiki/File:Cable_car_19_on_Hyde_Street%2C_July_2023.JPG)
+- `images/pioneer10.jpg`: NASA Ames Research Center, Public domain, [source](https://commons.wikimedia.org/wiki/File:Pioneer_10_Construction.jpg)
+- `images/kepler.jpg`: NASA/Troy Cryder, Public domain, [source](https://commons.wikimedia.org/wiki/File:Kepler_in_Astrotech%27s_Hazardous_Processing_Facility_%28KSC-2009-1645%29.jpg)
+- `images/ingenuity.jpg`: NASA, Public domain, [source](https://commons.wikimedia.org/wiki/File:Mars_helicopter_on_sol_46.png)
+- `images/apollo11.jpg`: Neil A. Armstrong, Public domain, [source](https://commons.wikimedia.org/wiki/File:A_Man_on_the_Moon%2C_AS11-40-5903_%28cropped%29.jpg)
+- `images/arecibo.jpg`: H. Schweiker/WIYN and NOAO/AURA/NSF, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [source](https://commons.wikimedia.org/wiki/File:Arecibo_Observatory_Aerial_View.jpg)

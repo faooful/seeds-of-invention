@@ -499,7 +499,13 @@ window.NODES=[
 ["maglev","Maglev train",1984,"1984","People mover at Birmingham","A train held above its track by magnets instead of wheels."],
 ["catconv","Catalytic converter",1973,"1973","Eugene Houdry, then Engelhard Corporation","A canister in the exhaust that turns a car's worst fumes into less harmful gases."],
 ["airbag","Airbag",1952,"5 August 1952","John W. Hetrick","A bag that inflates in a crash to cushion the people in a car."],
-["cablecar","Cable car",1873,"2 August 1873","Andrew Smith Hallidie","Street cars hauled up steep hills by a moving cable under the road."]
+["cablecar","Cable car",1873,"2 August 1873","Andrew Smith Hallidie","Street cars hauled up steep hills by a moving cable under the road."],
+["pioneer10","Pioneer 10",1972,"Launched 3 March 1972","NASA","The first spacecraft to cross the asteroid belt and visit Jupiter."],
+["kepler","Kepler space telescope",2009,"2009","NASA","A space telescope that stared at one patch of sky to find Earth-sized planets round other stars."],
+["rosetta","Rosetta and Philae",2004,"Launched 2 March 2004","European Space Agency","The probe that orbited a comet and put the first lander on one."],
+["ingenuity","Ingenuity Mars helicopter",2021,"19 April 2021","NASA Jet Propulsion Laboratory","The first aircraft to make a powered, controlled flight on another planet."],
+["apollo11","Apollo 11",1969,"20 July 1969","NASA","The flight that first landed people on the Moon."],
+["arecibo","Arecibo Telescope",1963,"November 1963","Cornell University","A 305-metre radio dish built into a natural sinkhole."]
 ].map(([id,name,year,date,who,line])=>({id,name,year,date,who,line}));
 // from, to, kind, what happened, Wikipedia page checked in Dec 2026
 window.EDGES=[
@@ -1213,7 +1219,17 @@ window.EDGES=[
 ["magnet","maglev","part","The train is levitated by magnets rather than rolled on wheels.","Maglev"],
 ["car","catconv","need","Smog studies in Los Angeles pointed to car exhaust, and stricter rules followed.","Catalytic_converter"],
 ["car","airbag","part","It was invented specifically for use in cars.","Airbag"],
-["watt","cablecar","part","The cables were first driven by stationary steam engines.","San_Francisco_cable_car_system"]
+["watt","cablecar","part","The cables were first driven by stationary steam engines.","San_Francisco_cable_car_system"],
+["pioneer10","voyager","made","Its measurements of Jupiter's radiation and magnetic field were important in planning the Voyager programme.","Pioneer_10"],
+["ccd","kepler","part","Its camera was an array of forty-two CCDs.","Kepler_space_telescope"],
+["solar","rosetta","part","Rosetta ran on solar power. As that dwindled, its link to the lander was switched off in July 2016.","Rosetta_(spacecraft)"],
+["helicopter","ingenuity","grew","Ingenuity is an autonomous helicopter.","Ingenuity_(helicopter)"],
+["linux","ingenuity","part","Its processor runs a Linux operating system.","Ingenuity_(helicopter)"],
+["saturn","apollo11","made","A Saturn V launched it.","Apollo_11"],
+["lm","apollo11","part","Armstrong and Aldrin went down to the surface in the lunar module Eagle.","Apollo_11"],
+["agc","apollo11","part","The guidance computer fired the engine to slow the descent.","Apollo_11"],
+["radiotel","arecibo","grew","It was built mainly for radio astronomy, with one fixed dish 305 metres across.","Arecibo_Telescope"],
+["radar","arecibo","part","It carried radar transmitters for radar astronomy.","Arecibo_Telescope"]
 ].map(([from,to,kind,text,page])=>({from,to,kind,text,src:"https://en.wikipedia.org/wiki/"+page}));
 // the same kinds worded for the page of one invention ("this"), looking back or forward ("it")
 window.KIND_TEXT={
