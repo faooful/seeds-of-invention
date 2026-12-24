@@ -643,6 +643,30 @@ Models were made smaller for the web. three.js in `vendor/` is MIT licensed, cop
 - Dictaphone: A Dictaphone, which cut speech into a wax cylinder. Seeds of Invention, made for this site.
 - Podcast: A music player with earphones and a podcast on its screen. Seeds of Invention, made for this site.
 - AltaVista: A search engine: a server, its index cards and a results page. Seeds of Invention, made for this site.
+- Duralumin: A riveted duralumin girder from an airship's frame. Seeds of Invention, made for this site.
+- Wire rope: Wire rope: strands of wire twisted round a core. Seeds of Invention, made for this site.
+- Flashlight: An early tube torch, with its batteries. Seeds of Invention, made for this site.
+- Compact fluorescent lamp: A compact fluorescent lamp with its spiral tube. Seeds of Invention, made for this site.
+- Kodak Brownie: The Kodak Brownie box camera. Seeds of Invention, made for this site.
+- Camera phone: The first camera phones: front, and the lens on the back. Seeds of Invention, made for this site.
+- London sewer system: A brick sewer, egg-shaped to keep the water moving. Seeds of Invention, made for this site.
+- Plastic shopping bag: A plastic carrier bag. Seeds of Invention, made for this site.
+- Fish finger: Fish fingers, one broken open. Seeds of Invention, made for this site.
+- Tonic water: A bottle of tonic water, and a glass over ice. Seeds of Invention, made for this site.
+- Coffey still: A Coffey still: two columns that run without stopping. Seeds of Invention, made for this site.
+- TAT-1: The TAT-1 undersea cable, its layers stripped back. Seeds of Invention, made for this site.
+- Payphone: A coin telephone, with slots and a bell for each coin. Seeds of Invention, made for this site.
+- Red telephone box: The red telephone box, Giles Gilbert Scott's K2. Seeds of Invention, made for this site.
+- Stepped reckoner: Leibniz's stepped reckoner, with one stepped drum shown beside it. Seeds of Invention, made for this site.
+- Arithmometer: Thomas de Colmar's arithmometer in its wooden box. Seeds of Invention, made for this site.
+- Harvard Mark I: The Harvard Mark I, a wall of relays, dials and tape. Seeds of Invention, made for this site.
+- Atanasoff–Berry computer: The Atanasoff-Berry Computer, a desk of drums and tubes. Seeds of Invention, made for this site.
+- LEO I: LEO, the tea-shop company's computer. Seeds of Invention, made for this site.
+- PDP-1: The PDP-1, with its round screen and typewriter. Seeds of Invention, made for this site.
+- SAGE air defence system: A SAGE console, with its big round radar screen. Seeds of Invention, made for this site.
+- Atlas computer: The Atlas computer: control desk and cabinets. Seeds of Invention, made for this site.
+- HP-35: The HP-35, a scientific calculator for the pocket. Seeds of Invention, made for this site.
+- Apple Newton: The Apple Newton, written on with a pen. Seeds of Invention, made for this site.
 - Turbinia: Turbinia, the first steam turbine ship. Seeds of Invention, made for this site.
 - HMS Dreadnought: HMS Dreadnought. Seeds of Invention, made for this site.
 - Cutty Sark: The clipper Cutty Sark. Seeds of Invention, made for this site.
@@ -698,3 +722,27 @@ Models were made smaller for the web. three.js in `vendor/` is MIT licensed, cop
 - Gossamer Albatross: The Gossamer Albatross, pedalled across the Channel. Seeds of Invention, made for this site.
 - Giffard airship: Henri Giffard's steam airship. Seeds of Invention, made for this site.
 - Graf Zeppelin: The airship Graf Zeppelin. Seeds of Invention, made for this site.
+- Liberty ship: A Liberty ship, built by the thousand in the Second World War. Seeds of Invention, made for this site.
+- RMS Mauretania: The liner Mauretania, with her four funnels. Seeds of Invention, made for this site.
+- Salamanca: Salamanca, hauling itself along by a cog wheel on a rack. Seeds of Invention, made for this site.
+- Blücher: George Stephenson's Blücher, its wheels joined by cogs. Seeds of Invention, made for this site.
+- InterCity 125: The InterCity 125, a high-speed diesel train. Seeds of Invention, made for this site.
+- City and South London Railway: A City and South London Railway tube train of 1890. Seeds of Invention, made for this site.
+- Eurostar: A Eurostar high-speed train. Seeds of Invention, made for this site.
+- Nissan Leaf: The Nissan Leaf, plugged in to charge. Seeds of Invention, made for this site.
+- Radial tyre: A radial tyre, cut away layer by layer. Seeds of Invention, made for this site.
+- Windscreen wiper: A windscreen wiper clearing the rain. Seeds of Invention, made for this site.
+- Crash test dummy: A crash test dummy, belted into its seat. Seeds of Invention, made for this site.
+- Electric bicycle: An electric bicycle, with its battery and hub motor. Seeds of Invention, made for this site.
+- Bike sharing: Shared bicycles waiting at a docking station. Seeds of Invention, made for this site.
+- Junkers Ju 52: The Junkers Ju 52, with corrugated skin and three engines. Seeds of Invention, made for this site.
+- Gloster Meteor: The Gloster Meteor, Britain's first jet fighter. Seeds of Invention, made for this site.
+- Airbus A300: The Airbus A300, the first wide-body with two engines. Seeds of Invention, made for this site.
+- Boeing 777: The Boeing 777. Seeds of Invention, made for this site.
+- Bell 47: The Bell 47 helicopter, with its bubble canopy. Seeds of Invention, made for this site.
+- V-22 Osprey: The V-22 Osprey, its rotors tilted up to hover. Seeds of Invention, made for this site.
+- F-117 Nighthawk: The F-117 stealth aircraft, all flat facets. Seeds of Invention, made for this site.
+- Solar Impulse: Solar Impulse, a solar plane with wings as wide as a jumbo jet's. Seeds of Invention, made for this site.
+- B-52 Stratofortress: The B-52 Stratofortress, with eight engines. Seeds of Invention, made for this site.
+- Clipper ship: An extreme clipper ship under full sail. Seeds of Invention, made for this site.
+- Airmail by aeroplane: The biplane that flew the first airmail by aeroplane. Seeds of Invention, made for this site.
