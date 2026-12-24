@@ -13272,6 +13272,484 @@ window.MORE={
 "Commons"
 ]
 ],
+"idealx": [
+[
+"Wikidata record Q951927",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q951927",
+"Wikidata"
+],
+[
+"Ideal X (ship, 1944)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Ideal_X_%28ship%2C_1944%29",
+"Commons"
+]
+],
+"emmamaersk": [
+[
+"Wikidata record Q477173",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q477173",
+"Wikidata"
+],
+[
+"IMO 9321483",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:IMO_9321483",
+"Commons"
+]
+],
+"nssavannah": [
+[
+"Wikidata record Q1364576",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1364576",
+"Wikidata"
+],
+[
+"IMO 5314793",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:IMO_5314793",
+"Commons"
+]
+],
+"hermes": [
+[
+"Wikidata record Q596282",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q596282",
+"Wikidata"
+],
+[
+"HMS Hermes (95)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:HMS_Hermes_%2895%29",
+"Commons"
+]
+],
+"kwdg": [
+[
+"Wikidata record Q689243",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q689243",
+"Wikidata"
+],
+[
+"Kaiser Wilhelm der Grosse (ship, 1897)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Kaiser_Wilhelm_der_Grosse_%28ship%2C_1897%29",
+"Commons"
+]
+],
+"olympic": [
+[
+"Wikidata record Q321007",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q321007",
+"Wikidata"
+],
+[
+"Olympic (ship, 1911)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Olympic_%28ship%2C_1911%29",
+"Commons"
+]
+],
+"flyingcloud": [
+[
+"Wikidata record Q2022155",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2022155",
+"Wikidata"
+],
+[
+"Flying Cloud (ship, 1851)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Flying_Cloud_%28ship%2C_1851%29",
+"Commons"
+]
+],
+"gotthardbase": [
+[
+"Wikidata record Q193002",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q193002",
+"Wikidata"
+],
+[
+"Gotthard Base Tunnel",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Gotthard_Base_Tunnel",
+"Commons"
+]
+],
+"m10000": [
+[
+"Wikidata record Q888212",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q888212",
+"Wikidata"
+],
+[
+"M-10000",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:M-10000",
+"Commons"
+]
+],
+"tubeless": [
+[
+"Wikidata record Q1975676",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1975676",
+"Wikidata"
+]
+],
+"thrustssc": [
+[
+"Wikidata record Q826174",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q826174",
+"Wikidata"
+],
+[
+"ThrustSSC",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:ThrustSSC",
+"Commons"
+]
+],
+"e2839": [
+[
+"Wikidata record Q430259",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q430259",
+"Wikidata"
+],
+[
+"Gloster E.28/39",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Gloster_E.28/39",
+"Commons"
+]
+],
+"dc8": [
+[
+"Wikidata record Q223315",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q223315",
+"Wikidata"
+],
+[
+"Douglas DC-8",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Douglas_DC-8",
+"Commons"
+]
+],
+"trident": [
+[
+"Wikidata record Q1423689",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1423689",
+"Wikidata"
+],
+[
+"Hawker Siddeley Trident",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Hawker_Siddeley_Trident",
+"Commons"
+]
+],
+"b727": [
+[
+"Wikidata record Q6409",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6409",
+"Wikidata"
+],
+[
+"Boeing 727",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Boeing_727",
+"Commons"
+]
+],
+"zeppelinnt": [
+[
+"Wikidata record Q191430",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q191430",
+"Wikidata"
+],
+[
+"Zeppelin NT",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Zeppelin_NT",
+"Commons"
+]
+],
+"x43": [
+[
+"Wikidata record Q836296",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q836296",
+"Wikidata"
+],
+[
+"Boeing X-43",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Boeing_X-43",
+"Commons"
+]
+],
+"fokkerf7": [
+[
+"Wikidata record Q964770",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q964770",
+"Wikidata"
+],
+[
+"Fokker F.VII",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Fokker_F.VII",
+"Commons"
+]
+],
+"freewheel": [
+[
+"Wikidata record Q1293233",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1293233",
+"Wikidata"
+],
+[
+"Bicycle freewheels",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Bicycle_freewheels",
+"Commons"
+]
+],
+"mmr": [
+[
+"Wikidata record Q908104",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q908104",
+"Wikidata"
+],
+[
+"MMR vaccine",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:MMR_vaccine",
+"Commons"
+]
+],
+"rtss": [
+[
+"Wikidata record Q7277881",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7277881",
+"Wikidata"
+],
+[
+"RTS,S vaccine",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:RTS%2CS_vaccine",
+"Commons"
+]
+],
+"chloroquine": [
+[
+"Wikidata record Q422438",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q422438",
+"Wikidata"
+],
+[
+"Chloroquine",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Chloroquine",
+"Commons"
+]
+],
+"drip": [
+[
+"Wikidata record Q746694",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q746694",
+"Wikidata"
+],
+[
+"Drip irrigation",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Drip_irrigation",
+"Commons"
+]
+],
+"fmri": [
+[
+"Wikidata record Q903809",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q903809",
+"Wikidata"
+],
+[
+"Magnetic resonance imaging",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Magnetic_resonance_imaging",
+"Commons"
+]
+],
+"pilsner": [
+[
+"Wikidata record Q152281",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q152281",
+"Wikidata"
+],
+[
+"Pilsner",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Pilsner",
+"Commons"
+]
+],
+"pigglywiggly": [
+[
+"Wikidata record Q3388303",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3388303",
+"Wikidata"
+],
+[
+"Piggly Wiggly",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Piggly_Wiggly",
+"Commons"
+]
+],
+"tps": [
+[
+"Wikidata record Q1553383",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1553383",
+"Wikidata"
+]
+],
+"akashi": [
+[
+"Wikidata record Q184213",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q184213",
+"Wikidata"
+],
+[
+"Akashi-Kaikyo Bridge",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Akashi-Kaikyo_Bridge",
+"Commons"
+]
+],
+"gorillaglass": [
+[
+"Wikidata record Q268706",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q268706",
+"Wikidata"
+],
+[
+"Gorilla Glass",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Gorilla_Glass",
+"Commons"
+]
+],
+"czochralski": [
+[
+"Wikidata record Q594666",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q594666",
+"Wikidata"
+],
+[
+"Czochralski method",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Czochralski_method",
+"Commons"
+]
+],
+"pantheon": [
+[
+"Wikidata record Q99309",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q99309",
+"Wikidata"
+],
+[
+"Pantheon (Rome)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Pantheon_%28Rome%29",
+"Commons"
+]
+],
+"pontdugard": [
+[
+"Wikidata record Q189764",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q189764",
+"Wikidata"
+],
+[
+"Pont du Gard",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Pont_du_Gard",
+"Commons"
+]
+],
+"burj": [
+[
+"Wikidata record Q12495",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12495",
+"Wikidata"
+],
+[
+"Burj Khalifa",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Burj_Khalifa",
+"Commons"
+]
+],
+"itaipu": [
+[
+"Wikidata record Q244169",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q244169",
+"Wikidata"
+],
+[
+"Itaipu Dam",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Itaipu_Dam",
+"Commons"
+]
+],
+"cleanroom": [
+[
+"Wikidata record Q794827",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q794827",
+"Wikidata"
+],
+[
+"Cleanrooms",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Cleanrooms",
+"Commons"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
