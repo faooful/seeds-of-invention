@@ -256,3 +256,37 @@ body #card .seg button[aria-pressed=true],body #card .dim button[aria-pressed=tr
 body #card .route{border-color:var(--rule)}body #card .route button{color:var(--ink);text-decoration-color:#bdb9ab}
 body #card .dark{color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}body #card .light{color:var(--soft)}
 body #card .print,body #card .look .m3,body #card .look .flat,body #card .who .thumb{border-color:#fff;box-shadow:0 0 0 1px var(--rule)}
+
+/* the bottom of the page is one bar: history on top as a timeline, the views and the tools under it */
+body footer{inset:auto 0 0;height:calc(58px + var(--safe));padding:0 14px var(--safe);align-items:center;background:var(--bg);border-top:1.5px solid var(--ink);pointer-events:auto;flex-direction:row;gap:12px}
+body.has-hist footer{border-top:1px solid #dedacd}
+body .fade{display:none}
+body #tabs{background:none;box-shadow:none;padding:0;height:auto;gap:2px;border-radius:0}
+body #tabs button{height:36px;padding:0 13px;border-radius:7px;font-size:14px}
+body #tools{gap:0;height:40px;border-radius:9px;background:#fbf9f3;box-shadow:inset 0 0 0 1.5px var(--ink);pointer-events:auto;margin:0}body #tools:empty{display:none}
+body #tools>.pill{height:40px;background:none;box-shadow:none;border-radius:0;padding:0 12px}body #tools>.pill+.pill{border-left:1.5px solid var(--ink)}
+body #tools .zoom{padding:0}body #tools .zoom button{height:40px;width:38px}body #tools .zoom output{width:42px;font-size:13px}
+@media(min-width:760px){body.has-card footer{right:400px}body.has-card #hist{padding-right:400px}}
+/* history: a line with a dot for each event, the date and the name under it, the era as a caption */
+body #hist{--foot:calc(58px + var(--safe));--row:86px;border-top:0;background:linear-gradient(var(--ink),var(--ink)) 0 6px/100% 1.5px no-repeat var(--bg)}
+body #eras>li{display:flex;flex-direction:column-reverse;justify-content:flex-end}body #eras>li+li{border-left:0}
+body #eras>li+li::before{content:"";position:absolute;left:0;top:6px;width:1.5px;height:calc(var(--row) - 12px);background:linear-gradient(var(--ink) 0 9px,#0000 9px) ,repeating-linear-gradient(#cfcbbd 0 2px,#0000 2px 6px)}
+body #eras h3{padding:0 10px;font:500 10.5px/16px Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+body #hist li button{height:66px;padding:17px 6px 0;border-radius:0;background:none;color:var(--ink);font-weight:500;justify-content:flex-start}
+body #hist li button::after{content:"";position:absolute;left:calc(50% - 4.5px);top:2.25px;width:9px;height:9px;box-sizing:border-box;border-radius:99px;background:var(--bg);border:1.5px solid var(--ink)}
+body #hist time{padding:0 7px;border-radius:99px;line-height:17px;margin-bottom:1px}
+body #hist li button span{border-radius:3px;padding:0 3px}
+@media(hover:hover){body #hist li button:hover{background:none}body #hist li button:hover::after{background:var(--ink)}body #hist li button:hover span{text-decoration:underline;text-underline-offset:3px;text-decoration-color:#bdb9ab}}
+body #hist li button.hit{background:none}body #hist .hit::after{background:#f3d95a}body #hist .hit span{background:#f3e488}
+body #hist li button[aria-current]{background:none;color:var(--ink)}
+body #hist li button[aria-current]::after{left:calc(50% - 6.5px);top:.25px;width:13px;height:13px;background:var(--ink)}
+body #hist li button[aria-current]::before{bottom:auto;top:0;height:6px}
+body #hist li button[aria-current] time{background:var(--ink);color:#fff}body #hist li button[aria-current] span{font-weight:600}
+body .hist-go{height:var(--row);padding-top:10px;color:var(--soft)}
+body #hist-tip{bottom:calc(158px + var(--safe))}
+@media(max-width:759px){
+body footer{height:calc(56px + var(--safe));padding:0 8px var(--safe)}body #tabs{flex:1}body #tabs button{padding:0 2px;font-size:13px;height:38px}
+body #tools{position:absolute;right:10px;bottom:calc(100% + 10px)}body.has-hist #tools{margin:0;bottom:calc(100% + var(--hrow,86px) + 10px)}
+body #hist{--foot:calc(56px + var(--safe))}body #hist li button{width:112px}
+body #hist-tip{bottom:calc(152px + var(--safe))}
+}
