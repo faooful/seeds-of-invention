@@ -11,4 +11,4 @@ It is a plain static site with no build step. To run it, serve this folder, for 
 
 ## Sources and credits
 
-The facts, places and links come mainly from Wikipedia, and each card lists its sources. The 630 pictures come from Wikimedia Commons and from the Smithsonian and keep their own licences, listed in [CREDITS.md](CREDITS.md). The 305 3D models are credited in [3d/CREDITS.md](3d/CREDITS.md). The viewer uses three.js, under the [MIT licence](3d/vendor/LICENSE).
+The facts, places and links come mainly from Wikipedia, and each card lists its sources. The 630 pictures come from Wikimedia Commons and from the Smithsonian and keep their own licences, listed in [CREDITS.md](CREDITS.md). The 522 3D models are credited in [3d/CREDITS.md](3d/CREDITS.md). The viewer uses three.js, under the [MIT licence](3d/vendor/LICENSE).

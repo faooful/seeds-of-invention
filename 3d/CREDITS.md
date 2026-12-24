@@ -28,6 +28,91 @@ Models were made smaller for the web. three.js in `vendor/` is MIT licensed, cop
 - Light bulb: An Edison lamp of 1880. Seeds of Invention, made for this site.
 - Abacus: A Russian abacus, a schoty. Seeds of Invention, made for this site.
 - Penny-farthing: The Ariel, from a period advertisement. Seeds of Invention, made for this site.
+- Analytical Engine: A trial piece of Charles Babbage's Analytical Engine. Seeds of Invention, made for this site.
+- ENIAC: A run of ENIAC's panels. Seeds of Invention, made for this site.
+- Stored-program computer: The Manchester Baby, the first computer to run a stored program. Seeds of Invention, made for this site.
+- Barcode: The bull's-eye barcode and the striped one that followed. Seeds of Invention, made for this site.
+- ARPANET: An ARPANET Interface Message Processor. Seeds of Invention, made for this site.
+- Microprocessor: The Intel 4004, the first commercial microprocessor. Seeds of Invention, made for this site.
+- Supermarket scanner: A supermarket scanner reading a pack of gum. Seeds of Invention, made for this site.
+- World Wide Web: The NeXT computer that served the first web page. Seeds of Invention, made for this site.
+- QR code: A QR code on a card. Seeds of Invention, made for this site.
+- Tabulating machine: Herman Hollerith's tabulating machine. Seeds of Invention, made for this site.
+- Perceptron: The Mark I Perceptron: a camera eye wired to a learning machine. Seeds of Invention, made for this site.
+- Hard disk drive: IBM's RAMAC, the first hard disk drive. Seeds of Invention, made for this site.
+- Spreadsheet: VisiCalc, the first spreadsheet, on an Apple II. Seeds of Invention, made for this site.
+- Computer mouse: Douglas Engelbart's wooden mouse. Seeds of Invention, made for this site.
+- Pascaline: Blaise Pascal's calculator, the Pascaline. Seeds of Invention, made for this site.
+- Difference engine: Charles Babbage's Difference Engine. Seeds of Invention, made for this site.
+- Slide rule: A slide rule. Seeds of Invention, made for this site.
+- Colossus: Colossus, the wartime codebreaking computer. Seeds of Invention, made for this site.
+- FORTRAN: A FORTRAN program on punched cards. Seeds of Invention, made for this site.
+- Unix: Unix running on a PDP-11 and its Teletype. Seeds of Invention, made for this site.
+- C language: A C program on a terminal of its time. Seeds of Invention, made for this site.
+- Xerox Alto: The Xerox Alto, with its upright screen and mouse. Seeds of Invention, made for this site.
+- Personal computer: The Altair 8800. Seeds of Invention, made for this site.
+- Pong: The Pong arcade cabinet. Seeds of Invention, made for this site.
+- Graphics chip: A graphics card. Seeds of Invention, made for this site.
+- Memory chip (DRAM): A one-transistor memory cell, and the chip built from millions of them. Seeds of Invention, made for this site.
+- Flash memory: Flash memory: a chip, a card and a stick. Seeds of Invention, made for this site.
+- Google Search: An early search page on a home computer. Seeds of Invention, made for this site.
+- Linux: A 386 computer booting Linux. Seeds of Invention, made for this site.
+- Touchscreen: A finger on an early touch screen. Seeds of Invention, made for this site.
+- Sundial: A sundial. Seeds of Invention, made for this site.
+- Astrolabe: A brass astrolabe. Seeds of Invention, made for this site.
+- Antikythera mechanism: The Antikythera mechanism, as modern reconstructions show it. Seeds of Invention, made for this site.
+- Numerals with zero: The digits, with zero, cut in stone. Seeds of Invention, made for this site.
+- Logarithms: John Napier's numbering rods and his table of logarithms. Seeds of Invention, made for this site.
+- Sextant: A sextant. Seeds of Invention, made for this site.
+- Credit card: A plastic credit card with a magnetic stripe. Seeds of Invention, made for this site.
+- Cash machine: An early cash machine in a bank wall. Seeds of Invention, made for this site.
+- Floppy disk: Three sizes of floppy disk. Seeds of Invention, made for this site.
+- Public-key encryption: Public-key encryption: anyone can lock the box, one key opens it. Seeds of Invention, made for this site.
+- Laptop: The Grid Compass, the clamshell laptop. Seeds of Invention, made for this site.
+- USB: A USB plug and socket. Seeds of Invention, made for this site.
+- Bitcoin: A bitcoin drawn as a coin, on a chain of blocks. Seeds of Invention, made for this site.
+- AlexNet: The layers of a neural network that sorts pictures. Seeds of Invention, made for this site.
+- Transformer (AI): Attention: each word looks at every other word. Seeds of Invention, made for this site.
+- Home video game console: The Magnavox Odyssey, the first home video game console. Seeds of Invention, made for this site.
+- Pocket calculator: An early hand-held calculator, as built at Texas Instruments. Seeds of Invention, made for this site.
+- AlphaGo: A Go position between a person and a machine. Seeds of Invention, made for this site.
+- Cash register: James Ritty's cash register. Seeds of Invention, made for this site.
+- GPT: A language model choosing its next word. Seeds of Invention, made for this site.
+- Apollo Guidance Computer: The Apollo Guidance Computer and its display and keyboard. Seeds of Invention, made for this site.
+- Magnetic-core memory: Magnetic-core memory: tiny rings threaded on wires. Seeds of Invention, made for this site.
+- TCP/IP: TCP/IP: one envelope inside another. Seeds of Invention, made for this site.
+- Mosaic browser: The Mosaic browser showing text and a picture together. Seeds of Invention, made for this site.
+- Macintosh: The first Macintosh. Seeds of Invention, made for this site.
+- UNIVAC I: UNIVAC I with its tape drives and console. Seeds of Invention, made for this site.
+- Apple II: The Apple II. Seeds of Invention, made for this site.
+- iPad: The first iPad. Seeds of Invention, made for this site.
+- Android: The first Android phone, slid open. Seeds of Invention, made for this site.
+- ARM processor: The ARM1 processor. Seeds of Invention, made for this site.
+- IBM PC: The IBM Personal Computer. Seeds of Invention, made for this site.
+- Spacewar!: Spacewar! on the round screen of a PDP-1. Seeds of Invention, made for this site.
+- Sketchpad: Sketchpad: drawing on a screen with a light pen. Seeds of Invention, made for this site.
+- ImageNet: A wall of labelled pictures, for teaching computers to see. Seeds of Invention, made for this site.
+- AlphaFold: A protein's folded shape, as AlphaFold predicts it. Seeds of Invention, made for this site.
+- ChatGPT: A chat with an AI on a laptop. Seeds of Invention, made for this site.
+- EUV lithography: Inside an EUV machine: light bounced from mirror to mirror onto a wafer. Seeds of Invention, made for this site.
+- Zuse Z3: Konrad Zuse's Z3 with its console. Seeds of Invention, made for this site.
+- Windows 1.0: Windows 1.0, with its tiled windows. Seeds of Invention, made for this site.
+- Atari 2600: The Atari 2600 with its joystick. Seeds of Invention, made for this site.
+- ASCII: ASCII: each letter as seven holes in a paper tape. Seeds of Invention, made for this site.
+- Unicode: Unicode: one numbered place for every script's letters. Seeds of Invention, made for this site.
+- COBOL: A COBOL deck, a reel of tape and a printed ledger. Seeds of Invention, made for this site.
+- BASIC: A BASIC program on a Teletype. Seeds of Invention, made for this site.
+- Lisp: Lisp: lists drawn as linked cells. Seeds of Invention, made for this site.
+- Domain Name System: The Domain Name System: a tree that turns names into numbers. Seeds of Invention, made for this site.
+- Usenet: Usenet newsgroups read on a terminal. Seeds of Invention, made for this site.
+- JavaScript: A page that moves by itself, in an early browser. Seeds of Invention, made for this site.
+- Deep Blue: Deep Blue and the chess board. Seeds of Invention, made for this site.
+- ELIZA: A conversation with ELIZA, typed on paper. Seeds of Invention, made for this site.
+- Shakey the robot: Shakey the robot. Seeds of Invention, made for this site.
+- Punched card: A punched card. Seeds of Invention, made for this site.
+- Nintendo Entertainment System: The Nintendo Entertainment System. Seeds of Invention, made for this site.
+- Game Boy: The Nintendo Game Boy. Seeds of Invention, made for this site.
+- PlayStation: The first PlayStation. Seeds of Invention, made for this site.
 - Electromagnet: William Sturgeon's horseshoe electromagnet holding up iron. Seeds of Invention, made for this site.
 - Geissler tube: A Geissler tube glowing on its stand. Seeds of Invention, made for this site.
 - Mercury vacuum pump: Hermann Sprengel's mercury pump. Seeds of Invention, made for this site.
@@ -147,6 +232,47 @@ Models were made smaller for the web. three.js in `vendor/` is MIT licensed, cop
 - Combine harvester: A combine harvester. Seeds of Invention, made for this site.
 - Tetra Pak carton: The first Tetra Pak carton, a four-sided milk pack. Seeds of Invention, made for this site.
 - Refrigerator car: A railway refrigerator car, with ice hatches in the roof. Seeds of Invention, made for this site.
+- X-ray image: An early X-ray tube and the picture of a hand. Seeds of Invention, made for this site.
+- Prontosil: Red Prontosil tablets. Seeds of Invention, made for this site.
+- Stethoscope: René Laennec's wooden stethoscope. Seeds of Invention, made for this site.
+- Vaccine: A cowpox vaccine lancet and vials. Seeds of Invention, made for this site.
+- Anaesthetic: William Morton's ether inhaler. Seeds of Invention, made for this site.
+- Antiseptic surgery: Joseph Lister's carbolic acid spray. Seeds of Invention, made for this site.
+- Penicillin: Penicillium mould clearing a dish of bacteria. Seeds of Invention, made for this site.
+- Hypodermic needle: An early hypodermic syringe. Seeds of Invention, made for this site.
+- Aspirin: A bottle of aspirin tablets. Seeds of Invention, made for this site.
+- CT scanner: A CT scanner. Seeds of Invention, made for this site.
+- MRI scanner: An MRI scanner. Seeds of Invention, made for this site.
+- Magnetic resonance: A magnetic resonance experiment: a sample between two poles. Seeds of Invention, made for this site.
+- Ultrasound scan: An ultrasound scanner with its probe. Seeds of Invention, made for this site.
+- Pacemaker: An implantable pacemaker and its lead. Seeds of Invention, made for this site.
+- DNA sequencing: A DNA sequencing gel, read band by band. Seeds of Invention, made for this site.
+- PCR: A PCR machine with its tubes. Seeds of Invention, made for this site.
+- Gene splicing: Gene splicing: a new piece set into a ring of DNA. Seeds of Invention, made for this site.
+- CRISPR gene editing: CRISPR: the Cas9 protein cutting DNA. Seeds of Invention, made for this site.
+- mRNA vaccine: An mRNA vaccine: a lipid bubble carrying its message. Seeds of Invention, made for this site.
+- Thermometer: Santorio's thermometer, open at the bottom. Seeds of Invention, made for this site.
+- Flush toilet: Alexander Cumming's flush toilet with its S-shaped bend. Seeds of Invention, made for this site.
+- Endoscope: Antonin Desormeaux's endoscope, lit by a small lamp. Seeds of Invention, made for this site.
+- Insulin: Early insulin vials and a syringe. Seeds of Invention, made for this site.
+- Dialysis machine: Willem Kolff's rotating drum kidney. Seeds of Invention, made for this site.
+- Heart-lung machine: John Gibbon's heart-lung machine. Seeds of Invention, made for this site.
+- Polio vaccine: Polio vaccine vials. Seeds of Invention, made for this site.
+- IVF: IVF: an egg cell held by one pipette and met by another. Seeds of Invention, made for this site.
+- Defibrillator: A defibrillator with its two paddles. Seeds of Invention, made for this site.
+- Kidney transplant: A pair of kidneys. Seeds of Invention, made for this site.
+- Blood bank: Bottles of stored blood. Seeds of Invention, made for this site.
+- PET scan: A PET scanner ring catching pairs of gamma rays. Seeds of Invention, made for this site.
+- Electric hearing aid: An early electric hearing aid. Seeds of Invention, made for this site.
+- Iron lung: An iron lung. Seeds of Invention, made for this site.
+- Blood pressure cuff: A blood pressure cuff with its mercury column. Seeds of Invention, made for this site.
+- Salvarsan: Salvarsan: a sealed ampoule of yellow powder. Seeds of Invention, made for this site.
+- Rabies vaccine: One of Pasteur's drying jars, used to weaken the rabies virus. Seeds of Invention, made for this site.
+- Cochlear implant: A cochlear implant. Seeds of Invention, made for this site.
+- Contact lens: A glass contact lens on a fingertip. Seeds of Invention, made for this site.
+- Blood groups: Blood group test cards, some clumping and some smooth. Seeds of Invention, made for this site.
+- Human Genome Project: The DNA double helix, whose human sequence the project read. Seeds of Invention, made for this site.
+- Artificial heart: The Jarvik-7 artificial heart. Seeds of Invention, made for this site.
 - Spectacles: Rivet spectacles, the earliest kind. Seeds of Invention, made for this site.
 - Telescope: Galileo's telescope on a stand. Seeds of Invention, made for this site.
 - Compound microscope: An early compound microscope with its tripod. Seeds of Invention, made for this site.
@@ -307,3 +433,94 @@ Models were made smaller for the web. three.js in `vendor/` is MIT licensed, cop
 - Synthetic rubber: A tyre and a bale of synthetic rubber. Seeds of Invention, made for this site.
 - PVC: PVC pipes and a vinyl record. Seeds of Invention, made for this site.
 - Laminated glass: Laminated glass, cracked but held together. Seeds of Invention, made for this site.
+- Telephone: Alexander Graham Bell's box telephone. Seeds of Invention, made for this site.
+- Phonograph: Thomas Edison's tinfoil phonograph. Seeds of Invention, made for this site.
+- Celluloid film: Celluloid film spilling from its can. Seeds of Invention, made for this site.
+- Kinetoscope: A Kinetoscope, the peep-hole film viewer. Seeds of Invention, made for this site.
+- Radio: Guglielmo Marconi's spark transmitter. Seeds of Invention, made for this site.
+- Electronic television: An early electronic television set. Seeds of Invention, made for this site.
+- Compact disc: A compact disc and its case. Seeds of Invention, made for this site.
+- Smartphone: The IBM Simon, the first smartphone. Seeds of Invention, made for this site.
+- Newspaper: A newspaper of 1609. Seeds of Invention, made for this site.
+- Optical telegraph: Claude Chappe's optical telegraph tower. Seeds of Invention, made for this site.
+- Fax: Alexander Bain's facsimile machine. Seeds of Invention, made for this site.
+- Atlantic telegraph cable: The 1858 Atlantic cable, cut back layer by layer. Seeds of Invention, made for this site.
+- Carbon microphone: A carbon microphone. Seeds of Invention, made for this site.
+- Cinematograph: The Lumière brothers' cinematograph. Seeds of Invention, made for this site.
+- Loudspeaker: A moving-coil loudspeaker. Seeds of Invention, made for this site.
+- Magnetic tape: A reel-to-reel tape recorder. Seeds of Invention, made for this site.
+- Telstar: Telstar 1. Seeds of Invention, made for this site.
+- Cassette tape: A compact cassette. Seeds of Invention, made for this site.
+- Email: The terminal of 1971, when the @ sign went into addresses. Seeds of Invention, made for this site.
+- Mobile phone: The Motorola DynaTAC, the first hand-held mobile phone. Seeds of Invention, made for this site.
+- MP3: An early MP3 player and the sound wave inside it. Seeds of Invention, made for this site.
+- Wi-Fi: A Wi-Fi router. Seeds of Invention, made for this site.
+- Typewriter: The Sholes and Glidden typewriter. Seeds of Invention, made for this site.
+- Writing: A clay tablet with cuneiform signs and a reed stylus. Seeds of Invention, made for this site.
+- Alphabet: Early alphabet signs scratched in stone, as at Serabit el-Khadim. Seeds of Invention, made for this site.
+- Packet switching: A message cut into packets, travelling by different routes. Seeds of Invention, made for this site.
+- Ethernet: Ethernet's coaxial cable, a tap and a network plug. Seeds of Invention, made for this site.
+- Papyrus: A papyrus roll. Seeds of Invention, made for this site.
+- Ink: An ink pot, a reed pen and cakes of ink. Seeds of Invention, made for this site.
+- The bound book: An early bound book. Seeds of Invention, made for this site.
+- Piano: An early piano by Bartolomeo Cristofori. Seeds of Invention, made for this site.
+- Braille: A page of Braille read by touch, with slate and stylus. Seeds of Invention, made for this site.
+- Morse code: A Morse key and a paper tape of dots and dashes. Seeds of Invention, made for this site.
+- Electric guitar: The Rickenbacker Frying Pan, the first electric guitar. Seeds of Invention, made for this site.
+- Ballpoint pen: A ballpoint pen, cut to show its ball. Seeds of Invention, made for this site.
+- Synthesizer: A Moog modular synthesizer. Seeds of Invention, made for this site.
+- Video recorder (VHS): A VHS cassette. Seeds of Invention, made for this site.
+- Walkman: The first Sony Walkman with its orange-padded headphones. Seeds of Invention, made for this site.
+- Bluetooth: A Bluetooth headset and the rune-shaped mark it links with. Seeds of Invention, made for this site.
+- Wikipedia: A laptop open at an encyclopedia page, on the volumes it replaced. Seeds of Invention, made for this site.
+- Text message: A 1990s mobile phone showing a text message. Seeds of Invention, made for this site.
+- iPod: The first iPod. Seeds of Invention, made for this site.
+- DVD: A DVD in its case. Seeds of Invention, made for this site.
+- Geostationary satellite: Syncom, the first geostationary satellite. Seeds of Invention, made for this site.
+- Telephone exchange: A telephone switchboard. Seeds of Invention, made for this site.
+- Sound film: A film strip with its sound track, and the lamp that reads it. Seeds of Invention, made for this site.
+- Gramophone record: A gramophone playing a disc. Seeds of Invention, made for this site.
+- Transistor radio: The Regency TR-1 transistor radio. Seeds of Invention, made for this site.
+- Superheterodyne radio: Edwin Armstrong's kind of superheterodyne receiver. Seeds of Invention, made for this site.
+- Videotape recorder: The Ampex videotape recorder. Seeds of Invention, made for this site.
+- Teleprinter: A teleprinter with its roll of paper. Seeds of Invention, made for this site.
+- Radio broadcasting: A radio station mast and studio microphone. Seeds of Invention, made for this site.
+- Colour television: An early colour television. Seeds of Invention, made for this site.
+- iPhone: The first iPhone. Seeds of Invention, made for this site.
+- Stock ticker: A stock ticker under its glass dome. Seeds of Invention, made for this site.
+- Rotary printing press: A rotary printing press. Seeds of Invention, made for this site.
+- Lorenz cipher: The Lorenz cipher attachment and its twelve wheels. Seeds of Invention, made for this site.
+- Nipkow disk: A Nipkow disc, scanning a picture through a spiral of holes. Seeds of Invention, made for this site.
+- Phonautograph: Édouard-Léon Scott's phonautograph. Seeds of Invention, made for this site.
+- Telegraphone: Valdemar Poulsen's telegraphone, recording on steel wire. Seeds of Invention, made for this site.
+- FM radio: An early FM radio set. Seeds of Invention, made for this site.
+- Kindle: The first Kindle e-reader. Seeds of Invention, made for this site.
+- Starlink: A Starlink satellite with its solar panel. Seeds of Invention, made for this site.
+- GSM: A SIM card and a mobile phone mast. Seeds of Invention, made for this site.
+- Modem: An acoustic coupler modem holding a telephone handset. Seeds of Invention, made for this site.
+- Player piano: A player piano reading its paper roll. Seeds of Invention, made for this site.
+- Halftone printing: A halftone picture: dots up close, a face from afar. Seeds of Invention, made for this site.
+- Minitel: A Minitel terminal. Seeds of Invention, made for this site.
+- Napster: A home computer sharing songs with others. Seeds of Invention, made for this site.
+- Facebook: A laptop showing a social profile page. Seeds of Invention, made for this site.
+- Skype: A headset and webcam for calling over the internet. Seeds of Invention, made for this site.
+- The Iron Bridge: The Iron Bridge at Coalbrookdale. Seeds of Invention, made for this site.
+- LZ 129 Hindenburg: The airship Hindenburg. Seeds of Invention, made for this site.
+- Boeing 707: A Boeing 707. Seeds of Invention, made for this site.
+- Stockton and Darlington Railway: Locomotion No. 1 with coal and passengers. Seeds of Invention, made for this site.
+- Liverpool and Manchester Railway: A Liverpool and Manchester Railway train. Seeds of Invention, made for this site.
+- SS Great Eastern: The SS Great Eastern. Seeds of Invention, made for this site.
+- Hale Telescope: The Hale Telescope at Palomar. Seeds of Invention, made for this site.
+- Very Large Array: Antennas of the Very Large Array. Seeds of Invention, made for this site.
+- Hoover Dam: Hoover Dam. Seeds of Invention, made for this site.
+- Enigma machine: An Enigma cipher machine. Seeds of Invention, made for this site.
+- NSFNET: The NSFNET backbone, linking computers across the United States. Seeds of Invention, made for this site.
+- Bombe: The Bombe, with its rows of turning drums. Seeds of Invention, made for this site.
+- EDVAC: EDVAC, with one of its mercury delay lines. Seeds of Invention, made for this site.
+- EDSAC: EDSAC, its racks of valves and its paper tape reader. Seeds of Invention, made for this site.
+- Whirlwind I: Whirlwind, the first real-time computer, and its screen. Seeds of Invention, made for this site.
+- TRADIC: TRADIC, an early computer built with transistors. Seeds of Invention, made for this site.
+- Intel 8080: The Intel 8080 microprocessor. Seeds of Invention, made for this site.
+- MOS 6502: The MOS 6502 microprocessor. Seeds of Invention, made for this site.
+- Commodore 64: The Commodore 64. Seeds of Invention, made for this site.
+- Cray-1: The Cray-1 supercomputer, with its bench seat. Seeds of Invention, made for this site.
