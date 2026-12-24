@@ -43,12 +43,16 @@ const shut=()=>{clearTimeout(wait);if(!peeking)return;peeking=null;peek.hidden=t
 const idAt=e=>{const t=e.target.closest?.("[data-id],[data-sel],[data-root]"),id=t&&(t.dataset.id||t.dataset.sel||t.dataset.root);return id&&MODELS[id]&&!(t.closest("#card")&&card.dataset.id===id)?id:null};
 let wait=0,over=null,held=false,from=null;
 // mouse: rest on an invention for a moment
-document.addEventListener("pointerover",e=>{if(e.pointerType==="touch"||e.buttons)return;const id=idAt(e);if(id===over)return;over=id;clearTimeout(wait);
- if(!id){shut();return}const{clientX:x,clientY:y}=e;wait=setTimeout(()=>open(id,x,y),peeking?40:110)});
+const hover=e=>{if(e.pointerType==="touch"||e.buttons||parked)return;const id=idAt(e);if(id===over)return;over=id;clearTimeout(wait);
+ if(!id){shut();return}const{clientX:x,clientY:y}=e;wait=setTimeout(()=>open(id,x,y),peeking?40:110)};
+document.addEventListener("pointerover",hover);
+// after a click or a zoom the tree moves under a still mouse, so wait until the mouse itself has moved
+let parked=null;const park=e=>{parked=[e.clientX,e.clientY];over=null;shut()};
+document.addEventListener("pointermove",e=>{if(parked&&e.pointerType!=="touch"&&Math.hypot(e.clientX-parked[0],e.clientY-parked[1])>5){parked=null;hover(e)}});
 document.addEventListener("pointerleave",()=>{over=null;shut()});
-document.addEventListener("wheel",()=>{over=null;shut()},{passive:true,capture:true});
+document.addEventListener("wheel",park,{passive:true,capture:true});
 // touch: press and hold. A tap still opens the card, which has the larger model
-document.addEventListener("pointerdown",e=>{held=false;if(e.pointerType!=="touch"){over=null;shut();return}
+document.addEventListener("pointerdown",e=>{held=false;if(e.pointerType!=="touch"){park(e);return}
  if(!e.isPrimary){shut();return}const id=idAt(e);if(!id)return;const{clientX:x,clientY:y}=e;from=[x,y];wait=setTimeout(()=>{held=true;open(id,x,y,true)},340)},true);
 document.addEventListener("pointermove",e=>{if(e.pointerType==="touch"&&from&&!held&&Math.hypot(e.clientX-from[0],e.clientY-from[1])>8)clearTimeout(wait)},true);
 for(const t of["pointerup","pointercancel"])document.addEventListener(t,e=>{if(e.pointerType==="touch"){from=null;shut()}},true);
