@@ -546,3 +546,23 @@ Models were made smaller for the web. three.js in `vendor/` is MIT licensed, cop
 - MS-DOS: MS-DOS on its floppy disk, and the prompt it showed. Seeds of Invention, made for this site.
 - Netscape Navigator: Netscape Navigator on a 1990s computer. Seeds of Invention, made for this site.
 - CDC 6600: The CDC 6600 and its two-screen console. Seeds of Invention, made for this site.
+- DNA double helix: The double helix, built from rods and plates like the 1953 model. Seeds of Invention, made for this site.
+- Flavr Savr tomato: Flavr Savr tomatoes, with the altered gene drawn above. Seeds of Invention, made for this site.
+- DNA fingerprinting: A DNA profile: bands on X-ray film over a light box. Seeds of Invention, made for this site.
+- BCG vaccine: BCG vaccine: a glass ampoule, its diluent and a fine syringe. Seeds of Invention, made for this site.
+- Keyhole surgery: Keyhole surgery: a camera and two tools through small ports. Seeds of Invention, made for this site.
+- Morphine: Morphine: opium poppies and the drug taken from them. Seeds of Invention, made for this site.
+- Coca-Cola: A Coca-Cola bottle and a soda fountain glass. Seeds of Invention, made for this site.
+- Tin can: An early tin can, soldered by hand. Seeds of Invention, made for this site.
+- Drink can: A cone-topped beer can and a modern drinks can. Seeds of Invention, made for this site.
+- Threshing machine: A threshing machine beating grain from the straw. Seeds of Invention, made for this site.
+- Steel plough: John Deere's steel plough. Seeds of Invention, made for this site.
+- Tupperware: Tupperware bowls with their sealing lids. Seeds of Invention, made for this site.
+- Paper machine: A Fourdrinier machine turning wet pulp into a roll of paper. Seeds of Invention, made for this site.
+- Hot blast: A hot blast stove heating the air for an iron furnace. Seeds of Invention, made for this site.
+- Oxygen steelmaking: A basic oxygen converter with its lance. Seeds of Invention, made for this site.
+- Electroplating: Electroplating: a spoon turning gold in a bath. Seeds of Invention, made for this site.
+- Ball bearing: A ball bearing. Seeds of Invention, made for this site.
+- Nitroglycerin: Nitroglycerin in a flask kept cold on ice. Seeds of Invention, made for this site.
+- Guncotton: Guncotton: cotton, acid and a flash of flame. Seeds of Invention, made for this site.
+- Smokeless powder: Smokeless powder and a rifle cartridge, cut open. Seeds of Invention, made for this site.

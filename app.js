@@ -6,7 +6,7 @@ const X=icon("M4 4l8 8M12 4l-8 8");
 const by=Tree.by,narrow=()=>innerWidth<760;
 // one pastel per branch; the first ring sets it
 // crayon colours: each is a base, a lighter stroke and a deeper stroke. Slices are filled with slanted strokes of the three
-const CRAYON=[["#9fd0f0","#d3ecfb","#5fa5d6"],["#c3e27c","#e6f4b8","#8fbd43"],["#f3e488","#fbf4c4","#d9c145"],["#f5b39c","#fbdccf","#e07f5f"],["#cdbdea","#e8dff6","#9c84cf"],["#9adbd2","#d0f0eb","#5db5a9"],["#f7cf9a","#fcead0","#e3a455"],["#f0b7cb","#f9dde7","#d97f9f"]];
+const CRAYON=[["#9fd0f0","#d3ecfb","#5fa5d6"],["#c3e27c","#e6f4b8","#8fbd43"],["#f3e488","#fbf4c4","#d9c145"],["#f5b39c","#fbdccf","#e07f5f"],["#cdbdea","#e8dff6","#9c84cf"],["#9adbd2","#d0f0eb","#5db5a9"],["#f7cf9a","#fcead0","#e3a455"],["#f0b7cb","#f9dde7","#d97f9f"],["#c2c6cc","#e3e5e9","#858b95"]];
 const KINDS_IN=Object.keys(FIELDS),HUES=CRAYON.map(c=>c[0]),ink=id=>CRAYON[KINDS_IN.indexOf(FIELD_OF[id])%CRAYON.length];
 const hueOf=n=>ink(n.id)[0];window.hueFor=id=>hueOf(by[id]);
 const pics=n=>PHOTOS[n.id]||[],hasPics=Object.keys(PHOTOS).length>0;
