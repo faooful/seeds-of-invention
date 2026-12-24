@@ -10836,6 +10836,370 @@ window.MORE={
 "Commons"
 ]
 ],
+"locomotion1": [
+[
+"Wikidata record Q738131",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q738131",
+"Wikidata"
+],
+[
+"Locomotion No.1",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Locomotion_No.1",
+"Commons"
+]
+],
+"puffingbilly": [
+[
+"Wikidata record Q735464",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q735464",
+"Wikidata"
+],
+[
+"Puffing Billy (locomotive UK)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Puffing_Billy_%28locomotive_UK%29",
+"Commons"
+]
+],
+"zephyr": [
+[
+"Wikidata record Q1670890",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1670890",
+"Wikidata"
+],
+[
+"Pioneer Zephyr",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Pioneer_Zephyr",
+"Commons"
+]
+],
+"greatwestern": [
+[
+"Wikidata record Q946641",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q946641",
+"Wikidata"
+],
+[
+"Great Western (ship, 1838)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Great_Western_%28ship%2C_1838%29",
+"Commons"
+]
+],
+"charlottedundas": [
+[
+"Wikidata record Q461588",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q461588",
+"Wikidata"
+],
+[
+"Charlotte Dundas (ship, 1801)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Charlotte_Dundas_%28ship%2C_1801%29",
+"Commons"
+]
+],
+"vespa": [
+[
+"Wikidata record Q217673",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q217673",
+"Wikidata"
+],
+[
+"Vespa scooters",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Vespa_scooters",
+"Commons"
+]
+],
+"supercub": [
+[
+"Wikidata record Q1192736",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1192736",
+"Wikidata"
+],
+[
+"Honda Super Cub",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Honda_Super_Cub",
+"Commons"
+]
+],
+"austin7": [
+[
+"Wikidata record Q781028",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q781028",
+"Wikidata"
+],
+[
+"Austin 7",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Austin_7",
+"Commons"
+]
+],
+"mercedes35": [
+[
+"Wikidata record Q730425",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q730425",
+"Wikidata"
+],
+[
+"Mercedes 35hp",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Mercedes_35hp",
+"Commons"
+]
+],
+"mountainbike": [
+[
+"Wikidata record Q223705",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q223705",
+"Wikidata"
+],
+[
+"Mountain bikes",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Mountain_bikes",
+"Commons"
+]
+],
+"brompton": [
+[
+"Wikidata record Q926943",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q926943",
+"Wikidata"
+],
+[
+"Brompton bicycles",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Brompton_bicycles",
+"Commons"
+]
+],
+"hubgear": [
+[
+"Wikidata record Q1720351",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1720351",
+"Wikidata"
+],
+[
+"Bicycle hub gears",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Bicycle_hub_gears",
+"Commons"
+]
+],
+"junkersj1": [
+[
+"Wikidata record Q315769",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q315769",
+"Wikidata"
+],
+[
+"Junkers J 1",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Junkers_J_1",
+"Commons"
+]
+],
+"fordtrimotor": [
+[
+"Wikidata record Q744306",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q744306",
+"Wikidata"
+],
+[
+"Ford Trimotor",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Ford_Trimotor",
+"Commons"
+]
+],
+"b787": [
+[
+"Wikidata record Q6428",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6428",
+"Wikidata"
+],
+[
+"Boeing 787",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Boeing_787",
+"Commons"
+]
+],
+"gossamer": [
+[
+"Wikidata record Q636203",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q636203",
+"Wikidata"
+],
+[
+"Gossamer Albatross",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Gossamer_Albatross",
+"Commons"
+]
+],
+"giffard": [
+[
+"Wikidata record Q2578038",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2578038",
+"Wikidata"
+],
+[
+"Giffard dirigible",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Giffard_dirigible",
+"Commons"
+]
+],
+"grafzeppelin": [
+[
+"Wikidata record Q721226",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q721226",
+"Wikidata"
+],
+[
+"LZ 127 Graf Zeppelin",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:LZ_127_Graf_Zeppelin",
+"Commons"
+]
+],
+"pelton": [
+[
+"Wikidata record Q745900",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q745900",
+"Wikidata"
+],
+[
+"Pelton wheels",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Pelton_wheels",
+"Commons"
+]
+],
+"francis": [
+[
+"Wikidata record Q217817",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q217817",
+"Wikidata"
+],
+[
+"Francis turbines",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Francis_turbines",
+"Commons"
+]
+],
+"corliss": [
+[
+"Wikidata record Q12055469",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12055469",
+"Wikidata"
+],
+[
+"Steam engines with Corliss valvegear",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Steam_engines_with_Corliss_valvegear",
+"Commons"
+]
+],
+"turbocharger": [
+[
+"Wikidata record Q185525",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q185525",
+"Wikidata"
+],
+[
+"Turbochargers",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Turbochargers",
+"Commons"
+]
+],
+"daniell": [
+[
+"Wikidata record Q749635",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q749635",
+"Wikidata"
+],
+[
+"Daniell cell",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Daniell_cell",
+"Commons"
+]
+],
+"leclanche": [
+[
+"Wikidata record Q1128559",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1128559",
+"Wikidata"
+],
+[
+"Leclanché cell",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Leclanch%C3%A9_cell",
+"Commons"
+]
+],
+"petridish": [
+[
+"Wikidata record Q81714",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q81714",
+"Wikidata"
+],
+[
+"Petri dishes",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Petri_dishes",
+"Commons"
+]
+],
+"milkchocolate": [
+[
+"Wikidata record Q2164820",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2164820",
+"Wikidata"
+],
+[
+"Milk chocolate",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Milk_chocolate",
+"Commons"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
