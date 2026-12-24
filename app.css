@@ -131,3 +131,115 @@ header{inset:10px 10px auto}footer{inset:auto 10px calc(10px + var(--safe))}
 }
 @media(max-width:380px){.title .i{display:none}#mode button{padding:0 7px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* the big tree: rings are centuries */
+.band{fill:#fff;fill-opacity:.35;stroke:#d9d2c4;stroke-width:1.5;fill-rule:evenodd;pointer-events:none}.band.alt{fill:#e9e2d4;fill-opacity:.38}
+.stem{stroke:#a59c8b;stroke-width:2;fill:none;pointer-events:none;transition:opacity .25s}.stem.off{opacity:.15}
+#years,#names{pointer-events:none}#years rect{fill:#faf8f4;stroke:#d9d2c4;vector-effect:non-scaling-stroke}#years text{fill:#5d564b;font-family:Inter,system-ui,sans-serif;font-weight:500}
+#names text{fill:#2b2722;stroke:#fffdf8;stroke-opacity:.9;paint-order:stroke;stroke-linejoin:round;font-weight:500}
+#fan.far [data-t]{visibility:hidden}#fan.picked #names{display:none}
+
+/* ---- Rebrand: cream paper, crayon strokes, rounded headline type, outlined buttons. The detail card is the dark sheet with a torn edge. ---- */
+:root{--bg:#f8f6f0;--ink:#22211e;--soft:#69675f;--line:#e2dfd4;--chip:#eeebe1;--card:#1f1e1b;--serif:Lexend,"Trebuchet MS",system-ui,sans-serif;
+--torn:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='9' preserveAspectRatio='none'><path d='M0 9V4l4-1 5 2 6-3 7 2 4-2 8 3 5-2 6 1 7-3 5 3 8-2 4 2 7-3 6 2 5-1 8 2 6-3 5 2 4-1 5 2v5z'/></svg>")}
+h1,h2,h3{font-weight:400;letter-spacing:-.02em}
+body{background:var(--bg)}
+.pill{background:var(--bg);box-shadow:inset 0 0 0 1.5px var(--ink);border-radius:8px;font-weight:500}
+.seg button{border-radius:5px}.seg button[aria-pressed=true],.seg button[aria-current=page]{background:var(--ink);color:#fff}
+.title{font:500 19px/1 var(--serif);letter-spacing:-.02em;box-shadow:none;background:none;padding-left:4px}
+.title::before{content:"";width:26px;height:22px;background:var(--ink);-webkit-mask:var(--mark) center/contain no-repeat;mask:var(--mark) center/contain no-repeat;
+--mark:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 22' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'><path d='M3 17c0-3 3-5 6-5s6 2 6 5c0 2-3 3-6 3s-6-1-6-3z'/><path d='M10 12c0-5 2-8 6-9M16 3c3-1 6 0 7 2-2 2-5 2-7-2zM10 8C8 6 5 6 4 7c1 2 4 3 6 1'/></svg>")}
+.fade{background:linear-gradient(#f8f6f000,#f8f6f0)}
+.thumb,.mono{border-radius:6px}.mono{border-radius:99px;font-style:normal;font-family:var(--serif)}
+.print{box-shadow:0 1px 2px #22211e1a,0 4px 12px #22211e1f}
+/* tree */
+.w0{stroke:var(--bg);stroke-width:2.4}
+#fan text{font-family:Inter,system-ui,sans-serif;font-weight:500}#fan .ini{font-style:normal;font-family:var(--serif);font-weight:400}
+#fan .hub text{font-family:var(--serif);font-weight:400}#fan .hub .yr{font-family:Inter,system-ui,sans-serif}
+.hub circle:first-child{fill:var(--bg);stroke:var(--ink);stroke-width:1.5}
+.band{fill:#fff;fill-opacity:.4;stroke:#d9d5c8;stroke-dasharray:2 7;stroke-linecap:round}.band.alt{fill:#efece2;fill-opacity:.5}
+.stem{stroke:var(--ink);stroke-width:1.4;stroke-dasharray:1 5;stroke-linecap:round}
+#years rect{fill:var(--bg);stroke:var(--ink)}#years text{fill:var(--ink)}
+#names text{fill:var(--ink);stroke:var(--bg)}
+.thread{stroke:var(--ink);stroke-dasharray:1 6;stroke-linecap:round;stroke-width:2}.knot{fill:var(--ink)}
+/* the detail card: the dark sheet, torn along its top edge */
+#card{background:var(--card);color:#f4f2ea;box-shadow:none;border-radius:0!important;-webkit-mask:var(--torn) top/120px 9px repeat-x,linear-gradient(#000,#000) 0 8px/100% calc(100% - 16px) no-repeat,var(--tornb) bottom/120px 9px repeat-x;mask:var(--torn) top/120px 9px repeat-x,linear-gradient(#000,#000) 0 8px/100% calc(100% - 16px) no-repeat,var(--tornb) bottom/120px 9px repeat-x;
+--tornb:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='9' preserveAspectRatio='none'><path d='M0 0v5l4 1 5-2 6 3 7-2 4 2 8-3 5 2 6-1 7 3 5-3 8 2 4-2 7 3 6-2 5 1 8-2 6 3 5-2 4 1 5-2V0z'/></svg>")}
+#card .who p,#card .facts dt,#card .note,#card .src small,#card .lk .nm small,#card .lk .tx b,#card .route,#card .chain button{color:#b5b2a6}
+#card .facts dt,#card .lk,#card .src{border-color:#3a3833}
+#card .x .i{background:#35332e;color:#fff}
+#card .mono{color:#22211e}
+#card .seg{background:#2c2b27;border-radius:8px}#card .seg button{color:#b5b2a6;border-radius:6px}#card .seg button[aria-pressed=true]{background:#f4f2ea;color:var(--ink);box-shadow:none}
+#card .route{background:none;border:1px solid #3a3833;border-radius:8px}#card .route button{color:#f4f2ea;text-decoration-color:#6b6960}
+#card .tale{font:400 19px/1.35 var(--serif);letter-spacing:-.01em}
+#card .print{box-shadow:none}
+.who h2{font-size:27px}#card h3{font-size:19px}
+.dark,.light{border-radius:6px;text-transform:uppercase;letter-spacing:.03em;font-size:12px;white-space:nowrap;padding:0 10px}
+.dark{background:none;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}.light{background:none;color:var(--soft)}
+#card .dark{color:#fff;box-shadow:inset 0 0 0 1.5px #fff}#card .light{color:#cfccc0}
+/* pages */
+.rows b,.lk .nm{font-family:var(--serif);font-weight:400}.time .y{font-family:var(--serif);color:var(--ink)}
+.time .rail{background:none;border-left:1.5px dashed #c9c5b8}.time .rail::after{background:var(--ink);left:-5px;width:9px;height:9px}
+.figs b{font-family:var(--serif);font-weight:400}
+.bars i{height:16px;border-radius:2px;background:repeating-linear-gradient(-58deg,var(--a) 0 5px,var(--b) 5px 6.5px)}
+#map{background:#cfe6f5}#map .land{fill:#f8f6f0}#map .bord{stroke:#e2dfd4}#map .dot circle{fill:var(--ink)}#map .dot.on circle{fill:#e07f5f}#map .lab{fill:var(--ink);stroke:#f8f6f0}
+#menu{border-radius:10px;background:#fffdf8;box-shadow:0 0 0 1.5px var(--ink)}#menu button{border-radius:6px}
+#finder{border-radius:10px;background:#fffdf8;box-shadow:0 0 0 1.5px var(--ink)}#found button{border-radius:6px}
+#about{background:#fffdf8;border-radius:10px;box-shadow:0 0 0 1.5px var(--ink)}
+dialog::backdrop{background:#22211e59}
+#box{background:var(--card)}#box .cap b{font:400 24px/1.2 var(--serif)}#box .nav button{border-radius:6px;background:none;box-shadow:inset 0 0 0 1.5px #fff;text-transform:uppercase;letter-spacing:.04em;font-size:13px}
+@media(min-width:760px){#card{padding:30px 22px}}
+@media(max-width:759px){#card{padding-top:28px;-webkit-mask:var(--torn) top/120px 9px repeat-x,linear-gradient(#000,#000) 0 8px/100% 100% no-repeat;mask:var(--torn) top/120px 9px repeat-x,linear-gradient(#000,#000) 0 8px/100% 100% no-repeat}.title{font-size:17px}}
+
+/* the visuals: a crayon wash behind the top of every view, paper grain over everything, and hand-drawn details */
+#wash{position:fixed;inset:0 0 auto;width:100%;height:min(42vh,380px);pointer-events:none;-webkit-mask:linear-gradient(#000 30%,#0000);mask:linear-gradient(#000 30%,#0000)}
+body::after{content:"";position:fixed;inset:0;z-index:9;pointer-events:none;opacity:.5;mix-blend-mode:multiply;background:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='3'/><feColorMatrix values='0 0 0 0 .55  0 0 0 0 .52  0 0 0 0 .45  0 0 0 .55 -.18'/></filter><rect width='220' height='220' filter='url(%23n)'/></svg>")}
+.w0{stroke:none}.w0:focus-visible{stroke:var(--ink);stroke-width:3}
+.hub circle:first-child{fill:var(--bg);stroke:none}
+.seed .stalk{fill:none;stroke:#8fbd43;stroke-width:3.5;stroke-linecap:round}.seed path{stroke-linejoin:round}
+.band{fill:none;stroke:#cfcabb;stroke-width:1.5;stroke-dasharray:2 8}.band.alt{fill:none}
+#map{background:#9fd0f0}#map .land{fill:url(#c1);stroke:#f8f6f0;stroke-width:1.5;vector-effect:non-scaling-stroke;stroke-linejoin:round}#map .bord{stroke:#f8f6f099}
+#map .dot circle{stroke:#f8f6f0}#map .lab{stroke:#f8f6f0}
+.mono{background:repeating-linear-gradient(-58deg,var(--h) 0 5px,#fff8 5px 7px),var(--h)}
+.time .rail::after{width:13px;height:13px;left:-7px;top:12px;background:#e07f5f;border-radius:50% 45% 55% 40%}
+.pill,#menu,#finder,#about{background:#fbf9f3}
+.pill.title{background:none}
+
+/* refinements */
+.title::before{width:22px;height:22px;--mark:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.3' stroke-linecap='round' stroke-linejoin='round'><path d='M12 21V11.5'/><path d='M12 12.5C12 7.5 8.5 4.5 3.5 4.5c0 4.5 3 8 8.5 8z'/><path d='M12 15c0-4 3-6.5 8.5-6.5 0 4-3 7-8.5 6.5z'/><path d='M6.5 21h11'/></svg>")}
+body::after{mix-blend-mode:normal;opacity:.32}
+/* slices are coloured in ring by ring when the tree opens */
+.w0,#fan text[data-t]{animation:colour .5s backwards;animation-delay:calc(var(--d,0)*90ms + 150ms)}@keyframes colour{from{opacity:0}}
+.loop{fill:none;stroke:var(--ink);stroke-width:1.4;stroke-linecap:round;pointer-events:none}
+/* photographs are prints lying on the paper */
+.print{border:5px solid #fffdf8;box-shadow:0 1px 2px #22211e26,0 5px 14px #22211e24;border-radius:1px}
+.wall button:nth-child(3n+1) .print{transform:rotate(-1.2deg)}.wall button:nth-child(3n) .print{transform:rotate(1deg)}.wall button:hover .print{transform:translateY(-3px)}
+#card .print{border-width:4px;box-shadow:none}#box .print{border-width:8px}
+.who .thumb{border:3px solid #fffdf8;border-radius:1px;transform:rotate(-2deg)}
+.time .rail::after{background:var(--c,#e07f5f)}
+/* the crayon underline */
+.sum mark{background:none;color:inherit;padding-bottom:.08em;background-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='12' preserveAspectRatio='none'><path d='M2 7C30 3 52 9 80 5.500S140 8 198 4' fill='none' stroke='%23f3d95a' stroke-width='6' stroke-linecap='round' opacity='.9'/></svg>");background-repeat:no-repeat;background-size:100% .34em;background-position:0 100%}
+.chain .thumb,.lk .thumb,.rows .thumb{border-radius:3px}
+#years rect{stroke-width:1.2}
+@media(max-width:759px){.title{font-size:16px;padding:0 6px 0 2px;gap:4px}.title::before{width:19px;height:19px}#mode button{padding:0 8px;font-size:12.5px}header{gap:6px}}
+@media(max-width:380px){.title::before{display:none}}
+
+/* petals and growth rings */
+.w0{stroke:var(--s);stroke-width:1.1;stroke-opacity:.75;stroke-linejoin:round}.w0.myth{stroke:var(--ink);stroke-opacity:.5}
+.band,.band.alt{fill:none;stroke:#b9b2a0;stroke-width:1.3;stroke-dasharray:none;stroke-linecap:round;opacity:.8;vector-effect:non-scaling-stroke}.band.faint{opacity:.35}
+
+/* flat variant: no crayon */
+#wash,body::after{display:none}
+.bars i{background:var(--a);border-radius:8px}
+#map{background:#dcebf3}#map .land{fill:#cfe0a8}
+.mono{background:var(--h)}
+.print,.wall button:nth-child(n) .print,.who .thumb{transform:none}
+.sum mark{background-image:linear-gradient(#f3e488,#f3e488)}
+.w0{stroke-opacity:.9}.band{stroke:#d5d0c2;opacity:1}
+
+/* speed: hidden labels are not laid out, and nothing animates per tile */
+#fan.far [data-t]{display:none}
+.w0,#fan text[data-t]{animation:none}
+#fan text{text-rendering:geometricPrecision}
+#map .land,#map .bord{shape-rendering:optimizeSpeed}
+.src>span:first-child{min-width:0;overflow-wrap:anywhere}.src>span:last-child{flex:none;white-space:nowrap}

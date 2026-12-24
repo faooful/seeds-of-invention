@@ -1298,5 +1298,3593 @@ window.PHOTOS={
 "page": "https://commons.wikimedia.org/wiki/File:Masahiro_Hara_202303.jpg",
 "file": "qr-2.jpg"
 }
+],
+"aeolipile": [
+{
+"w": 674,
+"h": 1000,
+"caption": "A drawing from 1876 of the steam ball that Hero of Alexandria described.",
+"date": "1876",
+"author": "Unknown author",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Aeolipile_illustration_alternate_scan.png",
+"file": "aeolipile.jpg"
+}
+],
+"arc": [
+{
+"w": 960,
+"h": 554,
+"caption": "An early experimental arc lamp, run from liquid batteries.",
+"date": "1873",
+"author": "Augustin Privat Deschanel",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Arc_light_and_battery.jpg",
+"file": "arc.jpg"
+}
+],
+"balloon": [
+{
+"w": 734,
+"h": 1000,
+"caption": "A description of the Montgolfier brothers' balloon, printed three years after its 1783 flight.",
+"date": "1786",
+"author": "Unknown author",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:1783_balloonj.jpg",
+"file": "balloon.jpg"
+}
+],
+"bessemer": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Bessemer converter outside Kelham Island Museum in Sheffield, England.",
+"date": "Photographed 2010",
+"author": "Chemical Engineer",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Bessemer_5180.JPG",
+"file": "bessemer.jpg"
+}
+],
+"blast": [
+{
+"w": 960,
+"h": 710,
+"caption": "Water wheels working the bellows of a blast furnace, in a Chinese book.",
+"date": "1313",
+"author": "Wang Zhen",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Yuan_Dynasty_-_waterwheels_and_smelting.png",
+"file": "blast.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Old blast furnaces at Blists Hill in Shropshire, England.",
+"date": "Photographed 2004",
+"author": "Ostrich",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Blast_Furnaces_at_Blists_Hill.jpg",
+"file": "blast-2.jpg"
+}
+],
+"cable": [
+{
+"w": 960,
+"h": 670,
+"caption": "The Atlantic cable of 1866 coming ashore in Newfoundland. The first one, in 1858, had failed within weeks.",
+"date": "1866",
+"author": "Robert Charles Dudley",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Landing_of_the_Atlantic_Cable_of_1866%2C_Heart%27s_Content%2C_Newfoundland.jpg",
+"file": "cable.jpg"
+}
+],
+"calotype": [
+{
+"w": 960,
+"h": 800,
+"caption": "The building of Nelson's Column in London, by William Henry Fox Talbot, who invented the process.",
+"date": "c. 1843",
+"author": "",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Henry_Fox_Talbot_-_The_Building_of_Nelson%5Es_Column_-_B2018.20.3_-_Yale_Center_for_British_Art.jpg",
+"file": "calotype.jpg"
+}
+],
+"cement": [
+{
+"w": 960,
+"h": 862,
+"caption": "A plaque in Leeds, England, to Joseph Aspdin, who patented Portland cement.",
+"date": "Photographed 2017",
+"author": "Chemical Engineer",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Joseph_Aspdin_plaque_7_Sep_2017.jpg",
+"file": "cement.jpg"
+}
+],
+"cine": [
+{
+"w": 648,
+"h": 1000,
+"caption": "A Cinématographe camera at the Institut Lumière in Lyon, France.",
+"date": "Photographed 2014",
+"author": "Victorgrigas",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Institut_Lumi%C3%A8re_-_CINEMATOGRAPHE_Camera.jpg",
+"file": "cine.jpg"
+}
+],
+"coil": [
+{
+"w": 960,
+"h": 420,
+"caption": "An induction coil by Heinrich Ruhmkorff, who made the best known ones. Later than the first coil.",
+"date": "Printed 1905",
+"author": "Scan made by Kogo",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ruhmkorff_coil.png",
+"file": "coil.jpg"
+}
+],
+"concrete": [
+{
+"w": 960,
+"h": 720,
+"caption": "François Coignet's concrete house in Saint-Denis, France, built in 1853.",
+"date": "Photographed 2009",
+"author": "MOSSOT",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Saint-Denis_-_Maison_Fran%C3%A7ois_Coignet_-1.JPG",
+"file": "concrete.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Steel bars waiting for the concrete to be poured, in a car park.",
+"date": "Photographed 2008",
+"author": "Useradd",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Rebarbeams.JPG",
+"file": "concrete-2.jpg"
+}
+],
+"daguerre": [
+{
+"w": 960,
+"h": 690,
+"caption": "Boulevard du Temple, Paris, by Louis Daguerre. The street was busy, but only a man standing still showed up.",
+"date": "1838",
+"author": "Louis Daguerre",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Boulevard_du_Temple_by_Daguerre.jpg",
+"file": "daguerre.jpg"
+}
+],
+"draisine": [
+{
+"w": 960,
+"h": 720,
+"caption": "A running machine from about 1820.",
+"date": "Photographed 2008",
+"author": "Gun Powder Ma",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Draisine_or_Laufmaschine%2C_around_1820._Archetype_of_the_Bicycle._Pic_01.jpg",
+"file": "draisine.jpg"
+},
+{
+"w": 703,
+"h": 1000,
+"caption": "The original running machine, in a print from the year it appeared.",
+"date": "1817",
+"author": "Wilhelm Siegrist",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Draisine1817.jpg",
+"file": "draisine-2.jpg"
+}
+],
+"drycell": [
+{
+"w": 658,
+"h": 1000,
+"caption": "A dry cell by Wilhelm Hellesen, from a U.S. patent.",
+"date": "1890",
+"author": "Wilhelm Hellesen, U.S. Patent Office",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Battery-patent-US439151.png",
+"file": "drycell.jpg"
+}
+],
+"dynamite": [
+{
+"w": 960,
+"h": 615,
+"caption": "A label from a package of Nobel's \"Extradynamit\", made in Sweden in 1938.",
+"date": "1938",
+"author": "Tomas er",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Nobels_Extradynamit_label.jpg",
+"file": "dynamite.jpg"
+}
+],
+"dynamo": [
+{
+"w": 960,
+"h": 750,
+"caption": "Faraday's disk of 1831, the first machine to make electricity from movement.",
+"date": "Drawn 1884",
+"author": "Émile Alglave",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Faraday_disk_generator.jpg",
+"file": "dynamo.jpg"
+},
+{
+"w": 960,
+"h": 622,
+"caption": "Antonio Pacinotti's dynamo, designed about 1860.",
+"date": "Drawn 1884",
+"author": "Unknown",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Pacinotti_dynamo.jpg",
+"file": "dynamo-2.jpg"
+}
+],
+"elevator": [
+{
+"w": 960,
+"h": 946,
+"caption": "Elisha Otis has the rope cut to show that the platform won't fall, at the Crystal Palace in New York.",
+"date": "Shown 1854",
+"author": "Unknown author",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Elisha_OTIS_1854.jpg",
+"file": "elevator.jpg"
+}
+],
+"fire": [
+{
+"w": 960,
+"h": 636,
+"caption": "A campfire. Nothing survives of the first ones but ash and burned bone.",
+"date": "Photographed 2014",
+"author": "Leon Bovenkerk",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:A_simple_campfire.jpg",
+"file": "fire.jpg"
+},
+{
+"w": 960,
+"h": 643,
+"caption": "Early people painting mammoths by firelight, as imagined by Charles Knight.",
+"date": "Painted by 1920",
+"author": "Charles Robert Knight",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Font-de-Gaume.jpg",
+"file": "fire-2.jpg"
+}
+],
+"frame": [
+{
+"w": 700,
+"h": 1000,
+"caption": "A model of a water frame, in a museum in Wuppertal, Germany.",
+"date": "Uploaded 2004",
+"author": "Markus Schweiß",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Waterframe.jpg",
+"file": "frame.jpg"
+}
+],
+"glass": [
+{
+"w": 779,
+"h": 1000,
+"caption": "A Roman glass beaker found in Cologne, Germany.",
+"date": "4th century CE",
+"author": "MatthiasKabel",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Roman_diatretglas.jpg",
+"file": "glass.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Stained glass in the basilica of Saint-Denis, France.",
+"date": "Photographed 2011",
+"author": "Bordeled",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Vitrail-Passion.jpg",
+"file": "glass-2.jpg"
+}
+],
+"glider": [
+{
+"w": 960,
+"h": 665,
+"caption": "Otto Lilienthal in the air.",
+"date": "1894",
+"author": "Unknown author",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Otto_Lilienthal_gliding_experiment_ppmsca.02546.jpg",
+"file": "glider.jpg"
+}
+],
+"grid": [
+{
+"w": 653,
+"h": 1000,
+"caption": "Edison's Pearl Street power station in New York, drawn in the 1880s.",
+"date": "1880s",
+"author": "Earl Morter",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:PearlStreetStation.jpg",
+"file": "grid.jpg"
+}
+],
+"gun": [
+{
+"w": 960,
+"h": 640,
+"caption": "A bronze cannon from China, dated 1332.",
+"date": "1332",
+"author": "Gary Todd",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Yuan_Bronze_Cannon.jpg",
+"file": "gun.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The Dardanelles Gun, a Turkish bronze cannon made in two parts soon after 1453.",
+"date": "15th century",
+"author": "Gaius Cornelius",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Great_Turkish_Bombard_at_Fort_Nelson.JPG",
+"file": "gun-2.jpg"
+}
+],
+"gunpowder": [
+{
+"w": 960,
+"h": 720,
+"caption": "Black powder in a glass jar.",
+"date": "Photographed 2012",
+"author": "Lord Mountbatten",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Black_Powder-1.JPG",
+"file": "gunpowder.jpg"
+},
+{
+"w": 960,
+"h": 695,
+"caption": "The oldest known written recipe for gunpowder, in a Chinese army handbook.",
+"date": "1044",
+"author": "PericlesofAthens",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Chinese_Gunpowder_Formula.JPG",
+"file": "gunpowder-2.jpg"
+}
+],
+"induction": [
+{
+"w": 960,
+"h": 595,
+"caption": "A model of Tesla's induction motor, in the Nikola Tesla Museum in Belgrade, Serbia.",
+"date": "Photographed 2012",
+"author": "Ctac",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tesla%27s_induction_motor.jpg",
+"file": "induction.jpg"
+}
+],
+"iron": [
+{
+"w": 601,
+"h": 1000,
+"caption": "Ironworkers in a book on mining by Georgius Agricola.",
+"date": "1556",
+"author": "Georgius Agricola (24 March 1494 – 21 November 1555)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Bloomeried_de_re_Metallica_Agricola.jpg",
+"file": "iron.jpg"
+},
+{
+"w": 960,
+"h": 800,
+"caption": "A glowing lump of iron just out of a bloomery, in a modern experiment.",
+"date": "Photographed 2006",
+"author": "Morgan Riley",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Iron_bloom.jpg",
+"file": "iron-2.jpg"
+}
+],
+"jenny": [
+{
+"w": 960,
+"h": 793,
+"caption": "A model of a spinning jenny, in a museum in Wuppertal, Germany.",
+"date": "Photographed by 2004",
+"author": "Markus Schweiß",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Spinning_jenny.jpg",
+"file": "jenny.jpg"
+},
+{
+"w": 960,
+"h": 970,
+"caption": "A spinning jenny in Blackburn Museum, England.",
+"date": "Photographed 2023",
+"author": "Geni",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Spinning_jenny_blackburn.JPG",
+"file": "jenny-2.jpg"
+}
+],
+"kodak": [
+{
+"w": 638,
+"h": 1000,
+"caption": "George Eastman, who founded Kodak.",
+"date": "1890",
+"author": "Paul Nadar",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:George_Eastman_founder_of_Eastman_Kodak_Company.jpg",
+"file": "kodak.jpg"
+}
+],
+"lathe": [
+{
+"w": 711,
+"h": 1000,
+"caption": "A turner at a pole lathe, in a German manuscript.",
+"date": "c. 1425",
+"author": "Anonymous",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Mendel_I_018_v.jpg",
+"file": "lathe.jpg"
+},
+{
+"w": 960,
+"h": 698,
+"caption": "A machine for boring cannon at Woolwich, England. It turns like a very large lathe.",
+"date": "c. 1778",
+"author": "Pieter Verbruggen",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Jan_Verbruggen_Foundry_Drawing_47_Horizontal_Boring_Machine.jpg",
+"file": "lathe-2.jpg"
+}
+],
+"leadacid": [
+{
+"w": 960,
+"h": 586,
+"caption": "Inside a modern lead-acid battery from a motorbike.",
+"date": "Photographed 2013",
+"author": "Sakar.solanki",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Open_Lead_acid_battery.jpg",
+"file": "leadacid.jpg"
+}
+],
+"leyden": [
+{
+"w": 960,
+"h": 698,
+"caption": "How an artist imagined the discovery of the Leyden jar in 1746.",
+"date": "Drawn by 1886",
+"author": "Laplante (signature)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Andreas_Cunaeus_discovering_the_Leyden_jar.png",
+"file": "leyden.jpg"
+},
+{
+"w": 751,
+"h": 1000,
+"caption": "Four early Leyden jars joined together, in Museum Boerhaave in Leiden.",
+"date": "Photographed 2003",
+"author": "Alvinrune",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Leidse_flessen_Museum_Boerhave_december_2003_2.jpg",
+"file": "leyden-2.jpg"
+}
+],
+"liquid": [
+{
+"w": 815,
+"h": 1000,
+"caption": "Robert Goddard beside the first liquid-fuel rocket, in Auburn, Massachusetts.",
+"date": "8 March 1926",
+"author": "Esther C. Goddard",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Goddard_and_Rocket.jpg",
+"file": "liquid.jpg"
+}
+],
+"litho": [
+{
+"w": 960,
+"h": 429,
+"caption": "A lithographic stone with a map of Munich, and the print it makes.",
+"date": "Photographed 2006",
+"author": "Chris 73",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Litography_negative_stone_and_positive_paper.jpg",
+"file": "litho.jpg"
+},
+{
+"w": 800,
+"h": 1000,
+"caption": "A lithographer at work.",
+"date": "1880",
+"author": "Unknown author",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Lithographer_at_work%2C_1880.jpg",
+"file": "litho-2.jpg"
+}
+],
+"loom": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A modern wooden loom on the island of Lesbos, Greece.",
+"date": "Photographed 2023",
+"author": "G-Lignum",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Loom_2%2C_Lesbos_%28Skala_Sykamias%29.jpg",
+"file": "loom.jpg"
+},
+{
+"w": 960,
+"h": 578,
+"caption": "How an upright loom with hanging weights works. Looms like this are thousands of years old.",
+"date": "Drawn 2016",
+"author": "Mistouke",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:M%C3%A9tier_vertical_%C3%A0_pesons_2.jpg",
+"file": "loom-2.jpg"
+}
+],
+"motor": [
+{
+"w": 960,
+"h": 630,
+"caption": "The first motor made by Ányos Jedlik of Hungary, one of several early inventors of the electric motor.",
+"date": "",
+"author": "Jedlik Society",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Jedlik_motor.jpg",
+"file": "motor.jpg"
+},
+{
+"w": 960,
+"h": 972,
+"caption": "Michael Faraday's drawing of the experiment that first turned electricity into movement.",
+"date": "Printed 1844",
+"author": "Michael Faraday",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Faraday_magnetic_rotation.jpg",
+"file": "motor-2.jpg"
+}
+],
+"newspaper": [
+{
+"w": 829,
+"h": 1000,
+"caption": "The title page of Johann Carolus's newspaper, from its 1609 volume.",
+"date": "1609",
+"author": "Heidelberg University Library",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Relation_Aller_Fuernemmen_und_gedenckwuerdigen_Historien_%281609%29.jpg",
+"file": "newspaper.jpg"
+}
+],
+"obscura": [
+{
+"w": 960,
+"h": 498,
+"caption": "The first published picture of a camera obscura, showing an eclipse.",
+"date": "1545",
+"author": "Leonardo da Vinci",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:1545_gemma_frisius_-_camera-obscura-sonnenfinsternis_1545-650x337.jpg",
+"file": "obscura.jpg"
+},
+{
+"w": 960,
+"h": 843,
+"caption": "An artist tracing a view with a camera obscura.",
+"date": "c. 1850",
+"author": "unknown illustrator",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Camera_Obscura_box18thCentury.jpg",
+"file": "obscura-2.jpg"
+}
+],
+"paper": [
+{
+"w": 960,
+"h": 934,
+"caption": "Early Chinese paper made from hemp. It was used for wrapping, not writing.",
+"date": "Western Han dynasty",
+"author": "Ytrottier",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Chinese_hemp_paper_western_han.jpg",
+"file": "paper.jpg"
+}
+],
+"parts": [
+{
+"w": 960,
+"h": 720,
+"caption": "Two wooden pulleys, the kind of thing the Portsmouth machines made for ships. These are from Kampen in the Netherlands.",
+"date": "Photographed 2006",
+"author": "GK Bloemsma",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:PulleyShip.JPG",
+"file": "parts.jpg"
+}
+],
+"pottery": [
+{
+"w": 715,
+"h": 1000,
+"caption": "A pot from Japan made about 2500 BCE, in the Middlebury College Museum of Art, Vermont.",
+"date": "c. 2500 BCE",
+"author": "Daderot",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Beaker%2C_Japan%2C_c._2500_BC%2C_earthenware_-_Middlebury_College_Museum_of_Art_-_Middlebury%2C_VT_-_DSC08199.jpg",
+"file": "pottery.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "Pots from Jomon Japan, marked by pressing cord into wet clay.",
+"date": "3500 to 500 BCE",
+"author": "Szilas",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cord-marked_ceramic_vessels%2C_Jomon.jpg",
+"file": "pottery-2.jpg"
+}
+],
+"rocket": [
+{
+"w": 805,
+"h": 1000,
+"caption": "The oldest known picture of rocket arrows, from a Chinese book on weapons.",
+"date": "14th century",
+"author": "Yprpyqp (scan)",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Oldest_depiction_of_rocket_arrows.jpg",
+"file": "rocket.jpg"
+}
+],
+"savery": [
+{
+"w": 550,
+"h": 1000,
+"caption": "A small 18th-century machine built on Savery's design.",
+"date": "Photographed 2007",
+"author": "PHGCOM",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fire_pump_Savery_system_1698.jpg",
+"file": "savery.jpg"
+}
+],
+"screwlathe": [
+{
+"w": 698,
+"h": 1000,
+"caption": "Two of Henry Maudslay's screw-cutting lathes, from about 1797 and 1800.",
+"date": "Photographed by 1916",
+"author": "Unknown photographer",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Maudslay_screw-cutting_lathes_of_circa_1797_and_1800.png",
+"file": "screwlathe.jpg"
+}
+],
+"semaphore": [
+{
+"w": 736,
+"h": 1000,
+"caption": "One of Claude Chappe's telegraph towers.",
+"date": "19th century",
+"author": "Unknown author",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Chappe_semaphore.jpg",
+"file": "semaphore.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A Chappe telegraph tower near Saverne, France.",
+"date": "Photographed 2005",
+"author": "Hans-Peter Scholz Ulenspiegel",
+"licence": "CC BY-SA 2.0 de",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/de/",
+"page": "https://commons.wikimedia.org/wiki/File:Tour_du_telegraphe_Chappe_Saverne_02.JPG",
+"file": "semaphore-2.jpg"
+}
+],
+"sewing": [
+{
+"w": 960,
+"h": 998,
+"caption": "Elias Howe's sewing machine, patented in 1846.",
+"date": "Drawn 1918",
+"author": "Frank Puterbaugh Bachman",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Elias_Howe_sewing_machine.png",
+"file": "sewing.jpg"
+}
+],
+"sky": [
+{
+"w": 750,
+"h": 1000,
+"caption": "The Home Insurance Building in Chicago, often called the first skyscraper.",
+"date": "1920s",
+"author": "Chicago Architectural Photographing Company",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Home_Insurance_Building.JPG",
+"file": "sky.jpg"
+}
+],
+"smelt": [
+{
+"w": 960,
+"h": 509,
+"caption": "Copper smelting in Egypt, after an ancient drawing.",
+"date": "Drawn 2019",
+"author": "Le plombier du désert, after the British Museum",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:La_fonte_du_minerai_de_cuivre_en_%C3%89gypte.jpg",
+"file": "smelt.jpg"
+}
+],
+"speaker": [
+{
+"w": 960,
+"h": 619,
+"caption": "Edward Kellogg and Chester Rice with their cone loudspeaker, the design most speakers still follow.",
+"date": "1925",
+"author": "W. T. Meenam",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Edward_Kellogg_%26_Chester_Rice_with_cone_speaker_1925.jpg",
+"file": "speaker.jpg"
+}
+],
+"spinwheel": [
+{
+"w": 720,
+"h": 1000,
+"caption": "A spinning wheel in an Arabic manuscript, al-Hariri's Maqamat.",
+"date": "13th century",
+"author": "",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Illustration_of_al-Hariri_Maqamat_spinning_wheel.jpg",
+"file": "spinwheel.jpg"
+},
+{
+"w": 808,
+"h": 1000,
+"caption": "A woman at a spinning wheel, painted by Maarten van Heemskerck.",
+"date": "c. 1531",
+"author": "Maarten van Heemskerck",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Maerten_van_Heemskerck_-_Portrait_of_a_Lady_spinning_%28Museo_Thyssen-Bornemisza%29.jpg",
+"file": "spinwheel-2.jpg"
+}
+],
+"steamboat": [
+{
+"w": 960,
+"h": 777,
+"caption": "A replica of Robert Fulton's steamboat, built a century later.",
+"date": "1909",
+"author": "Detroit Publishing Co.",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Clermont_replica.jpg",
+"file": "steamboat.jpg"
+}
+],
+"tabulator": [
+{
+"w": 960,
+"h": 720,
+"caption": "A replica of Hollerith's tabulator and its sorting box, in the Computer History Museum, California.",
+"date": "Replica",
+"author": "Adam Schuster",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:HollerithMachine.CHM.jpg",
+"file": "tabulator.jpg"
+}
+],
+"transformer": [
+{
+"w": 585,
+"h": 1000,
+"caption": "A modern transformer cut open to show the coils inside.",
+"date": "",
+"author": "Stahlkocher",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Drehstromtransformater_im_Schnitt_Hochspannung.jpg",
+"file": "transformer.jpg"
+}
+],
+"turbine": [
+{
+"w": 960,
+"h": 676,
+"caption": "Turbinia, the first ship driven by steam turbines, at full speed.",
+"date": "1897",
+"author": "Alfred John West",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Turbinia_At_Speed.jpg",
+"file": "turbine.jpg"
+}
+],
+"tyre": [
+{
+"w": 960,
+"h": 975,
+"caption": "The first air-filled bicycle tyre made by John Boyd Dunlop, in the National Museum of Scotland.",
+"date": "Photographed 2016",
+"author": "Geni",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Dunlop_first_pneumatic_bicycle_tyre.JPG",
+"file": "tyre.jpg"
+}
+],
+"waterwheel": [
+{
+"w": 960,
+"h": 720,
+"caption": "The great water wheels of Hama, Syria.",
+"date": "Photographed 2008",
+"author": "Vyacheslav Argenberg",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Norias_of_Hama%2C_Orontes_River%2C_Hama%2C_Syria.jpg",
+"file": "waterwheel.jpg"
+},
+{
+"w": 600,
+"h": 1000,
+"caption": "A water wheel at a mine, in Georgius Agricola's book.",
+"date": "1556",
+"author": "Georg Agricola",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:De_re_metallica_-_water_wheel_%28125711501%29.jpg",
+"file": "waterwheel-2.jpg"
+}
+],
+"wheel": [
+{
+"w": 960,
+"h": 735,
+"caption": "The oldest wooden wheel found so far, from the Ljubljana Marshes in Slovenia, with its axle.",
+"date": "Photographed 2020",
+"author": "Petar Milošević",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ljubljana_Marshes_Wheel_with_axle_%28oldest_wooden_wheel_yet_discovered%29.jpg",
+"file": "wheel.jpg"
+},
+{
+"w": 960,
+"h": 489,
+"caption": "Carts with solid wheels on the Standard of Ur.",
+"date": "c. 2500 BCE",
+"author": "Anonymous",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ur_chariot.jpg",
+"file": "wheel-2.jpg"
+}
+],
+"windmill": [
+{
+"w": 960,
+"h": 720,
+"caption": "Windmills at Consuegra, Spain. The first ones, in Persia, looked quite different.",
+"date": "Photographed 2003",
+"author": "Pavlemadrid",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Molinos_de_Consuegra.jpg",
+"file": "windmill.jpg"
+}
+],
+"windtunnel": [
+{
+"w": 960,
+"h": 591,
+"caption": "A replica of the wind tunnel the Wright brothers used from 1901, in the Deutsches Museum.",
+"date": "Photographed 2011",
+"author": "MLWatts",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Wright_Brothers_Wind_Tunnel_Replica.jpg",
+"file": "windtunnel.jpg"
+}
+],
+"woodblock": [
+{
+"w": 960,
+"h": 671,
+"caption": "The Diamond Sutra from Dunhuang, China, printed from carved wood.",
+"date": "868",
+"author": "Printed for Wang Jie",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Jingangjing.jpg",
+"file": "woodblock.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "More than 80,000 carved printing blocks, stored at Haeinsa temple in South Korea.",
+"date": "Photographed 2008",
+"author": "Lauren Heckler",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Korea-Haeinsa-Tripitaka_Koreana-01.jpg",
+"file": "woodblock-2.jpg"
+}
+],
+"cassette": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Philips cassette recorder from 1968.",
+"date": "1968",
+"author": "mib18 at German Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Philips_EL3302.jpg",
+"file": "cassette.jpg"
+}
+],
+"ccd": [
+{
+"w": 960,
+"h": 616,
+"caption": "A CCD taken out of a cheap 2.1-megapixel digital camera. Much later than the first one.",
+"date": "Photographed 2013",
+"author": "Merzperson",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:ArgusCCD.jpg",
+"file": "ccd.jpg"
+}
+],
+"cell": [
+{
+"w": 750,
+"h": 1000,
+"caption": "Martin Cooper with a 1973 prototype of the mobile phone.",
+"date": "Photographed 2007",
+"author": "Rico Shen",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2007Computex_e21Forum-MartinCooper.jpg",
+"file": "cell.jpg"
+}
+],
+"container": [
+{
+"w": 960,
+"h": 958,
+"caption": "Malcolm McLean, who started container shipping, at Port Elizabeth in New Jersey.",
+"date": "Mid-1960s",
+"author": "Maersk Line",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Malcolm_McLean_at_railing%2C_Port_Newark%2C_1957_%287312751706%29.jpg",
+"file": "container.jpg"
+}
+],
+"digicam": [
+{
+"w": 960,
+"h": 736,
+"caption": "A Sony digital camera from the 2000s. The first one, in 1975, was the size of a toaster.",
+"date": "Photographed 2007",
+"author": "Christian Jansky (",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sony_DSC-H2_01.jpg",
+"file": "digicam.jpg"
+}
+],
+"fax": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A 1933 replica of Giovanni Caselli's pantelegraph, an early fax machine that came after Bain's.",
+"date": "Replica",
+"author": "Alessandro Nassiri, Museo nazionale scienza e tecnologia, Milan",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pantelegrafo_Caselli_Museo_scienza_e_tecnologia_Milano.jpg",
+"file": "fax.jpg"
+}
+],
+"fibre": [
+{
+"w": 960,
+"h": 602,
+"caption": "Laser light travelling along a fibre-optic cable.",
+"date": "Photographed 2011",
+"author": "Hustvedt",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fiber_optic_illuminated.jpg",
+"file": "fibre.jpg"
+}
+],
+"fluor": [
+{
+"w": 960,
+"h": 640,
+"caption": "Fluorescent lamps and their reflections in Shinbashi, Tokyo.",
+"date": "Photographed 2007",
+"author": "OiMax",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fluorescent_lamps_artistic.jpg",
+"file": "fluor.jpg"
+}
+],
+"gin": [
+{
+"w": 732,
+"h": 1000,
+"caption": "Eli Whitney's patent drawing for the cotton gin.",
+"date": "1794",
+"author": "Eli Whitney",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Patent_for_Cotton_Gin_%281794%29_-_hi_res.jpg",
+"file": "gin.jpg"
+}
+],
+"helicopter": [
+{
+"w": 960,
+"h": 714,
+"caption": "Igor Sikorsky's VS-300. It flew a few years after the first practical helicopters in Europe.",
+"date": "c. 1940",
+"author": "Unknown author",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Igor_Sikorsky_300.jpg",
+"file": "helicopter.jpg"
+}
+],
+"jet": [
+{
+"w": 960,
+"h": 439,
+"caption": "The Heinkel He 178, the first aircraft to fly on jet power.",
+"date": "c. 1939",
+"author": "Unknown author",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ohain_USAF_He_178_page61.jpg",
+"file": "jet.jpg"
+}
+],
+"laserprint": [
+{
+"w": 960,
+"h": 638,
+"caption": "Gary Starkweather, who invented the laser printer.",
+"date": "Photographed 2009",
+"author": "Dcoetzee",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Gary_Starkweather.jpg",
+"file": "laserprint.jpg"
+}
+],
+"lcd": [
+{
+"w": 960,
+"h": 720,
+"caption": "A digital clock with one of the first practical liquid-crystal displays, made in England.",
+"date": "1973",
+"author": "Royal Radar Establishment",
+"licence": "OGL 3",
+"licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+"page": "https://commons.wikimedia.org/wiki/File:Cyanobiphenyl_LCD_clock%2C_RRE%2C_1973.jpg",
+"file": "lcd.jpg"
+}
+],
+"led": [
+{
+"w": 750,
+"h": 1000,
+"caption": "Blue LEDs. The first visible ones were red. Blue took another thirty years.",
+"date": "Photographed 2010",
+"author": "Gussisaurio",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Blue_light_emitting_diodes_over_a_proto-board.jpg",
+"file": "led.jpg"
+}
+],
+"liion": [
+{
+"w": 960,
+"h": 716,
+"caption": "A lithium-ion battery by Varta, in a museum in Altlußheim, Germany.",
+"date": "Photographed 2008",
+"author": "Claus Ableiter",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Lithium-Ionen-Accumulator.jpg",
+"file": "liion.jpg"
+}
+],
+"linotype": [
+{
+"w": 960,
+"h": 553,
+"caption": "Linotype machines at a department store in Sydney, Australia.",
+"date": "c. 1935",
+"author": "A. E. Foster",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Linotype_machines%2C_Anthony_Hordern_and_Sons_department_store%2C_c._1935.jpg",
+"file": "linotype.jpg"
+}
+],
+"mic": [
+{
+"w": 863,
+"h": 1000,
+"caption": "Clément Ader's carbon microphone, made for opera stages.",
+"date": "1881",
+"author": "Unknown author",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Adersches_Kohlemikrophon.jpg",
+"file": "mic.jpg"
+}
+],
+"mosfet": [
+{
+"w": 960,
+"h": 623,
+"caption": "Two test MOSFETs on a chip, seen through a microscope.",
+"date": "",
+"author": "Dicklyon at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:MOSFETs.jpg",
+"file": "mosfet.jpg"
+}
+],
+"mp3": [
+{
+"w": 667,
+"h": 1000,
+"caption": "The Rio PMP300 of 1998, one of the first popular MP3 players.",
+"date": "Photographed 2011",
+"author": "rfdigitalwpg",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Diamond_Rio_PMP300_-_a_MP3_player.jpg",
+"file": "mp3.jpg"
+}
+],
+"nylon": [
+{
+"w": 823,
+"h": 1000,
+"caption": "Worn-out nylon stockings, collected in the war to be used again.",
+"date": "c. 1942",
+"author": "U.S. Office for Emergency Management",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:The_worn_out_nylon_stockings_in_this_barrel_full_of_salvaged_stockings_will_be_reprocessed_and_made_into_parachutes..._-_NARA_-_196427.jpg",
+"file": "nylon.jpg"
+}
+],
+"perceptron": [
+{
+"w": 960,
+"h": 778,
+"caption": "The Mark I Perceptron, from its operator's manual.",
+"date": "1960",
+"author": "John C. Hay, Albert E. Murray",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Mark_I_Perceptron%2C_Figure_2_of_operator%27s_manual.png",
+"file": "perceptron.jpg"
+}
+],
+"photolith": [
+{
+"w": 960,
+"h": 640,
+"caption": "A silicon wafer covered in chips, printed with light.",
+"date": "Photographed 2020",
+"author": "Rob Bulmahn",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:5C2A5953R_-_49913961083_%E2%80%93_Silicon_Wafer_20200519.jpg",
+"file": "photolith.jpg"
+}
+],
+"polythene": [
+{
+"w": 960,
+"h": 850,
+"caption": "A pillbox made from the first pound of polythene.",
+"date": "1936",
+"author": "Geni",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:First_polythene_pillbox.JPG",
+"file": "polythene.jpg"
+}
+],
+"print3d": [
+{
+"w": 960,
+"h": 539,
+"caption": "A small jet engine turbine made on a 3D printer.",
+"date": "Photographed 2014",
+"author": "CMitchell",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:HCC_3D_printed_turbine_view_1.jpg",
+"file": "print3d.jpg"
+}
+],
+"quartz": [
+{
+"w": 960,
+"h": 542,
+"caption": "Four quartz oscillators that kept the time standard of the United States.",
+"date": "1929",
+"author": "Unknown author",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Early_NBS_crystal_oscillator_frequency_standards.jpg",
+"file": "quartz.jpg"
+}
+],
+"relay": [
+{
+"w": 960,
+"h": 565,
+"caption": "A relay: a small electromagnet that moves a switch.",
+"date": "Photographed 2019",
+"author": "Maksym Kozlenko",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2019-08-04_Relay.jpg",
+"file": "relay.jpg"
+}
+],
+"robot": [
+{
+"w": 960,
+"h": 884,
+"caption": "A 3,500-pound robot pours coffee for Betty Myrah in Los Angeles.",
+"date": "1967",
+"author": "Frank Q. Brown, Los Angeles Times",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Unimate_pouring_coffee_for_a_woman_at_Biltmore_Hotel%2C_1967.jpg",
+"file": "robot.jpg"
+}
+],
+"rubber": [
+{
+"w": 701,
+"h": 1000,
+"caption": "Charles Goodyear, painted on a panel made of hard rubber.",
+"date": "1855",
+"author": "George Peter Alexander Healy",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Goodyear%2C_Charles%2C_by_Healy.jpg",
+"file": "rubber.jpg"
+}
+],
+"saturn": [
+{
+"w": 800,
+"h": 1000,
+"caption": "A Saturn V lifts off with Apollo 11.",
+"date": "16 July 1969",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Apollo_11_Launch_-_GPN-2000-000630.jpg",
+"file": "saturn.jpg"
+}
+],
+"solar": [
+{
+"w": 960,
+"h": 638,
+"caption": "Solar panels on a roof in Hannover, Germany.",
+"date": "Photographed 2012",
+"author": "AleSpa",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Photovoltaik_Dachanlage_Hannover_-_Schwarze_Heide_-_1_MW.jpg",
+"file": "solar.jpg"
+}
+],
+"tape": [
+{
+"w": 820,
+"h": 1000,
+"caption": "A reel of magnetic tape of the kind used in the 1960s.",
+"date": "Photographed 2005",
+"author": "Daniel P. B. Smith.",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Magtape1.jpg",
+"file": "tape.jpg"
+}
+],
+"telstar": [
+{
+"w": 960,
+"h": 828,
+"caption": "The Telstar satellite.",
+"date": "Early 1960s",
+"author": "0m9Ep, AT&T",
+"licence": "CC BY-SA 3.0 fr",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/fr/",
+"page": "https://commons.wikimedia.org/wiki/File:Telstar_satellite-CnAM_35181-IMG_5408-gradient.jpg",
+"file": "telstar.jpg"
+}
+],
+"v2": [
+{
+"w": 634,
+"h": 1000,
+"caption": "A V-2 rocket at the museum in Peenemünde, Germany.",
+"date": "Photographed 2004",
+"author": "AElfwine",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fus%C3%A9e_V2_%28cropped%29.jpg",
+"file": "v2.jpg"
+}
+],
+"wifi": [
+{
+"w": 863,
+"h": 1000,
+"caption": "A Wi-Fi card inside an Apple laptop.",
+"date": "Photographed 2022",
+"author": "Sgroey",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Apple_Airport_Extreme_802.11g_card.jpg",
+"file": "wifi.jpg"
+}
+],
+"xerox": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A modern copier in a shop in Japan. It still uses Carlson's idea.",
+"date": "Photographed 2021",
+"author": "Mr.ちゅらさん",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fuji_Xerox_Multi_Copy_Printer_Maschine.jpg",
+"file": "xerox.jpg"
+}
+],
+"abacus": [
+{
+"w": 864,
+"h": 1000,
+"caption": "A Russian abacus, called a schoty. People still used these in shops in the late 20th century.",
+"date": "",
+"author": "Staecker",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Schoty_abacus.jpg",
+"file": "abacus.jpg"
+}
+],
+"alphabet": [
+{
+"w": 960,
+"h": 839,
+"caption": "An early Greek alphabet painted around a cup.",
+"date": "Ancient Greece",
+"author": "Marsyas",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:NAMA_Alphabet_grec.jpg",
+"file": "alphabet.jpg"
+}
+],
+"anaes": [
+{
+"w": 960,
+"h": 771,
+"caption": "Surgeons in Boston operating on a patient put to sleep with ether.",
+"date": "1847",
+"author": "Southworth & Hawes",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Southworth_%26_Hawes_-_First_etherized_operation_%28re-enactment%29.jpg",
+"file": "anaes.jpg"
+}
+],
+"antisep": [
+{
+"w": 837,
+"h": 1000,
+"caption": "Joseph Lister.",
+"date": "19th century",
+"author": "",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Joseph_Lister.jpg",
+"file": "antisep.jpg"
+}
+],
+"aspirin": [
+{
+"w": 878,
+"h": 1000,
+"caption": "One of the first Bayer aspirin advertisements in the United States.",
+"date": "1917",
+"author": "Bayer",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Bayer_Aspirin_ad%2C_NYT%2C_February_19%2C_1917.jpg",
+"file": "aspirin.jpg"
+}
+],
+"bakelite": [
+{
+"w": 774,
+"h": 1000,
+"caption": "The vessel Leo Baekeland used to make the first larger batches of Bakelite.",
+"date": "Printed 1935",
+"author": "Unknown",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:First_Semi-commercial_Bakelizer_1935_Bakelite_Review_Silver_Anniversary_p6.tif",
+"file": "bakelite.jpg"
+}
+],
+"chrono": [
+{
+"w": 960,
+"h": 638,
+"caption": "One of John Harrison's later timekeepers, H5.",
+"date": "H5 dates from 1770",
+"author": "Racklever",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Harrison%27s_Chronometer_H5.JPG",
+"file": "chrono.jpg"
+}
+],
+"clang": [
+{
+"w": 913,
+"h": 1000,
+"caption": "A \"Hello, world\" program written out by Brian Kernighan, who co-wrote the best-known book on C.",
+"date": "1978",
+"author": "Brian Kernighan",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hello_World_Brian_Kernighan_1978.jpg",
+"file": "clang.jpg"
+}
+],
+"colossus": [
+{
+"w": 960,
+"h": 640,
+"caption": "Two operators at a Colossus computer.",
+"date": "1943 to 1945",
+"author": "Unknown author",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Colossus.jpg",
+"file": "colossus.jpg"
+}
+],
+"compass": [
+{
+"w": 960,
+"h": 656,
+"caption": "A model of the spoon-shaped south pointer said to come from Han China. No real one has been found.",
+"date": "Modern model",
+"author": "Hohum",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Model_Si_Nan_of_Han_Dynasty.jpg",
+"file": "compass.jpg"
+}
+],
+"ct": [
+{
+"w": 960,
+"h": 640,
+"caption": "Godfrey Hounsfield's first test scanner, with labels added to show its parts.",
+"date": "1968",
+"author": "AlexGustschin",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:CT_scanner_prototype.png",
+"file": "ct.jpg"
+}
+],
+"diesel": [
+{
+"w": 856,
+"h": 1000,
+"caption": "An early diesel engine in the Deutsches Museum, Munich.",
+"date": "Photographed 2011",
+"author": "Olivier Cleynen",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Historical_Diesel_engine_in_Deutsches_Museum.jpg",
+"file": "diesel.jpg"
+}
+],
+"difference": [
+{
+"w": 960,
+"h": 720,
+"caption": "Number wheels in the difference engine that London's Science Museum built from Babbage's design.",
+"date": "Photographed 2005",
+"author": "Carsten Ullrich",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:LondonScienceMuseumsReplicaDifferenceEngine.jpg",
+"file": "difference.jpg"
+}
+],
+"dram": [
+{
+"w": 960,
+"h": 466,
+"caption": "A one-megabit memory chip from Micron, seen through a microscope. Each tiny dot on it holds a single bit.",
+"date": "Photographed 2012",
+"author": "ZeptoBars",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:MT4C1024-HD.jpg",
+"file": "dram.jpg"
+}
+],
+"em": [
+{
+"w": 581,
+"h": 1000,
+"caption": "An early electron microscope sold by Siemens, designed by Ernst Ruska in Berlin.",
+"date": "1939",
+"author": "J Brew",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ernst_Ruska_Electron_Microscope_-_Deutsches_Museum_-_Munich-edit.jpg",
+"file": "em.jpg"
+}
+],
+"email": [
+{
+"w": 752,
+"h": 1000,
+"caption": "Ray Tomlinson, who put the @ in email addresses.",
+"date": "2004",
+"author": "Andreu Veà, WiWiW.org",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ray_Tomlinson.jpg",
+"file": "email.jpg"
+}
+],
+"ethernet": [
+{
+"w": 960,
+"h": 642,
+"caption": "The start of the 1973 memo in which Robert Metcalfe set out Ethernet.",
+"date": "22 May 1973",
+"author": "Robert Metcalfe",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Metcalfe_Memo_Establishing_Basic_Principles_of_Ethernet_%28Cover_%2B_1st_page%29.jpg",
+"file": "ethernet.jpg"
+}
+],
+"flash": [
+{
+"w": 960,
+"h": 720,
+"caption": "A broken USB drive, opened to show the flash memory chip inside.",
+"date": "Photographed 2005",
+"author": "Nrbelex",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:USB_flash_drive.JPG",
+"file": "flash.jpg"
+}
+],
+"fortran": [
+{
+"w": 960,
+"h": 460,
+"caption": "A punched card holding one line of a FORTRAN program.",
+"date": "Photographed 2006",
+"author": "Arnold Reinhold",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:FortranCardPROJ039.agr.jpg",
+"file": "fortran.jpg"
+}
+],
+"gpu": [
+{
+"w": 960,
+"h": 698,
+"caption": "A 3dfx Voodoo3 graphics card, made for games in 1999.",
+"date": "Scanned 2006",
+"author": "Swaaye at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Voodoo3-2000AGP.jpg",
+"file": "gpu.jpg"
+}
+],
+"gui": [
+{
+"w": 665,
+"h": 1000,
+"caption": "A Xerox Alto in the Heinz Nixdorf MuseumsForum in Paderborn, Germany.",
+"date": "Photographed 2026",
+"author": "Bc4040",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Xero_Alto_Computer.jpg",
+"file": "gui.jpg"
+}
+],
+"hdd": [
+{
+"w": 960,
+"h": 915,
+"caption": "The first hard drive, an IBM 350, being restored at the Computer History Museum in California.",
+"date": "Photographed by 2006",
+"author": "vnunet.com",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:IBM_350_RAMAC.jpg",
+"file": "hdd.jpg"
+}
+],
+"holo": [
+{
+"w": 960,
+"h": 634,
+"caption": "The dove hologram from a Visa bank card.",
+"date": "Photographed 2011",
+"author": "Dominic Alves",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Visa_Dove_Hologram_Rainbow.jpg",
+"file": "holo.jpg"
+}
+],
+"hubble": [
+{
+"w": 960,
+"h": 637,
+"caption": "Hubble, seen from the Space Shuttle Atlantis after its last repair visit.",
+"date": "19 May 2009",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Hubble_2009_close-up_2.jpg",
+"file": "hubble.jpg"
+}
+],
+"linux": [
+{
+"w": 960,
+"h": 950,
+"caption": "Floppy disks holding Linux 0.12, an early version, made for sharing in Australia.",
+"date": "Early 1990s",
+"author": "Shermozle",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Linux_0_12.jpg",
+"file": "linux.jpg"
+}
+],
+"match": [
+{
+"w": 960,
+"h": 640,
+"caption": "Early matches in the Joseph Allen Skinner Museum, Massachusetts.",
+"date": "1828 and after",
+"author": "Daderot",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Phosphorus_bottle_pocket_matches%2C_1828_-_Joseph_Allen_Skinner_Museum_-_DSC07746.JPG",
+"file": "match.jpg"
+}
+],
+"mechclock": [
+{
+"w": 670,
+"h": 1000,
+"caption": "The Salisbury Cathedral clock in England, thought to date from about 1386. It rings a bell and has no dial.",
+"date": "c. 1386",
+"author": "Rwendland",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Salisbury_Cathedral%2C_medieval_clock.JPG",
+"file": "mechclock.jpg"
+}
+],
+"mouse": [
+{
+"w": 960,
+"h": 807,
+"caption": "A replica of the first mouse, turned over to show its two wheels.",
+"date": "Replica",
+"author": "Science Museum Group",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Computer_mouse_prototype_bottom.jpg",
+"file": "mouse.jpg"
+}
+],
+"mri": [
+{
+"w": 669,
+"h": 1000,
+"caption": "The Mark One, an early full-body MRI scanner built in Aberdeen, Scotland.",
+"date": "Photographed 2016",
+"author": "AndyGaskell",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:MRI_Scanner_Mark_One.jpg",
+"file": "mri.jpg"
+}
+],
+"nmr": [
+{
+"w": 809,
+"h": 1000,
+"caption": "A powerful modern magnet for studying molecules by magnetic resonance, in Birmingham, England.",
+"date": "Uploaded 2006",
+"author": "MartinSaunders at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:HWB-NMR_-_900MHz_-_21.2_Tesla.jpg",
+"file": "nmr.jpg"
+}
+],
+"pacemaker": [
+{
+"w": 943,
+"h": 1000,
+"caption": "A modern pacemaker, about 4 cm wide, with the wire that leads to the heart.",
+"date": "Photographed 2007",
+"author": "Steven Fruitsmaak",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:St_Jude_Medical_pacemaker_with_ruler.jpg",
+"file": "pacemaker.jpg"
+}
+],
+"pascaline": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Pascaline from 1652, in the Musée des Arts et Métiers, Paris.",
+"date": "1652",
+"author": "Rama",
+"licence": "CC BY-SA 3.0 fr",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/fr/",
+"page": "https://commons.wikimedia.org/wiki/File:Pascaline-CnAM_823-1-IMG_1506-black.jpg",
+"file": "pascaline.jpg"
+}
+],
+"pc": [
+{
+"w": 960,
+"h": 866,
+"caption": "An Altair 8800 with its cover off and a floppy disk drive below.",
+"date": "Photographed 2004",
+"author": "Michael Holley",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Altair_8800_Computer.jpg",
+"file": "pc.jpg"
+}
+],
+"pendulum": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A Shortt clock, one of the most accurate pendulum clocks ever made. Much later than Huygens's.",
+"date": "20th century",
+"author": "Unknown author",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Shortt_Synchronome_free_pendulum_clock.jpg",
+"file": "pendulum.jpg"
+}
+],
+"penicillin": [
+{
+"w": 960,
+"h": 639,
+"caption": "A glass phial of British Standard penicillin, used to measure the strength of other batches.",
+"date": "",
+"author": "Wellcome Collection",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Glass_phial_of_British_Standard_penicillin%2C_London%2C_England%2C_Wellcome_L0059573.jpg",
+"file": "penicillin.jpg"
+}
+],
+"pong": [
+{
+"w": 609,
+"h": 1000,
+"caption": "A Pong cabinet signed by its maker, Allan Alcorn.",
+"date": "Photographed 2013",
+"author": "Chris Rand",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Signed_Pong_Cabinet.jpg",
+"file": "pong.jpg"
+}
+],
+"reactor": [
+{
+"w": 960,
+"h": 713,
+"caption": "Some of the team that built Chicago Pile-1, on the fourth anniversary of its first run.",
+"date": "2 December 1946",
+"author": "Los Alamos National Laboratory",
+"licence": "Free to use with credit",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:ChicagoPileTeam.png",
+"file": "reactor.jpg"
+},
+{
+"w": 960,
+"h": 521,
+"caption": "The first run of Chicago Pile-1, painted later.",
+"date": "Painted 1957",
+"author": "Unknown",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Time%2C_3-22_p.m%2C_December_2%2C_1942._Place%2C_Racquets_Court_under_West_Stands_of_Stagg_Field%2C_University_of_Chicago...._-_NARA_-_542144.tif",
+"file": "reactor-2.jpg"
+}
+],
+"sheet": [
+{
+"w": 960,
+"h": 658,
+"caption": "VisiCalc running on an Apple II.",
+"date": "Screenshot from 2005",
+"author": "User:Gortu",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Visicalc.png",
+"file": "sheet.jpg"
+}
+],
+"sonar": [
+{
+"w": 960,
+"h": 629,
+"caption": "Reginald Fessenden working the underwater sound machine.",
+"date": "1915",
+"author": "Unknown author",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Reginald_Fessenden_using_oscillator_%281915%29.jpg",
+"file": "sonar.jpg"
+}
+],
+"spectro": [
+{
+"w": 628,
+"h": 1000,
+"caption": "A very simple spectroscope made from a prism and a slit in cardboard, and the spectra it shows.",
+"date": "2007",
+"author": "Timwether",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Simple_spectroscope.jpg",
+"file": "spectro.jpg"
+}
+],
+"stetho": [
+{
+"w": 960,
+"h": 773,
+"caption": "One of René Laennec's own stethoscopes, made of wood and brass.",
+"date": "c. 1820",
+"author": "Science Museum London / Science and Society Picture Library",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Laennecs_stethoscope%2C_c_1820._%289660576833%29.jpg",
+"file": "stetho.jpg"
+}
+],
+"syringe": [
+{
+"w": 960,
+"h": 594,
+"caption": "Modern syringes made entirely of glass.",
+"date": "Photographed 2020",
+"author": "Nwbeeson",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:SyringeAllGlass.jpg",
+"file": "syringe.jpg"
+}
+],
+"touch": [
+{
+"w": 960,
+"h": 662,
+"caption": "Two early see-through touchscreens made at CERN in the 1970s.",
+"date": "Photographed 2010",
+"author": "Maximilien Brice",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:CERN-Stumpe_Capacitance_Touchscreen.jpg",
+"file": "touch.jpg"
+}
+],
+"typewriter": [
+{
+"w": 885,
+"h": 1000,
+"caption": "The Sholes and Glidden typewriter.",
+"date": "Printed 1912",
+"author": "George Iles",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sholes_typewriter.jpg",
+"file": "typewriter.jpg"
+}
+],
+"ultra": [
+{
+"w": 960,
+"h": 720,
+"caption": "A baby's heart being scanned with ultrasound.",
+"date": "",
+"author": "Gislaug Thorsteinsson",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sonographer_doing_pediatric_echocardiography.JPG",
+"file": "ultra.jpg"
+}
+],
+"unix": [
+{
+"w": 960,
+"h": 622,
+"caption": "Ken Thompson, left, and Dennis Ritchie, who made Unix.",
+"date": "",
+"author": "Unknown author",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ken_Thompson_and_Dennis_Ritchie--1973.jpg",
+"file": "unix.jpg"
+}
+],
+"vaccine": [
+{
+"w": 960,
+"h": 699,
+"caption": "Edward Jenner vaccinating James Phipps, aged 8, as a later painter imagined it.",
+"date": "Shows 14 May 1796",
+"author": "Wellcome Collection",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Vaccination%3B_%22Dr_Jenner_performing_his_first_vaccination%2C_17_Wellcome_V0018142.jpg",
+"file": "vaccine.jpg"
+}
+],
+"waterclock": [
+{
+"w": 717,
+"h": 1000,
+"caption": "A Greek water clock from Athens, rebuilt after a clay original from the late 400s BCE.",
+"date": "Reconstruction",
+"author": "Marsyas",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:AGMA_Clepsydre.jpg",
+"file": "waterclock.jpg"
+}
+],
+"writing": [
+{
+"w": 960,
+"h": 930,
+"caption": "A tablet covered in very early signs, before writing took on its wedge shapes.",
+"date": "c. 3100 to 2900 BCE",
+"author": "George A. Barton",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Archaic_cuneiform_tablet_E.A._Hoffman.jpg",
+"file": "writing.jpg"
+}
+],
+"pasteur": [
+{
+"w": 960,
+"h": 720,
+"caption": "Milk being pasteurised in a cheese vat.",
+"date": "Photographed by 2007",
+"author": "James.folsom at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Milk_Vat.jpg",
+"file": "pasteur.jpg"
+}
+],
+"frozen": [
+{
+"w": 960,
+"h": 689,
+"caption": "Frozen berries.",
+"date": "Photographed 2017",
+"author": "I saw_that",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Frozen_berries_%2835379207760%29.jpg",
+"file": "frozen.jpg"
+}
+],
+"fridge": [
+{
+"w": 759,
+"h": 1000,
+"caption": "A DOMELRE, one of the first electric refrigerators for the home. The machinery sat on top of an ice box.",
+"date": "c. 1914",
+"author": "Unknown author",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:DOMELRE_refrigerator_c._1914.png",
+"file": "fridge.jpg"
+}
+],
+"reaper": [
+{
+"w": 960,
+"h": 739,
+"caption": "McCormick's reaper at work in a field.",
+"date": "19th century",
+"author": "Unknown author",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Cyrus_McCormick%27s_reaper.jpg",
+"file": "reaper.jpg"
+}
+],
+"tractor": [
+{
+"w": 960,
+"h": 720,
+"caption": "A steam tractor from 1882, ten years before Froelich's petrol one.",
+"date": "Photographed 2010",
+"author": "Bill Whittaker",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Harrison_Machine_Works_1882_tractor.JPG",
+"file": "tractor.jpg"
+}
+],
+"haber": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A reactor for making ammonia being put together at the BASF works in Oppau, Germany.",
+"date": "c. 1913 to 1920",
+"author": "BASF Corporate History",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ammoniak-Reaktor_1913_Oppau_%28retuschiert%29.jpg",
+"file": "haber.jpg"
+}
+],
+"canning": [
+{
+"w": 550,
+"h": 1000,
+"caption": "A bottle for preserved food from Nicolas Appert's time.",
+"date": "Early 19th century",
+"author": "Jean-Paul Barbier",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Boutappertcolljpb.jpg",
+"file": "canning.jpg"
+}
+],
+"plough": [
+{
+"w": 960,
+"h": 627,
+"caption": "Ploughing with cattle, painted in the tomb of Sennedjem in Egypt.",
+"date": "c. 1200 BCE",
+"author": "Unknown painter",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Maler_der_Grabkammer_des_Sennudem_001.jpg",
+"file": "plough.jpg"
+}
+],
+"rdna": [
+{
+"w": 866,
+"h": 1000,
+"caption": "Herbert Boyer, one of the inventors of gene splicing.",
+"date": "9 June 2005",
+"author": "Douglas A. Lockard",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Herbert_Boyer_HD2005_at_Podium_crop.JPG",
+"file": "rdna.jpg"
+}
+],
+"crispr": [
+{
+"w": 960,
+"h": 800,
+"caption": "A computer model of the cutting protein Cas9 (red and orange) holding its guide (purple) and the DNA (blue).",
+"date": "",
+"author": "H. Nishimasu and others (data)",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Streptococcus_pyogenes_Cas9-DNA-RNA_complex_PDB_4OO8.png",
+"file": "crispr.jpg"
+}
+],
+"pcr": [
+{
+"w": 960,
+"h": 619,
+"caption": "\"Baby Blue\", a prototype machine for PCR.",
+"date": "c. 1986",
+"author": "Science Museum London / Science and Society Picture Library",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Baby_Blue_-_a_prototype_polymerase_chain_reaction_%28PCR%29%2C_c_1986._%289663810586%29.jpg",
+"file": "pcr.jpg"
+}
+],
+"sequence": [
+{
+"w": 960,
+"h": 747,
+"caption": "A modern DNA sequencing machine in Cologne, Germany.",
+"date": "Photographed 2013",
+"author": "Konrad Förstner",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Illumina_HiSeq_2500.jpg",
+"file": "sequence.jpg"
+}
+],
+"sliderule": [
+{
+"w": 960,
+"h": 842,
+"caption": "A round slide rule made in Japan.",
+"date": "1960s",
+"author": "Joe Haupt from USA",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Vintage_Concise_Model_28_Circular_Slide_Rule%2C_Made_In_Japan%2C_Circa_1960s_%2816240893439%29.jpg",
+"file": "sliderule.jpg"
+}
+],
+"bow": [
+{
+"w": 599,
+"h": 1000,
+"caption": "How to draw a bow, from an archery book.",
+"date": "Drawn 1908",
+"author": "Maurice Thompson",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:19th_century_knowledge_archery_drawing_the_bow.jpg",
+"file": "bow.jpg"
+},
+{
+"w": 960,
+"h": 484,
+"caption": "A bow about 2,500 years old, found at Subeshi in western China.",
+"date": "Photographed 2014",
+"author": "Scott Newman",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Subeshi_bow.jpg",
+"file": "bow-2.jpg"
+}
+],
+"bread": [
+{
+"w": 960,
+"h": 960,
+"caption": "A woman grinding grain for bread. Egyptian figure in the Louvre.",
+"date": "Made about 2200 BCE",
+"author": "Rama",
+"licence": "CC BY-SA 3.0 fr",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/fr/",
+"page": "https://commons.wikimedia.org/wiki/File:Woman_baking_bread-E_25213-IMG_4514-gradient.jpg",
+"file": "bread.jpg"
+}
+],
+"farming": [
+{
+"w": 721,
+"h": 1000,
+"caption": "Flint blades from a 23,000-year-old sickle, found at Ohalo II in Israel.",
+"date": "Published 2019",
+"author": "Iris Groman-Yaroslavski , Ehud Weiss, Dani Nadel",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Composite_Sickles_for_Cereal_Harvesting_at_23%2C000-Years-Old_Ohalo_II%2C_Israel.jpg",
+"file": "farming.jpg"
+}
+],
+"brick": [
+{
+"w": 750,
+"h": 1000,
+"caption": "Patterned brickwork on the Shebeli Tower in Damavand, Iran.",
+"date": "Photographed 2005",
+"author": "Zereshk",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Shebli2.jpg",
+"file": "brick.jpg"
+}
+],
+"sail": [
+{
+"w": 960,
+"h": 561,
+"caption": "A sailing boat on the Nile, from the tomb of Menna in Egypt.",
+"date": "Painted about 1420 BCE",
+"author": "Maler der Grabkammer des Menna",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Maler_der_Grabkammer_des_Menna_013.jpg",
+"file": "sail.jpg"
+}
+],
+"silk": [
+{
+"w": 960,
+"h": 590,
+"caption": "Court ladies stretching and ironing new silk. Chinese painting.",
+"date": "Painted early 1100s",
+"author": "Meister nach Chang Hsüan",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Meister_nach_Chang_Hs%C3%BCan_001.jpg",
+"file": "silk.jpg"
+}
+],
+"beer": [
+{
+"w": 960,
+"h": 791,
+"caption": "A Syrian soldier drinks beer through a straw. Egyptian carving.",
+"date": "Made about 1350 BCE",
+"author": "Vassil",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:St%C3%A8le_Mercenaire_syrien_18%C3%A8me_dynastie_Neues_Museum_image_%C3%A9claircie_et_perspective_corrig%C3%A9e.jpg",
+"file": "beer.jpg"
+},
+{
+"w": 816,
+"h": 1000,
+"caption": "A glass of dark beer.",
+"date": "Photographed 2008",
+"author": "Jmcstrav at English Wikipedia ( Original text: John McStravick )",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Paulaner.jpg",
+"file": "beer-2.jpg"
+}
+],
+"bronze": [
+{
+"w": 896,
+"h": 1000,
+"caption": "A bronze bull's head from a Sumerian lyre.",
+"date": "Made about 2600 BCE",
+"author": "",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bull%27s_head_ornament_for_a_lyre_MET_DP260070.jpg",
+"file": "bronze.jpg"
+}
+],
+"irrigation": [
+{
+"w": 960,
+"h": 640,
+"caption": "Irrigated fields along a canal near Seville, Spain.",
+"date": "Photographed 2021",
+"author": "kallerna",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fields_SW_from_Sevilla.jpg",
+"file": "irrigation.jpg"
+}
+],
+"papyrus": [
+{
+"w": 960,
+"h": 439,
+"caption": "The Book of the Dead of Hunefer, written and painted on papyrus.",
+"date": "Made about 1275 BCE",
+"author": "Hunefer",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Book_of_the_Dead_of_Hunefer_sheet_3.jpg",
+"file": "papyrus.jpg"
+}
+],
+"ink": [
+{
+"w": 852,
+"h": 1000,
+"caption": "A Chinese ink stick, made of pine soot and glue.",
+"date": "Photographed about 2008",
+"author": "Sjschen",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Inkstick.jpg",
+"file": "ink.jpg"
+}
+],
+"sundial": [
+{
+"w": 914,
+"h": 1000,
+"caption": "An Egyptian sundial found in the Valley of the Kings.",
+"date": "Made about 1500 BCE",
+"author": "University of Basel",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ancient-egyptian-sundial.jpg",
+"file": "sundial.jpg"
+}
+],
+"coins": [
+{
+"w": 960,
+"h": 410,
+"caption": "A gold coin of King Croesus of Lydia.",
+"date": "Struck about 550 BCE",
+"author": "CNG Coins",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:KINGS_of_LYDIA._Kroisos._Circa_561-546_BC._AV_Stater_%2816mm%2C_10.73_g%29._Heavy_series._Sardes_mint.jpg",
+"file": "coins.jpg"
+}
+],
+"crane": [
+{
+"w": 813,
+"h": 1000,
+"caption": "A Roman crane worked by a treadwheel, carved on the tomb of the Haterii.",
+"date": "Carved about 100 CE",
+"author": "Unknown artist",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Tomb_of_the_Haterii_crane_relief_%28Gusman_Art_decoratif_I_pl_27%29.jpg",
+"file": "crane.jpg"
+},
+{
+"w": 788,
+"h": 1000,
+"caption": "A treadwheel crane in Bruegel's painting of the Tower of Babel.",
+"date": "Painted 1563",
+"author": "Pieter Bruegel the Elder",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Tretkran_%28Bruegel%29.jpg",
+"file": "crane-2.jpg"
+}
+],
+"kite": [
+{
+"w": 758,
+"h": 1000,
+"caption": "Flying a kite. Woodblock print by Suzuki Harunobu.",
+"date": "Printed 1766",
+"author": "Suzuki Harunobu Alternative names Deutsch: auch genannt: Hozumi Jihei",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Kite_Flying_by_Suzuki_Harunobu_%28%E9%88%B4%E6%9C%A8_%E6%98%A5%E4%BF%A1%29.jpg",
+"file": "kite.jpg"
+}
+],
+"aqueduct": [
+{
+"w": 960,
+"h": 371,
+"caption": "The Pont du Gard in France, which carried a Roman aqueduct over a river.",
+"date": "Photographed 2014",
+"author": "Benh LIEU SONG ( Flickr )",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pont_du_Gard_BLS.jpg",
+"file": "aqueduct.jpg"
+}
+],
+"archscrew": [
+{
+"w": 960,
+"h": 720,
+"caption": "An Archimedes' screw in a playground in Berlin.",
+"date": "Photographed 2008",
+"author": "Lypô",
+"licence": "CC BY-SA 3.0 de",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+"page": "https://commons.wikimedia.org/wiki/File:Archimedes_Schraube.jpg",
+"file": "archscrew.jpg"
+}
+],
+"astrolabe": [
+{
+"w": 777,
+"h": 1000,
+"caption": "A brass astrolabe from the Islamic world.",
+"date": "Made in the 800s",
+"author": "Khalili Collections",
+"licence": "CC BY-SA 3.0 igo",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/ig/",
+"page": "https://commons.wikimedia.org/wiki/File:Khalili_Collection_Islamic_Art_sci_0430_back.jpg",
+"file": "astrolabe.jpg"
+}
+],
+"romancrete": [
+{
+"w": 960,
+"h": 720,
+"caption": "The concrete dome of the Pantheon in Rome.",
+"date": "Photographed about 2006",
+"author": "Jean-Christophe BENOIST",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Rome-Pantheon-Interieur1.jpg",
+"file": "romancrete.jpg"
+}
+],
+"antikythera": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A working model of the mechanism by Kostas Kotsanas.",
+"date": "Photographed 2025",
+"author": "Denexeitelos",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mechanism_of_Antikythera_-_Kotsanas_version_-_front_side.jpg",
+"file": "antikythera.jpg"
+}
+],
+"glassblow": [
+{
+"w": 960,
+"h": 772,
+"caption": "A glassblower at work in Bristol, England.",
+"date": "Photographed 2009",
+"author": "Adrian Pingstone ( Arpingstone )",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Bristol_blue_glass_manufacture_arp.jpg",
+"file": "glassblow.jpg"
+}
+],
+"distil": [
+{
+"w": 667,
+"h": 1000,
+"caption": "Distilling, from Hieronymus Brunschwig's book on the art.",
+"date": "Printed 1512",
+"author": "Hieronymus Brunschwig",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Hieronymus_Brunschwig_Liber_de_arte_Distillandi_CHF_AQ13x3.jpg",
+"file": "distil.jpg"
+}
+],
+"codex": [
+{
+"w": 960,
+"h": 640,
+"caption": "A replica of a Roman wax tablet and stylus, the codex's ancestor.",
+"date": "Photographed 2012",
+"author": "Peter van der Sluijs",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Replica_of_roman_wax_writing_tablet_with_stylus.jpg",
+"file": "codex.jpg"
+}
+],
+"collar": [
+{
+"w": 960,
+"h": 616,
+"caption": "A horse in harness, from a cave painting at Dunhuang, China.",
+"date": "Painted 477 to 499",
+"author": "Unknown author",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Earliest_equine_harness_477_499_cave_257.jpg",
+"file": "collar.jpg"
+}
+],
+"numerals": [
+{
+"w": 960,
+"h": 400,
+"caption": "The first Arabic numerals in a western manuscript, the Codex Vigilanus.",
+"date": "Written 976",
+"author": "The original uploader was Srnec at English Wikipedia .",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Codex_Vigilanus_Primeros_Numeros_Arabigos.jpg",
+"file": "numerals.jpg"
+}
+],
+"porcelain": [
+{
+"w": 960,
+"h": 720,
+"caption": "A porcelain \"chicken cup\" from Ming China.",
+"date": "Made 1465 to 1487",
+"author": "National Palace Museum, Taipei",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:%E9%AC%A5%E5%BD%A9%E9%9B%9E%E7%BC%B8%E6%9D%AF.png",
+"file": "porcelain.jpg"
+}
+],
+"banknote": [
+{
+"w": 621,
+"h": 1000,
+"caption": "A drawing of an early Chinese banknote from the Song dynasty.",
+"date": "Published about 2000",
+"author": "John E. Sandrock",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Hue-tzu_%28Song_Dynasty_government_issue%29%2C_1023_-_John_E._Sandrock.jpg",
+"file": "banknote.jpg"
+}
+],
+"logs": [
+{
+"w": 960,
+"h": 341,
+"caption": "The opening of the entry on logarithms in the Encyclopaedia Britannica.",
+"date": "Printed 1797",
+"author": "Colin Macfarquhar (editor)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Logarithms_Britannica_1797.png",
+"file": "logs.jpg"
+}
+],
+"thermometer": [
+{
+"w": 784,
+"h": 1000,
+"caption": "Thermometers made for the Medici court in Florence.",
+"date": "Made mid-1600s",
+"author": "Museo Galileo, Florence",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Termometri_cinquantigradi_inv_85_IF_46774.jpg",
+"file": "thermometer.jpg"
+}
+],
+"barometer": [
+{
+"w": 960,
+"h": 697,
+"caption": "Carrying a barometer up the Puy de Dôme in 1648, to show that air has weight.",
+"date": "Drawn 1867",
+"author": "Dargent, Yan, 1824-1899, engraver; Figuier, Louis, 1819-1894.",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Florin_P%C3%A9rier_measuring_the_mercury_level_in_a_Torricelli_barometer_near_the_top_of_the_Puy_de_D%C3%B4me.jpg",
+"file": "barometer.jpg"
+}
+],
+"airpump": [
+{
+"w": 632,
+"h": 1000,
+"caption": "Robert Boyle's air pump, built with Robert Hooke.",
+"date": "Drawn 1661",
+"author": "Robert Boyle",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Boyle_air_pump.jpg",
+"file": "airpump.jpg"
+}
+],
+"digester": [
+{
+"w": 708,
+"h": 1000,
+"caption": "The title page of Papin's book on the digester.",
+"date": "Printed 1681",
+"author": "Unknown author",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Title_page_of_%22A_new_digester_or_engine_for_softening_bones%2C%22_by_Denis_Papin.png",
+"file": "digester.jpg"
+}
+],
+"piano": [
+{
+"w": 960,
+"h": 720,
+"caption": "A piano built by Bartolomeo Cristofori in 1726, in Leipzig.",
+"date": "Photographed 2015",
+"author": "Opus33",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:CristoforiPiano1726LeipzigKeyboardView.jpg",
+"file": "piano.jpg"
+}
+],
+"seeddrill": [
+{
+"w": 686,
+"h": 1000,
+"caption": "A Chinese seed drill pulled by an ox.",
+"date": "Drawn 1637",
+"author": "Sung Ying Hsing. Reference \"Chinese technology in the 17th century\"",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:ChineseSeedDrill1637.jpg",
+"file": "seeddrill.jpg"
+},
+{
+"w": 960,
+"h": 540,
+"caption": "A twelve-row seed drill of 1902.",
+"date": "Photographed 2009",
+"author": "trekphiler",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1902_Monitor_seed_drill_detail.jpg",
+"file": "seeddrill-2.jpg"
+}
+],
+"sextant": [
+{
+"w": 754,
+"h": 1000,
+"caption": "A sextant.",
+"date": "Date unknown",
+"author": "",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sextant.jpg",
+"file": "sextant.jpg"
+}
+],
+"rod": [
+{
+"w": 505,
+"h": 1000,
+"caption": "The pointed tip of a lightning rod in Illinois.",
+"date": "Photographed 2006",
+"author": "Dual Freq at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pointed_Lightning_Rod.jpg",
+"file": "rod.jpg"
+}
+],
+"toilet": [
+{
+"w": 960,
+"h": 960,
+"caption": "Alexander Cumming's patent drawing, with the S-bend.",
+"date": "Drawn 1775",
+"author": "Alexander Cumming",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Cummings_S-bend.jpg",
+"file": "toilet.jpg"
+}
+],
+"parachute": [
+{
+"w": 947,
+"h": 1000,
+"caption": "André-Jacques Garnerin's parachute of 1797.",
+"date": "Drawn 1800 to 1850",
+"author": "unknown artist, Tissandier collection",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:First_parachute2.jpg",
+"file": "parachute.jpg"
+}
+],
+"gaslight": [
+{
+"w": 960,
+"h": 678,
+"caption": "\"A Peep at the Gas Lights in Pall Mall\", a cartoon by Thomas Rowlandson.",
+"date": "Printed 1809",
+"author": "Engraved by Rowlandson, 1809 (after a drawing by Woodward). Thomas Rowlandson",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:A_Peep_at_the_Gas_Lights_in_Pall_Mall_Rowlandson_1809.jpg",
+"file": "gaslight.jpg"
+}
+],
+"braille": [
+{
+"w": 960,
+"h": 643,
+"caption": "Reading braille by touch.",
+"date": "Photographed 2010",
+"author": "Stefan Malmesjö",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Reading_Braille.jpg",
+"file": "braille.jpg"
+}
+],
+"propeller": [
+{
+"w": 960,
+"h": 640,
+"caption": "A replica of the first propeller of the SS Great Britain, launched in 1843.",
+"date": "Photographed 2008",
+"author": "\" Derbyshire Dale \"",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Great_Britain_propeller_and_rudder_wideshot.jpg",
+"file": "propeller.jpg"
+}
+],
+"morse": [
+{
+"w": 960,
+"h": 821,
+"caption": "A telegraph key and sounder in the Bennington Museum, Vermont.",
+"date": "Photographed 2015",
+"author": "Daderot",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Telegraph_key_and_sounder%2C_L.C.T._%28L._C._Tillotson%29_and_Co.%2C_8_Dey_Street%2C_NY_-_Bennington_Museum_-_Bennington%2C_VT_-_DSC08636.JPG",
+"file": "morse.jpg"
+}
+],
+"endoscope": [
+{
+"w": 960,
+"h": 700,
+"caption": "The tips of two medical endoscopes, with lights, lens and channels.",
+"date": "Photographed 2017",
+"author": "melvil",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Insertion_tip_of_endoscope.jpg",
+"file": "endoscope.jpg"
+}
+],
+"subway": [
+{
+"w": 960,
+"h": 664,
+"caption": "Digging the Metropolitan Railway under a London street.",
+"date": "Drawn 1861",
+"author": "Percy William Justyne Alternative names P. William Justyne",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Constructing_the_Metropolitan_Railway.jpg",
+"file": "subway.jpg"
+}
+],
+"barbed": [
+{
+"w": 682,
+"h": 1000,
+"caption": "The drawing from Joseph Glidden's patent.",
+"date": "Dated 1874",
+"author": "Unknown author or not provided",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Patent_Drawing_for_Joseph_F._Glidden%27s_Improvement_to_Barbed_Wire_-_NARA_-_302051.tif",
+"file": "barbed.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "An early handmade piece of Glidden's barbed wire, in a museum.",
+"date": "Photographed 2007",
+"author": "A. McMurray ( A mcmurray )",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Glidden_wire_the_Winner2.jpg",
+"file": "barbed-2.jpg"
+}
+],
+"aluminium": [
+{
+"w": 960,
+"h": 840,
+"caption": "A diagram of the cell that makes aluminium with electricity.",
+"date": "Drawn 2008",
+"author": "Kashkhan at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hall-heroult-kk-2008-12-31.png",
+"file": "aluminium.jpg"
+}
+],
+"windturbine": [
+{
+"w": 960,
+"h": 620,
+"caption": "James Blyth's wind turbine at Marykirk, Scotland.",
+"date": "Photographed 1891",
+"author": "Unknown author",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:James_Blyth%27s_1891_windmill.jpg",
+"file": "windturbine.jpg"
+},
+{
+"w": 960,
+"h": 994,
+"caption": "Charles Brush's wind turbine in Cleveland, Ohio.",
+"date": "Photographed about 1888",
+"author": "Unknown author",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Wind_turbine_1888_Charles_Brush.jpg",
+"file": "windturbine-2.jpg"
+}
+],
+"ecg": [
+{
+"w": 960,
+"h": 709,
+"caption": "A normal heart tracing from twelve leads.",
+"date": "Recorded 2014",
+"author": "Ptrump16",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Normal_12_lead_EKG.jpg",
+"file": "ecg.jpg"
+}
+],
+"vacuum": [
+{
+"w": 750,
+"h": 1000,
+"caption": "An early electric vacuum cleaner from the company that became Hoover.",
+"date": "Made about 1908",
+"author": "Daderot",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Early_electric_vacuum_cleaner%2C_circa_1908.jpg",
+"file": "vacuum.jpg"
+}
+],
+"aircon": [
+{
+"w": 701,
+"h": 1000,
+"caption": "Willis Carrier.",
+"date": "Photographed 1915",
+"author": "100th Anniversary Press Kit - Carrier Corp",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Willis_Carrier_1915.jpg",
+"file": "aircon.jpg"
+}
+],
+"teabag": [
+{
+"w": 960,
+"h": 718,
+"caption": "A tea bag being lifted from a cup.",
+"date": "Photographed 2007",
+"author": "HisSpaceResearch at en.wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Tea_bag.JPG",
+"file": "teabag.jpg"
+}
+],
+"washer": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A modern front-loading washing machine.",
+"date": "Photographed 2006",
+"author": "O mores at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:WashingMachine%2C_manufactured_by_ArcticRomania.jpg",
+"file": "washer.jpg"
+}
+],
+"stainless": [
+{
+"w": 609,
+"h": 1000,
+"caption": "\"A Non-Rusting Steel\": the New York Times reports on it.",
+"date": "Printed 1915",
+"author": "Unknown author",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Stainless_steel_nyt_1-31-1915.jpg",
+"file": "stainless.jpg"
+}
+],
+"supermarket": [
+{
+"w": 960,
+"h": 684,
+"caption": "Inside the first Piggly Wiggly store in Memphis, Tennessee.",
+"date": "Photographed 1918",
+"author": "Clarence Saunders",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Piggly_Wiggly_store%2C_1918.png",
+"file": "supermarket.jpg"
+}
+],
+"guitar": [
+{
+"w": 667,
+"h": 1000,
+"caption": "The cast aluminium \"Frying Pan\" guitar.",
+"date": "Photographed 2009",
+"author": "Museum of Making Music at English Wikipedia",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Elektrofryingpan.jpg",
+"file": "guitar.jpg"
+}
+],
+"insulin": [
+{
+"w": 960,
+"h": 743,
+"caption": "Charles Best and Frederick Banting.",
+"date": "Photographed about 1924",
+"author": "Unknown author",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:C._H._Best_and_F._G._Banting_ca._1924_Insulin_P10103_0001.jpg",
+"file": "insulin.jpg"
+},
+{
+"w": 669,
+"h": 1000,
+"caption": "Frederick Banting.",
+"date": "Photographed 1923",
+"author": "Louis Schmidt",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:F._G._Banting_1923.jpg",
+"file": "insulin-2.jpg"
+}
+],
+"geiger": [
+{
+"w": 960,
+"h": 718,
+"caption": "An early counter made by Hans Geiger, in the Science Museum, London.",
+"date": "Photographed 2013",
+"author": "Science Museum London / Science and Society Picture Library",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Early_Geiger_counter%2C_made_by_Hans_Geiger%2C_1932._%289663806938%29.jpg",
+"file": "geiger.jpg"
+}
+],
+"radiotel": [
+{
+"w": 960,
+"h": 512,
+"caption": "A full-size replica of Karl Jansky's antenna, at Green Bank.",
+"date": "Photographed 2008",
+"author": "Astrochemist",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Janksy_Karl_radio_telescope.jpg",
+"file": "radiotel.jpg"
+}
+],
+"teflon": [
+{
+"w": 606,
+"h": 1000,
+"caption": "A poster for the \"Happy Pan\", the first Teflon-coated frying pan sold.",
+"date": "Photographed 2011",
+"author": "trozzolo",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Happy_Pan_Poster.jpg",
+"file": "teflon.jpg"
+}
+],
+"ballpoint": [
+{
+"w": 757,
+"h": 1000,
+"caption": "An Argentine advertisement for the Birome, the first ballpoint pen on sale.",
+"date": "Printed 1945",
+"author": "Unknown author",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Bol%C3%ADgrafo_marca_birome_I.jpg",
+"file": "ballpoint.jpg"
+}
+],
+"bomb": [
+{
+"w": 960,
+"h": 743,
+"caption": "The cloud over Nagasaki, photographed from a shipyard.",
+"date": "Photographed 9 August 1945",
+"author": "Hiromichi Matsuda (松田 弘道, 1900-1969) [ 2 ]",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Atomic_cloud_over_Nagasaki_from_Koyagi-jima.jpeg",
+"file": "bomb.jpg"
+},
+{
+"w": 960,
+"h": 721,
+"caption": "The \"Fat Man\" bomb being loaded onto a trailer on Tinian.",
+"date": "Photographed August 1945",
+"author": "War Department. Office of the Chief of Engineers. Manhattan Engineer District. (08/16/1942 - 12/31/1946) ( Most Recent)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Fat_Man_Assembled_Tinian_1945.jpg",
+"file": "bomb-2.jpg"
+}
+],
+"instant": [
+{
+"w": 960,
+"h": 957,
+"caption": "The Polaroid Land Camera Model 95, the first on sale.",
+"date": "Photographed 2010",
+"author": "OppidumNissenae",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Coll._Marc%C3%A8_CL_-_Polaroid_land_camera_Mod_95_1948.jpg",
+"file": "instant.jpg"
+}
+],
+"creditcard": [
+{
+"w": 750,
+"h": 1000,
+"caption": "Old tin signs for early charge cards.",
+"date": "Photographed 2018",
+"author": "Jengod",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mastercharge_and_Bankamericard.jpg",
+"file": "creditcard.jpg"
+}
+],
+"heartlung": [
+{
+"w": 920,
+"h": 1000,
+"caption": "A heart-lung machine used in London in 1958.",
+"date": "Photographed 2008",
+"author": "Geni",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1955_heart_lung_machine.jpg",
+"file": "heartlung.jpg"
+}
+],
+"polio": [
+{
+"w": 776,
+"h": 1000,
+"caption": "Newspaper headlines on the day the vaccine was declared to work.",
+"date": "Photographed 13 April 1955",
+"author": "March of Dimes",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Salk_headlines.jpg",
+"file": "polio.jpg"
+}
+],
+"velcro": [
+{
+"w": 960,
+"h": 640,
+"caption": "Velcro hooks, seen close up.",
+"date": "Photographed 2010",
+"author": "Alexander Klink",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Velcro_Hooks.jpg",
+"file": "velcro.jpg"
+},
+{
+"w": 960,
+"h": 774,
+"caption": "A burr, whose hooks gave the idea.",
+"date": "Photographed 2010",
+"author": "Zephyris",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bur_Macro_BlackBg.jpg",
+"file": "velcro-2.jpg"
+}
+],
+"weathersat": [
+{
+"w": 960,
+"h": 834,
+"caption": "A storm over the South Atlantic, seen by TIROS-1.",
+"date": "Taken 28 April 1960",
+"author": "NOAA Photo Library",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:TIROS_I_image_Spac0102-repair.jpg",
+"file": "weathersat.jpg"
+},
+{
+"w": 780,
+"h": 1000,
+"caption": "The cameras and instruments of TIROS-1.",
+"date": "Dated 1960",
+"author": "NOAA Satellite and Information Service",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Tiros_1_instruments.jpg",
+"file": "weathersat-2.jpg"
+}
+],
+"shinkansen": [
+{
+"w": 960,
+"h": 653,
+"caption": "A first-series bullet train passing Mount Fuji.",
+"date": "Photographed 1999",
+"author": "Shellparakeet",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:0_fuji.JPG",
+"file": "shinkansen.jpg"
+}
+],
+"synth": [
+{
+"w": 960,
+"h": 720,
+"caption": "An early Minimoog.",
+"date": "Made about 1970",
+"author": "glacial23",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:R.A.Moog_minimoog_2.jpg",
+"file": "synth.jpg"
+},
+{
+"w": 960,
+"h": 689,
+"caption": "A Moog Modular 55 system.",
+"date": "Photographed 2009",
+"author": ". The original uploader was Kimi95 at Italian Wikipedia .",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Moog_Modular_55_img2.jpg",
+"file": "synth-2.jpg"
+}
+],
+"kevlar": [
+{
+"w": 960,
+"h": 864,
+"caption": "Stephanie Kwolek.",
+"date": "Filmed about 2012",
+"author": "Staff videographer",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Stephanie_Kwolek_Women_in_Chemistry_from_video.png",
+"file": "kevlar.jpg"
+}
+],
+"atm": [
+{
+"w": 960,
+"h": 929,
+"caption": "The plaque at Barclays in Enfield, where the first cash machine stood.",
+"date": "Photographed 2010",
+"author": "Smerus",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Atmplaque.jpg",
+"file": "atm.jpg"
+}
+],
+"floppy": [
+{
+"w": 960,
+"h": 884,
+"caption": "An 8-inch floppy disk made in Bulgaria.",
+"date": "Photographed 2017",
+"author": "Vassia Atanassova - Spiritia",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:8-inch_floppy_disk_-_IZOT%2C_Bulgaria.jpg",
+"file": "floppy.jpg"
+}
+],
+"vhs": [
+{
+"w": 960,
+"h": 580,
+"caption": "The JVC HR-3300, the first VHS recorder.",
+"date": "Photographed 2012",
+"author": "Groink",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:JVC-HR-3300U.jpg",
+"file": "vhs.jpg"
+}
+],
+"ivf": [
+{
+"w": 960,
+"h": 869,
+"caption": "A sperm cell being injected into an egg, a later IVF method.",
+"date": "Photographed 2016",
+"author": "US Government Owned Photo",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:InVitroFertilization.jpg",
+"file": "ivf.jpg"
+}
+],
+"walkman": [
+{
+"w": 630,
+"h": 1000,
+"caption": "The first Sony Walkman, the TPS-L2.",
+"date": "Photographed 2015",
+"author": "Binarysequence",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Original_Sony_Walkman_TPS-L2.JPG",
+"file": "walkman.jpg"
+}
+],
+"laptop": [
+{
+"w": 960,
+"h": 525,
+"caption": "The Epson HX-20.",
+"date": "Photographed 2008",
+"author": "Steven Stengel",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Epson-hx-20.jpg",
+"file": "laptop.jpg"
+},
+{
+"w": 960,
+"h": 829,
+"caption": "A GRiD Compass.",
+"date": "Photographed 2008",
+"author": "jmdo",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:GRiD_Compass_1101_%281%29.jpg",
+"file": "laptop-2.jpg"
+}
+],
+"shuttle": [
+{
+"w": 639,
+"h": 1000,
+"caption": "Space Shuttle Discovery lifts off.",
+"date": "Photographed 23 October 2007",
+"author": "NASA; edited by jjron (tilt corrected)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:STS120LaunchHiRes-edit1.jpg",
+"file": "shuttle.jpg"
+}
+],
+"usb": [
+{
+"w": 960,
+"h": 858,
+"caption": "A USB plug, with its four wires shown.",
+"date": "Made 2026",
+"author": "im_tau",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:USB-A_demonstration.jpg",
+"file": "usb.jpg"
+}
+],
+"iss": [
+{
+"w": 960,
+"h": 638,
+"caption": "The station seen from a departing SpaceX capsule.",
+"date": "Photographed 8 November 2021",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg",
+"file": "iss.jpg"
+},
+{
+"w": 960,
+"h": 638,
+"caption": "Looking down at Earth through the station's cupola windows.",
+"date": "Photographed 17 February 2010",
+"author": "NASA.",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:STS130_cupola_view1.jpg",
+"file": "iss-2.jpg"
+}
+],
+"bluetooth": [
+{
+"w": 960,
+"h": 841,
+"caption": "An early Bluetooth module made by Ericsson in 2001.",
+"date": "Photographed 2022",
+"author": "Nixdorf",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ericsson_Bluetooth_module.jpg",
+"file": "bluetooth.jpg"
+}
+],
+"quadcopter": [
+{
+"w": 960,
+"h": 640,
+"caption": "A camera drone in flight.",
+"date": "Photographed 2018",
+"author": "Josh Sorenson",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Quadcopter_camera_drone_in_flight.jpg",
+"file": "quadcopter.jpg"
+},
+{
+"w": 960,
+"h": 392,
+"caption": "An early four-rotor helicopter by George de Bothezat.",
+"date": "Photographed 1923",
+"author": "National Park Service",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:De_Bothezat_Quadrotor.jpg",
+"file": "quadcopter-2.jpg"
+}
+],
+"wikipedia": [
+{
+"w": 960,
+"h": 640,
+"caption": "Jimmy Wales and Larry Sanger, who started it.",
+"date": "Filmed 2026",
+"author": "@ReasonTV on YouTube",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Wikipedia_founders_Jimmy_Wales_and_Larry_Sanger_in_2026.jpg",
+"file": "wikipedia.jpg"
+}
+],
+"bitcoin": [
+{
+"w": 960,
+"h": 720,
+"caption": "Racks of machines mining bitcoin in Quebec.",
+"date": "Photographed 2018",
+"author": "MikeBogosian",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Argo_Blockchain_Mirabel_Facility.jpg",
+"file": "bitcoin.jpg"
+}
+],
+"falcon": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A Falcon 9 booster landing on a ship at sea.",
+"date": "Photographed 8 April 2016",
+"author": "SpaceX Photos",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:CRS-8_first_stage_landing_%2826366878046%29.jpg",
+"file": "falcon.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "The first booster to land, at Cape Canaveral.",
+"date": "Photographed 22 December 2015",
+"author": "SpaceX",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:ORBCOMM-2_First-Stage_Landing_%2823271687254%29.jpg",
+"file": "falcon-2.jpg"
+}
+],
+"alexnet": [
+{
+"w": 960,
+"h": 421,
+"caption": "A diagram of AlexNet's layers.",
+"date": "Drawn 2021",
+"author": "Daniel Voigt Godoy",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:AlexNet_architecture.png",
+"file": "alexnet.jpg"
+}
+],
+"attention": [
+{
+"w": 950,
+"h": 1000,
+"caption": "A diagram of the transformer.",
+"date": "Drawn 2021",
+"author": "dvgodoy",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Transformer%2C_full_architecture.png",
+"file": "attention.jpg"
+}
+],
+"jwst": [
+{
+"w": 667,
+"h": 1000,
+"caption": "The telescope's gold mirror, assembled at NASA.",
+"date": "Photographed 5 November 2016",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:JWST_Full_Mirror.jpg",
+"file": "jwst.jpg"
+},
+{
+"w": 960,
+"h": 768,
+"caption": "An illustration of the telescope with its sunshield open.",
+"date": "Drawn 2009",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:James_Webb_Space_Telescope_2009_top.jpg",
+"file": "jwst-2.jpg"
+}
 ]
 };

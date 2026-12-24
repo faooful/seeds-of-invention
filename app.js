@@ -5,9 +5,10 @@ const icon=d=>`<svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="${
 const X=icon("M4 4l8 8M12 4l-8 8");
 const by=Tree.by,narrow=()=>innerWidth<760;
 // one pastel per branch; the first ring sets it
-const HUES=["#c9ddc4","#c5d5e4","#e2c9c8","#ddd0ba","#d3cbe0","#c3dcd9"];
-const DEEP=["#87ab80","#7f9dba","#b98583","#ab9468","#9384ad","#74a5a0"];
-const hueOf=n=>HUES[NODES.indexOf(n)%HUES.length];
+// crayon colours: each is a base, a lighter stroke and a deeper stroke. Slices are filled with slanted strokes of the three
+const CRAYON=[["#9fd0f0","#d3ecfb","#5fa5d6"],["#c3e27c","#e6f4b8","#8fbd43"],["#f3e488","#fbf4c4","#d9c145"],["#f5b39c","#fbdccf","#e07f5f"],["#cdbdea","#e8dff6","#9c84cf"],["#9adbd2","#d0f0eb","#5db5a9"],["#f7cf9a","#fcead0","#e3a455"],["#f0b7cb","#f9dde7","#d97f9f"]];
+const KINDS_IN=Object.keys(FIELDS),HUES=CRAYON.map(c=>c[0]),ink=id=>CRAYON[KINDS_IN.indexOf(FIELD_OF[id])%CRAYON.length];
+const hueOf=n=>ink(n.id)[0];
 const pics=n=>PHOTOS[n.id]||[],hasPics=Object.keys(PHOTOS).length>0;
 const wiki=p=>"https://en.wikipedia.org/wiki/"+p;
 const initials=n=>n.name.replace(/^The game of /,"").split(/[ -]/).filter(w=>/^[A-Za-z]/.test(w)).slice(0,2).map(w=>w[0].toUpperCase()).join("");
@@ -36,11 +37,14 @@ const read=()=>{
 let cam=null;
 const camera=(svg,g,{min,max,onZoom})=>{
  const c={x:0,y:0,k:1,moved:false},pts=new Map();
- const put=()=>{g.setAttribute("transform",`translate(${c.x} ${c.y}) scale(${c.k})`);const o=$("pct");if(o)o.textContent=Math.round(c.k*100)+"%";onZoom?.(c.k)};
+ // several finger events can land in one frame: the page is only redrawn once for them
+ let wrote=false,dirty=false,pct="";
+ const put=()=>{if(wrote){dirty=true;return}wrote=true;requestAnimationFrame(()=>{wrote=false;if(dirty){dirty=false;put()}});
+  g.setAttribute("transform",`translate(${c.x.toFixed(1)} ${c.y.toFixed(1)}) scale(${c.k.toFixed(4)})`);const o=$("pct"),s=Math.round(c.k*100)+"%";if(o&&s!==pct)o.textContent=pct=s;onZoom?.(c.k)};
  let run=0;
  c.set=(x,y,k)=>{Object.assign(c,{x,y,k});put()};
  c.fly=(x,y,k)=>{cancelAnimationFrame(run);if(matchMedia("(prefers-reduced-motion: reduce)").matches)return c.set(x,y,k);
-  const a={x:c.x,y:c.y,k:c.k},t0=performance.now();const f=t=>{const p=Math.min(1,(t-t0)/450),e=1-(1-p)**3;c.set(a.x+(x-a.x)*e,a.y+(y-a.y)*e,a.k+(k-a.k)*e);if(p<1)run=requestAnimationFrame(f)};run=requestAnimationFrame(f)};
+  const a={x:c.x,y:c.y,k:c.k},t0=performance.now();const f=t=>{const p=Math.max(0,Math.min(1,(t-t0)/450)),e=1-(1-p)**3;c.set(a.x+(x-a.x)*e,a.y+(y-a.y)*e,a.k+(k-a.k)*e);if(p<1)run=requestAnimationFrame(f)};run=requestAnimationFrame(f)};
  const about=(px,py,k,fly)=>{k=Math.max(min,Math.min(max,k));const r=k/c.k;(fly?c.fly:c.set)(px-(px-c.x)*r,py-(py-c.y)*r,k)};
  c.zoom=f=>about(innerWidth/2,innerHeight/2,c.k*f,true);
  svg.addEventListener("wheel",e=>{e.preventDefault();cancelAnimationFrame(run);about(e.clientX,e.clientY,c.k*Math.exp(-e.deltaY*(e.ctrlKey?.01:.0016)))},{passive:false});
@@ -70,19 +74,41 @@ const grow=(id,dir,depth,trail)=>(dir==="to"?Tree.after(id):Tree.before(id)).map
 const weigh=n=>n.w=n.kids.length?n.kids.reduce((s,k)=>s+weigh(k),0):1;
 const wrap=(s,max)=>{const out=[""];for(const w of s.split(" ")){const l=out[out.length-1];if(l&&(l+" "+w).length>max)out.push(w);else out[out.length-1]=l?l+" "+w:w}return out};
 const pt=(r,a)=>`${(r*Math.cos(a)).toFixed(2)} ${(r*Math.sin(a)).toFixed(2)}`;
+// inner and outer edge: by century on the big tree, by step on a single one
+const radii=k=>k.r0?[k.r0,k.r0+fan.ring]:[fan.r0+(k.depth-1)*fan.ring,fan.r0+k.depth*fan.ring];
+// a slice drawn by hand: its edges wander a little, and a sliver of paper is left between neighbours
+const jit=()=>0;
+// a circle drawn in one go with a pencil: not quite round, and it overshoots where it closes
+const loop=(r,s)=>{const out=[];for(let j=0;j<=66;j++){const a=-1.9+j/62*2*Math.PI;out.push(pt(r+jit(s,j>>2)*2.2,a))}return"M"+out.join("L")};
+// each slice is a petal: straight sides, and an outer end rounded like a crayon-drawn petal tip
+const shaky=(r0,r1,a,b)=>{const gap=1.4,h=r1-r0,R=Math.max(r0,20);
+ const edge=(r,from,to,d,sign,sweep)=>{const span=Math.abs(to-from),w=span*r,c=Math.min(d,w/2),S=4,dir=to>from?1:-1,ca=c/r,p=e=>{const q=1-e/c;return r-sign*d*(1-Math.sqrt(1-q*q))};let s="";
+  for(let j=0;j<=S;j++){const e=c*j/S;s+=(j?"L":"")+pt(p(e),from+dir*e/r)}
+  if(w>2*c+.5)s+=`A${r.toFixed(2)} ${r.toFixed(2)} 0 ${span-2*ca>Math.PI?1:0} ${sweep} ${pt(r,to-dir*ca)}`;
+  for(let j=S-1;j>=0;j--){const e=c*j/S;s+="L"+pt(p(e),to-dir*e/r)}
+  return s};
+ return"M"+edge(r1-gap,a+gap/r1,b-gap/r1,h*.3,1,1)+"L"+edge(r0+gap,b-gap/R,a+gap/R,h*.08,-1,0)+"Z"};
+// a growth ring: a wobbly pencil circle that overshoots where it closes
+const ringLine=r=>`M${pt(r,0)}A${r} ${r} 0 1 1 ${pt(r,Math.PI)}A${r} ${r} 0 1 1 ${pt(r,2*Math.PI)}Z`;
+// labels cost the most to draw, so only the ones on screen and big enough to read are kept
+let seen={x:0,y:0,k:0};
+const parts=svg=>svg._p??=fan.list.map((k,i)=>{const[r0,r1]=radii(k),m=(k.a+k.b)/2,r=(r0+r1)/2,t=svg.querySelector(`[data-t="${i}"]`);return{w:svg.querySelector(`[data-i="${i}"]`),t,s:svg.querySelector(`[data-stem="${i}"]`),x:r*Math.cos(m),y:r*Math.sin(m),half:(r1-r0)/2+r*(k.b-k.a)/2,fs:+t.getAttribute("font-size"),on:true}});
+const cull=(svg,force)=>{if(!fan||!cam)return;const c=cam;if(!force&&svg._p&&Math.abs(c.k/seen.k-1)<.04&&Math.abs(c.x-seen.x)<90&&Math.abs(c.y-seen.y)<90)return;seen={x:c.x,y:c.y,k:c.k};
+ const W=innerWidth,H=innerHeight,pad=140;for(const p of parts(svg)){const X=c.x+p.x*c.k,Y=c.y+p.y*c.k,e=p.half*c.k+pad,on=p.fs*c.k>=3.2&&X>-e&&X<W+e&&Y>-e&&Y<H+e;if(on!==p.on){p.on=on;p.t.style.display=on?"":"none"}}};
 const wedge=(k,i)=>{
-  const r0=fan.r0+(k.depth-1)*fan.ring,r1=r0+fan.ring,big=k.b-k.a>Math.PI?1:0,n=by[k.id],m=(k.a+k.b)/2,rm=(r0+r1)/2;
+  const[r0,r1]=radii(k),big=k.b-k.a>Math.PI?1:0,n=by[k.id],m=(k.a+k.b)/2,rm=(r0+r1)/2;
   const arc=(k.b-k.a)*rm,flip=Math.cos(m)<-.001,deg=m*180/Math.PI+(flip?180:0);
   let lines=wrap(n.name,15);const room=Math.max(1,Math.floor((arc-3)/(fan.fs+1)));
   const yr=room>lines.length;if(lines.length>room)lines=[n.name.length>16&&room===1?n.name.slice(0,14).trimEnd()+"…":n.name];
   const size=arc<14?Math.max(5,arc*.72):fan.fs,step=size+1.5,rows=lines.length+(yr?1:0);
   const txt=lines.map((l,j)=>`<tspan x="0" y="${((j-(rows-1)/2)*step+size*.34).toFixed(1)}">${esc(l)}</tspan>`).join("")+(yr?`<tspan class="yr" x="0" y="${((rows-1)/2*step+3.5).toFixed(1)}">${esc(n.date)}</tspan>`:"");
-  return`<path class="w0${k.myth?" myth":""}" data-i="${i}" tabindex="0" role="button" aria-label="${esc(n.name)}, ${esc(n.date)}, step ${k.depth}${k.myth?", not proven":""}" d="M${pt(r0,k.a)}L${pt(r1,k.a)}A${r1} ${r1} 0 ${big} 1 ${pt(r1,k.b)}L${pt(r0,k.b)}A${r0} ${r0} 0 ${big} 0 ${pt(r0,k.a)}Z" ${k.myth?"":`fill="${k.fill||HUES[k.h]}" fill-opacity="${k.fill?1:Math.max(.42,1-(k.depth-1)*.1).toFixed(2)}"`}/><text data-t="${i}" text-anchor="middle" font-size="${size}" transform="rotate(${deg.toFixed(2)}) translate(${flip?-rm:rm} 0)">${txt}</text>`};
-const HATCH=`<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#efeee6"/><path d="M0 0v6" stroke="#c3c1b4" stroke-width="2"/></pattern></defs>`;
+  return`<path class="w0${k.myth?" myth":""}" style="--d:${k.band??k.depth};--s:${ink(k.id)[2]}" data-i="${i}" tabindex="0" role="button" aria-label="${esc(n.name)}, ${esc(n.date)}, step ${k.depth}${k.myth?", not proven":""}" d="${shaky(r0,r1,k.a,k.b,i)}" ${k.myth?"":`fill="${k.fill||HUES[k.h]}" fill-opacity="${k.fill?1:Math.max(.42,1-(k.depth-1)*.1).toFixed(2)}"`}/><text style="--d:${k.band??k.depth}" data-t="${i}" text-anchor="middle" font-size="${size}" transform="rotate(${deg.toFixed(2)}) translate(${flip?-rm:rm} 0)">${txt}</text>`};
+const stroke=(id,[a,b,c])=>`<pattern id="${id}" width="80" height="60" patternUnits="userSpaceOnUse" patternTransform="rotate(-33)"><rect width="80" height="60" fill="${a}"/><path d="M-4 1.3h27M30 2.1h20M54 2.0h20M76 1.1h30M-4 6.5h41M41 8.2h36M82 8.2h29M-4 12.5h26M25 13.9h27M55 13.5h34M-4 17.8h20M19 18.6h37M60 18.6h34M-4 24.1h38M40 25.4h33M79 25.6h26M-4 29.2h39M41 30.2h19M67 30.6h34M-4 35.7h35M36 36.5h42M83 34.7h37M-4 41.9h46M46 41.6h29M77 40.6h31M-4 45.2h40M39 46.7h29M71 46.0h31M-4 51.4h42M43 52.6h28M80 51.2h22M-4 57.0h32M31 56.6h18M54 57.7h34" stroke="${b}" stroke-width="3" stroke-linecap="round" opacity=".75"/><path d="M37 40.6h9M54 46.8h20M48 23.5h14M6 38.1h9M4 12.5h10M20 3.2h8M9 6.1h13M2 52.5h17M9 15.1h13M22 7.4h20M60 28.0h15M5 6.1h13M16 49.7h10M1 57.1h15M9 32.6h8M32 58.7h20" stroke="${c}" stroke-width="1.3" stroke-linecap="round" opacity=".5"/><path d="M46 15.7h8M11 46.3h9M51 19.8h7M54 59.1h12M53 49.1h11M15 31.1h8M2 1.7h7M17 41.6h13M30 56.2h13" stroke="#f8f6f0" stroke-width="1" stroke-linecap="round" opacity=".7"/></pattern>`;
+const HATCH=`<defs>${stroke("hatch",["#eceae2","#f6f4ee","#bdbab0"])}${CRAYON.map((c,i)=>stroke("c"+i,c)).join("")}</defs>`;
 // taps, for either kind of tree
 const listen=svg=>{
  const hub=()=>go({sel:at.root==="all"?null:at.root});
- cam?.off();cam=camera(svg,$("cam"),{min:.12,max:5});
+ cam?.off();cam=camera(svg,$("cam"),{min:.06,max:5,onZoom:k=>{fan?.zoomed?.(k);cull(svg)}});
  svg.addEventListener("click",e=>{const w=e.target.closest("[data-i]");if(w)return pick(fan.list[w.dataset.i]);if(e.target.closest(".hub"))return hub();if(at.sel)go({sel:null})});
  svg.addEventListener("keydown",e=>{if(e.key!=="Enter"&&e.key!==" ")return;const w=e.target.closest("[data-i]");if(w){e.preventDefault();pick(fan.list[w.dataset.i])}else if(e.target.closest(".hub")){e.preventDefault();hub()}});
 };
@@ -91,27 +117,42 @@ const listen=svg=>{
 const ofKind=n=>!field||FIELD_OF[n.id]===field;
 const inFilter=n=>ofKind(n)&&n.year>=ERAS[era][1]&&n.year<=ERAS[era][2];
 const STRENGTH={grew:0,made:1,part:2,idea:3,need:4};
+const GAP=.3; // the alley in the full circle that holds the ring names
+const RINGS=[["BCE",0],["1 to 999",999],["1000 to 1599",1599],["1600s",1699],["1700s",1799],["1800s",1899],["1900s",1999],["2000s",2099]];
 const drawAll=()=>{
  const here=NODES.filter(inFilter),ids=new Set(here.map(n=>n.id)),main={};
  for(const e of EDGES)if(e.kind!=="myth"&&ids.has(e.from)&&ids.has(e.to)&&(!main[e.to]||STRENGTH[e.kind]<STRENGTH[main[e.to].kind]))main[e.to]=e;
- const node=(id,depth,trail)=>{const t=[...trail,id];return{id,edge:main[id]||null,depth,trail:t,fill:FIELDS[FIELD_OF[id]][1],kids:Object.values(main).filter(e=>e.from===id).map(e=>node(e.to,depth+1,t))}};
+ const node=(id,depth,trail)=>{const t=[...trail,id];return{id,edge:main[id]||null,depth,trail:t,fill:HUES[KINDS_IN.indexOf(FIELD_OF[id])%HUES.length],kids:Object.values(main).filter(e=>e.from===id).map(e=>node(e.to,depth+1,t))}};
  const order=Object.keys(FIELDS),kids=here.filter(n=>!main[n.id]).sort((a,b)=>order.indexOf(FIELD_OF[a.id])-order.indexOf(FIELD_OF[b.id])||a.year-b.year).map(n=>node(n.id,1,[]));
- const total=kids.reduce((s,k)=>s+weigh(k),0),span=Math.min(2*Math.PI,.4+total*.25),list=[];
+ const total=kids.reduce((s,k)=>s+weigh(k),0),span=(2*Math.PI-GAP)*Math.min(1,total/5),list=[];
  const lay=(ks,a)=>ks.forEach(k=>{k.a=a;k.b=a+span*k.w/total;list.push(k);lay(k.kids,a);a=k.b});
- lay(kids,-Math.PI/2-span/2);
- const deepest=Math.max(0,...list.map(k=>k.depth));
- // a full circle is turned so its longest branch points up, where a phone has room
- if(span>6.2&&list.length){const far=list.find(k=>k.depth===deepest),turn=-Math.PI/2-(far.a+far.b)/2;list.forEach(k=>{k.a+=turn;k.b+=turn})}
- fan={list,deepest,all:true,r0:104,ring:88,fs:12};
+ const start=-Math.PI/2+GAP/2;lay(kids,start);
+ // each ring is a century or an older stretch of time. It is as deep as the longest chain inside it
+ const ring=88,bands=RINGS.map(([label,to],i)=>({label,from:i?RINGS[i-1][1]+1:-1e9,to,deep:0}));
+ const age=(k,up)=>{const y=by[k.id].year,b=bands.findIndex(b=>y<=b.to);k.band=b;k.sub=up&&up.band===b?up.sub+1:0;bands[b].deep=Math.max(bands[b].deep,k.sub+1);k.kids.forEach(q=>age(q,k))};
+ kids.forEach(k=>age(k));
+ let out=104;for(const b of bands){b.r0=out;out+=b.deep*ring}
+ list.forEach(k=>{k.up=list.find(q=>q.kids.includes(k));k.r0=bands[k.band].r0+k.sub*ring});
+ const shown=bands.filter(b=>b.deep),deepest=Math.max(0,...list.map(k=>k.depth));
+ fan={list,deepest,all:true,r0:104,ring,fs:12,R:out};
+ const am=-Math.PI/2;
+ const sheet=shown.map((b,i)=>{const r0=b.r0,r1=b.r0+b.deep*ring;return`<path class="band" d="${ringLine(r1,i)}"/>`}).join("");
+ const stems=list.filter(k=>k.up&&k.r0>k.up.r0+ring+1).map(k=>{const m=(k.a+k.b)/2;return`<path class="stem" data-stem="${list.indexOf(k)}" d="M${pt(k.up.r0+ring,m)}L${pt(k.r0,m)}"/>`}).join("");
+ // far out the small names would be unreadable, so a few landmarks are named at reading size instead
+ const weight=new Map(list.map(k=>[k,Tree.reach(k.id).length+Tree.before(k.id).length])),marks=[...list].sort((a,b)=>weight.get(b)-weight.get(a));let last=0;
+ fan.zoomed=k=>{const svg=$("fan"),g=$("names");if(!g||Math.abs(k/last-1)<.03)return;last=k;const small=k*12<6.5,u=1/k;svg.classList.toggle("far",small);
+  const f=11.5*u,boxes=[[-96,-96,96,96]],hit=(x,y,w,h)=>boxes.some(b=>x<b[2]&&x+w>b[0]&&y<b[3]&&y+h>b[1]);
+  $("years").innerHTML=shown.map(b=>{const r=b.r0+b.deep*ring/2,z=Math.min(12*u,Math.max(15,b.deep*ring*.62)),w=b.label.length*z*.58+z,x=r*Math.cos(am),y=r*Math.sin(am);boxes.push([x-w/2,y-z*.8,x+w/2,y+z*.8]);return`<g><rect x="${x-w/2}" y="${y-z*.78}" width="${w}" height="${z*1.56}" rx="${z*.78}"/><text x="${x}" y="${y+z*.35}" font-size="${z}" text-anchor="middle">${b.label}</text></g>`}).join("");
+  g.innerHTML=small?marks.map(q=>{const m=(q.a+q.b)/2,r=q.r0+ring/2,t=by[q.id].name,w=t.length*f*.54+f*.5,h=f*1.5,x=r*Math.cos(m)-w/2,y=r*Math.sin(m)-h/2;if(hit(x,y,w,h)||x<-out||x+w>out)return"";boxes.push([x,y,x+w,y+h]);return`<text x="${x+w/2}" y="${y+h*.68}" font-size="${f}" stroke-width="${3*u}" text-anchor="middle">${esc(t)}</text>`}).join(""):""};
  const what=field?FIELDS[field][0]:"Everything";
  view.className="fixed";
- view.innerHTML=`<svg id="fan" role="group" aria-label="${esc(what)}, ${here.length} inventions on one tree">${HATCH}<g id="cam"><g class="enter">${list.map(wedge).join("")}<g id="arcs"></g><g class="hub"><circle r="96" fill="#fff"/><text text-anchor="middle" class="ini" font-size="${what.length>11?23:29}" y="2">${esc(what)}</text><text class="yr big" text-anchor="middle" y="24">${here.length} invention${here.length===1?"":"s"}</text></g></g></g></svg>`
+ view.innerHTML=`<svg id="fan" role="group" aria-label="${esc(what)}, ${here.length} inventions on one tree">${HATCH}<g id="cam"><g class="enter">${sheet}${stems}${list.map(wedge).join("")}<g id="arcs"></g><g id="names"></g><g id="years"></g><g class="hub"><circle r="96" fill="#fff"/><path class="loop" d="${loop(92,5)}"/><g class="seed" transform="translate(0 -34)"><path d="M0 12C-3 -2 -1 -14 6 -24" class="stalk"/><path d="M6 -24C16 -32 28 -28 30 -20C20 -12 10 -14 6 -24Z" fill="#c3e27c"/><path d="M-1 -6C-10 -16 -22 -14 -26 -8C-18 0 -8 0 -1 -6Z" fill="#c3e27c"/><path d="M-17 15C-17 6 -8 2 0 2S18 6 17 15C16 22 8 25 0 25S-17 22 -17 15Z" fill="#f7cf9a" class="husk"/></g><text text-anchor="middle" class="ini" font-size="${what.length>11?21:25}" y="24">${esc(what)}</text><text class="yr big" text-anchor="middle" y="44">${here.length} invention${here.length===1?"":"s"}</text></g></g></g></svg>`
  +(list.length?"":`<div class="empty" style="padding-top:260px"><p>Nothing in this collection matches both filters.</p><button class="dark" data-clear>Show everything</button></div>`);
  listen($("fan"));home(false);
 };
 // links that the one-place-each tree cannot show as neighbours, drawn as threads
 const threads=()=>{const g=$("arcs");if(!g)return;const c=chosen;if(!c){g.innerHTML="";return}
- const find=id=>fan.list.find(k=>k.id===id),mid=(k,f=1)=>{const a=(k.a+k.b)/2,r=(fan.r0+(k.depth-.5)*fan.ring)*f;return[r*Math.cos(a),r*Math.sin(a)]};
+ const find=id=>fan.list.find(k=>k.id===id),mid=(k,f=1)=>{const a=(k.a+k.b)/2,r=(radii(k)[0]+fan.ring/2)*f;return[r*Math.cos(a),r*Math.sin(a)]};
  g.innerHTML=EDGES.filter(e=>e.from===c.id||e.to===c.id).map(e=>{const o=find(e.from===c.id?e.to:e.from);if(!o||c.edge===e||o.edge===e)return"";const[x,y]=mid(c),[u,v]=mid(o),[p,q]=mid(c,.72),[s,t]=mid(o,.72);return`<path class="thread${e.kind==="myth"?" un":""}" d="M${x} ${y}C${p} ${q} ${s} ${t} ${u} ${v}"/><circle class="knot" cx="${u}" cy="${v}" r="4"/>`}).join("")};
 const drawTree=()=>{
  if(at.root==="all")return drawAll();
@@ -127,7 +168,7 @@ const drawTree=()=>{
  fan={list,deepest,wide,dir,r0:HUB+8,ring:RING,fs:13,R:HUB+8+deepest*RING};
  const nl=wrap(root.name,14);
  view.className="fixed";
- view.innerHTML=`<svg id="fan" role="group" aria-label="${esc(root.name)} and what ${dir==="to"?"it led to":"led to it"}">${HATCH}<g id="cam"><g class="enter">${list.map(wedge).join("")}<g class="hub" tabindex="0" role="button" aria-label="${esc(root.name)}, open its card"><circle r="${HUB}" fill="#fff"/>${pics(root)[0]?`<clipPath id="hubclip"><circle cy="-24" r="24"/></clipPath><image href="images/${esc(pics(root)[0].file)}" x="-24" y="-48" width="48" height="48" preserveAspectRatio="xMidYMid slice" clip-path="url(#hubclip)"/>`:`<circle cy="-26" r="19" fill="${hueOf(root)}"/><text class="ini" text-anchor="middle" y="-20" font-size="17">${initials(root)}</text>`}${nl.map((l,j)=>`<text text-anchor="middle" font-size="14" y="${16+j*14}">${esc(l)}</text>`).join("")}<text class="yr" text-anchor="middle" y="${16+nl.length*14}">${esc(root.date)}</text></g></g></g></svg>`
+ view.innerHTML=`<svg id="fan" role="group" aria-label="${esc(root.name)} and what ${dir==="to"?"it led to":"led to it"}">${HATCH}<g id="cam"><g class="enter">${list.map(wedge).join("")}<g class="hub" tabindex="0" role="button" aria-label="${esc(root.name)}, open its card"><circle r="${HUB}" fill="#fff"/><path class="loop" d="${loop(HUB-2,3)}"/>${pics(root)[0]?`<clipPath id="hubclip"><circle cy="-24" r="24"/></clipPath><image href="images/${esc(pics(root)[0].file)}" x="-24" y="-48" width="48" height="48" preserveAspectRatio="xMidYMid slice" clip-path="url(#hubclip)"/>`:`<circle cy="-26" r="19" fill="${hueOf(root)}"/><text class="ini" text-anchor="middle" y="-20" font-size="17">${initials(root)}</text>`}${nl.map((l,j)=>`<text text-anchor="middle" font-size="14" y="${16+j*14}">${esc(l)}</text>`).join("")}<text class="yr" text-anchor="middle" y="${16+nl.length*14}">${esc(root.date)}</text></g></g></g></svg>`
  +(list.length?"":`<div class="empty" style="padding-top:${wide?0:260}px"><p>${dir==="to"?"Nothing in this collection grew from it yet.":"Nothing earlier is linked to it yet."}</p><button class="dark" id="flip">${dir==="to"?"See what led to it":"See what it led to"}</button></div>`);
  listen($("fan"));
  $("flip")?.addEventListener("click",()=>{mode.tree=dir==="to"?"from":"to";go({sel:null})});
@@ -138,7 +179,7 @@ const pick=k=>{chosen=k;go({sel:k.id})};
 // opening view: labels at reading size. Fit view: the whole fan
 const home=(fly,all)=>{
  const f=fan,W=innerWidth-(at.sel&&!narrow()?414:0),H=innerHeight,put=fly?cam.fly:cam.set;
- if(f.all){const pts=[[-96,-96],[96,96],...f.list.flatMap(k=>{const r=f.r0+k.depth*f.ring;return[k.a,(k.a+k.b)/2,k.b].map(a=>[r*Math.cos(a),r*Math.sin(a)])})],xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]);
+ if(f.all){const pts=[[-96,-96],[96,96],[0,-f.R],...f.list.flatMap(k=>{const r=radii(k)[1];return[k.a,(k.a+k.b)/2,k.b].map(a=>[r*Math.cos(a),r*Math.sin(a)])})],xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]);
   const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys),top=70,low=narrow()?130:76;
   const k=Math.min(1.15,(W-20)/(x1-x0),(H-top-low)/(y1-y0));return put(W/2-(x0+x1)/2*k,top+(H-top-low)/2-(y0+y1)/2*k,k)}
  if(f.wide){const xs=[-HUB,HUB,...f.list.flatMap(k=>{const r=HUB+8+k.depth*RING;return[k.a,k.b].map(a=>r*Math.cos(a))})],tall=Math.max(HUB,...f.list.map(k=>HUB+8+k.depth*RING));
@@ -153,9 +194,9 @@ const mark=()=>{
  if(!chosen||chosen.id!==at.sel||!fan.list.includes(chosen))chosen=fan.list.find(k=>k.id===at.sel&&!k.myth)||fan.list.find(k=>k.id===at.sel)||null;
  svg.classList.toggle("picked",!!chosen);threads();if(!chosen)return;
  const key=chosen.trail.join(),kin=fan.all&&new Set([at.sel,...Tree.reach(at.sel,"before"),...Tree.reach(at.sel)]);
- fan.list.forEach((k,i)=>{const on=kin?kin.has(k.id):key===k.trail.join()||key.startsWith(k.trail.join()+",");svg.querySelector(`[data-i="${i}"]`).classList.toggle("off",!on);svg.querySelector(`[data-t="${i}"]`).classList.toggle("off",!on)});
+ const ps=parts(svg);fan.list.forEach((k,i)=>{const on=kin?kin.has(k.id):key===k.trail.join()||key.startsWith(k.trail.join()+","),p=ps[i];p.w.classList.toggle("off",!on);p.t.classList.toggle("off",!on);p.s?.classList.toggle("off",!on)});
  // bring the chosen part into the space the card leaves free
- const a=(chosen.a+chosen.b)/2,r=fan.r0+(chosen.depth-.5)*fan.ring,k=Math.max(cam.k,narrow()?.9:.8);
+ const a=(chosen.a+chosen.b)/2,r=radii(chosen)[0]+fan.ring/2,k=Math.max(cam.k,narrow()?.9:.8);
  const fx=narrow()?innerWidth/2:(innerWidth-414)/2,fy=narrow()?innerHeight*.23+16:innerHeight*.45;
  cam.fly(fx-r*Math.cos(a)*k,fy-r*Math.sin(a)*k,k);
 };
@@ -176,7 +217,7 @@ const drawCard=()=>{
   +(post.length?`<h3>What came next</h3><div class="chain">${post.map(q=>`<button data-sel="${q.to}">${thumb(by[q.to])}${esc(by[q.to].name)}</button>`).join("")}</div>`:"");
  }else if(tab==="links")body=(pre.length?`<h3>What led to it</h3>${pre.map(e=>linkRow(e,e.from,"before")).join("")}`:"")+(post.length?`<h3>What it led to</h3>${post.map(e=>linkRow(e,e.to,"after")).join("")}`:"");
  else{const F=FACTS[n.id],pages=[...new Set([wiki(F[0]),...F[2].filter(f=>f[2]).map(f=>wiki(f[2])),...(F[1][2]?[wiki(F[1][2])]:[]),...pre.map(e=>e.src),...post.map(e=>e.src)])];
-  body=`<div style="margin-top:18px">${pages.map(u=>`<a class="src" href="${esc(u)}" target="_blank" rel="noopener"><span>${esc(decodeURIComponent(u.split("/").pop()).replace(/_/g," "))}</span><span>Wikipedia</span></a>`).join("")}</div><p class="note">The facts, the place and the links on this card were read on these pages on 23 December 2026.</p>${pics(n).length?`<h3>Pictures</h3>${pics(n).map(p=>`<a class="src" href="${esc(p.page)}" target="_blank" rel="noopener"><span>${esc(p.caption)}<br><small>${esc([p.author,p.licence].filter(Boolean).join(", "))}</small></span></a>`).join("")}`:""}`}
+  body=`<div style="margin-top:18px">${pages.map(u=>`<a class="src" href="${esc(u)}" target="_blank" rel="noopener"><span>${esc(decodeURIComponent(u.split("/").pop()).replace(/_/g," "))}</span><span>Wikipedia</span></a>`).join("")}</div>${[["Original documents",DOCS[n.id]],["Elsewhere",(window.MORE||{})[n.id]]].map(([h,rows])=>(rows||[]).length?`<h3>${h}</h3>${rows.map(([t,sub,u,k])=>`<a class="src" href="${esc(u)}" target="_blank" rel="noopener"><span>${esc(t)}<br><small>${esc(sub)}</small></span><span>${esc(k||"Patent")}</span></a>`).join("")}`:"").join("")}<p class="note">The facts, the place and the links on this card were read on these pages in December 2026.</p>${pics(n).length?`<h3>Pictures</h3>${pics(n).map(p=>`<a class="src" href="${esc(p.page)}" target="_blank" rel="noopener"><span>${esc(p.caption)}<br><small>${esc([p.author,p.licence].filter(Boolean).join(", "))}</small></span></a>`).join("")}`:""}`}
  const top=same?card.scrollTop:0;
  card.innerHTML=`<div class="bar"><button class="x" id="shut" aria-label="Close">${X}</button></div>
  <div class="who">${pics(n).length?`<button data-box="${n.id}" aria-label="See the picture larger">${thumb(n)}</button>`:mono(n)}<div><h2>${esc(n.name)}</h2><p>${esc(n.date)}<br>${esc(n.who)}</p></div></div>
@@ -195,24 +236,24 @@ const pages={
  objects:()=>mode.objects==="index"?`<div class="page"><ul class="rows">${NODES.filter(ofKind).sort((a,b)=>a.name.localeCompare(b.name)).map(row).join("")}</ul></div>`
   :`<div class="page"><div class="wall">${shots.map((s,i)=>ofKind(s.n)?`<button data-shot="${i}">${print(s.n,s.p)}<span>${esc(s.n.name)}</span></button>`:"").join("")}</div></div>`,
  timeline:()=>mode.timeline==="all"?`<div class="page"><ul class="rows">${oldest.filter(ofKind).map(row).join("")}</ul></div>`
-  :`<div class="page"><ol class="time">${STORIES.filter(s=>ofKind(by[s.edge.from])||ofKind(by[s.edge.to])).sort((a,b)=>by[a.edge.to].year-by[b.edge.to].year).map(s=>{const a=by[s.edge.from],b=by[s.edge.to];return`<li><span class="y">${b.year}</span><span class="rail"></span>${pics(b)[0]||pics(a)[0]?`<button class="art-b" data-box="${pics(b)[0]?b.id:a.id}" aria-label="See the picture larger">${print(pics(b)[0]?b:a)}</button>`:`<span class="art-b"></span>`}<div class="body"><h2>${esc(s.title)}</h2><p>${esc(s.edge.text)}</p>${s.edge.kind==="myth"?'<span class="un-tag">Often linked, not proven</span>':""}<div class="tags">${[a,b].map(n=>`<button data-sel="${n.id}"><span class="av">${thumb(n)}</span>${esc(n.name)}</button>`).join("")}</div></div></li>`}).join("")}</ol></div>`,
+  :`<div class="page"><ol class="time">${STORIES.filter(s=>ofKind(by[s.edge.from])||ofKind(by[s.edge.to])).sort((a,b)=>by[a.edge.to].year-by[b.edge.to].year).map(s=>{const a=by[s.edge.from],b=by[s.edge.to];return`<li><span class="y">${b.year<0?(-b.year).toLocaleString("en-US")+" BCE":b.year<1000?b.year+" CE":b.year}</span><span class="rail" style="--c:${ink(b.id)[2]}"></span>${pics(b)[0]||pics(a)[0]?`<button class="art-b" data-box="${pics(b)[0]?b.id:a.id}" aria-label="See the picture larger">${print(pics(b)[0]?b:a)}</button>`:`<span class="art-b"></span>`}<div class="body"><h2>${esc(s.title)}</h2><p>${esc(s.edge.text)}</p>${s.edge.kind==="myth"?'<span class="un-tag">Often linked, not proven</span>':""}<div class="tags">${[a,b].map(n=>`<button data-sel="${n.id}"><span class="av">${thumb(n)}</span>${esc(n.name)}</button>`).join("")}</div></div></li>`}).join("")}</ol></div>`,
  summary:()=>{
   const top=NODES.map(n=>[n,Tree.reach(n.id).length]).sort((a,b)=>b[1]-a[1]).slice(0,8);
   const memo={},longest=id=>memo[id]??=Tree.after(id).filter(e=>e.kind!=="myth").map(e=>longest(e.to)).reduce((m,p)=>p.length>m.length?p:m,[]).concat(id);
   const chain=NODES.map(n=>longest(n.id)).reduce((m,p)=>p.length>m.length?p:m,[]).slice().reverse();
   const myths=EDGES.filter(e=>e.kind==="myth");
-  return`<div class="page"><div class="sum"><h1>The ${esc(top[0][0].name.toLowerCase())} led to more here than anything else</h1>
+  return`<div class="page"><div class="sum"><h1>The <mark>${esc(top[0][0].name.toLowerCase())}</mark> led to more here than anything else</h1>
   <div class="figs"><div><b>${NODES.length}</b><span>inventions</span></div><div><b>${EDGES.length}</b><span>links, each with a source</span></div><div><b>${myths.length}</b><span>links not proven</span></div></div>
-  <h2>Most inventions downstream</h2><div class="bars">${top.map(([n,c],i)=>`<button data-root="${n.id}"><span>${esc(n.name)}</span><i style="width:${c/top[0][1]*100}%;background:${HUES[i%6]}"></i><u>${c}</u></button>`).join("")}</div>
+  <h2>Most inventions downstream</h2><div class="bars">${top.map(([n,c],i)=>`<button data-root="${n.id}"><span>${esc(n.name)}</span><i style="width:${c/top[0][1]*100}%;--a:${ink(n.id)[0]};--b:${ink(n.id)[2]}"></i><u>${c}</u></button>`).join("")}</div>
   <h2>The longest chain, ${chain.length-1} steps</h2><div class="chain">${chain.map(i=>`<button data-sel="${i}">${thumb(by[i])}${esc(by[i].name)}</button>`).join("")}</div>
   <h2>Links that people repeat, but nobody has proved</h2>${myths.map(e=>linkRow(e,e.from,"before").replace("</small>",` to ${esc(by[e.to].name)}</small>`)).join("")}<p style="margin-top:36px"><button class="light" data-about>About this tree</button></p></div></div>`}
 };
 
 /* ---- places ---- */
-const ERAS=[["All years",-9999,9999],["Before 1800",-9999,1799],["1800 to 1899",1800,1899],["1900 to 1949",1900,1949],["1950 onwards",1950,9999]];
+const ERAS=[["All years",-9e9,9999],["Before 1800",-9e9,1799],["1800 to 1899",1800,1899],["1900 to 1949",1900,1949],["1950 onwards",1950,9999]];
 const drawMap=()=>{
  view.className="fixed";
- view.innerHTML=`<svg id="map" role="group" aria-label="Map of where inventions began"><g id="cam"><path class="land" d="${MAP.land}"/><path class="bord" d="${MAP.borders}"/><g id="dots"></g></g></svg>`;
+ view.innerHTML=`<svg id="map" role="group" aria-label="Map of where inventions began">${HATCH}<g id="cam"><rect x="-3000" y="-3000" width="7000" height="6480" fill="#cfe6f5" transform="scale(.35)"/><path class="land" d="${MAP.land}"/><path class="bord" d="${MAP.borders}"/><g id="dots"></g></g></svg>`;
  const svg=$("map"),here=NODES.filter(inFilter);let last=0,groups=[];
  const dots=k=>{ // places closer than a fingertip share one dot
   if(Math.abs(k/last-1)<.04)return;last=k;
@@ -293,7 +334,7 @@ document.addEventListener("click",e=>{
  else if(b.id==="search")showFinder();
  else if(b.id==="steps")under(b,[["1 step",1],["2 steps",2],["3 steps",3],["All steps",99]].map(([l,n])=>[l,()=>{steps=n;render()},steps===n]),true);
  else if(b.id==="era")under(b,ERAS.map(([l],i)=>[l,()=>{era=i;at.sel?go({sel:null}):render()},era===i]),true);
- else if(b.id==="title"){b.setAttribute("aria-expanded","true");under(b,[[null,["All kinds"]],...Object.entries(FIELDS)].map(([k,[l,c]])=>[l,()=>{field=k;if(at.view==="summary"||at.view==="tree"&&at.root!=="all")go({view:"tree",root:"all",sel:null});else if(at.sel)go({sel:null});else render()},field===k,c||"conic-gradient("+Object.values(FIELDS).map((f,i)=>`${f[1]} ${i*60}deg ${i*60+60}deg`).join()+")"]))}
+ else if(b.id==="title"){b.setAttribute("aria-expanded","true");under(b,[[null,["All kinds"]],...Object.entries(FIELDS)].map(([k,[l]],i)=>[l,()=>{field=k;if(at.view==="summary"||at.view==="tree"&&at.root!=="all")go({view:"tree",root:"all",sel:null});else if(at.sel)go({sel:null});else render()},field===k,k?CRAYON[(i-1)%CRAYON.length][0]:"conic-gradient("+KINDS_IN.map((f,j,a)=>`${CRAYON[j%CRAYON.length][0]} ${j*360/a.length}deg ${(j+1)*360/a.length}deg`).join()+")"]))}
 });
 addEventListener("keydown",e=>{
  if((e.metaKey||e.ctrlKey)&&e.key==="k"){e.preventDefault();showFinder()}

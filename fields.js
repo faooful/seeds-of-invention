@@ -1,10 +1,12 @@
 // The kind of thing each invention is, used for colour and for filtering the tree
-window.FIELDS={making:["Making","#ddd0ba"],engines:["Engines","#e2c9c8"],electric:["Electricity","#c9ddc4"],messages:["Messages","#c5d5e4"],computing:["Computing","#d3cbe0"],light:["Light and space","#c3dcd9"]};
+window.FIELDS={making:["Making","#ddd0ba"],engines:["Engines","#e2c9c8"],electric:["Electricity","#c9ddc4"],messages:["Messages","#c5d5e4"],computing:["Computing","#d3cbe0"],light:["Light and space","#c3dcd9"],health:["Health","#e6c9d6"],food:["Food","#dcdcb4"]};
 window.FIELD_OF=Object.fromEntries(Object.entries({
-making:"go screw type press paperloom jacquard cannon meat line celluloid mauve prontosil",
-engines:"governor newcomen watt loco otto bicycle car plane",
-electric:"pile magnet geissler sprengel crookes bulb valve triode crt magnetron oven transistor ic",
-messages:"telegraph phone phono film kineto radio tv cd smart",
-computing:"analytical eniac baby barcode qr scanner arpanet web cpu",
-light:"specs scope micro xray radar maser laser atomic sputnik transit gps"
+making:"go screw type press paperloom jacquard cannon meat line celluloid mauve fire pottery smelt loom glass wheel iron lathe blast paper woodblock gunpowder spinwheel gun jenny frame litho screwlathe parts cement rubber sewing elevator concrete bessemer dynamite sky linotype tyre polythene xerox container photolith robot laserprint print3d gin nylon bakelite match waterclock mechclock pendulum bow brick silk bronze coins crane aqueduct romancrete glassblow distil porcelain banknote barometer airpump barbed aluminium zip stainless teflon velcro kevlar",
+engines:"governor newcomen watt loco otto bicycle car plane waterwheel aeolipile windmill rocket savery balloon steamboat draisine windtunnel turbine glider liquid helicopter jet v2 saturn diesel sail kite archscrew parachute propeller subway bomb shinkansen shuttle quadcopter falcon",
+electric:"pile magnet geissler sprengel crookes bulb valve triode crt magnetron oven transistor ic leyden arc motor dynamo relay coil leadacid grid transformer drycell induction quartz fluor solar mosfet led lcd liion reactor rod windturbine vacuum aircon washer geiger",
+messages:"telegraph phone phono film kineto radio tv cd smart newspaper semaphore fax cable mic cine speaker tape telstar cassette email cell mp3 wifi typewriter writing alphabet packet ethernet papyrus ink codex piano braille morse guitar ballpoint synth vhs walkman bluetooth wikipedia",
+computing:"analytical eniac baby barcode qr scanner arpanet web cpu tabulator perceptron hdd sheet mouse abacus pascaline difference sliderule colossus fortran unix clang gui pc pong gpu dram flash search linux touch sundial astrolabe antikythera numerals logs sextant creditcard atm floppy pubkey laptop usb bitcoin alexnet attention",
+light:"specs scope micro radar maser laser atomic sputnik transit gps obscura daguerre calotype kodak ccd fibre digicam chrono compass spectro em hubble holo sonar gaslight radiotel instant weathersat epaper iss jwst",
+health:"prontosil xray stetho vaccine anaes antisep penicillin syringe aspirin ct mri nmr ultra pacemaker sequence pcr rdna crispr mrna thermometer toilet endoscope ecg insulin dialysis heartlung polio ivf",
+food:"plough canning haber tractor reaper fridge frozen pasteur bread farming beer irrigation collar digester seeddrill teabag supermarket"
 }).flatMap(([f,ids])=>ids.split(" ").map(i=>[i,f])));
