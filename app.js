@@ -19,7 +19,7 @@ const print=(n,p=pics(n)[0])=>`<img class="print" src="images/${esc(p.file)}" wi
 const place=n=>SPOTS[WHERE[n.id]][0];
 
 /* ---- where we are: #view-root-selected, so Back works and any spot can be linked ---- */
-const VIEWS={tree:"Tree",objects:"Objects",timeline:"Timeline",places:"Places",game:"Game"};
+const VIEWS={tree:"Tree",objects:"Objects",timeline:"Timeline",places:"Places",game:"Missing Links"};
 const MODES={tree:{to:"Led to",from:"Came from"},objects:hasPics?{gallery:"Gallery",index:"Index"}:{},timeline:{stories:"Stories",all:"All"}};
 const at={view:"tree",root:"all",sel:null}; // root "all" is every invention on one tree
 const mode={tree:"to",objects:hasPics?"gallery":"index",timeline:"stories"};

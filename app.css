@@ -274,7 +274,7 @@ body #hist li button[aria-current] time{background:var(--ink);color:#fff}body #h
 body .hist-go{height:var(--row);padding-top:10px;color:var(--soft)}
 body #hist-tip{bottom:calc(158px + var(--safe))}
 @media(max-width:759px){
-body footer{height:calc(56px + var(--safe));padding:0 8px var(--safe)}body #tabs{flex:1}body #tabs button{padding:0 2px;font-size:13px;height:38px}
+body footer{height:calc(56px + var(--safe));padding:0 8px var(--safe)}body #tabs{flex:1}body #tabs button{flex:1 1 auto;white-space:nowrap;padding:0 2px;font-size:13px;height:38px}
 body #tools{position:absolute;right:10px;bottom:calc(100% + 10px)}body.has-hist #tools{margin:0;bottom:calc(100% + var(--hrow,86px) + 10px)}
 body #hist{--foot:calc(56px + var(--safe))}body #hist li button{width:112px}
 body #hist-tip{bottom:calc(152px + var(--safe))}
