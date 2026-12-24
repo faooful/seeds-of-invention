@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lexend:wght@400;500&display=swap">
 <link rel="stylesheet" href="app.css"><link rel="stylesheet" href="peek.css">
-<link rel="stylesheet" href="past.css">
+<link rel="stylesheet" href="past.css"><link rel="stylesheet" href="game.css">
 </head><body>
 <main id="view" tabindex="-1"></main>
 <div class="fade" aria-hidden="true"></div>
@@ -38,5 +38,12 @@
 <p>A tree started from one invention repeats a name when more than one route reaches it.</p>
 <p><a href="paths/" style="color:inherit">Try the Paths and Trails preview</a></p>
 <button class="dark" data-close>Close</button></dialog>
-<script src="data.js"></script><script src="core.js"></script><script src="fields.js"></script><script src="facts.js"></script><script src="docs.js"></script><script src="photos.js"></script><script src="places.js"></script><script src="stories.js"></script><script src="peek.js"></script><script src="when.js"></script><script src="events.js"></script><script src="past.js"></script><script src="app.js"></script>
+<dialog id="how" aria-labelledby="how-h"><h2 id="how-h">How to play</h2>
+<p>Every day there are two inventions, and one led to the other in five steps. Four inventions are missing in between.</p>
+<div class="demo" aria-hidden="true"><u class="pic"></u><i>1</i><i>2</i><i>3</i><i>4</i><u class="pic"></u></div>
+<p>Tap the tiles to fill the gaps in order, then check. The words in each gap say how it follows from the one before.</p>
+<ul><li><i class="yes"></i><span><b>Green</b> is the right invention in the right step.</span></li><li><i class="near"></i><span><b>Yellow</b> is on the path, but in another step.</span></li><li><i class="no"></i><span><b>Grey</b> is not on the path today.</span></li></ul>
+<p>You have five tries. The path always runs forward in time, so “Show years” is a real help. It is noted in your result.</p>
+<button class="dark" data-close>Play</button></dialog>
+<script src="data.js"></script><script src="core.js"></script><script src="fields.js"></script><script src="facts.js"></script><script src="docs.js"></script><script src="photos.js"></script><script src="places.js"></script><script src="stories.js"></script><script src="peek.js"></script><script src="when.js"></script><script src="events.js"></script><script src="past.js"></script><script src="puzzles.js"></script><script src="game.js"></script><script src="app.js"></script>
 </body></html>

@@ -4,6 +4,8 @@ A visual explorer of 860 inventions and what they went on to help invent.
 
 A strip along the tree shows 51 historical events and the inventions that had a hand in them. Rest the pointer on one, or tap it, to draw the links.
 
+The Game tab holds Missing Links, a daily puzzle about how one invention led to another.
+
 - Explorer: https://faooful.github.io/seeds-of-invention/
 - Paths and Trails preview: https://faooful.github.io/seeds-of-invention/paths/
 

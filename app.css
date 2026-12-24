@@ -95,10 +95,6 @@ h3+.lk{border:0}
 #map{width:100%;height:100%;display:block;background:#dde8e6;cursor:grab;user-select:none;-webkit-user-select:none}
 #map .land{fill:#fafaf4}#map .bord{fill:none;stroke:#d8dbd3;vector-effect:non-scaling-stroke}
 #map .dot{cursor:pointer}#map .dot circle{fill:#3c4d48;stroke:#fff}#map .dot.on circle{fill:#855a33}#map text{fill:#fff;text-anchor:middle;font-family:Inter,system-ui,sans-serif;font-weight:500;pointer-events:none}#map .lab{fill:#33413d;paint-order:stroke;stroke:#fafaf4;stroke-width:3px}
-.sum{max-width:860px;margin:auto}.sum h1{font-size:clamp(34px,6vw,52px);max-width:17ch}
-.figs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:34px 0 10px}.figs b{font:400 44px/1 var(--serif);display:block}.figs span{font-size:14px;color:var(--soft)}
-.sum h2{font-size:26px;margin:44px 0 8px}
-.bars button{width:100%;display:grid;grid-template-columns:minmax(120px,190px) 1fr 28px;gap:12px;align-items:center;text-align:left;min-height:44px;font-size:15px}.bars i{height:14px;border-radius:3px;display:block}.bars u{text-decoration:none;text-align:right;color:var(--soft)}
 .chain{display:flex;flex-wrap:wrap;gap:16px 10px;margin-top:14px}.chain button{width:104px;font-size:13px;line-height:1.3;color:var(--soft)}.chain .thumb,.chain .mono{margin-bottom:8px}.chain .mono{width:72px}
 
 /* overlays */
@@ -127,7 +123,6 @@ header{inset:10px 10px auto}footer{inset:auto 10px calc(10px + var(--safe))}
 #mode{position:static;transform:none}#mode button{padding:0 9px;font-size:13px}.title{font-size:17px;padding:0 11px;gap:3px}
 .page{padding:82px 18px 150px}.wall{grid-template-columns:1fr 1fr;gap:28px 22px}
 .time li{grid-template-columns:1px 1fr;gap:0 18px;padding-bottom:44px}.time .rail{grid-row:1/4;margin-bottom:-44px}.time .y{text-align:left;margin-bottom:14px}.time .art-b{width:150px;margin-bottom:14px}.time .y,.time .art-b,.time .body{grid-column:2}
-.figs b{font-size:36px}.bars button{grid-template-columns:112px 1fr 24px}
 }
 @media(max-width:380px){.title .i{display:none}#mode button{padding:0 7px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -180,8 +175,6 @@ body{background:var(--bg)}
 /* pages */
 .rows b,.lk .nm{font-family:var(--serif);font-weight:400}.time .y{font-family:var(--serif);color:var(--ink)}
 .time .rail{background:none;border-left:1.5px dashed #c9c5b8}.time .rail::after{background:var(--ink);left:-5px;width:9px;height:9px}
-.figs b{font-family:var(--serif);font-weight:400}
-.bars i{height:16px;border-radius:2px;background:repeating-linear-gradient(-58deg,var(--a) 0 5px,var(--b) 5px 6.5px)}
 #map{background:#cfe6f5}#map .land{fill:#f8f6f0}#map .bord{stroke:#e2dfd4}#map .dot circle{fill:var(--ink)}#map .dot.on circle{fill:#e07f5f}#map .lab{fill:var(--ink);stroke:#f8f6f0}
 #menu{border-radius:10px;background:#fffdf8;box-shadow:0 0 0 1.5px var(--ink)}#menu button{border-radius:6px}
 #finder{border-radius:10px;background:#fffdf8;box-shadow:0 0 0 1.5px var(--ink)}#found button{border-radius:6px}
@@ -217,8 +210,6 @@ body::after{mix-blend-mode:normal;opacity:.32}
 #card .print{border-width:4px;box-shadow:none}#box .print{border-width:8px}
 .who .thumb{border:3px solid #fffdf8;border-radius:1px;transform:rotate(-2deg)}
 .time .rail::after{background:var(--c,#e07f5f)}
-/* the crayon underline */
-.sum mark{background:none;color:inherit;padding-bottom:.08em;background-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='12' preserveAspectRatio='none'><path d='M2 7C30 3 52 9 80 5.500S140 8 198 4' fill='none' stroke='%23f3d95a' stroke-width='6' stroke-linecap='round' opacity='.9'/></svg>");background-repeat:no-repeat;background-size:100% .34em;background-position:0 100%}
 .chain .thumb,.lk .thumb,.rows .thumb{border-radius:3px}
 #years rect{stroke-width:1.2}
 @media(max-width:759px){.title{font-size:16px;padding:0 6px 0 2px;gap:4px}.title::before{width:19px;height:19px}#mode button{padding:0 8px;font-size:12.5px}header{gap:6px}}
@@ -230,11 +221,9 @@ body::after{mix-blend-mode:normal;opacity:.32}
 
 /* flat variant: no crayon */
 #wash,body::after{display:none}
-.bars i{background:var(--a);border-radius:8px}
 #map{background:#dcebf3}#map .land{fill:#cfe0a8}
 .mono{background:var(--h)}
 .print,.wall button:nth-child(n) .print,.who .thumb{transform:none}
-.sum mark{background-image:linear-gradient(#f3e488,#f3e488)}
 .w0{stroke-opacity:.9}.band{stroke:#d5d0c2;opacity:1}
 
 /* speed: hidden labels are not laid out, and nothing animates per tile */
