@@ -10773,5 +10773,629 @@
    "page": "https://commons.wikimedia.org/wiki/File:Podcasting-wcwc.jpg",
    "file": "podcast.jpg"
   }
+ ],
+ "libertyship": [
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "SS Jeremiah O'Brien, one of the surviving Liberty ships, at San Francisco.",
+   "date": "16 June 2022",
+   "author": "Didier Duforest",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Jeremiah_O.Brien_2022-c.jpg",
+   "file": "libertyship.jpg"
+  }
+ ],
+ "mauretania": [
+  {
+   "w": 960,
+   "h": 681,
+   "caption": "Mauretania under easy steam after leaving the Tyne.",
+   "date": "1907",
+   "author": "Sedgwick",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Mauretania_Under_Easy_Steam_off_the_Tyne.jpg",
+   "file": "mauretania.jpg"
+  }
+ ],
+ "salamanca": [
+  {
+   "w": 960,
+   "h": 828,
+   "caption": "Blenkinsop's rack locomotive Salamanca, in an engraving of 1829.",
+   "date": "1829",
+   "author": "Unknown author",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Blenkinsop%27s_rack_locomotive%2C_1812_%28British_Railway_Locomotives_1803-1853%29.jpg",
+   "file": "salamanca.jpg"
+  }
+ ],
+ "blucher": [
+  {
+   "w": 856,
+   "h": 1000,
+   "caption": "A later drawing of George Stephenson's 1814 locomotive Blücher.",
+   "date": "1897",
+   "author": "Clement E. Stretton",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Blucher_1814.png",
+   "file": "blucher.jpg"
+  }
+ ],
+ "hst": [
+  {
+   "w": 960,
+   "h": 659,
+   "caption": "An InterCity 125 in its original British Rail colours, at Chesterfield.",
+   "date": "4 March 2007",
+   "author": "Phil Sangwell",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:British_Rail_Class_43_at_Chesterfield.jpg",
+   "file": "hst.jpg"
+  }
+ ],
+ "cslr": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "City and South London Railway electric locomotive No. 13, kept at the London Transport Museum depot.",
+   "date": "22 October 2005",
+   "author": "Chris McKenna (Thryduulf)",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ltmd-c%26slr-number13-01.jpg",
+   "file": "cslr.jpg"
+  }
+ ],
+ "eurostar": [
+  {
+   "w": 960,
+   "h": 725,
+   "caption": "Two Eurostar trains at Waterloo International, the London terminus from 1994 to 2007.",
+   "date": "2 January 2002",
+   "author": "Willkm",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Eurostars_at_waterloo_international.jpg",
+   "file": "eurostar.jpg"
+  }
+ ],
+ "leaf": [
+  {
+   "w": 960,
+   "h": 477,
+   "caption": "A first-generation Nissan Leaf, a 2013 car photographed in Western Australia.",
+   "date": "2 November 2018",
+   "author": "EurovisionNim",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:2017_Nissan_LEAF_%28ZE0_MY17%29_hatchback_%282018-11-02%29_01.jpg",
+   "file": "leaf.jpg"
+  }
+ ],
+ "radialtyre": [
+  {
+   "w": 960,
+   "h": 716,
+   "caption": "Patent drawing of a tyre cut open to show its plies. Number 12 is a radial ply; 14 and 16 are bias plies.",
+   "date": "7 April 1970",
+   "author": "Alexander Duduk",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Tire_plies.png",
+   "file": "radialtyre.jpg"
+  }
+ ],
+ "wiper": [
+  {
+   "w": 681,
+   "h": 1000,
+   "caption": "Mary Anderson's window cleaning device, from her 1903 patent.",
+   "date": "1903",
+   "author": "Mary Anderson",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Anderson_Window_Cleaning_Device_1903.png",
+   "file": "wiper.jpg"
+  }
+ ],
+ "crashdummy": [
+  {
+   "w": 960,
+   "h": 641,
+   "caption": "Two Hybrid III crash test dummies in a car, a later design than Sierra Sam.",
+   "date": "17 August 2017",
+   "author": "Insurance Institute for Highway Safety",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:CEP1710-58.jpg",
+   "file": "crashdummy.jpg"
+  }
+ ],
+ "ebike": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Shared electric bikes in Fort Lauderdale, Florida.",
+   "date": "2 December 2023",
+   "author": "Austin Kirk",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Electric_Wheels_in_Fort_Lauderdale%2C_Florida.jpg",
+   "file": "ebike.jpg"
+  }
+ ],
+ "bikeshare": [
+  {
+   "w": 960,
+   "h": 609,
+   "caption": "A bike sharing station beside West Lake in Hangzhou, China.",
+   "date": "21 January 2011",
+   "author": "Payton Chung",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Hangzhou_bike_sharing_station.jpg",
+   "file": "bikeshare.jpg"
+  }
+ ],
+ "ju52": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A Junkers Ju 52/3m in flight over Austria.",
+   "date": "13 July 2013",
+   "author": "Bernd K",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ju-Air_Junkers_Ju-52_in_flight_over_Austria.jpg",
+   "file": "ju52.jpg"
+  }
+ ],
+ "meteor": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Gloster Meteor prototype DG202/G at the RAF Museum London.",
+   "date": "2 November 2011",
+   "author": "Nick-D",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Meteor_DG202G_at_RAF_Mueum_London_in_November_2011.jpg",
+   "file": "meteor.jpg"
+  }
+ ],
+ "a300": [
+  {
+   "w": 960,
+   "h": 636,
+   "caption": "Henri Ziegler and Roger Béteille beside the first Airbus A300 at Blagnac, on the day of its first flight.",
+   "date": "28 October 1972",
+   "author": "André Cros",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:28.10.72_1er_Vol_d%27Airbus_%281972%29_-_53Fi1992_%28cropped%29.jpg",
+   "file": "a300.jpg"
+  }
+ ],
+ "b777": [
+  {
+   "w": 960,
+   "h": 755,
+   "caption": "A Boeing 777-200 in Boeing's own colours.",
+   "date": "6 April 2010",
+   "author": "Boeing Dreamscape",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Boeing_777_in_then-Boeing_livery_K58552.jpg",
+   "file": "b777.jpg"
+  }
+ ],
+ "bell47": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A Bell 47B at the National Air and Space Museum.",
+   "date": "6 March 2011",
+   "author": "FlugKerl2",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bell_47B.JPG",
+   "file": "bell47.jpg"
+  }
+ ],
+ "osprey": [
+  {
+   "w": 960,
+   "h": 480,
+   "caption": "A V-22 Osprey on a test flight, rotors tilted forward.",
+   "date": "20 August 2003",
+   "author": "James Haseltine (US Air Force)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:V-22_Osprey_tiltrotor_aircraft.jpg",
+   "file": "osprey.jpg"
+  }
+ ],
+ "f117": [
+  {
+   "w": 960,
+   "h": 598,
+   "caption": "An F-117A being refuelled in the air.",
+   "date": "July 1983",
+   "author": "United States Air Force",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Lockheed_F-117A_Nighthawk_79-10784.jpg",
+   "file": "f117.jpg"
+  }
+ ],
+ "solarimpulse": [
+  {
+   "w": 960,
+   "h": 525,
+   "caption": "The Solar Impulse prototype HB-SIA landing at Brussels Airport.",
+   "date": "13 May 2011",
+   "author": "Brussels Airport",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:SolarImpulse_HB-SIA_landing_Brussels_Airport_3-crop.jpg",
+   "file": "solarimpulse.jpg"
+  }
+ ],
+ "b52": [
+  {
+   "w": 960,
+   "h": 639,
+   "caption": "The YB-52 prototype in flight.",
+   "date": "",
+   "author": "U.S. Air Force",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:YB-52sideview.jpg",
+   "file": "b52.jpg"
+  }
+ ],
+ "clipper": [
+  {
+   "w": 960,
+   "h": 645,
+   "caption": "The clipper Taeping of 1863 under full sail, from a painting.",
+   "date": "1925",
+   "author": "Allan C. Green",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Taeping_%28clipper%2C_1863%29_-_SLV_H91.325-1033.jpg",
+   "file": "clipper.jpg"
+  }
+ ],
+ "airmail": [
+  {
+   "w": 960,
+   "h": 752,
+   "caption": "A cover carried on the first airmail flight at Allahabad, with its special postmark.",
+   "date": "1911",
+   "author": "Unknown author",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Allahabad_airmail1911.jpg",
+   "file": "airmail.jpg"
+  }
+ ],
+ "duralumin": [
+  {
+   "w": 960,
+   "h": 317,
+   "caption": "A fire-damaged duralumin cross brace from the frame of the airship Hindenburg.",
+   "date": "2008",
+   "author": "Centpacrr",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:DLZ129_spar.jpg",
+   "file": "duralumin.jpg"
+  }
+ ],
+ "wirerope": [
+  {
+   "w": 960,
+   "h": 508,
+   "caption": "A length of steel wire rope.",
+   "date": "15 January 2006",
+   "author": "Bernard S. Jansen",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Lhol_wire_rope.jpg",
+   "file": "wirerope.jpg"
+  }
+ ],
+ "flashlight": [
+  {
+   "w": 923,
+   "h": 1000,
+   "caption": "Drawings from David Misell's flashlight patent, with three cells in a tube.",
+   "date": "10 January 1899",
+   "author": "U.S. Patent Office",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Patent_617%2C592.png",
+   "file": "flashlight.jpg"
+  }
+ ],
+ "cfl": [
+  {
+   "w": 907,
+   "h": 1000,
+   "caption": "A spiral compact fluorescent lamp.",
+   "date": "12 November 2009",
+   "author": "PiccoloNamek",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Compact-Fluorescent-Bulb.jpg",
+   "file": "cfl.jpg"
+  }
+ ],
+ "brownie": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A Kodak Brownie box camera.",
+   "date": "21 August 2014",
+   "author": "cogdogblog",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:2014-365-233_The_Basic_Brownie_Camera_%2814809795240%29.jpg",
+   "file": "brownie.jpg"
+  }
+ ],
+ "cameraphone": [
+  {
+   "w": 960,
+   "h": 845,
+   "caption": "The Sharp J-SH04 of 2000, shown at an exhibition in Yokohama.",
+   "date": "12 February 2011",
+   "author": "Morio",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sharp_J-SH04_CP%2B_2011.jpg",
+   "file": "cameraphone.jpg"
+  }
+ ],
+ "londonsewer": [
+  {
+   "w": 960,
+   "h": 907,
+   "caption": "The Prince of Wales opening the main drainage works at Crossness, from the Illustrated London News.",
+   "date": "15 April 1865",
+   "author": "The Illustrated London News",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Prince_of_Wales_opening_the_Metropolitan_Main-drainage_works_at_Crossness%2C_ILN%2C_1865.JPG",
+   "file": "londonsewer.jpg"
+  }
+ ],
+ "plasticbag": [
+  {
+   "w": 960,
+   "h": 684,
+   "caption": "A plastic shopping bag, folded and in use.",
+   "date": "4 June 2011",
+   "author": "Phrontis",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Hemdchentuete.jpg",
+   "file": "plasticbag.jpg"
+  }
+ ],
+ "fishfinger": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Fried fish fingers.",
+   "date": "8 January 2015",
+   "author": "Superbass",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Fishfinger_classic_fried_2.jpg",
+   "file": "fishfinger.jpg"
+  }
+ ],
+ "tonicwater": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A bottle of tonic water in ordinary and ultraviolet light. The quinine glows.",
+   "date": "24 September 2005",
+   "author": "Splarka",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Tonic_water_uv.jpg",
+   "file": "tonicwater.jpg"
+  }
+ ],
+ "coffeystill": [
+  {
+   "w": 747,
+   "h": 1000,
+   "caption": "A Coffey still at Kilbeggan Distillery in Ireland.",
+   "date": "30 March 2013",
+   "author": "HighKing",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Coffey_Still.JPG",
+   "file": "coffeystill.jpg"
+  }
+ ],
+ "tat1": [
+  {
+   "w": 493,
+   "h": 1000,
+   "caption": "A section of the TAT-1 cable with its layers stripped back.",
+   "date": "September 2016",
+   "author": "Geni",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:TAT_1_cable.JPG",
+   "file": "tat1.jpg"
+  }
+ ],
+ "payphone": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A much later payphone, in Toronto.",
+   "date": "25 June 2026",
+   "author": "Xynorath",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:BellPayphone4.jpg",
+   "file": "payphone.jpg"
+  }
+ ],
+ "phonebox": [
+  {
+   "w": 696,
+   "h": 1000,
+   "caption": "The prototype K2 telephone kiosk at Burlington House, London.",
+   "date": "25 October 2010",
+   "author": "Tony Hisgett",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Prototype_K2_telephone_kiosk_to_western_side_of_entrance_portal_of_Burlington_House.jpg",
+   "file": "phonebox.jpg"
+  }
+ ],
+ "steppedreckoner": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A replica of Leibniz's stepped reckoner.",
+   "date": "",
+   "author": "Kolossos",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Leibnitzrechenmaschine.jpg",
+   "file": "steppedreckoner.jpg"
+  }
+ ],
+ "arithmometer": [
+  {
+   "w": 960,
+   "h": 802,
+   "caption": "An arithmometer built around 1887.",
+   "date": "7 June 2009",
+   "author": "Ezrdr",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Arithmometre_%28cropped%29.jpg",
+   "file": "arithmometer.jpg"
+  }
+ ],
+ "harvardmark1": [
+  {
+   "w": 960,
+   "h": 644,
+   "caption": "The left side of the Harvard Mark I, on show at Harvard University.",
+   "date": "4 July 2005",
+   "author": "Daderot",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Harvard_Mark_I_Computer_-_Left_Segment.jpg",
+   "file": "harvardmark1.jpg"
+  }
+ ],
+ "abc": [
+  {
+   "w": 901,
+   "h": 1000,
+   "caption": "A replica of the Atanasoff–Berry computer at Iowa State University.",
+   "date": "June 2006",
+   "author": "Manop",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Atanasoff-Berry_Computer_at_Durhum_Center.jpg",
+   "file": "abc.jpg"
+  }
+ ],
+ "leo": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A panel from LEO III, a later machine in the series.",
+   "date": "20 July 2010",
+   "author": "tpholland",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:LEO_III_%284813117200%29.jpg",
+   "file": "leo.jpg"
+  }
+ ],
+ "pdp1": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A PDP-1 computer.",
+   "date": "26 November 2006",
+   "author": "Matthew Hutchinson",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:PDP-1.jpg",
+   "file": "pdp1.jpg"
+  }
+ ],
+ "sage": [
+  {
+   "w": 960,
+   "h": 699,
+   "caption": "A SAGE operator's console.",
+   "date": "12 May 2007",
+   "author": "Joi Ito",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:SAGE_console.jpeg",
+   "file": "sage.jpg"
+  }
+ ],
+ "atlas": [
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "The first Atlas at the University of Manchester.",
+   "date": "1 January 1963",
+   "author": "Iain MacCallum",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:University_of_Manchester_Atlas%2C_January_1963.JPG",
+   "file": "atlas.jpg"
+  }
+ ],
+ "hp35": [
+  {
+   "w": 600,
+   "h": 1000,
+   "caption": "An early HP-35, with the red dot beside the power switch.",
+   "date": "2 November 2019",
+   "author": "Mister rf",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:HP-35_Red_Dot.jpg",
+   "file": "hp35.jpg"
+  }
+ ],
+ "newton": [
+  {
+   "w": 960,
+   "h": 700,
+   "caption": "An Apple Newton MessagePad 100 with its stylus.",
+   "date": "27 February 2019",
+   "author": "Felix Winkelnkemper",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Apple_Newton_MessagePad_100_with_stylus.jpg",
+   "file": "newton.jpg"
+  }
  ]
 }

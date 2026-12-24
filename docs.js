@@ -11546,6 +11546,660 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"libertyship": [
+[
+"Wikidata record Q593485",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q593485",
+"Wikidata"
+],
+[
+"Liberty ships",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Liberty_ships",
+"Commons"
+]
+],
+"mauretania": [
+[
+"Wikidata record Q741803",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q741803",
+"Wikidata"
+],
+[
+"Mauretania (ship, 1906)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Mauretania_%28ship%2C_1906%29",
+"Commons"
+]
+],
+"salamanca": [
+[
+"Wikidata record Q3032225",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3032225",
+"Wikidata"
+],
+[
+"John Blenkinsop steam locomotives",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:John_Blenkinsop_steam_locomotives",
+"Commons"
+]
+],
+"blucher": [
+[
+"Wikidata record Q2664354",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2664354",
+"Wikidata"
+],
+[
+"Blucher (locomotive)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Blucher_%28locomotive%29",
+"Commons"
+]
+],
+"hst": [
+[
+"Wikidata record Q948845",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q948845",
+"Wikidata"
+],
+[
+"British Rail Class 43",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:British_Rail_Class_43",
+"Commons"
+]
+],
+"cslr": [
+[
+"Wikidata record Q1094056",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1094056",
+"Wikidata"
+],
+[
+"City and South London Railway",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:City_and_South_London_Railway",
+"Commons"
+]
+],
+"eurostar": [
+[
+"Wikidata record Q156013",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q156013",
+"Wikidata"
+],
+[
+"Eurostar",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Eurostar",
+"Commons"
+]
+],
+"leaf": [
+[
+"Wikidata record Q911323",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q911323",
+"Wikidata"
+],
+[
+"Nissan Leaf",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Nissan_Leaf",
+"Commons"
+]
+],
+"radialtyre": [
+[
+"Wikidata record Q2002603",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2002603",
+"Wikidata"
+]
+],
+"wiper": [
+[
+"Wikidata record Q13692",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13692",
+"Wikidata"
+],
+[
+"Windshield wipers",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Windshield_wipers",
+"Commons"
+]
+],
+"crashdummy": [
+[
+"Wikidata record Q1138997",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1138997",
+"Wikidata"
+],
+[
+"Crash test dummies",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Crash_test_dummies",
+"Commons"
+]
+],
+"ebike": [
+[
+"Wikidata record Q924724",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q924724",
+"Wikidata"
+],
+[
+"Electrically-powered bicycles",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Electrically-powered_bicycles",
+"Commons"
+]
+],
+"bikeshare": [
+[
+"Wikidata record Q1358919",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1358919",
+"Wikidata"
+],
+[
+"Bicycle-sharing systems",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Bicycle-sharing_systems",
+"Commons"
+]
+],
+"ju52": [
+[
+"Wikidata record Q26066",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q26066",
+"Wikidata"
+],
+[
+"Junkers Ju 52",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Junkers_Ju_52",
+"Commons"
+]
+],
+"meteor": [
+[
+"Wikidata record Q140318",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q140318",
+"Wikidata"
+],
+[
+"Gloster Meteor",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Gloster_Meteor",
+"Commons"
+]
+],
+"a300": [
+[
+"Wikidata record Q6437",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6437",
+"Wikidata"
+],
+[
+"Airbus A300",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Airbus_A300",
+"Commons"
+]
+],
+"b777": [
+[
+"Wikidata record Q6425",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6425",
+"Wikidata"
+],
+[
+"Boeing 777",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Boeing_777",
+"Commons"
+]
+],
+"bell47": [
+[
+"Wikidata record Q312540",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q312540",
+"Wikidata"
+],
+[
+"Bell 47",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Bell_47",
+"Commons"
+]
+],
+"osprey": [
+[
+"Wikidata record Q217935",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q217935",
+"Wikidata"
+],
+[
+"Bell-Boeing V-22 Osprey",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Bell-Boeing_V-22_Osprey",
+"Commons"
+]
+],
+"f117": [
+[
+"Wikidata record Q184491",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q184491",
+"Wikidata"
+],
+[
+"Lockheed F-117 Nighthawk",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Lockheed_F-117_Nighthawk",
+"Commons"
+]
+],
+"solarimpulse": [
+[
+"Wikidata record Q141124962",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q141124962",
+"Wikidata"
+],
+[
+"Solar Impulse",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Solar_Impulse",
+"Commons"
+]
+],
+"b52": [
+[
+"Wikidata record Q174534",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q174534",
+"Wikidata"
+],
+[
+"Boeing B-52 Stratofortress",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Boeing_B-52_Stratofortress",
+"Commons"
+]
+],
+"clipper": [
+[
+"Wikidata record Q273081",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q273081",
+"Wikidata"
+],
+[
+"Clipper ships",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Clipper_ships",
+"Commons"
+]
+],
+"airmail": [
+[
+"Wikidata record Q3621307",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3621307",
+"Wikidata"
+],
+[
+"Airmail",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Airmail",
+"Commons"
+]
+],
+"duralumin": [
+[
+"Wikidata record Q243558",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q243558",
+"Wikidata"
+],
+[
+"Aluminium alloys",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Aluminium_alloys",
+"Commons"
+]
+],
+"wirerope": [
+[
+"Wikidata record Q552034",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q552034",
+"Wikidata"
+],
+[
+"Steel wire ropes",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Steel_wire_ropes",
+"Commons"
+]
+],
+"flashlight": [
+[
+"Wikidata record Q235783",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q235783",
+"Wikidata"
+],
+[
+"Flashlights",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Flashlights",
+"Commons"
+]
+],
+"cfl": [
+[
+"Wikidata record Q207571",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q207571",
+"Wikidata"
+],
+[
+"Compact fluorescent light bulbs",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Compact_fluorescent_light_bulbs",
+"Commons"
+]
+],
+"brownie": [
+[
+"Wikidata record Q2729831",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2729831",
+"Wikidata"
+],
+[
+"Kodak Brownie",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Kodak_Brownie",
+"Commons"
+]
+],
+"cameraphone": [
+[
+"Wikidata record Q210820",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q210820",
+"Wikidata"
+],
+[
+"Mobile phones with camera",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Mobile_phones_with_camera",
+"Commons"
+]
+],
+"londonsewer": [
+[
+"Wikidata record Q1573031",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1573031",
+"Wikidata"
+]
+],
+"plasticbag": [
+[
+"Wikidata record Q498439",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q498439",
+"Wikidata"
+],
+[
+"Plastic bags",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Plastic_bags",
+"Commons"
+]
+],
+"fishfinger": [
+[
+"Wikidata record Q1420441",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1420441",
+"Wikidata"
+],
+[
+"Fish fingers",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Fish_fingers",
+"Commons"
+]
+],
+"tonicwater": [
+[
+"Wikidata record Q237315",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q237315",
+"Wikidata"
+],
+[
+"Tonic water",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Tonic_water",
+"Commons"
+]
+],
+"coffeystill": [
+[
+"Wikidata record Q2830452",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2830452",
+"Wikidata"
+]
+],
+"tat1": [
+[
+"Wikidata record Q1955931",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1955931",
+"Wikidata"
+],
+[
+"TAT 1",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:TAT_1",
+"Commons"
+]
+],
+"payphone": [
+[
+"Wikidata record Q900977",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q900977",
+"Wikidata"
+],
+[
+"Pay phones",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Pay_phones",
+"Commons"
+]
+],
+"phonebox": [
+[
+"Wikidata record Q712868",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q712868",
+"Wikidata"
+],
+[
+"Red telephone boxes",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Red_telephone_boxes",
+"Commons"
+]
+],
+"steppedreckoner": [
+[
+"Wikidata record Q1968697",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1968697",
+"Wikidata"
+],
+[
+"Leibniz calculator",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Leibniz_calculator",
+"Commons"
+]
+],
+"arithmometer": [
+[
+"Wikidata record Q669329",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q669329",
+"Wikidata"
+],
+[
+"Arithmometer",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Arithmometer",
+"Commons"
+]
+],
+"harvardmark1": [
+[
+"Wikidata record Q776823",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q776823",
+"Wikidata"
+],
+[
+"Harvard Mark I",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Harvard_Mark_I",
+"Commons"
+]
+],
+"abc": [
+[
+"Wikidata record Q522906",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q522906",
+"Wikidata"
+],
+[
+"Atanasoff-Berry Computer",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Atanasoff-Berry_Computer",
+"Commons"
+]
+],
+"leo": [
+[
+"Wikidata record Q2991842",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2991842",
+"Wikidata"
+],
+[
+"LEO (computer)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:LEO_%28computer%29",
+"Commons"
+]
+],
+"pdp1": [
+[
+"Wikidata record Q1758866",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1758866",
+"Wikidata"
+],
+[
+"PDP-1",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:PDP-1",
+"Commons"
+]
+],
+"sage": [
+[
+"Wikidata record Q1935523",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1935523",
+"Wikidata"
+],
+[
+"Semi Automatic Ground Environment",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Semi_Automatic_Ground_Environment",
+"Commons"
+]
+],
+"atlas": [
+[
+"Wikidata record Q4816782",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4816782",
+"Wikidata"
+],
+[
+"Atlas (computer)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Atlas_%28computer%29",
+"Commons"
+]
+],
+"hp35": [
+[
+"Wikidata record Q1565784",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1565784",
+"Wikidata"
+],
+[
+"HP-35",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:HP-35",
+"Commons"
+]
+],
+"newton": [
+[
+"Wikidata record Q420772",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q420772",
+"Wikidata"
+],
+[
+"Apple Newton",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Apple_Newton",
+"Commons"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
