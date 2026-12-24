@@ -614,7 +614,23 @@ window.NODES=[
 ["variolation","Variolation",1550,"16th century","Practitioners in China","Giving people a mild case of smallpox on purpose, to protect them from a deadly one."],
 ["medthermo","Clinical thermometer",1867,"1867","Thomas Clifford Allbutt","A thermometer small and quick enough for the bedside."],
 ["heparin","Heparin",1916,"1916","Jay McLean and William Henry Howell","A drug that stops blood from clotting."],
-["insulinpump","Insulin pump",1963,"1963","Arnold Kadish","A device that delivers insulin steadily."]
+["insulinpump","Insulin pump",1963,"1963","Arnold Kadish","A device that delivers insulin steadily."],
+["x15","X-15",1959,"17 September 1959","North American Aviation, the US Air Force and NASA","A rocket plane that flew to the edge of space and still holds the speed record for a crewed aircraft."],
+["apollo8","Apollo 8",1968,"21 December 1968","Frank Borman, Jim Lovell and William Anders","The first people to leave Earth's pull, reach the Moon and see its far side."],
+["friendship7","Friendship 7",1962,"20 February 1962","John Glenn and NASA","The first American to orbit the Earth."],
+["voskhod2","First spacewalk",1965,"18 March 1965","Alexei Leonov and Pavel Belyayev","The first time a person left a spacecraft in orbit."],
+["juno","Juno",2011,"5 August 2011","NASA, Jet Propulsion Laboratory and Lockheed Martin","A probe in polar orbit round Jupiter, running on sunlight."],
+["buran","Buran",1988,"1988","Soviet space programme","The Soviet space shuttle, which flew once, with nobody aboard."],
+["tiangong","Tiangong space station",2021,"29 April 2021","China Manned Space Agency","China's first permanently crewed space station."],
+["echo1","Echo 1",1960,"12 August 1960","NASA, with John Pierce and Rudolf Kompfner of Bell Labs","A shiny balloon in orbit that bounced radio signals from coast to coast."],
+["reber","Reber's radio telescope",1937,"1937","Grote Reber","The first dish built to listen to radio waves from the sky."],
+["jodrell","Lovell Telescope",1957,"1957","Bernard Lovell and Charles Husband","A steerable radio dish 76 metres across, the largest in the world when it was finished."],
+["keck","Keck telescopes",1993,"1993","Jerry Nelson and Terry Mast","Twin telescopes whose 10-metre mirrors are each made of 36 pieces working as one."],
+["dart","DART",2022,"26 September 2022","NASA and the Johns Hopkins University Applied Physics Laboratory","A spacecraft flown into an asteroid on purpose, to see if its path could be changed."],
+["starship","Starship",2023,"2023","SpaceX","A two-stage rocket meant to be reused whole, with the largest payload of any launcher."],
+["altair","Altair 8800",1974,"19 December 1974","Ed Roberts and MITS","A computer sold as a kit by mail, and the first commercially successful personal computer."],
+["bbcmicro","BBC Micro",1981,"1 December 1981","Acorn Computers","The computer that taught a generation of British schoolchildren."],
+["visicalc","VisiCalc",1979,"17 October 1979","Dan Bricklin and Bob Frankston","The first spreadsheet for personal computers."]
 ].map(([id,name,year,date,who,line])=>({id,name,year,date,who,line}));
 // from, to, kind, what happened, Wikipedia page checked in Dec 2026
 window.EDGES=[
@@ -1464,7 +1480,29 @@ window.EDGES=[
 ["variolation","vaccine","grew","Jenner published evidence that cowpox protected against smallpox and was safer than variolation.","Variolation"],
 ["thermometer","medthermo","grew","Allbutt designed a medical thermometer that was much more portable.","Medical_thermometer"],
 ["heparin","dialysis","part","Unfractionated heparin is used in hemodialysis.","Heparin"],
-["insulin","insulinpump","need","An insulin pump administers insulin in the treatment of diabetes.","Insulin_pump"]
+["insulin","insulinpump","need","An insulin pump administers insulin in the treatment of diabetes.","Insulin_pump"],
+["liquid","x15","grew","The X-15 was a hypersonic rocket-powered aircraft, with engines built by Reaction Motors.","North_American_X-15"],
+["saturn","apollo8","made","Apollo 8 was the third flight and the first crewed launch of the Saturn V rocket.","Apollo_8"],
+["apollo8","apollo11","grew","Apollo 8's success paved the way for Apollo 10 and, in July 1969, Apollo 11.","Apollo_8"],
+["vostok","friendship7","need","Glenn's flight followed the Soviet orbital flights Vostok 1 and 2. NASA had hoped to orbit an astronaut in the same year as the Soviets.","Mercury-Atlas_6"],
+["vostok","voskhod2","grew","Voskhod 2 used the Vostok-based Voskhod 3KD spacecraft.","Voskhod_2"],
+["solar","juno","part","Juno is powered by solar panels, unlike all earlier spacecraft sent to the outer Solar System.","Juno_(spacecraft)"],
+["shuttle","buran","idea","The Buran orbiters were similar in design to the US Space Shuttle.","Buran_(spacecraft)"],
+["mir","tiangong","grew","Tiangong is the third modular space station, after Mir and the ISS.","Tiangong_space_station"],
+["iss","tiangong","grew","Tiangong is the third modular space station, after Mir and the ISS.","Tiangong_space_station"],
+["sputnik","echo1","need","With the launching of Sputnik 1 in 1957, interest quickly developed in orbiting communications satellites.","Project_Echo"],
+["radio","reber","grew","Reber built his dish to follow up Jansky's discovery of radio waves from the Milky Way.","Reber_Radio_Telescope"],
+["reber","jodrell","idea","Reber's telescope served as a prototype for the first large dish radio telescopes, such as the Lovell Telescope.","Reber_Radio_Telescope"],
+["jodrell","luna9","part","In 1966 the telescope received the first imagery from the Moon's surface, taken by Luna 9.","Lovell_Telescope"],
+["reflector","keck","grew","When completed, the Keck telescopes were the largest optical reflecting telescopes in the world.","W._M._Keck_Observatory"],
+["falcon","dart","part","A SpaceX Falcon 9 was used to launch DART.","Double_Asteroid_Redirection_Test"],
+["falcon","starship","grew","Starship is intended as the successor to SpaceX's Falcon 9 and Falcon Heavy rockets.","SpaceX_Starship"],
+["falconheavy","starship","grew","Starship is intended as the successor to SpaceX's Falcon 9 and Falcon Heavy rockets.","SpaceX_Starship"],
+["i8080","altair","part","The Altair 8800 is based on the Intel 8080 CPU.","Altair_8800"],
+["basic","altair","part","Allen flew to Albuquerque to deliver Altair BASIC on a paper tape.","Altair_8800"],
+["m6502","bbcmicro","part","It had a 2 MHz MOS Technology 6502 processor.","BBC_Micro"],
+["bbcmicro","arm","made","Acorn's engineers used the BBC Micro as a development platform to simulate their ARM architecture.","BBC_Micro"],
+["apple2","visicalc","made","VisiCalc was first released for the Apple II, and is considered its killer application.","VisiCalc"]
 ].map(([from,to,kind,text,page])=>({from,to,kind,text,src:"https://en.wikipedia.org/wiki/"+page}));
 // the same kinds worded for the page of one invention ("this"), looking back or forward ("it")
 window.KIND_TEXT={

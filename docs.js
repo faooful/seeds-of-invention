@@ -10374,6 +10374,230 @@ window.MORE={
 "Commons"
 ]
 ],
+"x15": [
+[
+"Wikidata record Q221269",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q221269",
+"Wikidata"
+],
+[
+"North American X-15",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:North_American_X-15",
+"Commons"
+]
+],
+"apollo8": [
+[
+"Wikidata record Q184201",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q184201",
+"Wikidata"
+],
+[
+"Apollo 8",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Apollo_8",
+"Commons"
+]
+],
+"friendship7": [
+[
+"Wikidata record Q498533",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q498533",
+"Wikidata"
+],
+[
+"Mercury-Atlas 6",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Mercury-Atlas_6",
+"Commons"
+]
+],
+"voskhod2": [
+[
+"Wikidata record Q722791",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q722791",
+"Wikidata"
+],
+[
+"Voskhod 2",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Voskhod_2",
+"Commons"
+]
+],
+"juno": [
+[
+"Wikidata record Q48546",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q48546",
+"Wikidata"
+],
+[
+"Juno (spacecraft)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Juno_%28spacecraft%29",
+"Commons"
+]
+],
+"buran": [
+[
+"Wikidata record Q2548",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2548",
+"Wikidata"
+],
+[
+"Buran (spacecraft)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Buran_%28spacecraft%29",
+"Commons"
+]
+],
+"tiangong": [
+[
+"Wikidata record Q5100935",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5100935",
+"Wikidata"
+],
+[
+"Tiangong space station",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Tiangong_space_station",
+"Commons"
+]
+],
+"echo1": [
+[
+"Wikidata record Q620661",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q620661",
+"Wikidata"
+],
+[
+"Echo satellites",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Echo_satellites",
+"Commons"
+]
+],
+"reber": [
+[
+"Wikidata record Q7302126",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7302126",
+"Wikidata"
+],
+[
+"Grote Reber Radio Telescope",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Grote_Reber_Radio_Telescope",
+"Commons"
+]
+],
+"jodrell": [
+[
+"Wikidata record Q555130",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q555130",
+"Wikidata"
+],
+[
+"Lovell Telescope",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Lovell_Telescope",
+"Commons"
+]
+],
+"keck": [
+[
+"Wikidata record Q210997",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q210997",
+"Wikidata"
+],
+[
+"W. M. Keck Observatory",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:W._M._Keck_Observatory",
+"Commons"
+]
+],
+"dart": [
+[
+"Wikidata record Q47482008",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q47482008",
+"Wikidata"
+],
+[
+"Double Asteroid Redirection Test",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Double_Asteroid_Redirection_Test",
+"Commons"
+]
+],
+"starship": [
+[
+"Wikidata record Q62833385",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q62833385",
+"Wikidata"
+],
+[
+"SpaceX Starship",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:SpaceX_Starship",
+"Commons"
+]
+],
+"altair": [
+[
+"Wikidata record Q223493",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q223493",
+"Wikidata"
+],
+[
+"Altair 8800",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Altair_8800",
+"Commons"
+]
+],
+"bbcmicro": [
+[
+"Wikidata record Q749976",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q749976",
+"Wikidata"
+],
+[
+"BBC Micro",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:BBC_Micro",
+"Commons"
+]
+],
+"visicalc": [
+[
+"Wikidata record Q725401",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q725401",
+"Wikidata"
+],
+[
+"VisiCalc",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:VisiCalc",
+"Commons"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
