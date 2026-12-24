@@ -9472,6 +9472,256 @@ window.MORE={
 "Commons"
 ]
 ],
+"dna": [
+[
+"Wikidata record Q1895685",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1895685",
+"Wikidata"
+],
+[
+"Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Molecular_Structure_of_Nucleic_Acids%3A_A_Structure_for_Deoxyribose_Nucleic_Acid",
+"Commons"
+]
+],
+"flavrsavr": [
+[
+"Wikidata record Q1427580",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1427580",
+"Wikidata"
+]
+],
+"dnaprofiling": [
+[
+"Wikidata record Q476697",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q476697",
+"Wikidata"
+],
+[
+"DNA profiling",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:DNA_profiling",
+"Commons"
+]
+],
+"bcg": [
+[
+"Wikidata record Q798309",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q798309",
+"Wikidata"
+],
+[
+"Bacillus Calmette-Guérin",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Bacillus_Calmette-Gu%C3%A9rin",
+"Commons"
+]
+],
+"laparoscopy": [
+[
+"Wikidata record Q675754",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q675754",
+"Wikidata"
+],
+[
+"Laparoscopy",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Laparoscopy",
+"Commons"
+]
+],
+"morphine": [
+[
+"Wikidata record Q81225",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q81225",
+"Wikidata"
+],
+[
+"Morphine",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Morphine",
+"Commons"
+]
+],
+"cocacola": [
+[
+"Wikidata record Q2813",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2813",
+"Wikidata"
+],
+[
+"Coca-Cola",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Coca-Cola",
+"Commons"
+]
+],
+"tincan": [
+[
+"Wikidata record Q2846150",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2846150",
+"Wikidata"
+],
+[
+"Cans",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Cans",
+"Commons"
+]
+],
+"drinkcan": [
+[
+"Wikidata record Q1121690",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1121690",
+"Wikidata"
+],
+[
+"Beverage cans",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Beverage_cans",
+"Commons"
+]
+],
+"threshing": [
+[
+"Wikidata record Q506839",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q506839",
+"Wikidata"
+],
+[
+"Threshing machines",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Threshing_machines",
+"Commons"
+]
+],
+"steelplough": [
+[
+"Wikidata record Q1776475",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1776475",
+"Wikidata"
+],
+[
+"John Deere",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:John_Deere",
+"Commons"
+]
+],
+"tupperware": [
+[
+"Wikidata record Q1129117",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1129117",
+"Wikidata"
+],
+[
+"Tupperware",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Tupperware",
+"Commons"
+]
+],
+"fourdrinier": [
+[
+"Wikidata record Q1931541",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1931541",
+"Wikidata"
+],
+[
+"Pulp and paper mill machines",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Pulp_and_paper_mill_machines",
+"Commons"
+]
+],
+"hotblast": [
+[
+"Wikidata record Q5910687",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5910687",
+"Wikidata"
+]
+],
+"bos": [
+[
+"Wikidata record Q1501437",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1501437",
+"Wikidata"
+]
+],
+"electroplating": [
+[
+"Wikidata record Q3503392",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3503392",
+"Wikidata"
+],
+[
+"Galvanization",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Galvanization",
+"Commons"
+]
+],
+"ballbearing": [
+[
+"Wikidata record Q11432170",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11432170",
+"Wikidata"
+],
+[
+"Ball bearings",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Ball_bearings",
+"Commons"
+]
+],
+"nitro": [
+[
+"Wikidata record Q162867",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q162867",
+"Wikidata"
+]
+],
+"guncotton": [
+[
+"Wikidata record Q143874",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q143874",
+"Wikidata"
+],
+[
+"Nitrocellulose",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Nitrocellulose",
+"Commons"
+]
+],
+"smokeless": [
+[
+"Wikidata record Q901722",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q901722",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

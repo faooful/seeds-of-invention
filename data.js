@@ -547,7 +547,27 @@ window.NODES=[
 ["luna9","Luna 9",1966,"3 February 1966","Soviet Union","The first spacecraft to land gently on the Moon and send back pictures from the surface."],
 ["mariner2","Mariner 2",1962,"14 December 1962","NASA Jet Propulsion Laboratory","The first probe to report back from another planet."],
 ["gemini","Project Gemini",1965,"1965","NASA","Two-person flights that taught astronauts the skills they needed for the Moon."],
-["chandra","Chandra X-ray Observatory",1999,"23 July 1999","NASA","A space telescope that sees X-rays, which never reach the ground."]
+["chandra","Chandra X-ray Observatory",1999,"23 July 1999","NASA","A space telescope that sees X-rays, which never reach the ground."],
+["dna","DNA double helix",1953,"25 April 1953","Francis Crick and James Watson","The twisted ladder that explained how living things carry their instructions."],
+["flavrsavr","Flavr Savr tomato",1994,"18 May 1994","Calgene","The first genetically engineered food licensed for people to eat."],
+["dnaprofiling","DNA fingerprinting",1984,"1984","Alec Jeffreys","A way to tell people apart by the stretches of DNA that repeat differently in each of us."],
+["bcg","BCG vaccine",1921,"1921","Albert Calmette and Camille Guérin","The vaccine against tuberculosis, given to about 100 million children a year."],
+["laparoscopy","Keyhole surgery",1901,"1901","Georg Kelling","Operating inside the belly through small openings, guided by a viewing instrument."],
+["morphine","Morphine",1804,"1804","Friedrich Sertürner","The painkiller in opium, and the first medicinal alkaloid ever drawn out of a plant."],
+["cocacola","Coca-Cola",1886,"8 May 1886","John Stith Pemberton","A temperance drink from Atlanta that came to dominate the world's soft-drink market."],
+["tincan","Tin can",1810,"1810","Peter Durand, Bryan Donkin and John Hall","Food sealed in tinned iron instead of glass."],
+["drinkcan","Drink can",1935,"1935","Brewers in Richmond, Virginia","Beer, then soda, in a can."],
+["threshing","Threshing machine",1786,"About 1786","Andrew Meikle","A machine to knock grain from the stalk, a job that took a quarter of all farm labour."],
+["steelplough","Steel plough",1837,"1837","John Deere","A polished steel plough that cut the sticky prairie soil where cast iron failed."],
+["tupperware","Tupperware",1946,"1946","Earl Tupper","Sealed plastic boxes for the kitchen, sold at parties in people's homes."],
+["fourdrinier","Paper machine",1799,"1799","Louis-Nicolas Robert, then Henry and Sealy Fourdrinier","A machine that makes paper in one continuous sheet."],
+["hotblast","Hot blast",1828,"1828","James Beaumont Neilson","Heating the air blown into a blast furnace, which cut the fuel it burned."],
+["bos","Oxygen steelmaking",1948,"1948","Robert Durrer","Blowing pure oxygen through molten iron to make steel."],
+["electroplating","Electroplating",1805,"1805","Luigi Valentino Brugnatelli","Coating one metal with another by electric current."],
+["ballbearing","Ball bearing",1794,"1794","Philip Vaughan","Balls running in a groove, so that an axle turns with little friction."],
+["nitro","Nitroglycerin",1846,"1846","Ascanio Sobrero","The first practical explosive stronger than black powder."],
+["guncotton","Guncotton",1846,"About 1846","Christian Friedrich Schönbein","Cotton treated with acid until it burns in a flash."],
+["smokeless","Smokeless powder",1884,"1884","Paul Vieille","A propellant for guns that makes far less smoke than gunpowder."]
 ].map(([id,name,year,date,who,line])=>({id,name,year,date,who,line}));
 // from, to, kind, what happened, Wikipedia page checked in Dec 2026
 window.EDGES=[
@@ -1320,7 +1340,29 @@ window.EDGES=[
 ["luna2","luna9","grew","Both were missions of the Soviet Luna programme.","Luna_9"],
 ["mariner2","mariner4","grew","Mariner 2 was the first successful spacecraft in NASA's Mariner programme.","Mariner_2"],
 ["gemini","apollo11","need","Gemini's objective was to develop space travel techniques to support the Apollo mission to land astronauts on the Moon.","Project_Gemini"],
-["shuttle","chandra","made","Chandra was launched aboard the Space Shuttle Columbia.","Chandra_X-ray_Observatory"]
+["shuttle","chandra","made","Chandra was launched aboard the Space Shuttle Columbia.","Chandra_X-ray_Observatory"],
+["xtal","dna","made","The double helix was worked out using X-ray diffraction.","Molecular_Structure_of_Nucleic_Acids:_A_Structure_for_Deoxyribose_Nucleic_Acid"],
+["dna","sequence","grew","Watson and Crick's 1953 model showed DNA as two strands of nucleotides, the letters that sequencing reads.","DNA_sequencing"],
+["rdna","flavrsavr","grew","The Flavr Savr was a genetically engineered tomato, with two genes added by Calgene.","Flavr_Savr"],
+["pcr","dnaprofiling","part","PCR amplifies chosen portions of DNA, and is a common technique in profiling.","DNA_profiling"],
+["vaccine","bcg","grew","BCG is a vaccine against tuberculosis, first used medically in 1921.","BCG_vaccine"],
+["endoscope","laparoscopy","grew","Laparoscopic surgery belongs to the broader field of endoscopy.","Laparoscopy"],
+["morphine","cocacola","need","Pemberton, wounded in the Civil War and addicted to morphine, began a quest to find a substitute for the drug.","Coca-Cola"],
+["canning","tincan","grew","Nicolas Appert had preserved food in glass. Durand's 1810 patent moved the process into tin.","Steel_and_tin_cans"],
+["tincan","drinkcan","grew","Drink cans are made of aluminium or tin-plated steel.","Drink_can"],
+["aluminium","drinkcan","part","About 75 percent of drink cans worldwide are made of aluminium.","Drink_can"],
+["threshing","combine","part","The combine harvester joined reaping, threshing and gathering into a single process.","Combine_harvester"],
+["plough","steelplough","grew","Deere invented the first commercially successful steel plough.","John_Deere_(inventor)"],
+["polythene","tupperware","made","Tupper refined polyethylene and developed prototype plasticwares out of it.","Tupperware"],
+["paper","fourdrinier","grew","Robert's patent was for a continuous paper making machine.","Fourdrinier_machine"],
+["blast","hotblast","grew","Hot blast is preheated air blown into a blast furnace.","Hot_blast"],
+["bessemer","bos","grew","The LD converter is a refined version of the Bessemer converter, blowing oxygen in place of air.","Basic_oxygen_steelmaking"],
+["pile","electroplating","part","Brugnatelli used Volta's voltaic pile, invented five years earlier, for the first electrodeposition.","Electroplating"],
+["ballbearing","bicycle","part","The first radial ball bearing was designed by a Paris bicycle mechanic in 1869 and fitted to the bicycle that won the first road race.","Ball_bearing"],
+["nitro","dynamite","part","Nitroglycerin is the active ingredient in dynamite.","Nitroglycerin"],
+["nitro","smokeless","part","Nitroglycerin is combined with nitrocellulose to form double-based smokeless powder.","Nitroglycerin"],
+["guncotton","smokeless","part","Vieille's Poudre B was made from nitrocellulose.","Smokeless_powder"],
+["guncotton","wetplate","part","As collodion, nitrocellulose was a critical component of an early photographic emulsion.","Nitrocellulose"]
 ].map(([from,to,kind,text,page])=>({from,to,kind,text,src:"https://en.wikipedia.org/wiki/"+page}));
 // the same kinds worded for the page of one invention ("this"), looking back or forward ("it")
 window.KIND_TEXT={
