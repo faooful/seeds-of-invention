@@ -524,3 +524,25 @@ Models were made smaller for the web. three.js in `vendor/` is MIT licensed, cop
 - MOS 6502: The MOS 6502 microprocessor. Seeds of Invention, made for this site.
 - Commodore 64: The Commodore 64. Seeds of Invention, made for this site.
 - Cray-1: The Cray-1 supercomputer, with its bench seat. Seeds of Invention, made for this site.
+- Heinkel He 178: The Heinkel He 178, the first jet aircraft to fly. Seeds of Invention, made for this site.
+- Messerschmitt Me 262: The Messerschmitt Me 262, the first jet fighter in service. Seeds of Invention, made for this site.
+- Falcon Heavy: Falcon Heavy: three boosters side by side. Seeds of Invention, made for this site.
+- Project Gemini: A Gemini spacecraft. Seeds of Invention, made for this site.
+- Trinitron: A Sony Trinitron television. Seeds of Invention, made for this site.
+- OLED: An OLED: thin glowing layers in a bendable screen. Seeds of Invention, made for this site.
+- Perseverance rover: The Perseverance rover. Seeds of Invention, made for this site.
+- Vanguard 1: Vanguard 1, a satellite the size of a grapefruit. Seeds of Invention, made for this site.
+- Landsat 1: Landsat 1, with its two solar wings. Seeds of Invention, made for this site.
+- Luna 2: Luna 2, the first spacecraft to reach the Moon. Seeds of Invention, made for this site.
+- Luna 9: Luna 9 open on the Moon after the first soft landing. Seeds of Invention, made for this site.
+- Mariner 2: Mariner 2, the first spacecraft to visit another planet. Seeds of Invention, made for this site.
+- Chandra X-ray Observatory: The Chandra X-ray Observatory. Seeds of Invention, made for this site.
+- RSA encryption: RSA: two large primes multiply into a public lock. Seeds of Invention, made for this site.
+- SSL and TLS: A browser padlock: SSL and TLS seal a web page on its way. Seeds of Invention, made for this site.
+- LP record: A long-playing record and its sleeve. Seeds of Invention, made for this site.
+- IBM Selectric: An IBM Selectric and its type ball. Seeds of Invention, made for this site.
+- Intelsat I "Early Bird": Intelsat I, called Early Bird. Seeds of Invention, made for this site.
+- Intel 8086: The Intel 8086 microprocessor. Seeds of Invention, made for this site.
+- MS-DOS: MS-DOS on its floppy disk, and the prompt it showed. Seeds of Invention, made for this site.
+- Netscape Navigator: Netscape Navigator on a 1990s computer. Seeds of Invention, made for this site.
+- CDC 6600: The CDC 6600 and its two-screen console. Seeds of Invention, made for this site.
