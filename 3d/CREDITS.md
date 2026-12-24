@@ -589,9 +589,7 @@ Models were made smaller for the web. three.js in `vendor/` is MIT licensed, cop
 - Lovell Telescope: The Lovell Telescope at Jodrell Bank. Seeds of Invention, made for this site.
 - Keck telescopes: The Keck telescopes: twin domes and one 36-piece mirror. Seeds of Invention, made for this site.
 - DART: DART about to strike the moonlet Dimorphos. Seeds of Invention, made for this site.
-- Altair 8800: An Altair 8800 with its lid off, as a kit builder saw it. Seeds of Invention, made for this site.
 - BBC Micro: The BBC Micro. Seeds of Invention, made for this site.
-- VisiCalc: VisiCalc: the program disk and the sheet it filled. Seeds of Invention, made for this site.
 - Turbinia: Turbinia, the first steam turbine ship. Seeds of Invention, made for this site.
 - HMS Dreadnought: HMS Dreadnought. Seeds of Invention, made for this site.
 - Cutty Sark: The clipper Cutty Sark. Seeds of Invention, made for this site.
