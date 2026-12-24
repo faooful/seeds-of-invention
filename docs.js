@@ -837,6 +837,44 @@ window.DOCS={
 "Patent"
 ]
 ],
+"rotary": [
+[
+"Improvement in rotary printing-presses",
+"Richard March Hoe, granted 24 July 1847",
+"https://patents.google.com/patent/US5199A/en",
+"Patent"
+],
+[
+"A Short History of the Printing Press",
+"Robert Hoe, 1902",
+"https://archive.org/details/shorthistoryofpr00hoeruoft",
+"Book"
+]
+],
+"core": [
+[
+"Multicoordinate digital information storage device",
+"Jay W. Forrester, filed 1951, granted 28 February 1956",
+"https://patents.google.com/patent/US2736880A/en",
+"Patent"
+]
+],
+"univac": [
+[
+"Memory system",
+"J. Presper Eckert and John W. Mauchly, filed 1947, granted 24 February 1953",
+"https://patents.google.com/patent/US2629827A/en",
+"Patent"
+]
+],
+"apple2": [
+[
+"Microcomputer for use with video display",
+"Stephen G. Wozniak, filed 1977, granted 23 January 1979",
+"https://patents.google.com/patent/US4136359A/en",
+"Patent"
+]
+],
 "logs": [
 [
 "The Construction of the Wonderful Canon of Logarithms",
@@ -1394,6 +1432,102 @@ window.DOCS={
 "Appendix to The Book of the Crossbow and Ancient Projectile Engines",
 "Ralph Payne-Gallwey, 1907",
 "https://archive.org/details/cu31924102030891",
+"Book"
+]
+],
+"steamhammer": [
+[
+"James Nasmyth, Engineer: An Autobiography",
+"Edited by Samuel Smiles, 1883",
+"https://archive.org/details/jamesnasmythengi00nasmiala",
+"Book"
+]
+],
+"rocketloco": [
+[
+"The Life of George Stephenson, Railway Engineer",
+"Samuel Smiles, 1858",
+"https://archive.org/details/lifestephenson00smilrich",
+"Book"
+]
+],
+"lock": [
+[
+"Rudimentary Treatise on the Construction of Locks",
+"A. C. Hobbs, 1853",
+"https://archive.org/details/rudimentarytreat00hobb",
+"Book"
+]
+],
+"xtal": [
+[
+"X Rays and Crystal Structure",
+"W. H. Bragg and W. L. Bragg, 1915",
+"https://archive.org/details/xrayscrystalstru00braguoft",
+"Book"
+]
+],
+"sphyg": [
+[
+"Blood-Pressure in Surgery",
+"George W. Crile, 1903",
+"https://archive.org/details/b21510842",
+"Book"
+]
+],
+"teleprinter": [
+[
+"American Telegraphy and Encyclopedia of the Telegraph",
+"William Maver Jr., 1903",
+"https://archive.org/details/americantelegrap00maverich",
+"Book"
+]
+],
+"broadcast": [
+[
+"Radio Broadcast, volume 1",
+"Magazine, 1922",
+"https://archive.org/details/radiobroadcast01gardrich",
+"Book"
+]
+],
+"agc": [
+[
+"Apollo Guidance and Navigation: The Apollo Guidance Computer",
+"Ramon L. Alonso and Albert L. Hopkins, MIT, 1963",
+"https://archive.org/details/the-apollo-guidance-computer",
+"Book"
+]
+],
+"tcpip": [
+[
+"A Protocol for Packet Network Intercommunication",
+"Vinton Cerf and Robert Kahn, 1974",
+"https://archive.org/details/DTIC_ADA634240",
+"Book"
+]
+],
+"mir": [
+[
+"Shuttle-Mir: The United States and Russia Share History's Highest Stage",
+"NASA, 2001",
+"https://archive.org/details/NASA_NTRS_Archive_20020032691",
+"Book"
+]
+],
+"salyut": [
+[
+"Salyut Space Station in Orbit",
+"NASA technical translation, 1974",
+"https://archive.org/details/nasa_techdoc_19740010385",
+"Book"
+]
+],
+"soyuz": [
+[
+"The Partnership: A History of the Apollo-Soyuz Test Project",
+"NASA, 1978",
+"https://archive.org/details/NASA_NTRS_Archive_19790001903",
 "Book"
 ]
 ]
@@ -6393,6 +6527,426 @@ window.MORE={
 "Hydroelectricity",
 "More pictures on Wikimedia Commons",
 "https://commons.wikimedia.org/wiki/Category:Hydroelectricity",
+"Commons"
+]
+],
+"bloodbank": [
+[
+"Wikidata record Q763244",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q763244",
+"Wikidata"
+],
+[
+"Blood banks",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Blood_banks",
+"Commons"
+]
+],
+"flask": [
+[
+"Wikidata record Q23664",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q23664",
+"Wikidata"
+],
+[
+"Vacuum flasks",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Vacuum_flasks",
+"Commons"
+]
+],
+"teleprinter": [
+[
+"Wikidata record Q66196",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q66196",
+"Wikidata"
+],
+[
+"Teleprinters",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Teleprinters",
+"Commons"
+]
+],
+"rocketloco": [
+[
+"Wikidata record Q777026",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q777026",
+"Wikidata"
+],
+[
+"Stephenson's Rocket",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Stephenson%27s_Rocket",
+"Commons"
+]
+],
+"broadcast": [
+[
+"Wikidata record Q273623",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q273623",
+"Wikidata"
+],
+[
+"Radio broadcasting",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Radio_broadcasting",
+"Commons"
+]
+],
+"colortv": [
+[
+"Wikidata record Q849194",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q849194",
+"Wikidata"
+],
+[
+"Color television",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Color_television",
+"Commons"
+]
+],
+"kodachrome": [
+[
+"Wikidata record Q1455620",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1455620",
+"Wikidata"
+],
+[
+"Kodachrome",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Kodachrome",
+"Commons"
+]
+],
+"salyut": [
+[
+"Wikidata record Q211761",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q211761",
+"Wikidata"
+],
+[
+"Salyut 1",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Salyut_1",
+"Commons"
+]
+],
+"agc": [
+[
+"Wikidata record Q138875",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q138875",
+"Wikidata"
+],
+[
+"Apollo Guidance Computer",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Apollo_Guidance_Computer",
+"Commons"
+]
+],
+"core": [
+[
+"Wikidata record Q839647",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q839647",
+"Wikidata"
+],
+[
+"Core memory",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Core_memory",
+"Commons"
+]
+],
+"tcpip": [
+[
+"Wikidata record Q81414",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q81414",
+"Wikidata"
+],
+[
+"Internet protocols",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Internet_protocols",
+"Commons"
+]
+],
+"mosaic": [
+[
+"Wikidata record Q381047",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q381047",
+"Wikidata"
+],
+[
+"Mosaic (web browser)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Mosaic_%28web_browser%29",
+"Commons"
+]
+],
+"iphone": [
+[
+"Wikidata record Q621427",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q621427",
+"Wikidata"
+],
+[
+"IPhone (original)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:IPhone_%28original%29",
+"Commons"
+]
+],
+"ecar": [
+[
+"Wikidata record Q210893",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q210893",
+"Wikidata"
+],
+[
+"Tesla Roadster (first generation)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Tesla_Roadster_%28first_generation%29",
+"Commons"
+]
+],
+"mac": [
+[
+"Wikidata record Q1137478",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1137478",
+"Wikidata"
+],
+[
+"Macintosh 128K",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Macintosh_128K",
+"Commons"
+]
+],
+"tram": [
+[
+"Wikidata record Q1287860",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1287860",
+"Wikidata"
+],
+[
+"Trams in Berlin-Lichterfelde",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Trams_in_Berlin-Lichterfelde",
+"Commons"
+]
+],
+"ticker": [
+[
+"Wikidata record Q2424449",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2424449",
+"Wikidata"
+],
+[
+"Ticker tape",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Ticker_tape",
+"Commons"
+]
+],
+"pet": [
+[
+"Wikidata record Q208376",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q208376",
+"Wikidata"
+],
+[
+"Positron emission tomography",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Positron_emission_tomography",
+"Commons"
+]
+],
+"hearingaid": [
+[
+"Wikidata record Q323808",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q323808",
+"Wikidata"
+],
+[
+"Hearing aids",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Hearing_aids",
+"Commons"
+]
+],
+"ironlung": [
+[
+"Wikidata record Q1313477",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1313477",
+"Wikidata"
+],
+[
+"Iron lungs",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Iron_lungs",
+"Commons"
+]
+],
+"steamhammer": [
+[
+"Wikidata record Q19767",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q19767",
+"Wikidata"
+],
+[
+"Steam hammers",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Steam_hammers",
+"Commons"
+]
+],
+"rotary": [
+[
+"Wikidata record Q911814",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q911814",
+"Wikidata"
+],
+[
+"Rotary printing presses",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Rotary_printing_presses",
+"Commons"
+]
+],
+"laserdisc": [
+[
+"Wikidata record Q273309",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q273309",
+"Wikidata"
+],
+[
+"LaserDisc",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:LaserDisc",
+"Commons"
+]
+],
+"xtal": [
+[
+"Wikidata record Q826582",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q826582",
+"Wikidata"
+],
+[
+"X-ray diffraction",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:X-ray_diffraction",
+"Commons"
+]
+],
+"sphyg": [
+[
+"Wikidata record Q503968",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q503968",
+"Wikidata"
+],
+[
+"Sphygmomanometers",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Sphygmomanometers",
+"Commons"
+]
+],
+"soyuz": [
+[
+"Wikidata record Q579421",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q579421",
+"Wikidata"
+],
+[
+"Soyuz spacecraft",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Soyuz_spacecraft",
+"Commons"
+]
+],
+"univac": [
+[
+"Wikidata record Q1044055",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1044055",
+"Wikidata"
+],
+[
+"UNIVAC I",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:UNIVAC_I",
+"Commons"
+]
+],
+"mir": [
+[
+"Wikidata record Q48604",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q48604",
+"Wikidata"
+],
+[
+"Mir",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Mir",
+"Commons"
+]
+],
+"apple2": [
+[
+"Wikidata record Q3017175",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3017175",
+"Wikidata"
+],
+[
+"Apple II",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Apple_II",
+"Commons"
+]
+],
+"lorenz": [
+[
+"Wikidata record Q695493",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q695493",
+"Wikidata"
+],
+[
+"Lorenz cipher",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Lorenz_cipher",
 "Commons"
 ]
 ]

@@ -5680,5 +5680,593 @@ window.PHOTOS={
 "page": "https://commons.wikimedia.org/wiki/File:ThreeGorgesDam-China2009.jpg",
 "file": "hydro.jpg"
 }
+],
+"bloodbank": [
+{
+"w": 960,
+"h": 637,
+"caption": "A blood bank at the Foch Hospital in Suresnes, France.",
+"date": "Between 1948 and 1967",
+"author": "U.S. Agency for International Development",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Blood_Bank%2C_Hospital_Foch%2C_Suresnes_-_DPLA_-_c05c7e2d480962916a35f58b60e61c41.jpg",
+"file": "bloodbank.jpg"
+},
+{
+"w": 745,
+"h": 1000,
+"caption": "A woman receives donated blood in Sydney, Australia.",
+"date": "28 June 1940",
+"author": "Ray Olson",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Blood_Donation_1940_SLNSW_FL9670804.jpg",
+"file": "bloodbank-2.jpg"
+}
+],
+"flask": [
+{
+"w": 832,
+"h": 1000,
+"caption": "A Thermos brand vacuum flask.",
+"date": "Photographed 2010",
+"author": "Denae Bedard",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Thermos.JPG",
+"file": "flask.jpg"
+}
+],
+"teleprinter": [
+{
+"w": 960,
+"h": 720,
+"caption": "An earlier printing telegraph: a Hughes set built by Siemens and Halske in Saint Petersburg.",
+"date": "About 1900",
+"author": "Ambanmba",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Printing_Telegraph.jpg",
+"file": "teleprinter.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A later machine, the Teletype ASR-33, at the Computer History Museum.",
+"date": "Photographed 2014",
+"author": "ArnoldReinhold",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:ASR-33_at_CHM.agr.jpg",
+"file": "teleprinter-2.jpg"
+}
+],
+"rocketloco": [
+{
+"w": 960,
+"h": 671,
+"caption": "A drawing of Rocket made in its own day.",
+"date": "",
+"author": "",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Stephenson%27s_Rocket_drawing.jpg",
+"file": "rocketloco.jpg"
+},
+{
+"w": 800,
+"h": 1000,
+"caption": "Rocket at the National Railway Museum in York.",
+"date": "",
+"author": "Benjamin Smith",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:York_-_National_Railway_Museum_-The_Rocket.jpg",
+"file": "rocketloco-2.jpg"
+}
+],
+"broadcast": [
+{
+"w": 729,
+"h": 1000,
+"caption": "Charles Logwood broadcasting from station 2XG in New York City, which sent out the 1916 election returns.",
+"date": "January 1917",
+"author": "Unknown",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:1916_Charles_Logwood_at_radio_station_2XG.jpg",
+"file": "broadcast.jpg"
+},
+{
+"w": 960,
+"h": 957,
+"caption": "The control room and radio studio of Finland's Yleisradio in Helsinki.",
+"date": "About 1938",
+"author": "Yle Archives",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Control_room_and_radio_studio_in_Fabianinkatu_headquarters_of_Yleisradio%2C_ca_1938.jpg",
+"file": "broadcast-2.jpg"
+}
+],
+"colortv": [
+{
+"w": 716,
+"h": 1000,
+"caption": "An RCA Victor advertisement for a colour television set.",
+"date": "1959",
+"author": "RCA Victor",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:RCA_Victor_Color_TV_ad_featuring_milliner_Lilly_Dach%C3%A9%2C_1959.jpg",
+"file": "colortv.jpg"
+},
+{
+"w": 960,
+"h": 642,
+"caption": "An RCA CT-100 colour set showing a programme at the American Museum of Radio and Electricity.",
+"date": "Photographed 2010",
+"author": "HumanisticRationale",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:RCA_CT-100_screenshot.jpg",
+"file": "colortv-2.jpg"
+}
+],
+"kodachrome": [
+{
+"w": 960,
+"h": 960,
+"caption": "A roll of Kodachrome 35 mm slide film with its can. This roll expired in September 1961.",
+"date": "Photographed 2016",
+"author": "Thistle33",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Kodachrome_K135_20_Color_Reversal_Film_Expired_in_1961.jpg",
+"file": "kodachrome.jpg"
+}
+],
+"salyut": [
+{
+"w": 960,
+"h": 683,
+"caption": "A Soviet stamp in memory of the Soyuz 11 crew: Georgy Dobrovolsky, Vladislav Volkov and Viktor Patsayev.",
+"date": "20 October 1971",
+"author": "USSR Post",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1971_CPA_4060_stamp_%28Cosmonauts_Georgy_Dobrovolsky%2C_Vladislav_Volkov_and_Viktor_Patsayev%29.jpg",
+"file": "salyut.jpg"
+}
+],
+"agc": [
+{
+"w": 960,
+"h": 657,
+"caption": "The Apollo Guidance Computer, left, with its keyboard and display unit, the DSKY.",
+"date": "",
+"author": "Grabert",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Agc_view.jpg",
+"file": "agc.jpg"
+},
+{
+"w": 960,
+"h": 901,
+"caption": "The DSKY in the instrument panel of an Apollo command module.",
+"date": "",
+"author": "Brandrodungswanderfeldhackbau",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Dsky.jpg",
+"file": "agc-2.jpg"
+}
+],
+"core": [
+{
+"w": 750,
+"h": 1000,
+"caption": "Core memory from MIT's Project Whirlwind.",
+"date": "About 1951. Photographed 2009",
+"author": "Daderot",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Project_Whirlwind_-_core_memory%2C_circa_1951_-_detail_1.JPG",
+"file": "core.jpg"
+},
+{
+"w": 960,
+"h": 865,
+"caption": "A core memory plane of 18 by 24 bits, with a US quarter for scale.",
+"date": "Photographed 2015",
+"author": "Bubba73 (Jud McCranie)",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Magnetic-core_memory%2C_18x24_bits.jpg",
+"file": "core-2.jpg"
+}
+],
+"tcpip": [
+{
+"w": 960,
+"h": 621,
+"caption": "SRI's packet radio van, used in the first transmission across three linked networks.",
+"date": "1977",
+"author": "SRI International",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:SRI_Packet_Radio_Van.jpg",
+"file": "tcpip.jpg"
+}
+],
+"mosaic": [
+{
+"w": 960,
+"h": 831,
+"caption": "NCSA Mosaic for the X Window System, showing the NCSA home page.",
+"date": "Screenshot, 2013",
+"author": "Charles Severance",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:NCSA_Mosaic_Browser_Screenshot.png",
+"file": "mosaic.jpg"
+}
+],
+"iphone": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A first-generation iPhone.",
+"date": "Photographed 2009",
+"author": "Carl Berkeley",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:IPhone_First_Generation_8GB_%283677961514%29.jpg",
+"file": "iphone.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The iPhone's first public showing, under a glass dome at Macworld in San Francisco.",
+"date": "9 January 2007",
+"author": "ArnoldReinhold",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:First_iPhone_Macworld_2007_DSCF1286.agr.jpg",
+"file": "iphone-2.jpg"
+}
+],
+"ecar": [
+{
+"w": 960,
+"h": 673,
+"caption": "A Tesla Roadster.",
+"date": "2010",
+"author": "Tesla Motors Inc.",
+"licence": "Free to use",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Roadster_San_Diego.jpg",
+"file": "ecar.jpg"
+},
+{
+"w": 960,
+"h": 624,
+"caption": "The Roadster's interior, in the 2.5 version.",
+"date": "2010",
+"author": "Tesla Motors Inc.",
+"licence": "Free to use",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Roadster_interior.jpg",
+"file": "ecar-2.jpg"
+}
+],
+"mac": [
+{
+"w": 960,
+"h": 885,
+"caption": "A Macintosh 128K of 1984, with its keyboard and mouse.",
+"date": "Photographed 2016",
+"author": "Sailko",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Computer_macintosh_128k%2C_1984_%28all_about_Apple_onlus%29.jpg",
+"file": "mac.jpg"
+},
+{
+"w": 679,
+"h": 1000,
+"caption": "Steve Jobs with the Macintosh.",
+"date": "January 1984",
+"author": "Bernard Gotfryd",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Steve_Jobs_and_Macintosh_computer%2C_January_1984%2C_by_Bernard_Gotfryd_-_edited.jpg",
+"file": "mac-2.jpg"
+}
+],
+"tram": [
+{
+"w": 960,
+"h": 577,
+"caption": "The first electric tram on the Lichterfelde line.",
+"date": "1882",
+"author": "Unknown",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:First_electric_tram-_Siemens_1881_in_Lichterfelde.jpg",
+"file": "tram.jpg"
+}
+],
+"ticker": [
+{
+"w": 808,
+"h": 1000,
+"caption": "A stock ticker of Thomas Edison's design, in the National Museum of American History.",
+"date": "Photographed 2014",
+"author": "Jaclyn Nash, National Museum of American History",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Thomas_Edison_stock_ticker_NMAH-JN2014-3625.jpg",
+"file": "ticker.jpg"
+},
+{
+"w": 777,
+"h": 1000,
+"caption": "Women working the tickers and stock boards at the Waldorf-Astoria Hotel, New York.",
+"date": "11 December 1918",
+"author": "Underwood & Underwood",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Women_in_Waldorf-Astoria.jpg",
+"file": "ticker-2.jpg"
+}
+],
+"pet": [
+{
+"w": 960,
+"h": 673,
+"caption": "A PET scanner.",
+"date": "2024",
+"author": "Spacecoastcreative",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Positron_emission_tomography.png",
+"file": "pet.jpg"
+},
+{
+"w": 885,
+"h": 1000,
+"caption": "A PET slice through the brain of a 56-year-old patient.",
+"date": "2010",
+"author": "Jens Maus ( http://jens-maus.de/ )",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:PET-image.jpg",
+"file": "pet-2.jpg"
+}
+],
+"hearingaid": [
+{
+"w": 960,
+"h": 973,
+"caption": "A later kind: a Zenith body-worn hearing aid with three vacuum tubes.",
+"date": "About 1944",
+"author": "Joe Haupt",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Vintage_Zenith_Radionic_3-Vacuum_Tube_%28Body%29_Hearing_Aid%2C_Model-A3A%2C_Pastel_Coralite_Case%2C_Bone-Air%2C_Original_Cost_%3D_50.00_USD%2C_Circa_1944_%2810840966755%29.jpg",
+"file": "hearingaid.jpg"
+}
+],
+"ironlung": [
+{
+"w": 960,
+"h": 635,
+"caption": "An Emerson iron lung, opened.",
+"date": "Photographed 2004",
+"author": "CDC / Mary Hilpertshauser",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Iron_lung_CDC.jpg",
+"file": "ironlung.jpg"
+}
+],
+"steamhammer": [
+{
+"w": 821,
+"h": 1000,
+"caption": "The steam hammer of the Schneider works at Le Creusot.",
+"date": "Photographed 2007",
+"author": "Christophe.Finot",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Le_Creusot_-_Marteau_Pilon_5.jpg",
+"file": "steamhammer.jpg"
+},
+{
+"w": 850,
+"h": 1000,
+"caption": "Nasmyth's steam hammer, from Popular Science Monthly.",
+"date": "1890 to 1891",
+"author": "Unknown",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:PSM_V38_D349_The_nasmyth_steam_hammer.jpg",
+"file": "steamhammer-2.jpg"
+}
+],
+"rotary": [
+{
+"w": 960,
+"h": 566,
+"caption": "Hoe's six-cylinder rotary press.",
+"date": "1864",
+"author": "Nathaniel Orr",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Hoe%27s_six-cylinder_press.png",
+"file": "rotary.jpg"
+},
+{
+"w": 960,
+"h": 634,
+"caption": "The first machine that printed the Daily Press in Bristol, in 1858.",
+"date": "Drawn 1908",
+"author": "Samuel Loxton (artist)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Western_Daily_Press_printing_press_1858.jpg",
+"file": "rotary-2.jpg"
+}
+],
+"laserdisc": [
+{
+"w": 960,
+"h": 720,
+"caption": "A 12-inch LaserDisc.",
+"date": "Photographed 2013",
+"author": "Windell Oskay",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:LaserDisc.jpg",
+"file": "laserdisc.jpg"
+}
+],
+"xtal": [
+{
+"w": 960,
+"h": 981,
+"caption": "An X-ray diffraction photograph from Friedrich, Knipping and Laue's paper.",
+"date": "8 June 1912",
+"author": "W. Friedrich, P. Knipping and M. Laue",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Interferenz-Erscheinungen_bei_R%C3%B6ntgenstrahlen_Tafel_II_Fig._5.jpg",
+"file": "xtal.jpg"
+},
+{
+"w": 960,
+"h": 680,
+"caption": "Dorothy Hodgkin's model of penicillin, in the Science Museum, London.",
+"date": "About 1945",
+"author": "Science Museum London / Science and Society Picture Library",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Molecular_model_of_Penicillin_by_Dorothy_Hodgkin_%289663803982%29.jpg",
+"file": "xtal-2.jpg"
+}
+],
+"sphyg": [
+{
+"w": 902,
+"h": 1000,
+"caption": "A French blood pressure gauge used in the First World War, at the Verdun Memorial.",
+"date": "Photographed 2009",
+"author": "Janmad",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sphygmomanometer_WWI_Memorial_de_Verdun.JPG",
+"file": "sphyg.jpg"
+}
+],
+"soyuz": [
+{
+"w": 960,
+"h": 720,
+"caption": "The three parts of a Soyuz: orbital module, descent module and service module.",
+"date": "",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Soyuz-TMA_parts.jpg",
+"file": "soyuz.jpg"
+}
+],
+"univac": [
+{
+"w": 960,
+"h": 699,
+"caption": "UNIVAC I at its dedication for the US Census Bureau.",
+"date": "14 June 1951",
+"author": "U.S. Census Bureau",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Univac_I_Census_dedication.jpg",
+"file": "univac.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A UNIVAC I control station at the Computer History Museum.",
+"date": "Photographed 2014",
+"author": "ArnoldReinhold",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Univac_I_at_CHM.agr.jpg",
+"file": "univac-2.jpg"
+}
+],
+"mir": [
+{
+"w": 960,
+"h": 935,
+"caption": "Mir seen from Space Shuttle Endeavour.",
+"date": "29 January 1998",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Mir_Space_Station_viewed_from_Endeavour_during_STS-89.jpg",
+"file": "mir.jpg"
+}
+],
+"apple2": [
+{
+"w": 960,
+"h": 851,
+"caption": "An Apple II as it was typically set up in 1977, with a monitor, game paddles and a cassette deck.",
+"date": "Photographed 2019",
+"author": "FozzTexx",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Apple_II_typical_configuration_1977.png",
+"file": "apple2.jpg"
+},
+{
+"w": 680,
+"h": 1000,
+"caption": "An Apple II motherboard.",
+"date": "Photographed 2023",
+"author": "Steve Jurvetson",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Apple_II_motherboard_%2853171103722%29.jpg",
+"file": "apple2-2.jpg"
+}
+],
+"lorenz": [
+{
+"w": 960,
+"h": 713,
+"caption": "A Lorenz SZ42 cipher machine.",
+"date": "",
+"author": "",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Lorenz-SZ42-2.jpg",
+"file": "lorenz.jpg"
+},
+{
+"w": 960,
+"h": 785,
+"caption": "The rebuilt British \"Tunny\" machine at Bletchley Park, which copied what the Lorenz did.",
+"date": "Photographed 2011",
+"author": "TedColes",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:British_Tunny_Rebuild.jpg",
+"file": "lorenz-2.jpg"
+}
 ]
 };
