@@ -1616,6 +1616,46 @@ window.DOCS={
 "https://archive.org/details/tenthousandmiles00kron",
 "Book"
 ]
+],
+"pianola": [
+[
+"Catalog of Music for the Pianola, Pianola Piano and Aeriola",
+"Aeolian Company, 1905",
+"https://archive.org/details/catalogofmusicfo01aeol",
+"Book"
+]
+],
+"wetplate": [
+[
+"A Practical Manual of the Collodion Process",
+"S. D. Humphrey, 1857",
+"https://archive.org/details/practicalmanualo00humprich",
+"Book"
+]
+],
+"stirling": [
+[
+"On the Air-Engine",
+"William Thomson, 1852",
+"https://archive.org/details/jstor-108534",
+"Paper"
+]
+],
+"punchcard": [
+[
+"An Electric Tabulating System",
+"Herman Hollerith, 1889",
+"https://archive.org/details/101772027.nlm.nih.gov",
+"Book"
+]
+],
+"cloudchamber": [
+[
+"On an Expansion Apparatus for Making Visible the Tracks of Ionising Particles in Gases",
+"C. T. R. Wilson, 1912",
+"https://archive.org/details/philtrans04414924",
+"Paper"
+]
 ]
 };
 // Other open records for the same invention: [[title, note, address, kind]]
@@ -7991,6 +8031,374 @@ window.MORE={
 "Adams Power Plant Transformer House",
 "More pictures on Wikimedia Commons",
 "https://commons.wikimedia.org/wiki/Category:Adams_Power_Plant_Transformer_House",
+"Commons"
+]
+],
+"stirling": [
+[
+"Wikidata record Q186212",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q186212",
+"Wikidata"
+],
+[
+"Stirling engines",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Stirling_engines",
+"Commons"
+]
+],
+"pianola": [
+[
+"Wikidata record Q593995",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q593995",
+"Wikidata"
+],
+[
+"Player pianos",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Player_pianos",
+"Commons"
+]
+],
+"wetplate": [
+[
+"Wikidata record Q904614",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q904614",
+"Wikidata"
+],
+[
+"Collodion process",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Collodion_process",
+"Commons"
+]
+],
+"dryplate": [
+[
+"Wikidata record Q172984",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q172984",
+"Wikidata"
+],
+[
+"Gelatin silver process",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Gelatin_silver_process",
+"Commons"
+]
+],
+"halftone": [
+[
+"Wikidata record Q1110021",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1110021",
+"Wikidata"
+],
+[
+"Halftone",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Halftone",
+"Commons"
+]
+],
+"technicolor": [
+[
+"Wikidata record Q674564",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q674564",
+"Wikidata"
+],
+[
+"Technicolor",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Technicolor",
+"Commons"
+]
+],
+"ascii": [
+[
+"Wikidata record Q8815",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q8815",
+"Wikidata"
+],
+[
+"ASCII",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:ASCII",
+"Commons"
+]
+],
+"unicode": [
+[
+"Wikidata record Q8819",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q8819",
+"Wikidata"
+],
+[
+"Unicode",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Unicode",
+"Commons"
+]
+],
+"cobol": [
+[
+"Wikidata record Q131140",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q131140",
+"Wikidata"
+],
+[
+"COBOL",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:COBOL",
+"Commons"
+]
+],
+"basic": [
+[
+"Wikidata record Q42979",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q42979",
+"Wikidata"
+]
+],
+"lisp": [
+[
+"Wikidata record Q132874",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q132874",
+"Wikidata"
+],
+[
+"Lisp (programming language)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Lisp_%28programming_language%29",
+"Commons"
+]
+],
+"dns": [
+[
+"Wikidata record Q8767",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q8767",
+"Wikidata"
+],
+[
+"Domain name system",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Domain_name_system",
+"Commons"
+]
+],
+"usenet": [
+[
+"Wikidata record Q193162",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q193162",
+"Wikidata"
+]
+],
+"javascript": [
+[
+"Wikidata record Q2005",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2005",
+"Wikidata"
+],
+[
+"JavaScript",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:JavaScript",
+"Commons"
+]
+],
+"deepblue": [
+[
+"Wikidata record Q187899",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q187899",
+"Wikidata"
+],
+[
+"Deep Blue",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Deep_Blue",
+"Commons"
+]
+],
+"eliza": [
+[
+"Wikidata record Q580318",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q580318",
+"Wikidata"
+],
+[
+"ELIZA",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:ELIZA",
+"Commons"
+]
+],
+"shakey": [
+[
+"Wikidata record Q1810639",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1810639",
+"Wikidata"
+]
+],
+"tokamak": [
+[
+"Wikidata record Q188589",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q188589",
+"Wikidata"
+],
+[
+"Tokamaks",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Tokamaks",
+"Commons"
+]
+],
+"lhc": [
+[
+"Wikidata record Q40605",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q40605",
+"Wikidata"
+],
+[
+"Large Hadron Collider",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Large_Hadron_Collider",
+"Commons"
+]
+],
+"cloudchamber": [
+[
+"Wikidata record Q214634",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q214634",
+"Wikidata"
+]
+],
+"bubblechamber": [
+[
+"Wikidata record Q192970",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q192970",
+"Wikidata"
+],
+[
+"Bubble chambers",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Bubble_chambers",
+"Commons"
+]
+],
+"luna3": [
+[
+"Wikidata record Q942814",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q942814",
+"Wikidata"
+],
+[
+"Luna 3",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Luna_3",
+"Commons"
+]
+],
+"lunokhod": [
+[
+"Wikidata record Q261052",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q261052",
+"Wikidata"
+],
+[
+"Lunokhod-1",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Lunokhod-1",
+"Commons"
+]
+],
+"mariner4": [
+[
+"Wikidata record Q203805",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q203805",
+"Wikidata"
+],
+[
+"Mariner 4",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Mariner_4",
+"Commons"
+]
+],
+"viking": [
+[
+"Wikidata record Q210199",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q210199",
+"Wikidata"
+],
+[
+"Viking 1",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Viking_1",
+"Commons"
+]
+],
+"venera7": [
+[
+"Wikidata record Q152800",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q152800",
+"Wikidata"
+],
+[
+"Venera 7",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Venera_7",
+"Commons"
+]
+],
+"bloodtype": [
+[
+"Wikidata record Q188010",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q188010",
+"Wikidata"
+],
+[
+"ABO blood group system",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:ABO_blood_group_system",
+"Commons"
+]
+],
+"punchcard": [
+[
+"Wikidata record Q183414",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q183414",
+"Wikidata"
+],
+[
+"Punch cards",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Punch_cards",
 "Commons"
 ]
 ],

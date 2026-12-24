@@ -7001,5 +7001,265 @@ window.PHOTOS={
 "page": "https://commons.wikimedia.org/wiki/File:Westinghouse_Generators_at_Niagara_Falls.jpg",
 "file": "niagara.jpg"
 }
+],
+"stirling": [
+{
+"w": 960,
+"h": 636,
+"caption": "A model Stirling engine running.",
+"date": "Photographed 2014",
+"author": "Paul U. Ehmer",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Stirlingmotor_in_Betrieb.JPG",
+"file": "stirling.jpg"
+}
+],
+"cugnot": [
+{
+"w": 960,
+"h": 641,
+"caption": "Cugnot's 1770 steam wagon in the Musée des Arts et Métiers, Paris.",
+"date": "Photographed 2015",
+"author": "Joe deSousa",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Joseph_Cugnot%27s_1770_Fardier_%C3%A0_Vapeur%2C_Mus%C3%A9e_des_arts_et_m%C3%A9tiers%2C_Paris_2015.jpg",
+"file": "cugnot.jpg"
+}
+],
+"wetplate": [
+{
+"w": 960,
+"h": 681,
+"caption": "The travelling wet-plate studio of William Micklethwaite in Ireland.",
+"date": "About 1850, as catalogued",
+"author": "William Micklethwaite",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Micklethwaite_Portable_studio.jpg",
+"file": "wetplate.jpg"
+}
+],
+"dryplate": [
+{
+"w": 774,
+"h": 1000,
+"caption": "A gelatin silver portrait of the painter Childe Hassam by James W. Porter.",
+"date": "1913",
+"author": "James W. Porter",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Childe_Hassam_by_James_W._Porter.jpg",
+"file": "dryplate.jpg"
+}
+],
+"halftone": [
+{
+"w": 685,
+"h": 1000,
+"caption": "The first commercially printed halftone photograph: Prince Arthur on the cover of the Canadian Illustrated News.",
+"date": "30 October 1869",
+"author": "The Canadian Illustrated News, William Leggo, and George Desbarats",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Canadian_Illustrated_News_Volume_1_Number_1_Cover.jpg",
+"file": "halftone.jpg"
+}
+],
+"technicolor": [
+{
+"w": 960,
+"h": 674,
+"caption": "A surviving fragment of The Gulf Between, the first Technicolor film.",
+"date": "1917",
+"author": "Carl Gregory (Life time: unknown)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:The-gulf-between-surviving-cell.jpg",
+"file": "technicolor.jpg"
+}
+],
+"cobol": [
+{
+"w": 960,
+"h": 720,
+"caption": "Punched cards holding a student's COBOL program.",
+"date": "Photographed 2022",
+"author": "Jonathan Schilling",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:IBM_keypunch_deck_for_Cobol_student_program_at_New_York_University_1979.jpg",
+"file": "cobol.jpg"
+}
+],
+"lisp": [
+{
+"w": 756,
+"h": 1000,
+"caption": "A Lisp machine at the MIT Museum.",
+"date": "Photographed 2005",
+"author": "Jszigetvari",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:LISP_machine.jpg",
+"file": "lisp.jpg"
+}
+],
+"deepblue": [
+{
+"w": 666,
+"h": 1000,
+"caption": "A computer similar to Deep Blue at the Computer History Museum.",
+"date": "Photographed 2007",
+"author": "James the photographer",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Deep_Blue.jpg",
+"file": "deepblue.jpg"
+}
+],
+"shakey": [
+{
+"w": 667,
+"h": 1000,
+"caption": "Shakey in its display case at the Computer History Museum.",
+"date": "Photographed 2023",
+"author": "The wub",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:SRI_Shakey_robot%2C_1969%2C_Computer_History_Museum.jpg",
+"file": "shakey.jpg"
+}
+],
+"tokamak": [
+{
+"w": 960,
+"h": 640,
+"caption": "A worker inside the vacuum vessel of the DIII-D tokamak during maintenance.",
+"date": "2017",
+"author": "Rswilcox",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2017_TOCAMAC_Fusion_Chamber_N0689.jpg",
+"file": "tokamak.jpg"
+}
+],
+"lhc": [
+{
+"w": 960,
+"h": 720,
+"caption": "Superconducting quadrupole magnets for the Large Hadron Collider, made at Fermilab.",
+"date": "Photographed 2007",
+"author": "gamsiz",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:LHC_quadrupole_magnets.jpg",
+"file": "lhc.jpg"
+}
+],
+"cloudchamber": [
+{
+"w": 960,
+"h": 601,
+"caption": "Wilson's original cloud chamber at the Cavendish Laboratory, Cambridge.",
+"date": "Photographed 2013",
+"author": "Rolf Kickuth",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:CTRwilsonCloudChamberCavendishLab2013-08-29-17-09-40.jpg",
+"file": "cloudchamber.jpg"
+}
+],
+"bubblechamber": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A bubble chamber at Fermilab.",
+"date": "",
+"author": "Fermilab",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:BubbleChamber-fnal.jpg",
+"file": "bubblechamber.jpg"
+}
+],
+"luna3": [
+{
+"w": 960,
+"h": 639,
+"caption": "A full-size model of Luna 3 at the Memorial Museum of Cosmonautics in Moscow.",
+"date": "Photographed 2014",
+"author": "Музей Космонавтики from Россия",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:%D0%9B%D1%83%D0%BD%D0%B0-3_%2814562265547%29.jpg",
+"file": "luna3.jpg"
+}
+],
+"lunokhod": [
+{
+"w": 960,
+"h": 720,
+"caption": "A mock-up of Lunokhod 1.",
+"date": "Photographed 2009",
+"author": "Petar Milošević",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Soviet_moonrover.JPG",
+"file": "lunokhod.jpg"
+}
+],
+"mariner4": [
+{
+"w": 960,
+"h": 768,
+"caption": "Mariner 4.",
+"date": "1964",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Mariner_4_1304_1964novembemariner4.jpg",
+"file": "mariner4.jpg"
+}
+],
+"viking": [
+{
+"w": 960,
+"h": 754,
+"caption": "The Viking spacecraft: the orbiter, with the lander sealed in its shell on top.",
+"date": "1975",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Viking_spacecraft.jpg",
+"file": "viking.jpg"
+}
+],
+"venera7": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A reproduction of the Venera 7 lander.",
+"date": "Photographed 2019",
+"author": "Emerezhko",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Venera-7_spuskaemiy_apparat.jpg",
+"file": "venera7.jpg"
+}
+],
+"punchcard": [
+{
+"w": 960,
+"h": 960,
+"caption": "Two 80-column punched cards.",
+"date": "",
+"author": "José Antonio González Nieto - cropped by Eyesinthefire",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2punchCards-square.jpg",
+"file": "punchcard.jpg"
+}
 ]
 };
