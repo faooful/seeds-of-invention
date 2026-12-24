@@ -8402,6 +8402,240 @@ window.MORE={
 "Commons"
 ]
 ],
+"gasmantle": [
+[
+"Wikidata record Q781080",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q781080",
+"Wikidata"
+],
+[
+"Gas mantles",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Gas_mantles",
+"Commons"
+]
+],
+"teslacoil": [
+[
+"Wikidata record Q622424",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q622424",
+"Wikidata"
+],
+[
+"Tesla coils",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Tesla_coils",
+"Commons"
+]
+],
+"oilwell": [
+[
+"Wikidata record Q5305631",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5305631",
+"Wikidata"
+],
+[
+"Drake Well",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Drake_Well",
+"Commons"
+]
+],
+"puddling": [
+[
+"Wikidata record Q734243",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q734243",
+"Wikidata"
+],
+[
+"Puddling furnaces",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Puddling_furnaces",
+"Commons"
+]
+],
+"openhearth": [
+[
+"Wikidata record Q45728",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q45728",
+"Wikidata"
+],
+[
+"Open hearth furnaces",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Open_hearth_furnaces",
+"Commons"
+]
+],
+"crucible": [
+[
+"Wikidata record Q2823346",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2823346",
+"Wikidata"
+],
+[
+"Crucible steel",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Crucible_steel",
+"Commons"
+]
+],
+"viscose": [
+[
+"Wikidata record Q910194",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q910194",
+"Wikidata"
+]
+],
+"floatglass": [
+[
+"Wikidata record Q1429077",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1429077",
+"Wikidata"
+]
+],
+"kerosene": [
+[
+"Wikidata record Q215628",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q215628",
+"Wikidata"
+],
+[
+"Kerosene lamps",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Kerosene_lamps",
+"Commons"
+]
+],
+"escalator": [
+[
+"Wikidata record Q15003",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q15003",
+"Wikidata"
+]
+],
+"nes": [
+[
+"Wikidata record Q172742",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q172742",
+"Wikidata"
+],
+[
+"Famicom and variants",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Famicom_and_variants",
+"Commons"
+]
+],
+"gameboy": [
+[
+"Wikidata record Q186437",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q186437",
+"Wikidata"
+],
+[
+"Game Boy",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Game_Boy",
+"Commons"
+]
+],
+"playstation": [
+[
+"Wikidata record Q10677",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q10677",
+"Wikidata"
+],
+[
+"PlayStation (original)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:PlayStation_%28original%29",
+"Commons"
+]
+],
+"minitel": [
+[
+"Wikidata record Q1133476",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1133476",
+"Wikidata"
+],
+[
+"Minitel",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Minitel",
+"Commons"
+]
+],
+"napster": [
+[
+"Wikidata record Q275141",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q275141",
+"Wikidata"
+],
+[
+"Napster",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Napster",
+"Commons"
+]
+],
+"facebook": [
+[
+"Wikidata record Q355",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q355",
+"Wikidata"
+],
+[
+"Facebook",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Facebook",
+"Commons"
+]
+],
+"skype": [
+[
+"Wikidata record Q40984",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q40984",
+"Wikidata"
+],
+[
+"Skype",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Skype",
+"Commons"
+]
+],
+"stanley": [
+[
+"Wikidata record Q1431175",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1431175",
+"Wikidata"
+],
+[
+"Stanley (vehicle)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Stanley_%28vehicle%29",
+"Commons"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

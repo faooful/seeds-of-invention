@@ -468,7 +468,25 @@ window.NODES=[
 ["viking","Viking 1",1976,"20 July 1976","NASA","The first spacecraft to land on Mars and keep working."],
 ["venera7","Venera 7",1970,"15 December 1970","Soviet Union","The first spacecraft to land softly on another planet and send data back."],
 ["bloodtype","Blood groups",1901,"1901","Karl Landsteiner","The finding that human blood comes in types, and that the wrong mix clumps."],
-["punchcard","Punched card",1890,"1890","Herman Hollerith","Stiff cards whose punched holes hold data a machine can read."]
+["punchcard","Punched card",1890,"1890","Herman Hollerith","Stiff cards whose punched holes hold data a machine can read."],
+["gasmantle","Gas mantle",1887,"1887","Carl Auer von Welsbach","A cloth hood that glows bright white in a gas flame."],
+["teslacoil","Tesla coil",1891,"25 April 1891","Nikola Tesla","A resonant transformer that makes very high voltage at high frequency."],
+["oilwell","Drake's oil well",1859,"1859","Edwin Drake","The first commercial oil well in the United States, drilled the way salt wells were."],
+["puddling","Puddling furnace",1784,"1784","Henry Cort","Stirring molten pig iron in a coal-fired furnace to turn it into wrought iron."],
+["openhearth","Open-hearth furnace",1865,"1865","Carl Wilhelm Siemens and Pierre-Émile Martin","A furnace that reuses its own waste heat to get hot enough to make steel in bulk."],
+["crucible","Crucible steel",1740,"1740","Benjamin Huntsman","Steel melted right through in a clay pot, so it comes out even."],
+["viscose","Viscose rayon",1894,"1894","Charles Cross, Edward Bevan and Clayton Beadle","A silk-like fibre made from the cellulose in wood."],
+["floatglass","Float glass",1957,"1953 to 1957","Alastair Pilkington and Kenneth Bickerstaff","Flat glass made by floating the molten glass on a bath of molten tin."],
+["kerosene","Kerosene lamp",1853,"1853","Ignacy Łukasiewicz","A lamp burning a clean oil distilled from coal or petroleum."],
+["escalator","Escalator",1896,"1896","Jesse W. Reno","A moving staircase."],
+["nes","Nintendo Entertainment System",1983,"15 July 1983","Masayuki Uemura, Nintendo","The home console that revived video games after the crash of 1983."],
+["gameboy","Game Boy",1989,"21 April 1989","Gunpei Yokoi and Satoru Okada, Nintendo","A handheld console with swappable game cartridges."],
+["playstation","PlayStation",1994,"3 December 1994","Ken Kutaragi, Sony","The console that moved games from cartridges to compact discs and 3D graphics."],
+["minitel","Minitel",1980,"July 1980","France Télécom","A small terminal on the phone line that brought online services to French homes."],
+["napster","Napster",1999,"June 1999","Shawn Fanning and Sean Parker","A program that let people swap music files directly between their computers."],
+["facebook","Facebook",2004,"2004","Mark Zuckerberg and fellow students","A social network that began as a site for the students of one university."],
+["skype","Skype",2003,"29 August 2003","Niklas Zennström, Janus Friis and four Estonian developers","Free voice and video calls over the Internet."],
+["stanley","Stanley, the self-driving car",2005,"2005","Stanford Racing Team","A car that drove itself to win a race for driverless vehicles."]
 ].map(([id,name,year,date,who,line])=>({id,name,year,date,who,line}));
 // from, to, kind, what happened, Wikipedia page checked in Dec 2026
 window.EDGES=[
@@ -1146,7 +1164,28 @@ window.EDGES=[
 ["bloodtype","bloodbank","made","Matching blood types is what makes a transfusion safe: a mismatch can be fatal.","ABO_blood_group_system"],
 ["bloodtype","transplant","part","A mismatch can also cause an unwanted immune response to an organ transplant.","ABO_blood_group_system"],
 ["jacquard","punchcard","idea","Hollerith was inspired in part by Jacquard loom weaving.","Punched_card"],
-["punchcard","tabulator","part","Hollerith's cards recorded the 1890 census so that a machine could read it.","Punched_card"]
+["punchcard","tabulator","part","Hollerith's cards recorded the 1890 census so that a machine could read it.","Punched_card"],
+["gaslight","gasmantle","grew","The mantle was made to be heated by the flame of a gas light.","Gas_mantle"],
+["transformer","teslacoil","grew","A Tesla coil is a resonant transformer.","Tesla_coil"],
+["teslacoil","radio","part","Tesla coil circuits were used in spark-gap transmitters for wireless telegraphy until the 1920s.","Tesla_coil"],
+["watt","oilwell","part","A six-horsepower steam engine drove the drill.","Drake_Well"],
+["kerosene","oilwell","need","A report for the backers confirmed the quality of the oil and described how to distil kerosene from it.","Drake_Well"],
+["distil","kerosene","part","Kerosene was distilled from coal, and later from petroleum.","Kerosene_lamp"],
+["blast","puddling","part","Puddling turns pig iron, the product of the blast furnace, into wrought iron.","Puddling_(metallurgy)"],
+["bessemer","openhearth","grew","It displaced the Bessemer process: it did not make the steel brittle and was easier to control.","Open-hearth_furnace"],
+["mechclock","crucible","need","Huntsman, a clockmaker, was looking for a better steel for clock springs.","Crucible_steel"],
+["cokeiron","crucible","made","Coke instead of charcoal got the furnace hot enough to melt steel.","Crucible_steel"],
+["silk","viscose","idea","Cross, Bevan and Beadle patented it as an artificial silk.","Rayon"],
+["glass","floatglass","grew","Molten glass is floated on molten tin to make a flat sheet.","Float_glass"],
+["elevator","escalator","grew","The Otis Elevator Company built Seeberger's prototype in 1899.","Escalator"],
+["atari","nes","need","After the video game crash of 1983 it took over the home console market that Atari had led.","Nintendo_Entertainment_System"],
+["lcd","gameboy","part","Game & Watch used pre-printed LCDs for one game each; the Game Boy's dot-matrix screen could show many.","Game_Boy"],
+["cd","playstation","part","Its use of compact discs began the game industry's move away from cartridges.","PlayStation_(console)"],
+["phone","minitel","part","The service was reached through ordinary telephone lines.","Minitel"],
+["mp3","napster","part","Napster specialised in sharing MP3 files.","Napster"],
+["web","facebook","part","Facebook began as a website for Harvard students.","Facebook"],
+["tcpip","skype","part","Skype was best known for calls carried over the Internet Protocol.","Skype"],
+["gps","stanley","part","GPS gave the car its position.","Stanley_(vehicle)"]
 ].map(([from,to,kind,text,page])=>({from,to,kind,text,src:"https://en.wikipedia.org/wiki/"+page}));
 // the same kinds worded for the page of one invention ("this"), looking back or forward ("it")
 window.KIND_TEXT={

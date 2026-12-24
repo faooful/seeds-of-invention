@@ -7261,5 +7261,187 @@ window.PHOTOS={
 "page": "https://commons.wikimedia.org/wiki/File:2punchCards-square.jpg",
 "file": "punchcard.jpg"
 }
+],
+"gasmantle": [
+{
+"w": 960,
+"h": 1000,
+"caption": "A gas mantle glowing in a Coleman lantern.",
+"date": "Photographed 2008",
+"author": "Fourpointsix at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Glowing_gas_mantle.jpg",
+"file": "gasmantle.jpg"
+}
+],
+"teslacoil": [
+{
+"w": 960,
+"h": 779,
+"caption": "A homemade Tesla coil throwing brush discharges.",
+"date": "Photographed 2014",
+"author": "Daniel Grohmann",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Teslova_c%C3%ADvka_v_provozu.JPG",
+"file": "teslacoil.jpg"
+}
+],
+"oilwell": [
+{
+"w": 960,
+"h": 720,
+"caption": "The replica engine house and derrick at the Drake Well Museum.",
+"date": "Photographed 2012",
+"author": "Niagara",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Drake_Well%2C_June_2012.jpg",
+"file": "oilwell.jpg"
+}
+],
+"puddling": [
+{
+"w": 960,
+"h": 947,
+"caption": "A puddling furnace in section.",
+"date": "",
+"author": "",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Puddling_furnace.jpg",
+"file": "puddling.jpg"
+}
+],
+"openhearth": [
+{
+"w": 643,
+"h": 1000,
+"caption": "Tapping an open-hearth furnace at the Fagersta ironworks in Sweden.",
+"date": "1967",
+"author": "Pål-Nils Nilsson",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Tappning_av_martinugn.jpg",
+"file": "openhearth.jpg"
+}
+],
+"crucible": [
+{
+"w": 960,
+"h": 720,
+"caption": "Crucible pots at an old steelworks site near Beauchief, Sheffield.",
+"date": "Photographed 2010",
+"author": "Ashley Dace",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Crucible_Steel_near_to_Beauchief%2C_Sheffield%2C_Great_Britain.jpg",
+"file": "crucible.jpg"
+}
+],
+"viscose": [
+{
+"w": 960,
+"h": 803,
+"caption": "A viscose rayon spinning machine in the Science Museum, London.",
+"date": "Photographed 2011",
+"author": "Geni",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Viscose_Rayon_spinning_machine.JPG",
+"file": "viscose.jpg"
+}
+],
+"floatglass": [
+{
+"w": 960,
+"h": 708,
+"caption": "A Saint-Gobain float glass plant.",
+"date": "",
+"author": "Compagnie de Saint-Gobain",
+"licence": "CC BY-SA 2.0 de",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/de/",
+"page": "https://commons.wikimedia.org/wiki/File:Floatglasanlage.jpg",
+"file": "floatglass.jpg"
+}
+],
+"kerosene": [
+{
+"w": 504,
+"h": 1000,
+"caption": "A Swiss kerosene lamp.",
+"date": "Photographed 2006",
+"author": "Audrius Meskauskas",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:SwissKeroseneLamp.jpg",
+"file": "kerosene.jpg"
+}
+],
+"escalator": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A narrow wooden escalator still running at Macy's in New York.",
+"date": "Photographed 2007",
+"author": "Xiaphias",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Woodenesc.jpg",
+"file": "escalator.jpg"
+}
+],
+"nes": [
+{
+"w": 960,
+"h": 513,
+"caption": "The Nintendo Famicom, released in Japan in 1983.",
+"date": "Photographed 2016",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Nintendo-Famicom-Console-Set-FL.png",
+"file": "nes.jpg"
+}
+],
+"gameboy": [
+{
+"w": 825,
+"h": 1000,
+"caption": "The original Game Boy of 1989.",
+"date": "Photographed 2014",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Game-Boy-FL.png",
+"file": "gameboy.jpg"
+}
+],
+"playstation": [
+{
+"w": 960,
+"h": 373,
+"caption": "The PSone, a smaller redesign of the original PlayStation, with its controller.",
+"date": "Photographed 2011",
+"author": "Evan-Amos",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:PSone-Console-Set-NoLCD.png",
+"file": "playstation.jpg"
+}
+],
+"stanley": [
+{
+"w": 960,
+"h": 625,
+"caption": "Stanley, a modified Volkswagen Touareg.",
+"date": "",
+"author": "",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Stanley2.JPG",
+"file": "stanley.jpg"
+}
 ]
 };
