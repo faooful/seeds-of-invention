@@ -628,7 +628,26 @@ window.NODES=[
 ["keck","Keck telescopes",1993,"1993","Jerry Nelson and Terry Mast","Twin telescopes whose 10-metre mirrors are each made of 36 pieces working as one."],
 ["dart","DART",2022,"26 September 2022","NASA and the Johns Hopkins University Applied Physics Laboratory","A spacecraft flown into an asteroid on purpose, to see if its path could be changed."],
 ["starship","Starship",2023,"2023","SpaceX","A two-stage rocket meant to be reused whole, with the largest payload of any launcher."],
-["bbcmicro","BBC Micro",1981,"1 December 1981","Acorn Computers","The computer that taught a generation of British schoolchildren."]
+["bbcmicro","BBC Micro",1981,"1 December 1981","Acorn Computers","The computer that taught a generation of British schoolchildren."],
+["osborne1","Osborne 1",1981,"3 April 1981","Adam Osborne and Lee Felsenstein","The first portable computer to sell well, about the size and weight of a sewing machine."],
+["lisa","Apple Lisa",1983,"19 January 1983","Apple Computer","The first mass-market computer worked through a graphical interface instead of typed commands."],
+["tetris","Tetris",1984,"6 June 1984","Alexey Pajitnov","A puzzle of falling four-block pieces, written in spare time at a Moscow computing centre."],
+["raspberrypi","Raspberry Pi",2012,"29 February 2012","Eben Upton and the Raspberry Pi Foundation","A $35 computer on a single small board, made to get students programming again."],
+["googlemaps","Google Maps",2005,"8 February 2005","Lars and Jens Rasmussen, Noel Gordon and Stephen Ma","A map of the world in a web browser, with street maps, satellite pictures and route planning."],
+["twitter","Twitter",2006,"15 July 2006","Jack Dorsey, Noah Glass, Biz Stone and Evan Williams","A service for posting very short public messages, at first no more than 140 characters."],
+["whatsapp","WhatsApp",2009,"24 February 2009","Jan Koum and Brian Acton","A messaging app for smartphones that sends texts over the internet."],
+["irc","Internet Relay Chat",1988,"August 1988","Jarkko Oikarinen","Text chat in shared channels, live, between people on computers anywhere."],
+["bbs","Bulletin board system",1978,"16 February 1978","Ward Christensen and Randy Suess","A home computer that others could ring up by modem to leave messages and swap files."],
+["ceefax","Ceefax",1974,"23 September 1974","BBC engineers","The first teletext service: pages of news and information sent alongside the television picture."],
+["dtmf","Touch-tone dialling",1963,"18 November 1963","Bell System","Push buttons that each send a pair of tones down the line, replacing the clicks of the dial."],
+["strowger","Automatic telephone exchange",1892,"3 November 1892","Almon Strowger","A switch that connected callers by itself, with no operator."],
+["baudot","Baudot code",1874,"1874","Émile Baudot","A code of five on-or-off signals for each letter, sent from a keyboard of five piano keys."],
+["heliograph","Heliograph",1869,"about 1869","Henry Christopher Mance","A mirror on a tripod that flashes sunlight in Morse code across tens of miles."],
+["pneumatictube","Pneumatic tube",1853,"1853","Josiah Latimer Clark","Capsules blown through pipes by air, first to carry telegrams across the City of London."],
+["rfid","RFID tag",1973,"23 January 1973","Mario Cardullo","A tiny tag that answers a radio signal with its identity, needing no battery of its own."],
+["smartcard","Smart card",1967,"February 1967","Helmut Gröttrup, Jürgen Dethloff and Roland Moreno","A plastic card with a chip in it, the basis of bank cards and SIMs."],
+["risc","RISC",1980,"about 1980","John Cocke at IBM and David Patterson at Berkeley","A way of designing processors around a few simple, fast instructions."],
+["suspbridge","Suspension bridge",1801,"1801","James Finley","A roadway hung from chains or cables slung between towers."]
 ].map(([id,name,year,date,who,line])=>({id,name,year,date,who,line}));
 // from, to, kind, what happened, Wikipedia page checked in Dec 2026
 window.EDGES=[
@@ -1497,7 +1516,34 @@ window.EDGES=[
 ["falcon","starship","grew","Starship is intended as the successor to SpaceX's Falcon 9 and Falcon Heavy rockets.","SpaceX_Starship"],
 ["falconheavy","starship","grew","Starship is intended as the successor to SpaceX's Falcon 9 and Falcon Heavy rockets.","SpaceX_Starship"],
 ["m6502","bbcmicro","part","It had a 2 MHz MOS Technology 6502 processor.","BBC_Micro"],
-["bbcmicro","arm","made","Acorn's engineers used the BBC Micro as a development platform to simulate their ARM architecture.","BBC_Micro"]
+["bbcmicro","arm","made","Acorn's engineers used the BBC Micro as a development platform to simulate their ARM architecture.","BBC_Micro"],
+["floppy","osborne1","part","The Osborne 1 stored its programs and files on two floppy disk drives.","Osborne_1"],
+["osborne1","laptop","idea","The Osborne 1 is a luggable when set beside later laptop designs such as the Epson HX-20.","Osborne_1"],
+["gui","lisa","idea","The applications and graphical interface of the Xerox Alto shaped what the Lisa could do.","Apple_Lisa"],
+["lisa","mac","grew","Jobs retooled the Macintosh into a graphical computer like the Lisa, with the same processor at a lower price.","Apple_Lisa"],
+["ibmpc","tetris","made","Pajitnov moved Tetris to the IBM PC, which had a better display than his Elektronika 60.","Tetris"],
+["tetris","gameboy","made","Tetris for the Game Boy contributed to the Game Boy's success.","Tetris"],
+["bbcmicro","raspberrypi","idea","The Raspberry Pi's mission was inspired by the aims of the BBC Micro.","Raspberry_Pi"],
+["arm","raspberrypi","part","Most models use a Broadcom chip with an ARM-based processor.","Raspberry_Pi"],
+["web","googlemaps","made","Google turned the program into a web application.","Google_Maps"],
+["gps","googlemaps","part","The mobile versions use GPS for the user's location and turn-by-turn navigation.","Google_Maps"],
+["sms","twitter","idea","Jack Dorsey's idea was for one person to use an SMS service to talk to a small group.","Twitter"],
+["iphone","whatsapp","made","Koum had bought an iPhone, and he and Acton decided to create an app for the App Store.","WhatsApp"],
+["sms","whatsapp","need","The Financial Times wrote that WhatsApp \"has done to SMS on mobile phones what Skype did to international calling on landlines\".","WhatsApp"],
+["bbs","irc","grew","IRC was written to replace a chat program on a bulletin board system called OuluBox.","IRC"],
+["modem","bbs","part","Callers reached a board by modem. The first ran on an early Hayes modem.","Bulletin_board_system"],
+["tv","ceefax","grew","Ceefax sent pages of text to television sets along with the broadcast.","Ceefax"],
+["phone","dtmf","grew","DTMF replaced the pulses of the rotary dial for dialling telephone numbers.","DTMF_signaling"],
+["exchange","strowger","grew","The Strowger switch was the first commercially successful automatic telephone exchange.","Strowger_switch"],
+["telegraph","baudot","grew","Baudot's code was made for his multiplexed telegraph.","Baudot_code"],
+["baudot","teleprinter","idea","The Baudot code was the predecessor of ITA2, the most common teleprinter code before ASCII.","Baudot_code"],
+["morse","heliograph","part","Heliographs generally signalled in Morse code.","Heliograph"],
+["telegraph","pneumatictube","need","Tubes were first used to carry telegrams from telegraph stations to nearby buildings.","Pneumatic_tube"],
+["barcode","rfid","idea","Unlike a barcode, an RFID tag does not need to be in the reader's line of sight.","Radio-frequency_identification"],
+["ic","smartcard","part","A smart card is a plastic card with an integrated circuit chip embedded in it.","Smart_card"],
+["smartcard","gsm","part","Since the 1990s smart cards have been the SIMs used in GSM mobile phones.","Smart_card"],
+["risc","arm","idea","ARM was among the RISC designs that followed the Berkeley and Stanford projects.","Reduced_instruction_set_computer"],
+["iron","suspbridge","part","Finley's bridge was the first iron chain suspension bridge in the Western world.","Suspension_bridge"]
 ].map(([from,to,kind,text,page])=>({from,to,kind,text,src:"https://en.wikipedia.org/wiki/"+page}));
 // the same kinds worded for the page of one invention ("this"), looking back or forward ("it")
 window.KIND_TEXT={

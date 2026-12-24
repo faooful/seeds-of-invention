@@ -9556,5 +9556,345 @@
    "page": "https://commons.wikimedia.org/wiki/File:BBC_Micro_Front_Restored.jpg",
    "file": "bbcmicro.jpg"
   }
+ ],
+ "osborne1": [
+  {
+   "w": 960,
+   "h": 768,
+   "caption": "An early Osborne 1, with its keyboard unclipped from the case.",
+   "date": "8 August 2010",
+   "author": "Bilby",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Osborne_1_open.jpg",
+   "file": "osborne1.jpg"
+  },
+  {
+   "w": 960,
+   "h": 675,
+   "caption": "An Osborne 1 of 1981, showing the five-inch screen between two floppy drives.",
+   "date": "4 August 2009",
+   "author": "Tomislav Medak",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Osborne01.jpg",
+   "file": "osborne1-2.jpg"
+  }
+ ],
+ "lisa": [
+  {
+   "w": 960,
+   "h": 781,
+   "caption": "A Lisa 1 with its twin floppy drives, at the BYTE Shop computer museum.",
+   "date": "23 September 2022",
+   "author": "Timothy Colegrove",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Apple-lisa-1.jpg",
+   "file": "lisa.jpg"
+  },
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A Lisa 2 at the Musée Bolo in Lausanne.",
+   "date": "30 November 2011",
+   "author": "Rama & Musée Bolo",
+   "licence": "CC BY-SA 2.0 fr",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/",
+   "page": "https://commons.wikimedia.org/wiki/File:Apple_Lisa2-IMG_1517.jpg",
+   "file": "lisa-2.jpg"
+  }
+ ],
+ "tetris": [
+  {
+   "w": 741,
+   "h": 1000,
+   "caption": "Alexey Pajitnov, who wrote Tetris.",
+   "date": "January 2008",
+   "author": "Jordi Sabaté",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexey_Pajitnov_January_2008_cropped.jpg",
+   "file": "tetris.jpg"
+  }
+ ],
+ "raspberrypi": [
+  {
+   "w": 960,
+   "h": 717,
+   "caption": "An original Raspberry Pi Model B.",
+   "date": "4 April 2012",
+   "author": "Maiakaat",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Front_of_Raspberry_Pi.jpg",
+   "file": "raspberrypi.jpg"
+  },
+  {
+   "w": 960,
+   "h": 574,
+   "caption": "Raspberry Pi 1, Pi 5, Pi 400, Pico and Zero 2 boards.",
+   "date": "11 March 2024",
+   "author": "SimonWaldherr",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_1%2C_Pi_5%2C_Pi_400%2C_Pico_and_Zero_2_%28cropped%29.jpg",
+   "file": "raspberrypi-2.jpg"
+  }
+ ],
+ "googlemaps": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A camera car used for Google Maps, at Google's campus.",
+   "date": "27 July 2016",
+   "author": "The Pancake of Heaven!",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Google_Maps_Car_at_Googleplex.jpg",
+   "file": "googlemaps.jpg"
+  }
+ ],
+ "twitter": [
+  {
+   "w": 889,
+   "h": 1000,
+   "caption": "Jack Dorsey's sketch for the service that became Twitter.",
+   "date": "24 March 2006",
+   "author": "Jack Dorsey",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Twttr_sketch-Dorsey-2006.jpg",
+   "file": "twitter.jpg"
+  }
+ ],
+ "bbs": [
+  {
+   "w": 960,
+   "h": 457,
+   "caption": "Ward Christensen with CBBS, the first computer bulletin board.",
+   "date": "17 February 2002",
+   "author": "Jscott",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ward_Christensen_and_the_First_BBS.jpg",
+   "file": "bbs.jpg"
+  },
+  {
+   "w": 960,
+   "h": 356,
+   "caption": "A Hayes Smartmodem.",
+   "date": "20 January 2005",
+   "author": "Michael Pereckas",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Hayes_300_Baud_Smartmodem_02.jpg",
+   "file": "bbs-2.jpg"
+  }
+ ],
+ "dtmf": [
+  {
+   "w": 960,
+   "h": 711,
+   "caption": "A Western Electric model 2500 push-button telephone.",
+   "date": "7 August 2016",
+   "author": "Jonathan Mauer",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:AT%26T_push_button_telephone_western_electric_model_2500_dmg_black.jpg",
+   "file": "dtmf.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A Western Electric touch-tone keypad with a fourth column of keys.",
+   "date": "22 May 2002",
+   "author": "Lexlexlex",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:66a3aDTMFpad.jpg",
+   "file": "dtmf-2.jpg"
+  }
+ ],
+ "strowger": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A Strowger switch at Milton Keynes Museum.",
+   "date": "4 October 2015",
+   "author": "KingDaveRa",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Strowger_switch_Milton_Keynes_Museum.jpg",
+   "file": "strowger.jpg"
+  },
+  {
+   "w": 960,
+   "h": 806,
+   "caption": "A stepping switch, or uniselector.",
+   "date": "26 February 2006",
+   "author": "Brock Craft",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Uniselector_Stepper_detail.jpg",
+   "file": "strowger-2.jpg"
+  }
+ ],
+ "baudot": [
+  {
+   "w": 960,
+   "h": 924,
+   "caption": "Émile Baudot's five-key telegraph keyboard.",
+   "date": "25 December 1884",
+   "author": "M. Rothen",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Clavier_Baudot.png",
+   "file": "baudot.jpg"
+  },
+  {
+   "w": 946,
+   "h": 1000,
+   "caption": "The code as drawn in Baudot's US patent of 1888.",
+   "date": "21 August 1888",
+   "author": "Jean Maurice Emile Baudot",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Baudot_Code_-_from_1888_patent.png",
+   "file": "baudot-2.jpg"
+  }
+ ],
+ "heliograph": [
+  {
+   "w": 960,
+   "h": 769,
+   "caption": "British signallers with a heliograph at Helwan, Egypt.",
+   "date": "17 June 1940",
+   "author": "No. 1 Army Film and Photo Section",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:1940_06_17_Heliograph_Helwan_Egypt.jpg",
+   "file": "heliograph.jpg"
+  },
+  {
+   "w": 960,
+   "h": 648,
+   "caption": "An Ottoman heliograph crew at Huj in the First World War.",
+   "date": "1917",
+   "author": "American Colony Jerusalem",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Turkish_heliograph_at_Huj2.jpg",
+   "file": "heliograph-2.jpg"
+  }
+ ],
+ "pneumatictube": [
+  {
+   "w": 960,
+   "h": 976,
+   "caption": "A clerk at a bank of pneumatic tubes in Washington, D.C.",
+   "date": "June 1943",
+   "author": "Esther Bubley",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Washington%2C_D.C._Miss_Helen_Ringwald_works_with_the_pneumatic_tubes.jpg",
+   "file": "pneumatictube.jpg"
+  },
+  {
+   "w": 960,
+   "h": 621,
+   "caption": "Pneumatic mail tube terminals at the General Post Office, New York.",
+   "date": "1926",
+   "author": "Unknown author",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:1926_United_States_Post_Office_pneumatic_mail_tubes_New_York_City_A.jpg",
+   "file": "pneumatictube-2.jpg"
+  }
+ ],
+ "rfid": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "An electronic key card for an RFID lock.",
+   "date": "14 September 2014",
+   "author": "Kavya Manohar",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:RFkey.jpg",
+   "file": "rfid.jpg"
+  },
+  {
+   "w": 667,
+   "h": 1000,
+   "caption": "RFID antennas that read tags on cars entering a gated community.",
+   "date": "26 June 2007",
+   "author": "Larry D. Moore",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:RFID_antenna_2007.jpg",
+   "file": "rfid-2.jpg"
+  }
+ ],
+ "smartcard": [
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "One of Roland Moreno's first smart card prototypes.",
+   "date": "30 August 2015",
+   "author": "User:Bruno Barral",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Prototype_moreno2.jpg",
+   "file": "smartcard.jpg"
+  },
+  {
+   "w": 960,
+   "h": 623,
+   "caption": "The first chip card made by Giesecke & Devrient.",
+   "date": "1979",
+   "author": "Giesecke & Devrient GmbH",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:1979_erste_G%26D-Chipkarte_%288_Kontakte%29.jpg",
+   "file": "smartcard-2.jpg"
+  }
+ ],
+ "risc": [
+  {
+   "w": 960,
+   "h": 970,
+   "caption": "A Sun UltraSPARC, a RISC processor.",
+   "date": "12 September 2008",
+   "author": "Konstantin Lanzet",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:KL_Sun_UltraSparc.jpg",
+   "file": "risc.jpg"
+  }
+ ],
+ "suspbridge": [
+  {
+   "w": 960,
+   "h": 706,
+   "caption": "A plan and view of the chain bridge then being built over the Menai Strait.",
+   "date": "1820",
+   "author": "Unknown author",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:A_plan_%26_view_of_a_chain_bridge_-_erecting_over_the_menai_at_Bangor_Ferry_1820.jpeg",
+   "file": "suspbridge.jpg"
+  },
+  {
+   "w": 960,
+   "h": 946,
+   "caption": "The George Washington Bridge over the Hudson River.",
+   "date": "17 October 2008",
+   "author": "John O'Connell",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:George_Washington_Bridge_from_New_Jersey-edit.jpg",
+   "file": "suspbridge-2.jpg"
+  }
  ]
 }

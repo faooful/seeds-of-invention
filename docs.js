@@ -10570,6 +10570,272 @@ window.MORE={
 "Commons"
 ]
 ],
+"osborne1": [
+[
+"Wikidata record Q1129603",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1129603",
+"Wikidata"
+],
+[
+"Osborne 1",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Osborne_1",
+"Commons"
+]
+],
+"lisa": [
+[
+"Wikidata record Q371482",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q371482",
+"Wikidata"
+],
+[
+"Apple Lisa",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Apple_Lisa",
+"Commons"
+]
+],
+"tetris": [
+[
+"Wikidata record Q71910",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q71910",
+"Wikidata"
+],
+[
+"Tetris",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Tetris",
+"Commons"
+]
+],
+"raspberrypi": [
+[
+"Wikidata record Q245",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q245",
+"Wikidata"
+],
+[
+"Raspberry Pi",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Raspberry_Pi",
+"Commons"
+]
+],
+"googlemaps": [
+[
+"Wikidata record Q12013",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12013",
+"Wikidata"
+],
+[
+"Google Maps",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Google_Maps",
+"Commons"
+]
+],
+"twitter": [
+[
+"Wikidata record Q918",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q918",
+"Wikidata"
+],
+[
+"X (social network)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:X_%28social_network%29",
+"Commons"
+]
+],
+"whatsapp": [
+[
+"Wikidata record Q1049511",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1049511",
+"Wikidata"
+],
+[
+"WhatsApp",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:WhatsApp",
+"Commons"
+]
+],
+"irc": [
+[
+"Wikidata record Q73",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q73",
+"Wikidata"
+],
+[
+"IRC",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:IRC",
+"Commons"
+]
+],
+"bbs": [
+[
+"Wikidata record Q210499",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q210499",
+"Wikidata"
+],
+[
+"Bulletin board systems",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Bulletin_board_systems",
+"Commons"
+]
+],
+"ceefax": [
+[
+"Wikidata record Q1038123",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1038123",
+"Wikidata"
+],
+[
+"Ceefax",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Ceefax",
+"Commons"
+]
+],
+"dtmf": [
+[
+"Wikidata record Q941685",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q941685",
+"Wikidata"
+],
+[
+"Dual-tone multi-frequency signaling",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Dual-tone_multi-frequency_signaling",
+"Commons"
+]
+],
+"strowger": [
+[
+"Wikidata record Q354142",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q354142",
+"Wikidata"
+],
+[
+"Strowger switches",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Strowger_switches",
+"Commons"
+]
+],
+"baudot": [
+[
+"Wikidata record Q753170",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q753170",
+"Wikidata"
+],
+[
+"Baudot code",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Baudot_code",
+"Commons"
+]
+],
+"heliograph": [
+[
+"Wikidata record Q849453",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q849453",
+"Wikidata"
+],
+[
+"Heliographs",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Heliographs",
+"Commons"
+]
+],
+"pneumatictube": [
+[
+"Wikidata record Q1136075",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1136075",
+"Wikidata"
+],
+[
+"Pneumatic tube transport",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Pneumatic_tube_transport",
+"Commons"
+]
+],
+"rfid": [
+[
+"Wikidata record Q104954",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q104954",
+"Wikidata"
+],
+[
+"RFID",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:RFID",
+"Commons"
+]
+],
+"smartcard": [
+[
+"Wikidata record Q41349",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q41349",
+"Wikidata"
+],
+[
+"Smart cards",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Smart_cards",
+"Commons"
+]
+],
+"risc": [
+[
+"Wikidata record Q189376",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q189376",
+"Wikidata"
+],
+[
+"Reduced Instruction Set Computers",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Reduced_Instruction_Set_Computers",
+"Commons"
+]
+],
+"suspbridge": [
+[
+"Wikidata record Q12570",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12570",
+"Wikidata"
+],
+[
+"Suspension bridges",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Suspension_bridges",
+"Commons"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
