@@ -579,6 +579,19 @@ Models were made smaller for the web. three.js in `vendor/` is MIT licensed, cop
 - Clinical thermometer: A clinical thermometer and its case. Seeds of Invention, made for this site.
 - Heparin: A vial of heparin and its chain-like molecule. Seeds of Invention, made for this site.
 - Insulin pump: Arnold Kadish's backpack insulin pump of 1963. Seeds of Invention, made for this site.
+- Apollo 8: Apollo 8 swinging round the Moon. Seeds of Invention, made for this site.
+- Friendship 7: Friendship 7, John Glenn's Mercury capsule. Seeds of Invention, made for this site.
+- First spacewalk: The first spacewalk: Leonov outside Voskhod 2 and its airlock. Seeds of Invention, made for this site.
+- Juno: The Juno probe to Jupiter. Seeds of Invention, made for this site.
+- Tiangong space station: The Tiangong space station. Seeds of Invention, made for this site.
+- Echo 1: Echo 1, the balloon satellite. Seeds of Invention, made for this site.
+- Reber's radio telescope: Grote Reber's dish on its railway wheels, as it stands today. Seeds of Invention, made for this site.
+- Lovell Telescope: The Lovell Telescope at Jodrell Bank. Seeds of Invention, made for this site.
+- Keck telescopes: The Keck telescopes: twin domes and one 36-piece mirror. Seeds of Invention, made for this site.
+- DART: DART about to strike the moonlet Dimorphos. Seeds of Invention, made for this site.
+- Altair 8800: An Altair 8800 with its lid off, as a kit builder saw it. Seeds of Invention, made for this site.
+- BBC Micro: The BBC Micro. Seeds of Invention, made for this site.
+- VisiCalc: VisiCalc: the program disk and the sheet it filled. Seeds of Invention, made for this site.
 - Turbinia: Turbinia, the first steam turbine ship. Seeds of Invention, made for this site.
 - HMS Dreadnought: HMS Dreadnought. Seeds of Invention, made for this site.
 - Cutty Sark: The clipper Cutty Sark. Seeds of Invention, made for this site.
@@ -613,3 +626,6 @@ Models were made smaller for the web. three.js in `vendor/` is MIT licensed, cop
 - Diesel locomotive: The Diesel-Klose-Sulzer locomotive of 1912. Seeds of Invention, made for this site.
 - Seaplane: Henri Fabre's Hydravion on its floats. Seeds of Invention, made for this site.
 - Ejection seat: An early ejection seat riding up its rails. Seeds of Invention, made for this site.
+- X-15: The X-15 rocket plane. Seeds of Invention, made for this site.
+- Buran: The Soviet space shuttle Buran. Seeds of Invention, made for this site.
+- Starship: Starship on its Super Heavy booster. Seeds of Invention, made for this site.
