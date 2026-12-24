@@ -2,10 +2,12 @@
 // The 3D code (the 3d folder) is only fetched the first time a model is wanted. Until it is ready a still picture stands in.
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
-const SHORT={scan:"3D scan of the object",nasa:"3D model by NASA",built:"Built from a photo, not a scan"};
-const KIND={scan:"3D scan of the real object",nasa:"3D model by NASA",built:"Built here from a photo, not a scan"};
+const SHORT={scan:"3D scan of the object",nasa:"3D model by NASA",built:"Simplified model, not a scan"};
+const KIND={scan:"3D scan of the real object",nasa:"3D model by NASA",built:"Simplified model made for this site, not a scan"};
 let viewer=null;const load=()=>viewer??=import("./3d/viewer.js").catch(()=>{viewer=null;return null});
-const still=id=>`<img src="3d/stills/${id}.webp" alt="" draggable="false">`;
+const still=id=>MODELS[id].kind==="built"?"":`<img src="3d/stills/${id}.webp" alt="" draggable="false">`;
+// once the page has settled, fetch the 3D code without running it, so the first model comes quickly
+addEventListener("load",()=>setTimeout(()=>{for(const f of["vendor/three.module.min.js","viewer.js","kit.js"]){const l=document.createElement("link");l.rel="modulepreload";l.href="3d/"+f;document.head.append(l)}},2500));
 const peek=document.createElement("div");peek.id="peek";peek.hidden=true;peek.setAttribute("aria-hidden","true");
 document.body.append(peek);
 const card=document.getElementById("card"),byId=Object.fromEntries(NODES.map(n=>[n.id,n]));

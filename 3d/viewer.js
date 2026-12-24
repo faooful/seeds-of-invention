@@ -3,6 +3,9 @@ import * as T from "three";
 import {GLTFLoader} from "./vendor/GLTFLoader.js";
 import {RoomEnvironment} from "./vendor/RoomEnvironment.js";
 import {built} from "./built.js";
+import {make} from "./kit.js";
+// made/index.js says which file each hand-built model is in; only that file is fetched
+let where=null;const made=async id=>{const file=(where??=(await import("./made/index.js")).default)[id];return file&&make((await import(`./made/${file}.js`)).default[id][1])};
 const gl=new T.WebGLRenderer({alpha:true,antialias:true,powerPreference:"low-power"});
 gl.setPixelRatio(Math.min(devicePixelRatio||1,2));gl.toneMapping=T.NeutralToneMapping;gl.toneMappingExposure=1.05;
 const canvas=gl.domElement,scene=new T.Scene(),eye=new T.PerspectiveCamera(26,1,.1,50),stand=new T.Group(),lean=new T.Group();
@@ -17,7 +20,7 @@ const fit=(o,turn)=>{if(turn){const t=new T.Group();t.add(o);t.rotation.set(...t
  wrap.updateMatrixWorld(true);let r=0;const p=new T.Vector3();o.traverse(m=>{const a=m.geometry?.attributes.position;if(a)for(let i=0;i<a.count;i+=3)r=Math.max(r,Math.hypot((p.fromBufferAttribute(a,i).applyMatrix4(m.matrixWorld)).x,p.z))});
  wrap.userData={half:[r,size.y/2]};return wrap};
 const get=id=>{let p=kept.get(id);if(p){kept.delete(id);kept.set(id,p);return p}
- p=(built[id]?Promise.resolve(built[id]()):loader.loadAsync(new URL(`models/${id}.glb`,import.meta.url).href).then(g=>{const s=g.scene;s.traverse(m=>{if(!m.isMesh)return;if(!m.geometry.attributes.normal)m.material.flatShading=true;m.material.side=T.DoubleSide;const k=window.MODELS?.[id]?.shade;if(k&&!m.material.userData.k){m.material.userData.k=k;m.material.color.multiplyScalar(k)}});return s})).then(o=>fit(o,window.MODELS?.[id]?.turn));
+ p=(built[id]?Promise.resolve(built[id]()):window.MODELS?.[id]?.kind==="built"?made(id):loader.loadAsync(new URL(`models/${id}.glb`,import.meta.url).href).then(g=>{const s=g.scene;s.traverse(m=>{if(!m.isMesh)return;if(!m.geometry.attributes.normal)m.material.flatShading=true;m.material.side=T.DoubleSide;const k=window.MODELS?.[id]?.shade;if(k&&!m.material.userData.k){m.material.userData.k=k;m.material.color.multiplyScalar(k)}});return s})).then(o=>fit(o,window.MODELS?.[id]?.turn));
  kept.set(id,p);p.catch(()=>kept.delete(id));
  while(kept.size>KEEP){const[old,q]=kept.entries().next().value;kept.delete(old);q.then(free,()=>{})}
  return p};
@@ -35,6 +38,7 @@ export const show=async(id,el,m={})=>{now=id;const o=await get(id);if(now!==id||
  stand.clear();stand.add(o);if(shown!==id){[yaw,pitch]=(m.tilt||[-35,14]).map(d=>d*Math.PI/180);spin=true}shown=id;W=0;size(el);canvas.setAttribute("aria-label",(m.what||"")+", 3D model. Arrow keys turn it.");canvas.parentNode?.classList.remove("live");el.append(canvas);draw();el.classList.add("live");wake();return true};
 export const hide=()=>{now=shown=null;cancelAnimationFrame(run);run=0;canvas.parentNode?.classList.remove("live");canvas.remove()};
 export const still=(id,m,w,h)=>get(id).then(o=>{cancelAnimationFrame(run);run=0;stand.clear();stand.add(o);[yaw,pitch]=(m.tilt||[-35,14]).map(d=>d*Math.PI/180);W=w;H=h;gl.setPixelRatio(1);gl.setSize(w,h,false);draw();return canvas.toDataURL("image/png")});
+export const shoot=(o,w,h,tilt)=>{cancelAnimationFrame(run);run=0;stand.clear();stand.add(fit(o));[yaw,pitch]=(tilt||[-35,14]).map(d=>d*Math.PI/180);W=w;H=h;gl.setPixelRatio(1);gl.setSize(w,h,false);draw();return canvas.toDataURL("image/png")};
 export const cost=(n=60)=>{const t=performance.now();for(let i=0;i<n;i++){yaw+=.01;draw()}return(performance.now()-t)/n};
 export const info=()=>({yaw,calls:gl.info.render.calls,tris:gl.info.render.triangles,geos:gl.info.memory.geometries,running:!!run});
 // turn it by hand

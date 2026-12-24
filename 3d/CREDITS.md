@@ -28,3 +28,282 @@ Models were made smaller for the web. three.js in `vendor/` is MIT licensed, cop
 - Light bulb: An Edison lamp of 1880. Seeds of Invention, made for this site.
 - Abacus: A Russian abacus, a schoty. Seeds of Invention, made for this site.
 - Penny-farthing: The Ariel, from a period advertisement. Seeds of Invention, made for this site.
+- Electromagnet: William Sturgeon's horseshoe electromagnet holding up iron. Seeds of Invention, made for this site.
+- Geissler tube: A Geissler tube glowing on its stand. Seeds of Invention, made for this site.
+- Mercury vacuum pump: Hermann Sprengel's mercury pump. Seeds of Invention, made for this site.
+- Crookes tube: A Crookes tube with its Maltese cross. Seeds of Invention, made for this site.
+- Cathode-ray tube: Karl Ferdinand Braun's cathode-ray tube. Seeds of Invention, made for this site.
+- Vacuum-tube diode: John Ambrose Fleming's diode valve. Seeds of Invention, made for this site.
+- Triode: Lee de Forest's Audion, the first triode. Seeds of Invention, made for this site.
+- Cavity magnetron: A cavity magnetron, opened to show its cavities. Seeds of Invention, made for this site.
+- Microwave oven: An early countertop microwave oven. Seeds of Invention, made for this site.
+- Transistor: The first point-contact transistor. Seeds of Invention, made for this site.
+- Integrated circuit: Jack Kilby's first integrated circuit. Seeds of Invention, made for this site.
+- Leyden jar: A Leyden jar. Seeds of Invention, made for this site.
+- Arc lamp: Carbon arc lamp. Seeds of Invention, made for this site.
+- Dynamo: Hippolyte Pixii's hand-turned dynamo. Seeds of Invention, made for this site.
+- Lead-acid battery: Gaston Planté's lead-acid battery. Seeds of Invention, made for this site.
+- Power station: An early electric power station. Seeds of Invention, made for this site.
+- Transformer: A closed-core transformer from 1885. Seeds of Invention, made for this site.
+- Dry cell battery: A dry cell battery. Seeds of Invention, made for this site.
+- Induction motor: Nikola Tesla's induction motor. Seeds of Invention, made for this site.
+- Quartz clock: The ring of quartz that kept time in the first quartz clock. Seeds of Invention, made for this site.
+- Fluorescent lamp: Fluorescent tubes in their fitting. Seeds of Invention, made for this site.
+- Solar cell: The Bell Labs solar battery. Seeds of Invention, made for this site.
+- MOSFET: A MOSFET, cut open: gate, oxide and silicon. Seeds of Invention, made for this site.
+- LED: A red light-emitting diode. Seeds of Invention, made for this site.
+- Liquid-crystal display: A digital watch with a liquid-crystal display. Seeds of Invention, made for this site.
+- Lithium-ion battery: Lithium-ion cells and a phone battery. Seeds of Invention, made for this site.
+- Nuclear reactor: Chicago Pile-1, the first nuclear reactor. Seeds of Invention, made for this site.
+- Lightning rod: A house protected by a lightning rod. Seeds of Invention, made for this site.
+- Wind turbine: Charles Brush's 1888 windmill dynamo. Seeds of Invention, made for this site.
+- Vacuum cleaner: An early cylinder vacuum cleaner. Seeds of Invention, made for this site.
+- Air conditioning: A window air conditioner. Seeds of Invention, made for this site.
+- Electric washing machine: An early electric washing machine with a wringer. Seeds of Invention, made for this site.
+- Geiger counter: A Geiger counter. Seeds of Invention, made for this site.
+- Cyclotron: Ernest Lawrence's cyclotron, with its two D-shaped halves. Seeds of Invention, made for this site.
+- Nuclear power station: The first nuclear plant to feed a power grid: reactor hall, towers and lines. Seeds of Invention, made for this site.
+- Hydroelectric power: A dam with its power house. Seeds of Invention, made for this site.
+- Theremin: A theremin, played by moving your hands near it. Seeds of Invention, made for this site.
+- Niagara Falls power plant: One of the great generators at Niagara Falls. Seeds of Invention, made for this site.
+- Tesla coil: A Tesla coil throwing sparks. Seeds of Invention, made for this site.
+- Windmill governor: A windmill governor: spinning weights that set the gap between the stones. Seeds of Invention, made for this site.
+- Newcomen engine: Thomas Newcomen's beam engine. Seeds of Invention, made for this site.
+- Watt steam engine: James Watt's engine with its flywheel and governor. Seeds of Invention, made for this site.
+- Steam locomotive: Richard Trevithick's steam locomotive. Seeds of Invention, made for this site.
+- Four-stroke engine: Nikolaus Otto's four-stroke engine. Seeds of Invention, made for this site.
+- Safety bicycle: John Starley's Rover safety bicycle. Seeds of Invention, made for this site.
+- Motor car: Karl Benz's Patent Motor Car. Seeds of Invention, made for this site.
+- Water wheel: An overshot water wheel turning a mill. Seeds of Invention, made for this site.
+- Aeolipile: Hero of Alexandria's aeolipile. Seeds of Invention, made for this site.
+- Windmill: A wooden post mill. Seeds of Invention, made for this site.
+- Gunpowder rocket: A Chinese fire arrow, a gunpowder rocket on a stick. Seeds of Invention, made for this site.
+- Savery's steam pump: Thomas Savery's steam pump, the Miner's Friend. Seeds of Invention, made for this site.
+- Hot air balloon: The Montgolfier balloon. Seeds of Invention, made for this site.
+- Steamboat: Robert Fulton's steamboat. Seeds of Invention, made for this site.
+- Running machine: Karl von Drais's running machine. Seeds of Invention, made for this site.
+- Wind tunnel: A wind tunnel with a model wing inside. Seeds of Invention, made for this site.
+- Steam turbine: A steam turbine rotor in the lower half of its casing. Seeds of Invention, made for this site.
+- Lilienthal's gliders: Otto Lilienthal's glider. Seeds of Invention, made for this site.
+- Liquid-fuel rocket: Robert Goddard's 1926 liquid-fuel rocket in its launch frame. Seeds of Invention, made for this site.
+- Helicopter: Igor Sikorsky's VS-300 helicopter. Seeds of Invention, made for this site.
+- Jet engine: Frank Whittle's jet engine, cut to show the shaft. Seeds of Invention, made for this site.
+- V-2 rocket: A V-2 rocket on its launch table. Seeds of Invention, made for this site.
+- Diesel engine: Rudolf Diesel's engine. Seeds of Invention, made for this site.
+- Sail: An early Egyptian reed boat under a square sail. Seeds of Invention, made for this site.
+- Kite: A diamond kite with a tail. Seeds of Invention, made for this site.
+- Archimedes' screw: Archimedes' screw lifting water. Seeds of Invention, made for this site.
+- Parachute: An early parachute with its basket. Seeds of Invention, made for this site.
+- Ship's propeller: A bronze ship's propeller. Seeds of Invention, made for this site.
+- Underground railway: An early underground train in its brick tunnel. Seeds of Invention, made for this site.
+- Atomic bomb: Little Boy, the first atomic bomb used in war. Seeds of Invention, made for this site.
+- Bullet train: The first bullet train, Series 0. Seeds of Invention, made for this site.
+- Camera drone: A camera drone. Seeds of Invention, made for this site.
+- Reusable rocket: A Falcon 9 booster landing on its legs. Seeds of Invention, made for this site.
+- Chariot: A two-wheeled war chariot. Seeds of Invention, made for this site.
+- Submarine: John Holland's submarine. Seeds of Invention, made for this site.
+- Tank: A British Mark I tank. Seeds of Invention, made for this site.
+- Traffic light: A gas-lit traffic signal with semaphore arms. Seeds of Invention, made for this site.
+- Jet airliner: The de Havilland Comet. Seeds of Invention, made for this site.
+- Zeppelin: The first Zeppelin airship, LZ 1. Seeds of Invention, made for this site.
+- Motorcycle: Daimler's riding car, the first petrol motorcycle. Seeds of Invention, made for this site.
+- Three-point seat belt: A car seat with a three-point belt. Seeds of Invention, made for this site.
+- Nuclear submarine: USS Nautilus, the first nuclear submarine. Seeds of Invention, made for this site.
+- Stephenson's Rocket: Stephenson's Rocket. Seeds of Invention, made for this site.
+- Tesla Roadster: The first Tesla Roadster. Seeds of Invention, made for this site.
+- Electric tram: An early electric tram. Seeds of Invention, made for this site.
+- Ford Model T: A Ford Model T. Seeds of Invention, made for this site.
+- Boeing 747: A Boeing 747. Seeds of Invention, made for this site.
+- Concorde: Concorde. Seeds of Invention, made for this site.
+- SS Great Britain: Isambard Kingdom Brunel's SS Great Britain. Seeds of Invention, made for this site.
+- Stirling engine: Robert Stirling's hot-air engine. Seeds of Invention, made for this site.
+- Cugnot's steam wagon: Nicolas-Joseph Cugnot's steam wagon. Seeds of Invention, made for this site.
+- Tokamak: A tokamak: a ring of plasma held by magnets. Seeds of Invention, made for this site.
+- Drake's oil well: Edwin Drake's oil well. Seeds of Invention, made for this site.
+- Escalator: An escalator. Seeds of Invention, made for this site.
+- Stanley, the self-driving car: Stanley, the self-driving car that won the 2005 desert race. Seeds of Invention, made for this site.
+- Toyota Prius: The first Toyota Prius. Seeds of Invention, made for this site.
+- Maglev train: A maglev train floating over its track. Seeds of Invention, made for this site.
+- Catalytic converter: A catalytic converter, cut open to its honeycomb. Seeds of Invention, made for this site.
+- Airbag: An airbag bursting from a steering wheel. Seeds of Invention, made for this site.
+- Cable car: A San Francisco cable car. Seeds of Invention, made for this site.
+- Canned food: A tin can of preserved food. Seeds of Invention, made for this site.
+- Ammonia from air: A high-pressure ammonia reactor. Seeds of Invention, made for this site.
+- Tractor: An early petrol tractor. Seeds of Invention, made for this site.
+- Mechanical reaper: A horse-drawn reaper. Seeds of Invention, made for this site.
+- Electric fridge: An early electric refrigerator with its machinery on top. Seeds of Invention, made for this site.
+- Frozen food: A carton of frozen peas. Seeds of Invention, made for this site.
+- Pasteurisation: A swan-neck flask like the ones Louis Pasteur used. Seeds of Invention, made for this site.
+- Bread: A round loaf. Seeds of Invention, made for this site.
+- Farming: A sickle and ears of wheat. Seeds of Invention, made for this site.
+- Beer: A mug of beer. Seeds of Invention, made for this site.
+- Irrigation: A shaduf, the lever used to lift water into channels. Seeds of Invention, made for this site.
+- Horse collar: A padded horse collar. Seeds of Invention, made for this site.
+- Pressure cooker: Papin's steam digester, an early pressure cooker. Seeds of Invention, made for this site.
+- Seed drill: A horse-drawn seed drill. Seeds of Invention, made for this site.
+- Tea bag: A tea bag on its string. Seeds of Invention, made for this site.
+- Supermarket: A shopping trolley. Seeds of Invention, made for this site.
+- Sliced bread: A sliced loaf. Seeds of Invention, made for this site.
+- Combine harvester: A combine harvester. Seeds of Invention, made for this site.
+- Tetra Pak carton: The first Tetra Pak carton, a four-sided milk pack. Seeds of Invention, made for this site.
+- Refrigerator car: A railway refrigerator car, with ice hatches in the roof. Seeds of Invention, made for this site.
+- Spectacles: Rivet spectacles, the earliest kind. Seeds of Invention, made for this site.
+- Telescope: Galileo's telescope on a stand. Seeds of Invention, made for this site.
+- Compound microscope: An early compound microscope with its tripod. Seeds of Invention, made for this site.
+- Radar: The wooden mast and wires of an early radar station. Seeds of Invention, made for this site.
+- Maser: The ammonia maser: a beam, focusing rods and a copper cavity. Seeds of Invention, made for this site.
+- Atomic clock: The first caesium atomic clock. Seeds of Invention, made for this site.
+- Sputnik 1: Sputnik 1. Seeds of Invention, made for this site.
+- Laser: Theodore Maiman's ruby laser. Seeds of Invention, made for this site.
+- Transit satellites: A Transit navigation satellite. Seeds of Invention, made for this site.
+- GPS: A GPS satellite. Seeds of Invention, made for this site.
+- Camera obscura: A box camera obscura casting an upside-down tree. Seeds of Invention, made for this site.
+- Daguerreotype: A daguerreotype in its case and the camera that took it. Seeds of Invention, made for this site.
+- Calotype: A calotype: the paper negative and its print. Seeds of Invention, made for this site.
+- Kodak camera: George Eastman's Kodak box camera, 1888. Seeds of Invention, made for this site.
+- CCD image sensor: A CCD image sensor. Seeds of Invention, made for this site.
+- Optical fibre: An optical fibre cable, stripped to its glowing cores. Seeds of Invention, made for this site.
+- Digital camera: Steven Sasson's 1975 digital camera. Seeds of Invention, made for this site.
+- Marine chronometer: John Harrison's marine timekeeper H4. Seeds of Invention, made for this site.
+- Compass: A Chinese floating compass. Seeds of Invention, made for this site.
+- Spectroscope: Joseph von Fraunhofer's spectroscope, splitting light with a prism. Seeds of Invention, made for this site.
+- Electron microscope: Ernst Ruska's electron microscope. Seeds of Invention, made for this site.
+- Hologram: A hologram lifting out of its plate. Seeds of Invention, made for this site.
+- Sonar: Paul Langevin's kind of quartz sonar, pinging a submarine. Seeds of Invention, made for this site.
+- Gas lighting: A gas street lamp. Seeds of Invention, made for this site.
+- Radio telescope: Grote Reber's backyard dish. Seeds of Invention, made for this site.
+- Instant camera: A folding instant camera with its print. Seeds of Invention, made for this site.
+- Weather satellite: TIROS-1, the first weather satellite. Seeds of Invention, made for this site.
+- Electronic paper: An e-reader with an electronic paper page. Seeds of Invention, made for this site.
+- Fresnel lens: A Fresnel lens from a lighthouse. Seeds of Invention, made for this site.
+- Neon lighting: A neon sign. Seeds of Invention, made for this site.
+- Blue LED: A blue LED glowing on its chip. Seeds of Invention, made for this site.
+- Mars rover Sojourner: Sojourner, the first rover on Mars. Seeds of Invention, made for this site.
+- Vostok 1: Vostok 1, Yuri Gagarin's spacecraft. Seeds of Invention, made for this site.
+- R-7 rocket: The R-7 rocket that launched Sputnik. Seeds of Invention, made for this site.
+- Kodachrome: Kodachrome slides and a film can. Seeds of Invention, made for this site.
+- Salyut 1: Salyut 1, the first space station. Seeds of Invention, made for this site.
+- LaserDisc: A LaserDisc player and disc. Seeds of Invention, made for this site.
+- X-ray crystallography: X-ray crystallography: a crystal and the spots it casts. Seeds of Invention, made for this site.
+- Soyuz: The Soyuz spacecraft. Seeds of Invention, made for this site.
+- Blu-ray: A Blu-ray disc read by a violet laser. Seeds of Invention, made for this site.
+- LIGO: LIGO: two long arms at a right angle. Seeds of Invention, made for this site.
+- Event Horizon Telescope: The black hole seen by the Event Horizon Telescope, above one of its dishes. Seeds of Invention, made for this site.
+- Crew Dragon: Crew Dragon. Seeds of Invention, made for this site.
+- Curiosity rover: The Curiosity rover. Seeds of Invention, made for this site.
+- Reflecting telescope: Isaac Newton's reflecting telescope. Seeds of Invention, made for this site.
+- Magic lantern: A magic lantern with a glass slide. Seeds of Invention, made for this site.
+- Wet-plate photography: A wet-plate camera with its glass plate. Seeds of Invention, made for this site.
+- Dry-plate photography: A box of gelatine dry plates. Seeds of Invention, made for this site.
+- Technicolor: A Technicolor camera and its three strips of film. Seeds of Invention, made for this site.
+- Large Hadron Collider: A slice of the Large Hadron Collider's tunnel and magnet. Seeds of Invention, made for this site.
+- Cloud chamber: A cloud chamber with particle trails. Seeds of Invention, made for this site.
+- Bubble chamber: Donald Glaser's bubble chamber. Seeds of Invention, made for this site.
+- Luna 3: Luna 3, which photographed the far side of the Moon. Seeds of Invention, made for this site.
+- Lunokhod 1: Lunokhod 1, the first rover on the Moon. Seeds of Invention, made for this site.
+- Mariner 4: Mariner 4, which took the first close pictures of Mars. Seeds of Invention, made for this site.
+- Viking 1: The Viking 1 lander on Mars. Seeds of Invention, made for this site.
+- Venera 7: Venera 7, which sent signals from the surface of Venus. Seeds of Invention, made for this site.
+- Gas mantle: A gas mantle glowing in its glass. Seeds of Invention, made for this site.
+- Kerosene lamp: A kerosene lamp. Seeds of Invention, made for this site.
+- Pioneer 10: Pioneer 10. Seeds of Invention, made for this site.
+- Kepler space telescope: The Kepler space telescope. Seeds of Invention, made for this site.
+- Rosetta and Philae: Rosetta, with the Philae lander on the comet. Seeds of Invention, made for this site.
+- Ingenuity Mars helicopter: Ingenuity, the helicopter that flew on Mars. Seeds of Invention, made for this site.
+- Apollo 11: The Apollo 11 command and service modules. Seeds of Invention, made for this site.
+- Arecibo Telescope: The Arecibo radio telescope in its hollow. Seeds of Invention, made for this site.
+- The game of Go: A Go board with black and white stones. Seeds of Invention, made for this site.
+- Screw press: A wooden screw press. Seeds of Invention, made for this site.
+- Movable type: Movable type set in a frame. Seeds of Invention, made for this site.
+- Printing press: A wooden printing press like the ones Gutenberg's trade used. Seeds of Invention, made for this site.
+- Paper-tape loom: A loom steered by a punched paper tape. Seeds of Invention, made for this site.
+- Cannon-boring machine: A cannon-boring machine. Seeds of Invention, made for this site.
+- Jacquard loom: A Jacquard loom with its chain of punched cards. Seeds of Invention, made for this site.
+- Mauveine: A bottle of mauveine dye and a dyed silk skein. Seeds of Invention, made for this site.
+- Disassembly line: Meat carried past the workers on an overhead rail. Seeds of Invention, made for this site.
+- Celluloid: Celluloid billiard balls and a comb. Seeds of Invention, made for this site.
+- Moving assembly line: A car chassis moving along an assembly line. Seeds of Invention, made for this site.
+- Control of fire: A campfire. Seeds of Invention, made for this site.
+- Copper smelting: A small copper furnace with bellows and a poured ingot. Seeds of Invention, made for this site.
+- Loom: An upright loom with hanging weights. Seeds of Invention, made for this site.
+- Glass: An Egyptian core-formed glass bottle. Seeds of Invention, made for this site.
+- Wheel: A solid wooden cart wheel made of three planks. Seeds of Invention, made for this site.
+- Iron bloomery: A clay bloomery furnace and a bloom of iron. Seeds of Invention, made for this site.
+- Lathe: A pole lathe. Seeds of Invention, made for this site.
+- Blast furnace: A blast furnace. Seeds of Invention, made for this site.
+- Paper: A sheet of paper lifted on its mould from the vat. Seeds of Invention, made for this site.
+- Woodblock printing: A carved wooden printing block and its print. Seeds of Invention, made for this site.
+- Gunpowder: A keg of gunpowder with sulphur, saltpetre and charcoal. Seeds of Invention, made for this site.
+- Spinning wheel: A spinning wheel. Seeds of Invention, made for this site.
+- Cannon: An early bronze hand cannon. Seeds of Invention, made for this site.
+- Spinning jenny: A spinning jenny with its row of spindles. Seeds of Invention, made for this site.
+- Water frame: A water-powered spinning frame. Seeds of Invention, made for this site.
+- Lithography: A lithographic stone and the print taken from it. Seeds of Invention, made for this site.
+- Screw-cutting lathe: Henry Maudslay's kind of screw-cutting lathe. Seeds of Invention, made for this site.
+- Interchangeable parts: A musket lock laid out in matching parts. Seeds of Invention, made for this site.
+- Portland cement: A sack of Portland cement, a trowel and a set block. Seeds of Invention, made for this site.
+- Vulcanised rubber: A pair of vulcanised rubber boots. Seeds of Invention, made for this site.
+- Sewing machine: A Singer-type sewing machine. Seeds of Invention, made for this site.
+- Safety elevator: Elisha Otis showing his safety lift: a platform held by toothed rails. Seeds of Invention, made for this site.
+- Reinforced concrete: Reinforced concrete cut away to show the steel bars. Seeds of Invention, made for this site.
+- Bessemer steel: A Bessemer converter tipping out steel. Seeds of Invention, made for this site.
+- Dynamite: A bundle of dynamite sticks with a fuse. Seeds of Invention, made for this site.
+- Skyscraper: The Home Insurance Building, Chicago, 1885. Seeds of Invention, made for this site.
+- Linotype machine: A Linotype machine. Seeds of Invention, made for this site.
+- Air-filled tyre: An air-filled bicycle tyre. Seeds of Invention, made for this site.
+- Polyethylene: Polythene bottle, bag and a chain of its molecule. Seeds of Invention, made for this site.
+- Xerography: The Xerox 914 office copier. Seeds of Invention, made for this site.
+- Shipping container: A shipping container. Seeds of Invention, made for this site.
+- Chip photolithography: A patterned silicon wafer beneath its glass mask. Seeds of Invention, made for this site.
+- Industrial robot: Unimate, the first industrial robot arm. Seeds of Invention, made for this site.
+- Laser printer: An office laser printer. Seeds of Invention, made for this site.
+- 3D printer: A 3D printer building a small boat. Seeds of Invention, made for this site.
+- Cotton gin: A hand-cranked cotton gin. Seeds of Invention, made for this site.
+- Nylon: A pair of nylon stockings. Seeds of Invention, made for this site.
+- Bakelite: A Bakelite telephone. Seeds of Invention, made for this site.
+- Friction match: A box of friction matches. Seeds of Invention, made for this site.
+- Water clock: An Egyptian water clock, marked with hours inside. Seeds of Invention, made for this site.
+- Mechanical clock: An iron tower clock with its foliot and weight. Seeds of Invention, made for this site.
+- Pendulum clock: A pendulum clock. Seeds of Invention, made for this site.
+- Bow and arrow: A wooden bow and flint-tipped arrows. Seeds of Invention, made for this site.
+- Brick: A stack of bricks. Seeds of Invention, made for this site.
+- Silk: Silkworm cocoons on mulberry leaves and a reel of thread. Seeds of Invention, made for this site.
+- Coins: Lydian coins of electrum. Seeds of Invention, made for this site.
+- Crane: A Greek lifting crane. Seeds of Invention, made for this site.
+- Roman aqueduct: A length of Roman aqueduct. Seeds of Invention, made for this site.
+- Roman concrete: The concrete dome of the Pantheon, cut to a model. Seeds of Invention, made for this site.
+- Glassblowing: A glassblower's pipe with a hot bubble of glass. Seeds of Invention, made for this site.
+- Distillation: An alembic still. Seeds of Invention, made for this site.
+- Paper money: Song dynasty paper money with copper coins. Seeds of Invention, made for this site.
+- Barometer: Torricelli's mercury barometer. Seeds of Invention, made for this site.
+- Vacuum pump: An air pump with a glass globe. Seeds of Invention, made for this site.
+- Barbed wire: Three strands of barbed wire on wooden posts. Seeds of Invention, made for this site.
+- Cheap aluminium: Aluminium ingots, a drinks can and foil. Seeds of Invention, made for this site.
+- Zip fastener: A zip fastener, half open. Seeds of Invention, made for this site.
+- Stainless steel: Stainless steel knife, fork and spoon. Seeds of Invention, made for this site.
+- Teflon: A non-stick frying pan with a fried egg. Seeds of Invention, made for this site.
+- Velcro: Velcro magnified: hooks on one side, loops on the other. Seeds of Invention, made for this site.
+- Kevlar: A bulletproof vest of woven Kevlar. Seeds of Invention, made for this site.
+- Stirrup: A pair of iron stirrups on leather straps. Seeds of Invention, made for this site.
+- Crossbow: A Chinese crossbow with its bronze trigger. Seeds of Invention, made for this site.
+- Wheelbarrow: A Chinese wheelbarrow with one big central wheel. Seeds of Invention, made for this site.
+- Maxim gun: A Maxim machine gun on its wheeled mount. Seeds of Invention, made for this site.
+- Dishwasher: Josephine Cochrane's crank-driven dishwashing machine. Seeds of Invention, made for this site.
+- Bunsen burner: A Bunsen burner. Seeds of Invention, made for this site.
+- Tunnelling shield: Marc Brunel's tunnelling shield, with a miner in each cell. Seeds of Invention, made for this site.
+- Bramah lock: The Bramah lock and its tube-shaped key. Seeds of Invention, made for this site.
+- Vacuum flask: A vacuum flask with its cup. Seeds of Invention, made for this site.
+- Steam hammer: James Nasmyth's steam hammer. Seeds of Invention, made for this site.
+- Flying shuttle: John Kay's flying shuttle. Seeds of Invention, made for this site.
+- Spinning mule: A spinning mule with its moving carriage. Seeds of Invention, made for this site.
+- Power loom: A power loom weaving cloth. Seeds of Invention, made for this site.
+- Coke-fired ironmaking: Coke, limestone and the iron pot cast at Coalbrookdale. Seeds of Invention, made for this site.
+- Puddling furnace: A puddling furnace, stirred through its door. Seeds of Invention, made for this site.
+- Open-hearth furnace: An open-hearth furnace, cut open. Seeds of Invention, made for this site.
+- Crucible steel: Steel poured from a clay crucible. Seeds of Invention, made for this site.
+- Viscose rayon: Viscose threads drawn from a spinneret. Seeds of Invention, made for this site.
+- Float glass: Glass floating flat on a bath of molten tin. Seeds of Invention, made for this site.
+- Arc welding: Arc welding: a rod, a spark and a welder's mask. Seeds of Invention, made for this site.
+- Synthetic rubber: A tyre and a bale of synthetic rubber. Seeds of Invention, made for this site.
+- PVC: PVC pipes and a vinyl record. Seeds of Invention, made for this site.
+- Laminated glass: Laminated glass, cracked but held together. Seeds of Invention, made for this site.
