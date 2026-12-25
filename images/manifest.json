@@ -47078,6 +47078,19 @@
    "file": "concretemixer.jpg"
   }
  ],
+ "ambulance": [
+  {
+   "w": 960,
+   "h": 598,
+   "caption": "A hand-pulled hospital ambulance, from a drawing by Horace Swete.",
+   "date": "",
+   "author": "Horace Swete, Wellcome Collection",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Wrington_Cottage_Hospital_Ambulance._Wellcome_L0001298.jpg",
+   "file": "ambulance.jpg"
+  }
+ ],
  "blackboard": [
   {
    "w": 960,
@@ -47297,6 +47310,721 @@
    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
    "page": "https://commons.wikimedia.org/wiki/File:Trampoline_with_enclosure.jpg",
    "file": "trampoline.jpg"
+  }
+ ],
+ "ammeter": [
+  {
+   "w": 923,
+   "h": 1000,
+   "caption": "A classroom ammeter from the early 1900s, made with its workings on show.",
+   "date": "2008-08-25",
+   "author": "Hannes Grobe",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Amperemeter_hg.jpg",
+   "file": "ammeter.jpg"
+  }
+ ],
+ "anemometer": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A modern model of a wind meter by Leonardo da Vinci, shown in Warsaw.",
+   "date": "",
+   "author": "User:Brandmeister (Togrul Safarov)",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Leonardo%27s_anemometer.jpg",
+   "file": "anemometer.jpg"
+  }
+ ],
+ "butylrubber": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "Gloves made of butyl rubber.",
+   "date": "2011-03-19",
+   "author": "MatChem121",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Butyl_rubber_gloves.JPG",
+   "file": "butylrubber.jpg"
+  }
+ ],
+ "carkey": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "German car keys of the 1970s and 1980s.",
+   "date": "",
+   "author": "Deutschlandmuseum Berlin",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Autoschl%C3%BCssel_Deutschlandmuseum_Berlin%2C_CC_BY-SA_4.0.jpg",
+   "file": "carkey.jpg"
+  }
+ ],
+ "anglegrinder": [
+  {
+   "w": 960,
+   "h": 576,
+   "caption": "An angle grinder.",
+   "date": "",
+   "author": "soulfish",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:AngleGrinder.jpg",
+   "file": "anglegrinder.jpg"
+  }
+ ],
+ "catheter": [
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "Roman catheters in the British Museum.",
+   "date": "2018-03-09",
+   "author": "Mikael Häggström , M.D. Author info - Reusing images - Conflicts of interest: None Mikael Häggström , M.D.",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Roman_catheters.jpg",
+   "file": "catheter.jpg"
+  }
+ ],
+ "antiserum": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Blood plasma given by people who had recovered from COVID-19, a later use of the same idea.",
+   "date": "2020-12-21",
+   "author": "Whoisjohngalt",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Convalescent_plasma_collected_during_COVID-19_pandemic.jpg",
+   "file": "antiserum.jpg"
+  }
+ ],
+ "bandsaw": [
+  {
+   "w": 960,
+   "h": 744,
+   "caption": "A bandsaw of 1911 that could drive itself from job to job.",
+   "date": "2008-08-26",
+   "author": "Norbert Schnitzler",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Deutz-Motor-Bands%C3%A4ge_1911_r.jpg",
+   "file": "bandsaw.jpg"
+  }
+ ],
+ "calipers": [
+  {
+   "w": 960,
+   "h": 557,
+   "caption": "Bronze calipers from a Han dynasty tomb near Yangzhou, China.",
+   "date": "2016-12-18",
+   "author": "三猎",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%9C%E6%B1%89%E9%93%9C%E5%8D%A1%E5%B0%BA.jpg",
+   "file": "calipers.jpg"
+  }
+ ],
+ "cattlegrid": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A cattle grid on a country road in Swaledale, England.",
+   "date": "2014-09-29",
+   "author": "Kreuzschnabel",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:2014_Cattle_grid_Swaledale.jpg",
+   "file": "cattlegrid.jpg"
+  }
+ ],
+ "carpetsweeper": [
+  {
+   "w": 627,
+   "h": 1000,
+   "caption": "Melville Bissell's patent drawing for the carpet sweeper.",
+   "date": "1876",
+   "author": "Melville R. Bissell of Grand Rapids, Michigan",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Bissell_Carpet_Sweeper_USPatent_182346.png",
+   "file": "carpetsweeper.jpg"
+  }
+ ],
+ "atmosphericdivings": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A 1913 armoured diving suit of the US Navy, older than Peress's.",
+   "date": "2014-02-19",
+   "author": "Mitscientist",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:1913_US_Navy_ADS_at_Man_in_the_Sea_Museum_Panama_City_with_mechanical_lobster_claws_Bhargav.jpg",
+   "file": "atmosphericdivings.jpg"
+  }
+ ],
+ "carbonnanotube": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A computer drawing of a carbon nanotube with several walls.",
+   "date": "2010-12-27",
+   "author": "Eric Wieser",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Multi-walled_Carbon_Nanotube.png",
+   "file": "carbonnanotube.jpg"
+  }
+ ],
+ "cessna172": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A Cessna 172 made in 1957.",
+   "date": "2005-07-11",
+   "author": "Ahunt",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Cessna172Skyhawk1957model01.jpg",
+   "file": "cessna172.jpg"
+  }
+ ],
+ "civic": [
+  {
+   "w": 960,
+   "h": 768,
+   "caption": "A 1977 Honda Civic in the National Museum of American History.",
+   "date": "2008-12-26",
+   "author": "Fletcher6",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:1977_Honda_Civic.JPG",
+   "file": "civic.jpg"
+  }
+ ],
+ "dlr": [
+  {
+   "w": 960,
+   "h": 639,
+   "caption": "A train pulls into Canary Wharf on the Docklands Light Railway.",
+   "date": "2021-06-22",
+   "author": "srfurley",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:DLR_unit_135_entering_Canary_Wharf_station_bound_for_Bank.jpg",
+   "file": "dlr.jpg"
+  }
+ ],
+ "accordion": [
+  {
+   "w": 960,
+   "h": 605,
+   "caption": "An accordion with eight keys, made around the 1830s.",
+   "date": "2005",
+   "author": "Henry Doktorski",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:8_key_accordion.JPG",
+   "file": "accordion.jpg"
+  }
+ ],
+ "indianmoto": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A 1905 Indian motorcycle in a museum in Alabama.",
+   "date": "2016-10-02",
+   "author": "DrReload",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:1905Indian.jpg",
+   "file": "indianmoto.jpg"
+  }
+ ],
+ "dh88": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A DH.88 Comet flying at Old Warden, England.",
+   "date": "2014-09-07",
+   "author": "Woldere",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:De_Havilland_DH88_Comet.jpg",
+   "file": "dh88.jpg"
+  }
+ ],
+ "tidepredict": [
+  {
+   "w": 857,
+   "h": 1000,
+   "caption": "Thomson's first full-sized tide-predicting machine.",
+   "date": "",
+   "author": "William M. Connolley",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:DSCN1739-thomson-tide-machine.jpg",
+   "file": "tidepredict.jpg"
+  }
+ ],
+ "langley": [
+  {
+   "w": 960,
+   "h": 625,
+   "caption": "USS Langley under way.",
+   "date": "1927-06",
+   "author": "U.S. Navy photo 80-G-460108",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:USS_Langley_%28CV-1%29_underway_in_June_1927_%28cropped%29.jpg",
+   "file": "langley.jpg"
+  }
+ ],
+ "mustang": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The first Ford Mustang off the assembly line, in the Henry Ford Museum.",
+   "date": "2012-04-05",
+   "author": "Alvintrusty",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ford_Mustang_serial_number_one.jpg",
+   "file": "mustang.jpg"
+  }
+ ],
+ "constantvelocityjo": [
+  {
+   "w": 960,
+   "h": 816,
+   "caption": "The Tracta joint, one kind of constant-velocity joint, whole and in pieces.",
+   "date": "",
+   "author": "US military",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Tracta_Constant_Velocity_Joint.jpg",
+   "file": "constantvelocityjo.jpg"
+  }
+ ],
+ "crinoline": [
+  {
+   "w": 747,
+   "h": 1000,
+   "caption": "A steel cage crinoline from England, about 1865.",
+   "date": "",
+   "author": "Los Angeles County Museum of Art",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Woman%27s_Cage_Crinoline_LACMA_M.2007.211.380.jpg",
+   "file": "crinoline.jpg"
+  }
+ ],
+ "dentaldrill": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Drill bits for a dentist's drill.",
+   "date": "2005-12-23",
+   "author": "Håkan Svensson (Xauxa)",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Drill_long.jpg",
+   "file": "dentaldrill.jpg"
+  }
+ ],
+ "controlmomentgyros": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Technicians uncover a control moment gyroscope for the International Space Station.",
+   "date": "1998-07-22",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:ISS_gyroscope.jpg",
+   "file": "controlmomentgyros.jpg"
+  }
+ ],
+ "combinationlock": [
+  {
+   "w": 960,
+   "h": 564,
+   "caption": "A box from the 1100s with a combination lock of four dials.",
+   "date": "",
+   "author": "Rheinpaul",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Reliquiar_Combination_Lock_Al_Jazari.png",
+   "file": "combinationlock.jpg"
+  }
+ ],
+ "dentalfloss": [
+  {
+   "w": 960,
+   "h": 907,
+   "caption": "A box of dental floss.",
+   "date": "2006-07-05",
+   "author": "Stan Zurek",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Dental_floss_%28whole%29.jpg",
+   "file": "dentalfloss.jpg"
+  }
+ ],
+ "drivethrough": [
+  {
+   "w": 960,
+   "h": 606,
+   "caption": "A drive-through with its menu boards and intercom.",
+   "date": "2012-12-26",
+   "author": "Annasmith1986",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Drive_thru_intercom_and_menus.PNG",
+   "file": "drivethrough.jpg"
+  }
+ ],
+ "electricfence": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A battery-powered electric fence around a field.",
+   "date": "2014-02-28",
+   "author": "Kreuzschnabel",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Electric-fence-charger.jpg",
+   "file": "electricfence.jpg"
+  }
+ ],
+ "doorbell": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "An old doorbell inside a flat in Budapest.",
+   "date": "2014-12-19",
+   "author": "Derzsi Elekes Andor",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Lak%C3%A1scseng%C5%91_-_Andr%C3%A1ssy_%C3%BAt_94_sz%C3%A1m_II._emelet_2_ajt%C3%B3sz%C3%A1m_%281%29.JPG",
+   "file": "doorbell.jpg"
+  }
+ ],
+ "drillbit": [
+  {
+   "w": 960,
+   "h": 600,
+   "caption": "Drill bits in a workshop in Ukraine.",
+   "date": "2017-02-27",
+   "author": "George Chernilevsky",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Drill_bits_2017_G1.jpg",
+   "file": "drillbit.jpg"
+  }
+ ],
+ "desalination": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "Inside a desalination plant near Barcelona, Spain.",
+   "date": "2010-07-29",
+   "author": "James Grellier",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Reverse_osmosis_desalination_plant.JPG",
+   "file": "desalination.jpg"
+  }
+ ],
+ "anchor": [
+  {
+   "w": 960,
+   "h": 783,
+   "caption": "A ship's anchor in Poznań, Poland.",
+   "date": "2018-03-18",
+   "author": "Radomil",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Kotwica_SS_Pozna%C5%84.JPG",
+   "file": "anchor.jpg"
+  }
+ ],
+ "dartboard": [
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "Darts in a dartboard.",
+   "date": "",
+   "author": "PeterPan23",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Darts_in_a_dartboard.jpg",
+   "file": "dartboard.jpg"
+  }
+ ],
+ "dominoes": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A game of dominoes.",
+   "date": "",
+   "author": "Pixel ;-)",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Dominoes.jpg",
+   "file": "dominoes.jpg"
+  }
+ ],
+ "lionel": [
+  {
+   "w": 960,
+   "h": 482,
+   "caption": "A Lionel model locomotive in the California State Railroad Museum.",
+   "date": "2019-01-13",
+   "author": "Cullen328",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Lionel_No._6_Special_Locomotive%2C_1908-1909.jpg",
+   "file": "lionel.jpg"
+  }
+ ],
+ "cpr": [
+  {
+   "w": 960,
+   "h": 857,
+   "caption": "Practising CPR on a dummy.",
+   "date": "2008-01-30",
+   "author": "Rama",
+   "licence": "CC BY-SA 2.0 fr",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/",
+   "page": "https://commons.wikimedia.org/wiki/File:CPR_training-04.jpg",
+   "file": "cpr.jpg"
+  }
+ ],
+ "crank": [
+  {
+   "w": 960,
+   "h": 389,
+   "caption": "A Roman iron crank found at Augusta Raurica in Switzerland.",
+   "date": "2009-12-15",
+   "author": "Beat Rütti, Susanne Schenker",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Roman_crank_handle%2C_Augusta_Raurica%2C_Switzerland._Pic_01.jpg",
+   "file": "crank.jpg"
+  }
+ ],
+ "abs": [
+  {
+   "w": 960,
+   "h": 488,
+   "caption": "A motorcycle wheel with an anti-lock brake sensor.",
+   "date": "2006-09-08",
+   "author": "Jeff Dean",
+   "licence": "Free to use with credit",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Absbrakes.jpg",
+   "file": "abs.jpg"
+  }
+ ],
+ "poundlock": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A canal lock in England with its keeper's cottage.",
+   "date": "2001-08-17",
+   "author": "George Mahoney",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Lock_and_cottage_on_Aylesbury_Arm_of_Grand_Union_-_geograph.org.uk_-_112420.jpg",
+   "file": "poundlock.jpg"
+  }
+ ],
+ "pennturnpike": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The Pennsylvania Turnpike near Pittsburgh.",
+   "date": "2006-04-27",
+   "author": "Jeffrey M. Vinocur",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Pennsylvania_Turnpike_westbound.jpg",
+   "file": "pennturnpike.jpg"
+  }
+ ],
+ "wheelchair": [
+  {
+   "w": 960,
+   "h": 641,
+   "caption": "A wheelchair from the 1800s.",
+   "date": "2016-09-04",
+   "author": "Dsdugan",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:16_21_2404_wheelchair.jpg",
+   "file": "wheelchair.jpg"
+  }
+ ],
+ "drillingrig": [
+  {
+   "w": 598,
+   "h": 1000,
+   "caption": "A modern drilling rig at work in the Williston Basin, North America.",
+   "date": "2011-11-21",
+   "author": "Joshua Doubek",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Drilling_the_Bakken_formation_in_the_Williston_Basin.jpg",
+   "file": "drillingrig.jpg"
+  }
+ ],
+ "multitouch": [
+  {
+   "w": 960,
+   "h": 662,
+   "caption": "Two early see-through touch screens made at CERN in the 1970s.",
+   "date": "2010-05-21",
+   "author": "Maximilien Brice",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:CERN-Stumpe_Capacitance_Touchscreen.jpg",
+   "file": "multitouch.jpg"
+  }
+ ],
+ "truss": [
+  {
+   "w": 960,
+   "h": 480,
+   "caption": "An old railway truss bridge in California.",
+   "date": "2006-01-23",
+   "author": "Image by en:User:Leonard G.",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:RRTrussBridgeSideView.jpg",
+   "file": "truss.jpg"
+  }
+ ],
+ "soap": [
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "Bars of Marseille and Aleppo soap.",
+   "date": "2024-08-18",
+   "author": "DimiTalen",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bars_of_pure_Marseille_and_Aleppo_soap%2C_2024.jpg",
+   "file": "soap.jpg"
+  }
+ ],
+ "dvr": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The back of a TiVo, a later digital video recorder.",
+   "date": "2006-04-23",
+   "author": "Jared C. Benedict",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Series_2_tivo_back.jpg",
+   "file": "dvr.jpg"
+  }
+ ],
+ "pointofsale": [
+  {
+   "w": 960,
+   "h": 648,
+   "caption": "A later touch-screen till, shown by its maker Gene Mosher in 1986.",
+   "date": "1986-11-17",
+   "author": "GeneMosher",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Comdex_1986.png",
+   "file": "pointofsale.jpg"
+  }
+ ],
+ "alnico": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A cow magnet made of alnico, which catches bits of iron a cow has swallowed.",
+   "date": "2010-03-05",
+   "author": "Wormcast",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:CowMagnet.jpg",
+   "file": "alnico.jpg"
+  }
+ ],
+ "chinook": [
+  {
+   "w": 960,
+   "h": 605,
+   "caption": "A United States Army Chinook in flight.",
+   "date": "2017-05-25",
+   "author": "Sgt. Steven Galimore",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:CH-47_assigned_to_3rd_General_Support_Aviation_Battalion%2C_82nd_Combat_Aviation_Brigade.jpg",
+   "file": "chinook.jpg"
+  }
+ ],
+ "he111": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The glass nose of a Heinkel He 111 bomber in a museum.",
+   "date": "2012-04-22",
+   "author": "Clemens Vasters from Viersen, Germany",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Heinkel_He_111_P-2_%28Wk_Nr_1526%29_%286956565308%29_%284%29.jpg",
+   "file": "he111.jpg"
+  }
+ ],
+ "cork": [
+  {
+   "w": 960,
+   "h": 637,
+   "caption": "Corks from wine and champagne bottles.",
+   "date": "2008-06-27",
+   "author": "Thomas",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Wine_Corks.jpg",
+   "file": "cork.jpg"
+  }
+ ],
+ "driveintheater": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The Elm Road drive-in cinema in Warren, Ohio.",
+   "date": "2013-06-30",
+   "author": "Jack Pearce from Boardman, OH, USA",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Elm_Road_Drive-In_Theatre.jpg",
+   "file": "driveintheater.jpg"
+  }
+ ],
+ "hs293": [
+  {
+   "w": 960,
+   "h": 502,
+   "caption": "An Hs 293 on show at the Smithsonian's Udvar-Hazy Center in Virginia.",
+   "date": "2018-03-28",
+   "author": "Balon Greyjoy",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Hs_293_A-1_UdvarHazy.jpg",
+   "file": "hs293.jpg"
   }
  ]
 }
