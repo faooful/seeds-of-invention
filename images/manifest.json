@@ -43744,5 +43744,476 @@
    "page": "https://commons.wikimedia.org/wiki/File:PXE1.jpg",
    "file": "nfc.jpg"
   }
+ ],
+ "twostroke": [
+  {
+   "w": 875,
+   "h": 1000,
+   "caption": "A two-stroke motorcycle engine cut open, showing how fuel enters as burnt gas leaves.",
+   "date": "About 1935",
+   "author": "The Autocar Handbook, scanned by Andy Dingley",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Two-stroke_deflector_piston_%28Autocar_Handbook%2C_13th_ed%2C_1935%29.jpg",
+   "file": "twostroke.jpg"
+  },
+  {
+   "w": 562,
+   "h": 1000,
+   "caption": "A British Seagull outboard motor for small boats, which has a two-stroke engine.",
+   "date": "2009",
+   "author": "Tom Oates",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:BritishSeagull2.JPG",
+   "file": "twostroke-2.jpg"
+  }
+ ],
+ "fourwd": [
+  {
+   "w": 960,
+   "h": 653,
+   "caption": "Bramah Joseph Diplock's patent for a steam engine that drove all four wheels.",
+   "date": "1893",
+   "author": "Bramah Joseph Diplock",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:1893_VERSION_OF_4WD_BY_BRAMAH_JOSEPH_DIPLOCK.png",
+   "file": "fourwd.jpg"
+  },
+  {
+   "w": 960,
+   "h": 769,
+   "caption": "US Marines in a Jeffery Quad, a truck driven by all four wheels.",
+   "date": "1916",
+   "author": "United States Marine Corps",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Jeffery_Quad_truck_with_U.S._Marines.jpg",
+   "file": "fourwd-2.jpg"
+  }
+ ],
+ "radialengine": [
+  {
+   "w": 960,
+   "h": 885,
+   "caption": "A Continental radial engine in a 1932 Waco biplane.",
+   "date": "",
+   "author": "TimVickers",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Radial_engine_WACO_QCF2.jpg",
+   "file": "radialengine.jpg"
+  },
+  {
+   "w": 960,
+   "h": 810,
+   "caption": "The rods of a radial engine. One master rod carries all the others.",
+   "date": "2011",
+   "author": "TSRL",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:TwinWaspConRods.jpg",
+   "file": "radialengine-2.jpg"
+  }
+ ],
+ "spacesuit": [
+  {
+   "w": 624,
+   "h": 1000,
+   "caption": "Buzz Aldrin on the Moon in an Apollo space suit, eight years after Gagarin's.",
+   "date": "July 1969",
+   "author": "NASA, edited by Scott MacDonald",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_cropped.jpg",
+   "file": "spacesuit.jpg"
+  },
+  {
+   "w": 734,
+   "h": 1000,
+   "caption": "The Soviet Berkut space suit, made for the first spacewalk in 1965.",
+   "date": "2008",
+   "author": "Lobanov Andrey",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Berkut_spacesuit.JPG",
+   "file": "spacesuit-2.jpg"
+  }
+ ],
+ "dsn": [
+  {
+   "w": 960,
+   "h": 757,
+   "caption": "The 70-metre dish at Goldstone in California at sunset.",
+   "date": "",
+   "author": "NASA/JPL",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Goldstone_DSN_antenna.jpg",
+   "file": "dsn.jpg"
+  },
+  {
+   "w": 960,
+   "h": 475,
+   "caption": "The Deep Space Network's dishes near Canberra, Australia.",
+   "date": "2008",
+   "author": "Ryan Wick from Canberra, Australia",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Canberra_Deep_Space_Communication_Complex_-_general_view_%282174403243%29.jpg",
+   "file": "dsn-2.jpg"
+  }
+ ],
+ "kc135": [
+  {
+   "w": 960,
+   "h": 657,
+   "caption": "A KC-135 refuels a B-52 bomber in the air.",
+   "date": "",
+   "author": "US Air Force",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Boeing_B-52D-70-BO_%28SN_56-0582%29_is_refueled_by_Boeing_KC-135A-BN_%28SN_55-3127%29_061127-F-1234S-009.jpg",
+   "file": "kc135.jpg"
+  },
+  {
+   "w": 960,
+   "h": 578,
+   "caption": "A KC-135 refuels an F-15 fighter near Japan.",
+   "date": "2010",
+   "author": "Tech. Sgt. Angelique Perez, US Air Force",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:F-15C_Eagle_from_the_67th_Fighter_Squadron_at_Kadena_AB_is_refueled_by_a_KC-135R_Stratotanker_from_the_909th_Air_Refueling_Squadron_.jpg",
+   "file": "kc135-2.jpg"
+  }
+ ],
+ "fa18": [
+  {
+   "w": 960,
+   "h": 636,
+   "caption": "An F/A-18 Hornet takes off from an aircraft carrier in the Pacific.",
+   "date": "17 August 2005",
+   "author": "Jonathan Chandler, US Navy",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:An_F-A-18C_Hornet_launches_from_the_flight_deck_of_the_conventionally_powered_aircraft_carrier.jpg",
+   "file": "fa18.jpg"
+  },
+  {
+   "w": 960,
+   "h": 806,
+   "caption": "The YF-17, from which the F/A-18 grew, flies above its rival the YF-16.",
+   "date": "",
+   "author": "R. L. House, US Air Force",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:YF-16_and_YF-17_in_flight.jpg",
+   "file": "fa18-2.jpg"
+  }
+ ],
+ "f105": [
+  {
+   "w": 960,
+   "h": 634,
+   "caption": "An F-105 Thunderchief carrying a full load of bombs.",
+   "date": "Mid-1960s",
+   "author": "USAF",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Republic_F-105D-30-RE_%28SN_62-4234%29_in_flight_with_full_bomb_load_060901-F-1234S-013.jpg",
+   "file": "f105.jpg"
+  },
+  {
+   "w": 960,
+   "h": 618,
+   "caption": "An F-105 with the weapons it could carry laid out in front.",
+   "date": "August 1964",
+   "author": "US Goverment",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Republic_F-105F_060928-F-1234S-017.jpg",
+   "file": "f105-2.jpg"
+  }
+ ],
+ "p47": [
+  {
+   "w": 960,
+   "h": 681,
+   "caption": "A restored P-47 Thunderbolt flying at Chino, California.",
+   "date": "2014",
+   "author": "Tim Felce",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:P47_Thunderbolt_-_Chino_2014_%28cropped%29.jpg",
+   "file": "p47.jpg"
+  },
+  {
+   "w": 960,
+   "h": 762,
+   "caption": "A P-47D Thunderbolt in flight with a fuel tank under its body.",
+   "date": "1944",
+   "author": "US Air Force photo",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Republic_P-47D-22-RE_Thunderbolt_%28sn_42-25969%29.jpg",
+   "file": "p47-2.jpg"
+  }
+ ],
+ "fw190": [
+  {
+   "w": 960,
+   "h": 646,
+   "caption": "A German Fw 190 A-3 that landed in Britain by mistake.",
+   "date": "June 1942",
+   "author": "RAF",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Fw_190A-3_JG_2_in_Britain_1942.jpg",
+   "file": "fw190.jpg"
+  },
+  {
+   "w": 960,
+   "h": 714,
+   "caption": "A captured Fw 190A in flight, carrying repainted German markings.",
+   "date": "about 1942 to 1943",
+   "author": "U.S. Air Force",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Focke-Wulf_Fw_190_050602-F-1234P-005.jpg",
+   "file": "fw190-2.jpg"
+  }
+ ],
+ "mig17": [
+  {
+   "w": 960,
+   "h": 717,
+   "caption": "A MiG-17F with rocket pods, at an open-air museum in Berlin.",
+   "date": "2013",
+   "author": "MoRsE",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:MiG-17F.JPG",
+   "file": "mig17.jpg"
+  },
+  {
+   "w": 960,
+   "h": 628,
+   "caption": "A MiG-17 making a low pass at an air show in Oklahoma.",
+   "date": "2016",
+   "author": "Balon Greyjoy",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:MiG-17_Takes_to_the_Sky_%28cropped%29.jpg",
+   "file": "mig17-2.jpg"
+  }
+ ],
+ "dc4": [
+  {
+   "w": 960,
+   "h": 619,
+   "caption": "A Douglas C-54B Skymaster, the military version of the DC-4.",
+   "date": "",
+   "author": "SDASM",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:American_Airlines_NC90423.jpg",
+   "file": "dc4.jpg"
+  },
+  {
+   "w": 960,
+   "h": 694,
+   "caption": "A Douglas DC-4 airliner, photographed by its makers.",
+   "date": "",
+   "author": "SDASM",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Douglas_DC-4_Pan_Am.jpg",
+   "file": "dc4-2.jpg"
+  }
+ ],
+ "a330": [
+  {
+   "w": 960,
+   "h": 639,
+   "caption": "The first flight of the A330neo, a later version, at Toulouse.",
+   "date": "19 October 2017",
+   "author": "Alex Cheban",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Airbus_A330neo_first_take-off_%28cropped%29.jpg",
+   "file": "a330.jpg"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "An engine of an Airbus A330-200F, the cargo version, in Singapore.",
+   "date": "2010",
+   "author": "Kentaro Iemoto from Tokyo, Japan",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Airbus_A330-200F%28F-WWYE%29_%284337113707%29.jpg",
+   "file": "a330-2.jpg"
+  }
+ ],
+ "a340": [
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "A Lufthansa A340-600, a longer later version, landing at Boston.",
+   "date": "2024",
+   "author": "4300streetcar",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Lufthansa_A340-600_D-AIHX_on_final_approach_to_Boston_Oct_2024_3.jpg",
+   "file": "a340.jpg"
+  },
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "A Lufthansa Airbus A340-300 landing at Frankfurt.",
+   "date": "2023",
+   "author": "MarcelX42",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Airport_Lufthansa_Airbus_A340-313_D-AIGY_%28DSC02566%29.jpg",
+   "file": "a340-2.jpg"
+  }
+ ],
+ "conway": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A Rolls-Royce Conway on show at East Midlands Airport.",
+   "date": "2022",
+   "author": "Nimbus227",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Conway_EMA.jpg",
+   "file": "conway.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A Conway engine in a museum at Hermeskeil, Germany.",
+   "date": "2014",
+   "author": "Alf van Beem",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Rolls_Royce_Conway_Mk508_%281959%29_used_in_Boeing_707-420_at_Flugausstellung_Hermeskeil%2C_pic1.JPG",
+   "file": "conway-2.jpg"
+  }
+ ],
+ "spey": [
+  {
+   "w": 960,
+   "h": 646,
+   "caption": "A Rolls-Royce Spey turbofan on a stand.",
+   "date": "2008",
+   "author": "Nimbus227",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:RRSpey.JPG",
+   "file": "spey.jpg"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A Spey Mk 202 jet engine at the RAF Museum in London.",
+   "date": "2018",
+   "author": "Hammersfan",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Spey_202_at_RAF_Museum.jpg",
+   "file": "spey-2.jpg"
+  }
+ ],
+ "ios": [
+  {
+   "w": 670,
+   "h": 1000,
+   "caption": "An iPhone running iPhone OS 3, as iOS was then called.",
+   "date": "2012",
+   "author": "Pavel Ševela",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Apple_iPhone_2G_8GB_%2816%29.jpg",
+   "file": "ios.jpg"
+  }
+ ],
+ "debian": [
+  {
+   "w": 769,
+   "h": 1000,
+   "caption": "Ian Murdock, who started Debian.",
+   "date": "2008",
+   "author": "Ilya Schurov , Computerra Weekly",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:IanMurdock_%28cropped%29.jpg",
+   "file": "debian.jpg"
+  }
+ ],
+ "borosilicate": [
+  {
+   "w": 960,
+   "h": 948,
+   "caption": "Laboratory beakers of the kind made from borosilicate glass.",
+   "date": "",
+   "author": "Jaeger5432",
+   "licence": "CC BY-SA 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Beakers.jpg",
+   "file": "borosilicate.jpg"
+  },
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A Pyrex measuring cup.",
+   "date": "after 1940",
+   "author": "Pyrex",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Pyrex_1-quart_liquid_measuring_cup_-_DPLA_-_b07e5efc0a37cf693d74b366a3065c72.jpg",
+   "file": "borosilicate-2.jpg"
+  }
+ ],
+ "ubuntu": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "The Orange Box, a case of small computers made to show off Ubuntu.",
+   "date": "2014",
+   "author": "Elizabeth Krumbach Joseph",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ubuntu_Orange_Box-Fossetcon_12.09.2014.jpg",
+   "file": "ubuntu.jpg"
+  }
+ ],
+ "b757": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A DHL cargo Boeing 757 at an air show in England.",
+   "date": "2005",
+   "author": "Tim Felce (Airwolfhound)",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Boeing_757_-_RIAT_2005_%283045952768%29.jpg",
+   "file": "b757.jpg"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A United Airlines Boeing 757-300, the longer version, leaving Los Angeles.",
+   "date": "2015",
+   "author": "Eric Salard",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:United_Airlines%2C_Boeing_757-33N%28WL%29%2C_N77865_-_LAX_%2819250114029%29.jpg",
+   "file": "b757-2.jpg"
+  }
  ]
 }

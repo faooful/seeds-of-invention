@@ -29636,6 +29636,198 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"twostroke": [
+[
+"Wikidata record Q152323",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q152323",
+"Wikidata"
+]
+],
+"fourwd": [
+[
+"Wikidata record Q214833",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q214833",
+"Wikidata"
+]
+],
+"radialengine": [
+[
+"Wikidata record Q214098",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q214098",
+"Wikidata"
+]
+],
+"spacesuit": [
+[
+"Wikidata record Q223571",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q223571",
+"Wikidata"
+]
+],
+"dsn": [
+[
+"Wikidata record Q835696",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q835696",
+"Wikidata"
+]
+],
+"kc135": [
+[
+"Wikidata record Q829092",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q829092",
+"Wikidata"
+]
+],
+"fa18": [
+[
+"Wikidata record Q46397",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q46397",
+"Wikidata"
+]
+],
+"f105": [
+[
+"Wikidata record Q724763",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q724763",
+"Wikidata"
+]
+],
+"p47": [
+[
+"Wikidata record Q207089",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q207089",
+"Wikidata"
+]
+],
+"fw190": [
+[
+"Wikidata record Q34775",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q34775",
+"Wikidata"
+]
+],
+"mig17": [
+[
+"Wikidata record Q152976",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q152976",
+"Wikidata"
+]
+],
+"dc4": [
+[
+"Wikidata record Q622673",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q622673",
+"Wikidata"
+]
+],
+"b757": [
+[
+"Wikidata record Q6418",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6418",
+"Wikidata"
+]
+],
+"a330": [
+[
+"Wikidata record Q6478",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6478",
+"Wikidata"
+]
+],
+"a340": [
+[
+"Wikidata record Q6481",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6481",
+"Wikidata"
+]
+],
+"conway": [
+[
+"Wikidata record Q284143",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q284143",
+"Wikidata"
+]
+],
+"spey": [
+[
+"Wikidata record Q1456848",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1456848",
+"Wikidata"
+]
+],
+"borosilicate": [
+[
+"Wikidata record Q1422588",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1422588",
+"Wikidata"
+]
+],
+"ios": [
+[
+"Wikidata record Q48493",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q48493",
+"Wikidata"
+]
+],
+"winnt": [
+[
+"Wikidata record Q486487",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q486487",
+"Wikidata"
+]
+],
+"winxp": [
+[
+"Wikidata record Q11248",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11248",
+"Wikidata"
+]
+],
+"freebsd": [
+[
+"Wikidata record Q34236",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q34236",
+"Wikidata"
+]
+],
+"debian": [
+[
+"Wikidata record Q7715973",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7715973",
+"Wikidata"
+]
+],
+"ubuntu": [
+[
+"Wikidata record Q381",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q381",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
