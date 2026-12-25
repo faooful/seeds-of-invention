@@ -1,0 +1,46 @@
+// Atlas look: the year ruler under the tree, and the engraving on the map. Works on top of app.js and past.js without changing them.
+(()=>{
+const WHEN=window.WHEN||{},EVENTS=(window.EVENTS||[]).map(e=>({id:e.id??e[0],name:e.name??e[1],year:e.year??e[2]}));
+// time is not even: the last two centuries get most of the ruler, as they hold most of the inventions
+const STOPS=[[-10000,0,"10,000 BCE"],[-3000,.06,"3000 BCE"],[1,.13,"1 CE"],[1000,.21,"1000"],[1500,.31,"1500"],[1700,.43,"1700"],[1800,.56,"1800"],[1900,.72,"1900"],[1950,.84,"1950"],[2000,.94,"2000"],[2030,1,""]];
+const X=y=>{if(y<=STOPS[0][0])return 0;for(let i=1;i<STOPS.length;i++){const a=STOPS[i-1],b=STOPS[i];if(y<=b[0])return a[1]+(y-a[0])/(b[0]-a[0])*(b[1]-a[1])}return 1};
+const Y=x=>{for(let i=1;i<STOPS.length;i++){const a=STOPS[i-1],b=STOPS[i];if(x<=b[1])return Math.round(a[0]+(x-a[1])/(b[1]-a[1])*(b[0]-a[0]))}return 2030};
+const xs=Object.values(WHEN).map(w=>X(w.year)).sort((a,b)=>a-b);
+let at=1,playing=0,flash=0,track,head,chart,tiles=[],cut=0,svgNow=null;
+const say=y=>y<0?`${(-y).toLocaleString("en")}<small>BCE</small>`:String(y);
+// the tiles of the tree in year order, so moving the ruler only touches the ones that change
+const gather=()=>{const svg=document.getElementById("fan");svgNow=svg;tiles=svg?[...svg.querySelectorAll(".w0[data-id]")].map(w=>({w,t:w.nextElementSibling,x:X((WHEN[w.dataset.id]||{}).year??0)})).sort((a,b)=>a.x-b.x):[];cut=tiles.length;apply()};
+const apply=()=>{let n=0;if(at>=1)n=tiles.length;else{let lo=0,hi=tiles.length;while(lo<hi){const m=lo+hi>>1;tiles[m].x<=at?lo=m+1:hi=m}n=lo}
+ for(let i=Math.min(n,cut);i<Math.max(n,cut);i++){const off=i>=n;tiles[i].w.classList.toggle("later",off);tiles[i].t?.classList.toggle("later",off)}cut=n};
+// the landmark names over the far view follow the ruler too
+const yearOf=Object.fromEntries(Object.values(WHEN).map(w=>[w.name,w.year]));let namesSeen=null;
+const names=()=>{const g=document.getElementById("names");if(!g)return;if(g!==namesSeen){namesSeen=g;new MutationObserver(names).observe(g,{childList:true})}
+ const y=at>=1?Infinity:Y(at);for(const t of g.children){const off=(yearOf[t.textContent]??-Infinity)>y;if(t.classList.contains("later")!==off)t.classList.toggle("later",off)}};
+const draw=()=>{if(!track)return;const w=track.clientWidth,dpr=Math.min(2,devicePixelRatio||1),h=44;if(chart.width!==Math.round(w*dpr)){chart.width=Math.round(w*dpr);chart.height=h*dpr}
+ const c=chart.getContext("2d");c.setTransform(dpr,0,0,dpr,0,0);c.clearRect(0,0,w,h);const n=Math.floor(w/3),bins=new Float32Array(n);xs.forEach(x=>bins[Math.min(n-1,Math.floor(x*n))]++);
+ const sm=Array.from(bins,(_,i)=>{let s=0,k=0;for(let j=-5;j<=5;j++){const q=bins[i+j];if(q!==undefined){const g=6-Math.abs(j);s+=q*g;k+=g}}return s/k}),top=Math.max(...sm)||1;
+ for(let i=0;i<n;i++){const v=Math.sqrt(sm[i]/top)*(h-2);if(v<.6)continue;c.fillStyle=(i+.5)/n<=at?"#8e2b2bcc":"#8e2b2b45";c.fillRect(i*3+1,h-v,1,v)}};
+const show=()=>{if(!head)return;head.style.left=(at*100).toFixed(2)+"%";head.classList.toggle("flip",at*track.clientWidth+(innerWidth<760?215:300)>track.clientWidth);names();const n=at>=1?xs.length:xs.filter(x=>x<=at).length;
+ head.firstElementChild.innerHTML=`<b>${at>=1?"Today":say(Y(at))}</b><span${flash?' class="ev"':""}>${flash?flash:`<em>${n.toLocaleString("en")}</em> invention${n===1?"":"s"}${at>=1?"":" so far"}`}</span>`;
+ track.setAttribute("aria-valuenow",Y(at));track.setAttribute("aria-valuetext",at>=1?"Today":String(Y(at)));draw();apply()};
+const set=x=>{at=Math.max(0,Math.min(1,x));if(at>.995)at=1;show()};
+let clear=0;const stop=()=>{cancelAnimationFrame(playing);playing=0;icon()};
+const icon=()=>{const b=document.getElementById("r-play");if(b){b.innerHTML=playing?'<svg viewBox="0 0 24 24"><path d="M8 4v16M16 4v16"/></svg>':'<svg viewBox="0 0 24 24"><path d="M5 3l15 9-15 9z"/></svg>';b.setAttribute("aria-label",playing?"Pause":"Play through time")}};
+const play=()=>{if(playing)return stop();if(at>=1)at=0;let last=performance.now();const step=t=>{const d=Math.min(.1,(t-last)/1000);last=t;const from=at;at=Math.min(1,at+d/18);
+  const e=EVENTS.find(e=>{const x=X(e.year);return x>from&&x<=at});if(e){flash=e.name;clearTimeout(clear);clear=setTimeout(()=>{flash=0;show()},1500)}
+  show();if(at<1)playing=requestAnimationFrame(step);else stop()};playing=requestAnimationFrame(step);icon()};
+const build=hist=>{if(document.getElementById("ruler"))return;
+ hist.insertAdjacentHTML("afterbegin",`<div id="ruler"><button id="r-play"></button><div id="r-track" role="slider" tabindex="0" aria-label="Year" aria-valuemin="-10000" aria-valuemax="2030"><canvas id="r-chart"></canvas><div id="r-axis">${STOPS.filter(s=>s[2]).map((s,i)=>`<i style="left:${s[1]*100}%"></i><span${i%2||!i?' class="thin"':""} style="left:${s[1]*100}%">${s[2]}</span>`).join("")}</div><div id="r-head"><div></div></div></div></div>`);
+ track=document.getElementById("r-track");head=document.getElementById("r-head");chart=document.getElementById("r-chart");icon();
+ EVENTS.forEach(e=>{const b=hist.querySelector(`[data-ev="${e.id}"]`);if(b)b.style.left=(X(e.year)*100).toFixed(2)+"%"});
+ const to=e=>{const r=track.getBoundingClientRect();stop();set((e.clientX-r.left)/r.width)};
+ track.addEventListener("pointerdown",e=>{track.setPointerCapture(e.pointerId);to(e)});track.addEventListener("pointermove",e=>{if(track.hasPointerCapture(e.pointerId))to(e)});
+ track.addEventListener("keydown",e=>{const d={ArrowRight:.01,ArrowLeft:-.01,PageUp:.08,PageDown:-.08}[e.key];if(e.key==="Home"){stop();set(0)}else if(e.key==="End"){stop();set(1)}else if(d){e.preventDefault();stop();set(at+d)}});
+ document.getElementById("r-play").addEventListener("click",play);
+ new ResizeObserver(draw).observe(track);show()};
+const framed=()=>document.body.classList.toggle("framed",!!document.querySelector("#view.fixed"));
+const look=()=>{framed();const hist=document.getElementById("hist");if(hist)build(hist);const fan=document.getElementById("fan");if(fan!==svgNow)gather()};
+new MutationObserver(look).observe(document.body,{childList:true,subtree:false});
+const view=document.getElementById("view");if(view)new MutationObserver(look).observe(view,{childList:true,attributes:true,attributeFilter:["class"]});
+addEventListener("DOMContentLoaded",look);look();
+})();

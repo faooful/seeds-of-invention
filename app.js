@@ -17,13 +17,20 @@ const mono=n=>`<span class="mono" style="--h:${hueOf(n)}">${initials(n)}</span>`
 const thumb=n=>pics(n)[0]?`<img class="thumb" src="images/${pics(n)[0].file}" alt="" loading="lazy" draggable="false">`:mono(n);
 const print=(n,p=pics(n)[0])=>`<img class="print" src="images/${esc(p.file)}" width="${p.w}" height="${p.h}" alt="${esc(p.caption)}" loading="lazy" draggable="false">`;
 const place=n=>SPOTS[WHERE[n.id]][0];
+// the part of the world each place is in, worked out from where it sits on the map sheet
+const REGIONS=["Britain and Ireland","Europe","North America","Middle East","Asia","Africa","South America","Oceania"];
+const regionAt=(x,y)=>{const t=(277.3-y)/184.84;let p=t;for(let i=0;i<8;i++){const a=p*p,b=a*a;p-=(p*(1.007226+a*(.015085+b*(-.044475+.028874*a-.005916*b)))-t)/(1.007226+a*(.045255+b*(-.311325+.259866*a-.065076*b)))}
+ const a=p*p,b=a*a,lat=p*180/Math.PI,lon=(x-500)/184.84/(.8707-.131979*a+b*(-.013791+b*(.003971*a-.001529*b)))*180/Math.PI;
+ return lon<-30?lat>13?"North America":"South America":lon>110&&lat<-8?"Oceania":lon>-11&&lon<2.5&&lat>49.8&&lat<61?"Britain and Ireland":lon>=25&&lon<63&&lat>12&&lat<42&&!(lon<29&&lat>36)?"Middle East":lon<45&&lat>=36?"Europe":lon<52&&lat<36?"Africa":"Asia"};
+const REGION_OF={};for(const id in SPOTS)REGION_OF[id]=regionAt(SPOTS[id][1],SPOTS[id][2]);
+const regionOf=n=>REGION_OF[WHERE[n.id]];
 
 /* ---- where we are: #view-root-selected, so Back works and any spot can be linked ---- */
-const VIEWS={tree:"Tree",objects:"Objects",timeline:"Timeline",places:"Places",game:"Missing Links"};
+const VIEWS={tree:"Tree",objects:"Objects",timeline:"Timeline",game:"Missing Links"};
 const MODES={tree:{to:"Led to",from:"Came from"},objects:hasPics?{gallery:"Gallery",index:"Index"}:{},timeline:{stories:"Stories",all:"All"}};
 const at={view:"tree",root:"all",sel:null}; // root "all" is every invention on one tree
 const mode={tree:"to",objects:hasPics?"gallery":"index",timeline:"stories"};
-let steps=99,era=0,field=null,tab="story",drawn="";
+let steps=99,era=0,region=null,field=null,tab="story",drawn="";
 const go=o=>{const n={...at,...o};const h=`#${n.view==="tree"&&n.root!=="all"&&mode.tree==="from"?"roots":n.view}-${n.root}${n.sel?"-"+n.sel:""}`;if(h===location.hash)read();else location.hash=h};
 const read=()=>{
  const[v,r,s]=location.hash.slice(1).split("-");
@@ -113,7 +120,7 @@ const listen=svg=>{
 
 /* ---- everything on one tree: each invention once, on the branch it owes most to ---- */
 const ofKind=n=>!field||FIELD_OF[n.id]===field;
-const inFilter=n=>ofKind(n)&&n.year>=ERAS[era][1]&&n.year<=ERAS[era][2];
+const inFilter=n=>ofKind(n)&&n.year>=ERAS[era][1]&&n.year<=ERAS[era][2]&&(!region||regionOf(n)===region);
 const STRENGTH={grew:0,made:1,part:2,idea:3,need:4};
 const GAP=.3; // the alley in the full circle that holds the ring names
 const RINGS=[["BCE",0],["1 to 999",999],["1000 to 1599",1599],["1600s",1699],["1700s",1799],["1800s",1899],["1900s",1999],["2000s",2099]];
@@ -214,14 +221,14 @@ const drawCard=()=>{
   let route="";
   const fwd=at.root==="all"||mode.tree==="to";if(t&&(at.root!=="all"||t.trail.length>1)){const ids=at.root==="all"?t.trail:[at.root,...t.trail],seq=fwd?ids:[...ids].reverse();route=`<div class="route" aria-label="The route">${seq.map(i=>i===n.id?`<strong>${esc(by[i].name)}</strong>`:`<button data-sel="${i}">${esc(by[i].name)}</button>`).join(`<span aria-hidden="true">›</span>`)}</div>`}
   const e=t?.edge;
-  body=route+`${pics(n).length?`<div class="strip">${pics(n).map((p,i)=>`<button data-box="${n.id}" data-i2="${i}" aria-label="See larger: ${esc(p.caption)}">${print(n,p)}</button>`).join("")}</div>`:""}<p class="tale">${esc(n.line)}</p><dl class="facts">${FACTS[n.id][2].map(([l,t])=>`<dt>${esc(l)}</dt><dd>${esc(t)}</dd>`).join("")}<dt>On the map</dt><dd>${esc(place(n))}. ${esc(FACTS[n.id][1][1])}.</dd></dl>`+(e?`<h3>${fwd?"How "+esc(by[e.from].name)+" led here":"How it led to "+esc(by[e.to].name)}</h3><p>${esc(e.text)}</p>${e.kind==="myth"?'<p class="note">Often linked, not proven.</p>':""}`:"")
+  body=route+`${pics(n).length?`<div class="strip">${pics(n).map((p,i)=>`<button data-box="${n.id}" data-i2="${i}" aria-label="See larger: ${esc(p.caption)}">${print(n,p)}</button>`).join("")}</div>`:""}<p class="tale">${esc(n.line)}</p><dl class="facts">${FACTS[n.id][2].map(([l,t])=>`<dt>${esc(l)}</dt><dd>${esc(t)}</dd>`).join("")}<dt>Where</dt><dd>${esc(place(n))}. ${esc(FACTS[n.id][1][1])}.<br><button class="light where" data-reg="${esc(regionOf(n))}">More from ${esc(regionOf(n))}</button></dd></dl>`+(e?`<h3>${fwd?"How "+esc(by[e.from].name)+" led here":"How it led to "+esc(by[e.to].name)}</h3><p>${esc(e.text)}</p>${e.kind==="myth"?'<p class="note">Often linked, not proven.</p>':""}`:"")
   +Past.part(n.id)+(post.length?`<h3>What came next</h3><div class="chain">${post.map(q=>`<button data-sel="${q.to}">${thumb(by[q.to])}${esc(by[q.to].name)}</button>`).join("")}</div>`:"");
  }else if(tab==="links")body=(pre.length?`<h3>What led to it</h3>${pre.map(e=>linkRow(e,e.from,"before")).join("")}`:"")+(post.length?`<h3>What it led to</h3>${post.map(e=>linkRow(e,e.to,"after")).join("")}`:"");
  else{const F=FACTS[n.id],pages=[...new Set([wiki(F[0]),...F[2].filter(f=>f[2]).map(f=>wiki(f[2])),...(F[1][2]?[wiki(F[1][2])]:[]),...pre.map(e=>e.src),...post.map(e=>e.src)])];
   body=`<div style="margin-top:18px">${pages.map(u=>`<a class="src" href="${esc(u)}" target="_blank" rel="noopener"><span>${esc(decodeURIComponent(u.split("/").pop()).replace(/_/g," "))}</span><span>Wikipedia</span></a>`).join("")}</div>${[["Original documents",DOCS[n.id]],["Elsewhere",(window.MORE||{})[n.id]]].map(([h,rows])=>(rows||[]).length?`<h3>${h}</h3>${rows.map(([t,sub,u,k])=>`<a class="src" href="${esc(u)}" target="_blank" rel="noopener"><span>${esc(t)}<br><small>${esc(sub)}</small></span><span>${esc(k||"Patent")}</span></a>`).join("")}`:"").join("")}<p class="note">The facts, the place and the links on this card were read on these pages in December 2026.</p>${pics(n).length?`<h3>Pictures</h3>${pics(n).map(p=>`<a class="src" href="${esc(p.page)}" target="_blank" rel="noopener"><span>${esc(p.caption)}<br><small>${esc([p.author,p.licence].filter(Boolean).join(", "))}</small></span></a>`).join("")}`:""}`}
  const top=same?card.scrollTop:0;
  card.innerHTML=`<div class="bar"><button class="x" id="shut" aria-label="Close">${X}</button></div>
- <div class="who">${pics(n).length?`<button data-box="${n.id}" aria-label="See the picture larger">${thumb(n)}</button>`:mono(n)}<div><h2>${esc(n.name)}</h2><p>${esc(n.date)}<br>${esc(n.who)}</p></div></div>
+ <div class="who">${pics(n).length?`<button data-box="${n.id}" aria-label="See the picture larger">${thumb(n)}</button>`:mono(n)}<div><h2>${esc(n.name)}</h2><p>${esc(n.date)} · ${esc(place(n))}<br>${esc(n.who)}</p></div></div>
  <div class="acts"><button class="dark" data-root="${n.id}">${icon("M8 14V8M8 8L3 3M8 8l5-5M8 8V2")}Start tree here</button>${pics(n).length?`<button class="light" data-box="${n.id}">${icon("M3 6V3h3M10 3h3v3M13 10v3h-3M6 13H3v-3")}Picture</button>`:""}</div>
  <div class="seg" role="group" aria-label="Card sections">${[["story","Story"],["links",`Links ${pre.length+post.length}`],["sources","Sources"]].map(([k,l])=>`<button data-tab="${k}" aria-pressed="${k===tab}">${l}</button>`).join("")}</div>${body}`;
  card.scrollTop=top;
@@ -268,7 +275,7 @@ const home2=(fly,all)=>{const W=innerWidth,H=innerHeight,put=fly?cam.fly:cam.set
 let wasEvent=false;
 const render=()=>{
  closeMenu();
- const key=[at.view,at.view==="tree"?at.root+(at.root==="all"?[era,field]:steps):at.view==="places"?[era,field]:at.view==="game"?"":field,mode[at.view],narrow()].join();
+ const key=[at.view,at.view==="tree"?at.root+(at.root==="all"?[era,region,field]:steps):at.view==="places"?[era,field]:at.view==="game"?"":field,mode[at.view],narrow()].join();
  $("tabs").innerHTML=Object.entries(VIEWS).map(([k,l])=>`<button data-view="${k}"${k===at.view?' aria-current="page"':""}>${l}</button>`).join("");
  modeBar.innerHTML=Object.entries(at.view==="tree"&&at.root==="all"?{}:MODES[at.view]||{}).map(([k,l])=>`<button data-mode="${k}" aria-pressed="${mode[at.view]===k}">${l}</button>`).join("");
  const fresh=key!==drawn;
@@ -278,7 +285,7 @@ const render=()=>{
   const all=at.view==="tree"&&at.root==="all",pickable=all||at.view==="places";
   $("chips").innerHTML=at.view==="tree"&&!all?`<button class="pill" data-clear>${icon("M9 3L4 8l5 5")}Everything</button>`:"";
   $("title").firstChild.textContent=field&&(at.view!=="tree"||all)&&at.view!=="game"?FIELDS[field][0]:"Seeds of Invention";
-  tools.innerHTML=at.view==="tree"&&!all?`<button class="pill" id="steps" aria-haspopup="menu">${icon("M8 2l6 3-6 3-6-3zM2 8l6 3 6-3M2 11l6 3 6-3")}${(n=>`${n} step${n===1?"":"s"}`)(Math.min(steps,deep(at.root,mode.tree)))}${icon("M4 6l4 4 4-4")}</button>${zoomPills}`:pickable?`<button class="pill" id="era" aria-haspopup="menu">${ERAS[era][0]}${icon("M4 6l4 4 4-4")}</button>${zoomPills}`:"";
+  tools.innerHTML=at.view==="tree"&&!all?`<button class="pill" id="steps" aria-haspopup="menu">${icon("M8 2l6 3-6 3-6-3zM2 8l6 3 6-3M2 11l6 3 6-3")}${(n=>`${n} step${n===1?"":"s"}`)(Math.min(steps,deep(at.root,mode.tree)))}${icon("M4 6l4 4 4-4")}</button>${zoomPills}`:pickable?`<button class="pill" id="reg" aria-haspopup="menu">${region||"Everywhere"}${icon("M4 6l4 4 4-4")}</button><button class="pill" id="era" aria-haspopup="menu">${ERAS[era][0]}${icon("M4 6l4 4 4-4")}</button>${zoomPills}`:"";
   if(at.view==="tree")drawTree();else if(at.view==="places")drawMap();else{cam?.off();cam=null;view.className=at.view==="game"?"play":"";view.innerHTML=pages[at.view]();view.scrollTop=0;if(at.view==="game")Game.show(view)}
  }
  if(at.view==="tree"){const had=!!chosen||wasEvent;mark();if(Past.showing()&&at.root==="all"||!at.sel&&had&&!fresh)home(!fresh)}else{chosen=null;if(at.view==="places"&&!fresh)cam.redo()}
@@ -312,7 +319,8 @@ document.addEventListener("click",e=>{
  if(e.target.tagName==="DIALOG")return e.target.close();
  if(!b)return;const d=b.dataset;
  if(d.m){const f=menu.items[d.m][1];closeMenu();f()}
- else if("clear"in d){field=null;era=0;if(at.root==="all"&&!at.sel)render();else go({view:"tree",root:"all",sel:null})}
+ else if("reg"in d){region=d.reg;era=0;field=null;go({view:"tree",root:"all",sel:null})}
+ else if("clear"in d){field=null;era=0;region=null;if(at.root==="all"&&!at.sel)render();else go({view:"tree",root:"all",sel:null})}
  else if(d.view)go({view:d.view,sel:null});
  else if(d.mode){mode[at.view]=d.mode;if(at.view==="tree")go({sel:null});else render()}
  else if(d.root){$("finder").close();plant(d.root)}
@@ -327,6 +335,7 @@ document.addEventListener("click",e=>{
  else if(b.id==="shut")go({sel:null});
  else if(b.id==="search")showFinder();
  else if(b.id==="steps")under(b,[["1 step",1],["2 steps",2],["3 steps",3],["All steps",99]].map(([l,n])=>[l,()=>{steps=n;render()},steps===n]),true);
+ else if(b.id==="reg")under(b,[[null,"Everywhere"],...REGIONS.map(r=>[r,r])].map(([k,l])=>[k?`${l} (${NODES.filter(n=>ofKind(n)&&regionOf(n)===k).length})`:l,()=>{region=k;at.sel?go({sel:null}):render()},region===k]),true);
  else if(b.id==="era")under(b,ERAS.map(([l],i)=>[l,()=>{era=i;at.sel?go({sel:null}):render()},era===i]),true);
  else if(b.id==="title"){b.setAttribute("aria-expanded","true");under(b,[[null,["All kinds"]],...Object.entries(FIELDS)].map(([k,[l]],i)=>[l,()=>{field=k;if(at.view==="game"||at.view==="tree"&&at.root!=="all")go({view:"tree",root:"all",sel:null});else if(at.sel)go({sel:null});else render()},field===k,k?CRAYON[(i-1)%CRAYON.length][0]:"conic-gradient("+KINDS_IN.map((f,j,a)=>`${CRAYON[j%CRAYON.length][0]} ${j*360/a.length}deg ${(j+1)*360/a.length}deg`).join()+")"]).concat([["About this tree",()=>$("about").showModal()]]))}
 });
