@@ -18152,6 +18152,662 @@ window.MORE={
 "Commons"
 ]
 ],
+"paddington": [
+[
+"Wikidata record Q214788",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q214788",
+"Wikidata"
+],
+[
+"Paddington station",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Paddington_station",
+"Commons"
+]
+],
+"beachtransit": [
+[
+"Wikidata record Q379184",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q379184",
+"Wikidata"
+],
+[
+"Beach Pneumatic Transit",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Beach_Pneumatic_Transit",
+"Commons"
+]
+],
+"morgantown": [
+[
+"Wikidata record Q3375714",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3375714",
+"Wikidata"
+],
+[
+"Morgantown PRT",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Morgantown_PRT",
+"Commons"
+]
+],
+"velib": [
+[
+"Wikidata record Q1120762",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1120762",
+"Wikidata"
+],
+[
+"Vélib' Métropole",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:V%C3%A9lib%27_M%C3%A9tropole",
+"Commons"
+]
+],
+"harley": [
+[
+"Wikidata record Q192814",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q192814",
+"Wikidata"
+],
+[
+"Harley-Davidson",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Harley-Davidson",
+"Commons"
+]
+],
+"nortoncommando": [
+[
+"Wikidata record Q730833",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q730833",
+"Wikidata"
+],
+[
+"Norton Commando",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Norton_Commando",
+"Commons"
+]
+],
+"stingray": [
+[
+"Wikidata record Q73053",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q73053",
+"Wikidata"
+],
+[
+"Schwinn Bicycle Company",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Schwinn_Bicycle_Company",
+"Commons"
+]
+],
+"piaggioape": [
+[
+"Wikidata record Q17909",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q17909",
+"Wikidata"
+],
+[
+"Piaggio Ape",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Piaggio_Ape",
+"Commons"
+]
+],
+"zike": [
+[
+"Wikidata record Q7522066",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7522066",
+"Wikidata"
+]
+],
+"veliselectro": [
+[
+"Wikidata record Q96399449",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q96399449",
+"Wikidata"
+],
+[
+"Pipistrel Velis Electro",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Pipistrel_Velis_Electro",
+"Commons"
+]
+],
+"zephyrdrone": [
+[
+"Wikidata record Q940317",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q940317",
+"Wikidata"
+]
+],
+"flyingbedstead": [
+[
+"Wikidata record Q7361353",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7361353",
+"Wikidata"
+],
+[
+"Rolls-Royce Thrust Measuring Rig",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Rolls-Royce_Thrust_Measuring_Rig",
+"Commons"
+]
+],
+"p1127": [
+[
+"Wikidata record Q1591690",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1591690",
+"Wikidata"
+],
+[
+"Hawker Siddeley P.1127",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Hawker_Siddeley_P.1127",
+"Commons"
+]
+],
+"lockheeda12": [
+[
+"Wikidata record Q959030",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q959030",
+"Wikidata"
+],
+[
+"Lockheed A-12",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Lockheed_A-12",
+"Commons"
+]
+],
+"sr71": [
+[
+"Wikidata record Q190114",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q190114",
+"Wikidata"
+],
+[
+"Lockheed SR-71 Blackbird",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Lockheed_SR-71_Blackbird",
+"Commons"
+]
+],
+"wrightflyer3": [
+[
+"Wikidata record Q1973387",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1973387",
+"Wikidata"
+],
+[
+"Wright Flyer III",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Wright_Flyer_III",
+"Commons"
+]
+],
+"junebug": [
+[
+"Wikidata record Q290954",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q290954",
+"Wikidata"
+],
+[
+"AEA June Bug",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:AEA_June_Bug",
+"Commons"
+]
+],
+"silverdart": [
+[
+"Wikidata record Q290968",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q290968",
+"Wikidata"
+],
+[
+"AEA Silver Dart",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:AEA_Silver_Dart",
+"Commons"
+]
+],
+"demoiselle": [
+[
+"Wikidata record Q2223800",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2223800",
+"Wikidata"
+],
+[
+"Santos-Dumont Demoiselle",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Santos-Dumont_Demoiselle",
+"Commons"
+]
+],
+"vickersvimy": [
+[
+"Wikidata record Q855385",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q855385",
+"Wikidata"
+],
+[
+"Vickers Vimy",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Vickers_Vimy",
+"Commons"
+]
+],
+"southerncross": [
+[
+"Wikidata record Q3438624",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3438624",
+"Wikidata"
+],
+[
+"Southern Cross (aircraft)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Southern_Cross_%28aircraft%29",
+"Commons"
+]
+],
+"sprucegoose": [
+[
+"Wikidata record Q667443",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q667443",
+"Wikidata"
+],
+[
+"Hughes H-4 Hercules",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Hughes_H-4_Hercules",
+"Commons"
+]
+],
+"forthroad": [
+[
+"Wikidata record Q933000",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q933000",
+"Wikidata"
+],
+[
+"Forth Road Bridge",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Forth_Road_Bridge",
+"Commons"
+]
+],
+"eadsbridge": [
+[
+"Wikidata record Q1239907",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1239907",
+"Wikidata"
+],
+[
+"Eads Bridge",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Eads_Bridge",
+"Commons"
+]
+],
+"curta": [
+[
+"Wikidata record Q1145419",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1145419",
+"Wikidata"
+],
+[
+"Curta calculator",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Curta_calculator",
+"Commons"
+]
+],
+"nimrod": [
+[
+"Wikidata record Q1974600",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1974600",
+"Wikidata"
+],
+[
+"Nimrod (video game)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Nimrod_%28video_game%29",
+"Commons"
+]
+],
+"oxo": [
+[
+"Wikidata record Q731466",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q731466",
+"Wikidata"
+],
+[
+"OXO",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:OXO",
+"Commons"
+]
+],
+"diffanalyser": [
+[
+"Wikidata record Q953377",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q953377",
+"Wikidata"
+],
+[
+"Differential analysers",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Differential_analysers",
+"Commons"
+]
+],
+"deuce": [
+[
+"Wikidata record Q4036880",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4036880",
+"Wikidata"
+]
+],
+"ernie": [
+[
+"Wikidata record Q7240460",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7240460",
+"Wikidata"
+],
+[
+"Premium Bond",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Premium_Bond",
+"Commons"
+]
+],
+"deepthought": [
+[
+"Wikidata record Q962876",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q962876",
+"Wikidata"
+]
+],
+"mechanicalturk": [
+[
+"Wikidata record Q275924",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q275924",
+"Wikidata"
+],
+[
+"The Turk",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:The_Turk",
+"Commons"
+]
+],
+"asimo": [
+[
+"Wikidata record Q297769",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q297769",
+"Wikidata"
+],
+[
+"ASIMO",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:ASIMO",
+"Commons"
+]
+],
+"viewmaster": [
+[
+"Wikidata record Q188057",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q188057",
+"Wikidata"
+],
+[
+"View-Master",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:View-Master",
+"Commons"
+]
+],
+"sillyputty": [
+[
+"Wikidata record Q1529908",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1529908",
+"Wikidata"
+],
+[
+"Silly Putty",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Silly_Putty",
+"Commons"
+]
+],
+"biccristal": [
+[
+"Wikidata record Q2901604",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2901604",
+"Wikidata"
+]
+],
+"swissarmy": [
+[
+"Wikidata record Q23719",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q23719",
+"Wikidata"
+],
+[
+"Swiss Army knives",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Swiss_Army_knives",
+"Commons"
+]
+],
+"dyson": [
+[
+"Wikidata record Q621429",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q621429",
+"Wikidata"
+],
+[
+"Dyson",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Dyson",
+"Commons"
+]
+],
+"lavalamp": [
+[
+"Wikidata record Q839679",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q839679",
+"Wikidata"
+],
+[
+"Lava lamps",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Lava_lamps",
+"Commons"
+]
+],
+"etchasketch": [
+[
+"Wikidata record Q1370972",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1370972",
+"Wikidata"
+],
+[
+"Etch A Sketch",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Etch_A_Sketch",
+"Commons"
+]
+],
+"chucktaylor": [
+[
+"Wikidata record Q11599",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11599",
+"Wikidata"
+],
+[
+"Chuck Taylor All-Stars",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Chuck_Taylor_All-Stars",
+"Commons"
+]
+],
+"dunnschool": [
+[
+"Wikidata record Q7529574",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7529574",
+"Wikidata"
+],
+[
+"Sir William Dunn School of Pathology",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Sir_William_Dunn_School_of_Pathology",
+"Commons"
+]
+],
+"meccano": [
+[
+"Wikidata record Q1183277",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1183277",
+"Wikidata"
+],
+[
+"Meccano",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Meccano",
+"Commons"
+]
+],
+"nebradisk": [
+[
+"Wikidata record Q157094",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q157094",
+"Wikidata"
+],
+[
+"Nebra sky disk",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Nebra_sky_disk",
+"Commons"
+]
+],
+"towerofwinds": [
+[
+"Wikidata record Q372717",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q372717",
+"Wikidata"
+],
+[
+"Tower of the Winds",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Tower_of_the_Winds",
+"Commons"
+]
+],
+"segovia": [
+[
+"Wikidata record Q244947",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q244947",
+"Wikidata"
+],
+[
+"Aqueduct of Segovia",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Aqueduct_of_Segovia",
+"Commons"
+]
+],
+"sinaiticus": [
+[
+"Wikidata record Q152962",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q152962",
+"Wikidata"
+],
+[
+"Codex Sinaiticus",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Codex_Sinaiticus",
+"Commons"
+]
+],
+"ironpillar": [
+[
+"Wikidata record Q543419",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q543419",
+"Wikidata"
+],
+[
+"Iron pillar",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Iron_pillar",
+"Commons"
+]
+],
+"greatpyramid": [
+[
+"Wikidata record Q37200",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q37200",
+"Wikidata"
+],
+[
+"Great Pyramid of Giza",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Great_Pyramid_of_Giza",
+"Commons"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
