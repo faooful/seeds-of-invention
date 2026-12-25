@@ -184,7 +184,7 @@ const pick=k=>{chosen=k;go({sel:k.id})};
 // opening view: labels at reading size. Fit view: the whole fan
 const home=(fly,all)=>{
  const f=fan,ev=Past.showing(),W=innerWidth-(at.sel&&!narrow()?414:0),H=innerHeight*(ev&&narrow()?.4:1),put=fly?cam.fly:cam.set;
- if(f.all){const pts=[[-96,-96],[96,96],[0,-f.R],...(narrow()?[]:[[0,f.R]]),...f.list.flatMap(k=>{const r=radii(k)[1];return[k.a,(k.a+k.b)/2,k.b].map(a=>[r*Math.cos(a),r*Math.sin(a)])})],xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]);
+ if(f.all){const pts=[[-96,-96],[96,96],[0,-f.R],[-f.R,0],[f.R,0],...(narrow()?[]:[[0,f.R]]),...f.list.flatMap(k=>{const r=radii(k)[1];return[k.a,(k.a+k.b)/2,k.b].map(a=>[r*Math.cos(a),r*Math.sin(a)])})],xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]);
   const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys),top=70,low=ev&&narrow()?16:f.all?narrow()?226:206:narrow()?130:76;
   const k=Math.min(1.15,(W-20)/(x1-x0),(H-top-low)/(y1-y0));return put(W/2-(x0+x1)/2*k,top+(H-top-low)/2-(y0+y1)/2*k,k)}
  if(f.wide){const xs=[-HUB,HUB,...f.list.flatMap(k=>{const r=HUB+8+k.depth*RING;return[k.a,k.b].map(a=>r*Math.cos(a))})],tall=Math.max(HUB,...f.list.map(k=>HUB+8+k.depth*RING));
