@@ -21128,6 +21128,678 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"virgo": [
+[
+"Wikidata record Q2063130",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2063130",
+"Wikidata"
+]
+],
+"mariner10": [
+[
+"Wikidata record Q59131",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q59131",
+"Wikidata"
+]
+],
+"harwell": [
+[
+"Wikidata record Q77163",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q77163",
+"Wikidata"
+]
+],
+"elliott": [
+[
+"Wikidata record Q5365608",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5365608",
+"Wikidata"
+]
+],
+"tpux": [
+[
+"Wikidata record Q25106376",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q25106376",
+"Wikidata"
+]
+],
+"lilith": [
+[
+"Wikidata record Q278299",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q278299",
+"Wikidata"
+]
+],
+"perq": [
+[
+"Wikidata record Q3359650",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3359650",
+"Wikidata"
+]
+],
+"lispm": [
+[
+"Wikidata record Q2034213",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2034213",
+"Wikidata"
+]
+],
+"sunone": [
+[
+"Wikidata record Q649677",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q649677",
+"Wikidata"
+]
+],
+"xeroxstar": [
+[
+"Wikidata record Q978826",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q978826",
+"Wikidata"
+]
+],
+"trs100": [
+[
+"Wikidata record Q1759510",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1759510",
+"Wikidata"
+]
+],
+"ibm5100": [
+[
+"Wikidata record Q429802",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q429802",
+"Wikidata"
+]
+],
+"ibmps2": [
+[
+"Wikidata record Q284518",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q284518",
+"Wikidata"
+]
+],
+"lgprada": [
+[
+"Wikidata record Q492943",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q492943",
+"Wikidata"
+]
+],
+"galaxyfold": [
+[
+"Wikidata record Q61783122",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q61783122",
+"Wikidata"
+]
+],
+"startac": [
+[
+"Wikidata record Q1323076",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1323076",
+"Wikidata"
+]
+],
+"salk": [
+[
+"Wikidata record Q1351061",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1351061",
+"Wikidata"
+]
+],
+"wistar": [
+[
+"Wikidata record Q4112246",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4112246",
+"Wikidata"
+]
+],
+"casgevy": [
+[
+"Wikidata record Q107400400",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q107400400",
+"Wikidata"
+]
+],
+"zolgensma": [
+[
+"Wikidata record Q56934130",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q56934130",
+"Wikidata"
+]
+],
+"methadone": [
+[
+"Wikidata record Q179996",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q179996",
+"Wikidata"
+]
+],
+"therac": [
+[
+"Wikidata record Q1755993",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1755993",
+"Wikidata"
+]
+],
+"pdp11": [
+[
+"Wikidata record Q1327833",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1327833",
+"Wikidata"
+]
+],
+"pdp8": [
+[
+"Wikidata record Q911888",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q911888",
+"Wikidata"
+]
+],
+"z80": [
+[
+"Wikidata record Q203315",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q203315",
+"Wikidata"
+]
+],
+"sol20": [
+[
+"Wikidata record Q3964167",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3964167",
+"Wikidata"
+]
+],
+"wordstar": [
+[
+"Wikidata record Q1435134",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1435134",
+"Wikidata"
+]
+],
+"compaqportable": [
+[
+"Wikidata record Q2893926",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2893926",
+"Wikidata"
+]
+],
+"gridcompass": [
+[
+"Wikidata record Q1486822",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1486822",
+"Wikidata"
+]
+],
+"dynabook": [
+[
+"Wikidata record Q1268858",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1268858",
+"Wikidata"
+]
+],
+"postscript": [
+[
+"Wikidata record Q218170",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q218170",
+"Wikidata"
+]
+],
+"pdf": [
+[
+"Wikidata record Q42332",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q42332",
+"Wikidata"
+]
+],
+"tex": [
+[
+"Wikidata record Q5301",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5301",
+"Wikidata"
+]
+],
+"tron": [
+[
+"Wikidata record Q626483",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q626483",
+"Wikidata"
+]
+],
+"toystory": [
+[
+"Wikidata record Q171048",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q171048",
+"Wikidata"
+]
+],
+"iras": [
+[
+"Wikidata record Q724913",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q724913",
+"Wikidata"
+]
+],
+"cobe": [
+[
+"Wikidata record Q49445",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q49445",
+"Wikidata"
+]
+],
+"ssd": [
+[
+"Wikidata record Q487343",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q487343",
+"Wikidata"
+]
+],
+"applem1": [
+[
+"Wikidata record Q101439988",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q101439988",
+"Wikidata"
+]
+],
+"applewatch": [
+[
+"Wikidata record Q18010946",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q18010946",
+"Wikidata"
+]
+],
+"vulcanrocket": [
+[
+"Wikidata record Q19816744",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q19816744",
+"Wikidata"
+]
+],
+"change5": [
+[
+"Wikidata record Q10944018",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q10944018",
+"Wikidata"
+]
+],
+"tang": [
+[
+"Wikidata record Q2744433",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2744433",
+"Wikidata"
+]
+],
+"vegemite": [
+[
+"Wikidata record Q841470",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q841470",
+"Wikidata"
+]
+],
+"mms": [
+[
+"Wikidata record Q739550",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q739550",
+"Wikidata"
+]
+],
+"mars": [
+[
+"Wikidata record Q31305",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q31305",
+"Wikidata"
+]
+],
+"snickers": [
+[
+"Wikidata record Q714179",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q714179",
+"Wikidata"
+]
+],
+"hersheybar": [
+[
+"Wikidata record Q4793617",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4793617",
+"Wikidata"
+]
+],
+"sodastream": [
+[
+"Wikidata record Q683006",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q683006",
+"Wikidata"
+]
+],
+"instantpot": [
+[
+"Wikidata record Q48989064",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q48989064",
+"Wikidata"
+]
+],
+"bluemarble": [
+[
+"Wikidata record Q202014",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q202014",
+"Wikidata"
+]
+],
+"abiocor": [
+[
+"Wikidata record Q4033171",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4033171",
+"Wikidata"
+]
+],
+"apollo7": [
+[
+"Wikidata record Q188486",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q188486",
+"Wikidata"
+]
+],
+"apollo9": [
+[
+"Wikidata record Q203651",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q203651",
+"Wikidata"
+]
+],
+"apollo10": [
+[
+"Wikidata record Q191746",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q191746",
+"Wikidata"
+]
+],
+"apollo14": [
+[
+"Wikidata record Q178871",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q178871",
+"Wikidata"
+]
+],
+"apollo16": [
+[
+"Wikidata record Q188168",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q188168",
+"Wikidata"
+]
+],
+"gemini7": [
+[
+"Wikidata record Q119807",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q119807",
+"Wikidata"
+]
+],
+"gemini6a": [
+[
+"Wikidata record Q378306",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q378306",
+"Wikidata"
+]
+],
+"gemini12": [
+[
+"Wikidata record Q259770",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q259770",
+"Wikidata"
+]
+],
+"soyuz4": [
+[
+"Wikidata record Q619807",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q619807",
+"Wikidata"
+]
+],
+"artemis1": [
+[
+"Wikidata record Q3389152",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3389152",
+"Wikidata"
+]
+],
+"artemis2": [
+[
+"Wikidata record Q16947045",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q16947045",
+"Wikidata"
+]
+],
+"inspiration4": [
+[
+"Wikidata record Q105209621",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q105209621",
+"Wikidata"
+]
+],
+"unitymodule": [
+[
+"Wikidata record Q533336",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q533336",
+"Wikidata"
+]
+],
+"destinymodule": [
+[
+"Wikidata record Q752841",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q752841",
+"Wikidata"
+]
+],
+"columbuslab": [
+[
+"Wikidata record Q155935",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q155935",
+"Wikidata"
+]
+],
+"kibo": [
+[
+"Wikidata record Q506609",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q506609",
+"Wikidata"
+]
+],
+"zvezda": [
+[
+"Wikidata record Q725102",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q725102",
+"Wikidata"
+]
+],
+"salyut6": [
+[
+"Wikidata record Q613601",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q613601",
+"Wikidata"
+]
+],
+"salyut7": [
+[
+"Wikidata record Q904503",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q904503",
+"Wikidata"
+]
+],
+"pioneer4": [
+[
+"Wikidata record Q597119",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q597119",
+"Wikidata"
+]
+],
+"luna1": [
+[
+"Wikidata record Q1159913",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1159913",
+"Wikidata"
+]
+],
+"venera4": [
+[
+"Wikidata record Q719613",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q719613",
+"Wikidata"
+]
+],
+"surveyor3": [
+[
+"Wikidata record Q837685",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q837685",
+"Wikidata"
+]
+],
+"clementine": [
+[
+"Wikidata record Q49055",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q49055",
+"Wikidata"
+]
+],
+"marsglobal": [
+[
+"Wikidata record Q206300",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q206300",
+"Wikidata"
+]
+],
+"marsodyssey": [
+[
+"Wikidata record Q207164",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q207164",
+"Wikidata"
+]
+],
+"mro": [
+[
+"Wikidata record Q183160",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q183160",
+"Wikidata"
+]
+],
+"marsexpress": [
+[
+"Wikidata record Q205672",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q205672",
+"Wikidata"
+]
+],
+"psyche": [
+[
+"Wikidata record Q21079313",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q21079313",
+"Wikidata"
+]
+],
+"bepi": [
+[
+"Wikidata record Q113169",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q113169",
+"Wikidata"
+]
+],
+"hipparcos": [
+[
+"Wikidata record Q555846",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q555846",
+"Wikidata"
+]
+],
+"herschelobs": [
+[
+"Wikidata record Q209630",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q209630",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

@@ -24825,5 +24825,1723 @@
    "page": "https://commons.wikimedia.org/wiki/File:Ordvac.jpg",
    "file": "ordvac.jpg"
   }
+ ],
+ "virgo": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Virgo from the air, with its two long arms.",
+   "date": "",
+   "author": "The Virgo collaboration",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:VirgoDetectorAerialView.jpg",
+   "file": "virgo.jpg"
+  },
+  {
+   "w": 960,
+   "h": 593,
+   "caption": "The wave of 14 August 2017, as the two LIGO detectors and Virgo recorded it.",
+   "date": "2017",
+   "author": "LIGO Scientific Collaboration and Virgo Collaboration",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:GW170814_signal.png",
+   "file": "virgo-2.jpg"
+  }
+ ],
+ "mariner10": [
+  {
+   "w": 960,
+   "h": 509,
+   "caption": "Mariner 10, as kept by the National Air and Space Museum.",
+   "date": "",
+   "author": "National Air and Space Museum",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:NASM-A19830006000-NASM2019-01579.jpg",
+   "file": "mariner10.jpg"
+  },
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "Mercury, put together from Mariner 10's pictures. The smooth band was never photographed.",
+   "date": "1974",
+   "author": "Mariner 10, Astrogeology Team, U.S. Geological Survey",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Reprocessed_Mariner_10_image_of_Mercury.jpg",
+   "file": "mariner10-2.jpg"
+  },
+  {
+   "w": 960,
+   "h": 724,
+   "caption": "A labelled diagram of Mariner 10.",
+   "date": "1973",
+   "author": "NASA / Jet Propulsion Laboratory",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Mariner10.jpg",
+   "file": "mariner10-3.jpg"
+  }
+ ],
+ "harwell": [
+  {
+   "w": 891,
+   "h": 1000,
+   "caption": "The Harwell Dekatron computer.",
+   "date": "",
+   "author": "MichaelWilson78",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:HarwellDekatronComputer.jpg",
+   "file": "harwell.jpg"
+  },
+  {
+   "w": 960,
+   "h": 503,
+   "caption": "The computer running at Bletchley Park.",
+   "date": "2018",
+   "author": "Geni",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Harwell_Dekatron_Computer_front_view.JPG",
+   "file": "harwell-2.jpg"
+  }
+ ],
+ "elliott": [
+  {
+   "w": 960,
+   "h": 957,
+   "caption": "An Elliott computer being shown in Helsinki by the engineer L. Saari.",
+   "date": "1960",
+   "author": "JOKA Press Photo Archive, Finnish Heritage Agency",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Datamaskin_demonstreras_1960_%28JOKAHBL3E_A06-1%29.tif",
+   "file": "elliott.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "An Elliott 803B on show at Bletchley Park.",
+   "date": "2010",
+   "author": "Steve Elliott",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Elliott_803.jpg",
+   "file": "elliott-2.jpg"
+  },
+  {
+   "w": 550,
+   "h": 1000,
+   "caption": "The film drives of an Elliott 803B.",
+   "date": "2006",
+   "author": "Topory",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Elliott_803B.jpg",
+   "file": "elliott-3.jpg"
+  }
+ ],
+ "tpux": [
+  {
+   "w": 960,
+   "h": 685,
+   "caption": "A board of TPUs. This is the third version.",
+   "date": "2019",
+   "author": "Zinskauf",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Tensor_Processing_Unit_3.0.jpg",
+   "file": "tpux.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A board of the fourth version, with pipes for cooling water.",
+   "date": "2023",
+   "author": "Norman P. Jouppi, George Kurian, Sheng Li, Peter Ma, Rahul Nagarajan, Lifeng Nai, Nishant Patil, Suvinay Subramanian, Andy Swing, Brian Towles, Cliff Young, Xiang Zhou, Zongwei Zhou, and David Patterson",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:TPU_v4.png",
+   "file": "tpux-2.jpg"
+  }
+ ],
+ "lilith": [
+  {
+   "w": 896,
+   "h": 1000,
+   "caption": "A Lilith, in the Enter Museum in Switzerland.",
+   "date": "2021",
+   "author": "Enter Museum",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Lilith-enter-museum.jpg",
+   "file": "lilith.jpg"
+  },
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A Lilith's screen, keyboard and mouse, in the Musée Bolo in Lausanne.",
+   "date": "",
+   "author": "Rama & Musée Bolo",
+   "licence": "CC BY-SA 2.0 fr",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/",
+   "page": "https://commons.wikimedia.org/wiki/File:Diser_Lilith-IMG_1729.jpg",
+   "file": "lilith-2.jpg"
+  }
+ ],
+ "perq": [
+  {
+   "w": 960,
+   "h": 632,
+   "caption": "Two PERQ computers at Edinburgh University.",
+   "date": "Early 1980s",
+   "author": "J. Gordon Hughes",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:ICL_PERQ_1_workstation_Edinburgh_University.jpg",
+   "file": "perq.jpg"
+  },
+  {
+   "w": 779,
+   "h": 1000,
+   "caption": "A program for editing text on a PERQ's upright screen.",
+   "date": "",
+   "author": "Decampos",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Spy_text_editor_running_on_a_PERQ_workstation.jpg",
+   "file": "perq-2.jpg"
+  }
+ ],
+ "lispm": [
+  {
+   "w": 388,
+   "h": 1000,
+   "caption": "A Symbolics 3600 Lisp machine.",
+   "date": "",
+   "author": "Dave Fischer / Retro-Computing Society of Rhode Island",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:3600-front.jpg",
+   "file": "lispm.jpg"
+  },
+  {
+   "w": 960,
+   "h": 272,
+   "caption": "The front panel of a Symbolics 3600.",
+   "date": "",
+   "author": "Shieldforyoureyes Dave Fischer / Retro-Computing Society of Rhode Island",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Symbolics-3600-on.jpg",
+   "file": "lispm-2.jpg"
+  },
+  {
+   "w": 960,
+   "h": 494,
+   "caption": "The keyboard of a Symbolics 3600.",
+   "date": "2009",
+   "author": "Shieldforyoureyes Dave Fischer / Retro-Computing Society of Rhode Island",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Symbolics-keyboard.jpg",
+   "file": "lispm-3.jpg"
+  }
+ ],
+ "sunone": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A Sun-1 in a computer museum.",
+   "date": "",
+   "author": "cmnit",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Computer_Museum_Sun-1.jpg",
+   "file": "sunone.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A Sun 100, an early Sun workstation, in Paderborn, Germany.",
+   "date": "2009",
+   "author": "Peter Dieth",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sun-100-front.jpg",
+   "file": "sunone-2.jpg"
+  }
+ ],
+ "xeroxstar": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A Xerox Star 8010.",
+   "date": "2019",
+   "author": "vonguard",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Xerox_Star_8010_%282%29.jpg",
+   "file": "xeroxstar.jpg"
+  },
+  {
+   "w": 960,
+   "h": 763,
+   "caption": "Trial shapes for the Star's document icon, photographed from its screen.",
+   "date": "1981",
+   "author": "Digibarn Computer Museum",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Evolution_of_the_document_icon_shape.jpg",
+   "file": "xeroxstar-2.jpg"
+  }
+ ],
+ "trs100": [
+  {
+   "w": 960,
+   "h": 679,
+   "caption": "A TRS-80 Model 100.",
+   "date": "2008",
+   "author": "NapoliRoma",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Radio_Shack_TRS-80_Model_100.jpg",
+   "file": "trs100.jpg"
+  },
+  {
+   "w": 960,
+   "h": 365,
+   "caption": "A Model 100 opened up.",
+   "date": "",
+   "author": "Hustvedt",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:TRS-80_Model-100_Inside.jpg",
+   "file": "trs100-2.jpg"
+  }
+ ],
+ "ibm5100": [
+  {
+   "w": 960,
+   "h": 703,
+   "caption": "An IBM 5100 with a Swiss German keyboard.",
+   "date": "",
+   "author": "Sandstein",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:IBM_5100_-_MfK_Bern.jpg",
+   "file": "ibm5100.jpg"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "SCAMP, the trial machine of 1973 that led to the 5100.",
+   "date": "",
+   "author": "Matt Kieffer",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:IBM_SCAMP_at_Smithsonian_National_Museum_of_American_History.jpg",
+   "file": "ibm5100-2.jpg"
+  }
+ ],
+ "ibmps2": [
+  {
+   "w": 960,
+   "h": 498,
+   "caption": "A range of PS/2 computers.",
+   "date": "",
+   "author": "Raymangold22",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Personal_System_2_Series_of_Computers.png",
+   "file": "ibmps2.jpg"
+  },
+  {
+   "w": 960,
+   "h": 387,
+   "caption": "The round keyboard and mouse plugs that took the PS/2's name.",
+   "date": "",
+   "author": "Norman Rogers",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Ps-2-ports.jpg",
+   "file": "ibmps2-2.jpg"
+  }
+ ],
+ "lgprada": [
+  {
+   "w": 706,
+   "h": 1000,
+   "caption": "An LG Prada.",
+   "date": "2008",
+   "author": "LG1991",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:LG_KE850_Prada_Hauptmen%C3%BC.jpg",
+   "file": "lgprada.jpg"
+  }
+ ],
+ "galaxyfold": [
+  {
+   "w": 738,
+   "h": 1000,
+   "caption": "A Galaxy Fold, opened out.",
+   "date": "",
+   "author": "Louis PL",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Fold.png",
+   "file": "galaxyfold.jpg"
+  },
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A Galaxy Fold, folded shut and in use.",
+   "date": "",
+   "author": "KKPCW",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Galaxy_Fold_-_6.jpg",
+   "file": "galaxyfold-2.jpg"
+  }
+ ],
+ "startac": [
+  {
+   "w": 960,
+   "h": 902,
+   "caption": "StarTAC phones, open.",
+   "date": "",
+   "author": "rfdigitalwpg",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Motorola_StarTAC_Flip_Phone.jpg",
+   "file": "startac.jpg"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A StarTAC, closed, in Milan's science museum.",
+   "date": "",
+   "author": "Motorola Inc. (costruttore/ produttore/ progettista/ designer)",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Telefono_cellulare%2C_GSM_-_Museo_scienza_tecnologia_Milano_09735_01.jpg",
+   "file": "startac-2.jpg"
+  }
+ ],
+ "salk": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The courtyard of the Salk Institute.",
+   "date": "2019",
+   "author": "Codera23",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Salk_Institute_2.jpg",
+   "file": "salk.jpg"
+  },
+  {
+   "w": 739,
+   "h": 1000,
+   "caption": "Jonas Salk at Copenhagen Airport.",
+   "date": "1959",
+   "author": "SAS Scandinavian Airlines",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Jonas_Salk_candid.jpg",
+   "file": "salk-2.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The laboratories, seen from the courtyard.",
+   "date": "",
+   "author": "Sam Felder from Los Angeles, USA",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Salk_Institute_%2820%29.jpg",
+   "file": "salk-3.jpg"
+  }
+ ],
+ "wistar": [
+  {
+   "w": 960,
+   "h": 639,
+   "caption": "The Wistar Institute, old building and new.",
+   "date": "2016",
+   "author": "Maevans89",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Wistar_Day_2016_Prefered.jpg",
+   "file": "wistar.jpg"
+  }
+ ],
+ "methadone": [
+  {
+   "w": 960,
+   "h": 625,
+   "caption": "Methadone tablets.",
+   "date": "",
+   "author": "Fuzzform at en.wikipedia",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Methadone_40mg.jpg",
+   "file": "methadone.jpg"
+  }
+ ],
+ "therac": [
+  {
+   "w": 960,
+   "h": 753,
+   "caption": "A DEC VT100 terminal, the kind that controlled the machine.",
+   "date": "2009",
+   "author": "ClickRick",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Terminal-dec-vt100.jpg",
+   "file": "therac.jpg"
+  }
+ ],
+ "pdp11": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A PDP-11/40 in the Technical Museum, Vienna.",
+   "date": "",
+   "author": "Stefan_Kögl",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Pdp-11-40.jpg",
+   "file": "pdp11.jpg"
+  },
+  {
+   "w": 960,
+   "h": 634,
+   "caption": "A room with a PDP-11/70 at work, in Czechoslovakia.",
+   "date": "",
+   "author": "Kozan",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:PDP-11-70.JPG",
+   "file": "pdp11-2.jpg"
+  }
+ ],
+ "pdp8": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A PDP-8 at Bletchley Park.",
+   "date": "2009",
+   "author": "Kris Arnold",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:PDP-8_%281%29.jpg",
+   "file": "pdp8.jpg"
+  },
+  {
+   "w": 960,
+   "h": 528,
+   "caption": "A PDP-8 in the Tekniska museet, Stockholm. This is a later model.",
+   "date": "",
+   "author": "Daderot",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:PDP_8-S%2C_Digital_Equipment_Corporation%2C_launched_in_1965%2C_TM44346_-_Tekniska_museet_-_Stockholm%2C_Sweden_-_DSC01518.JPG",
+   "file": "pdp8-2.jpg"
+  }
+ ],
+ "z80": [
+  {
+   "w": 960,
+   "h": 529,
+   "caption": "A very early Zilog Z80.",
+   "date": "",
+   "author": "Gennadiy Shvets",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Zilog_Z80.jpg",
+   "file": "z80.jpg"
+  },
+  {
+   "w": 960,
+   "h": 637,
+   "caption": "An advertisement for the Z80.",
+   "date": "1976",
+   "author": "Zilog Inc.",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Zilog_Z-80_Microprocessor_ad_May_1976.jpg",
+   "file": "z80-2.jpg"
+  }
+ ],
+ "sol20": [
+  {
+   "w": 960,
+   "h": 728,
+   "caption": "A Sol-20.",
+   "date": "",
+   "author": "Swtpc6800 en:User:Swtpc6800 Michael Holley",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Processor_Technology_SOL_20_Computer.jpg",
+   "file": "sol20.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A Sol-20 set up with a screen.",
+   "date": "2015",
+   "author": "Wolfgang Stief",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sol-20.jpg",
+   "file": "sol20-2.jpg"
+  }
+ ],
+ "wordstar": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "The box and disks of WordStar 4, the last version for CP/M.",
+   "date": "2007",
+   "author": "Wtshymanski",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Wordstar_4_CPM.jpg",
+   "file": "wordstar.jpg"
+  },
+  {
+   "w": 960,
+   "h": 565,
+   "caption": "WordStar 3.0 on screen, with its help menu at the top.",
+   "date": "",
+   "author": "-- Plenz 20:42, 19. Jul 2004 (CEST)",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:WordStar.png",
+   "file": "wordstar-2.jpg"
+  }
+ ],
+ "compaqportable": [
+  {
+   "w": 960,
+   "h": 849,
+   "caption": "A Compaq Portable, open.",
+   "date": "2006",
+   "author": "Tiziano Garuti ( 1000Bit",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Compaq_portable.jpg",
+   "file": "compaqportable.jpg"
+  },
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A Compaq Portable, packed for carrying, in the Musée Bolo in Lausanne.",
+   "date": "",
+   "author": "Rama & Musée Bolo",
+   "licence": "CC BY-SA 2.0 fr",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/",
+   "page": "https://commons.wikimedia.org/wiki/File:Compaq_portable-IMG_7218.jpg",
+   "file": "compaqportable-2.jpg"
+  }
+ ],
+ "gridcompass": [
+  {
+   "w": 960,
+   "h": 829,
+   "caption": "A Grid Compass 1101.",
+   "date": "",
+   "author": "jmdo",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:GRiD_Compass_1101_%281%29.jpg",
+   "file": "gridcompass.jpg"
+  },
+  {
+   "w": 960,
+   "h": 639,
+   "caption": "The astronaut John Creighton with a Grid Compass on the Space Shuttle.",
+   "date": "1985",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:GRiDCompassInSpace.jpg",
+   "file": "gridcompass-2.jpg"
+  }
+ ],
+ "dynabook": [
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "Alan Kay with a model of the Dynabook.",
+   "date": "2008",
+   "author": "Marcin Wichary from San Francisco, U.S.A.",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Alan_Kay_and_the_prototype_of_Dynabook%2C_pt._5_%283010032738%29.jpg",
+   "file": "dynabook.jpg"
+  }
+ ],
+ "tex": [
+  {
+   "w": 773,
+   "h": 1000,
+   "caption": "A page set with LaTeX, which is built on TeX.",
+   "date": "2005",
+   "author": "The original uploader was Grendelkhan at English Wikipedia .",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:LaTeX_sample.png",
+   "file": "tex.jpg"
+  }
+ ],
+ "tron": [
+  {
+   "w": 753,
+   "h": 1000,
+   "caption": "A costume from Tron, in the Academy Museum, Los Angeles.",
+   "date": "2024",
+   "author": "BakedintheHole",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:TRON_COSTUME.jpg",
+   "file": "tron.jpg"
+  }
+ ],
+ "toystory": [
+  {
+   "w": 854,
+   "h": 1000,
+   "caption": "John Lasseter, who directed Toy Story.",
+   "date": "2011",
+   "author": "Vanessa Lua",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:JohnLasseterOct2011.jpg",
+   "file": "toystory.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The El Capitan Theatre in Los Angeles, where the film was first shown.",
+   "date": "",
+   "author": "Ken Lund from Reno, Nevada, USA",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:El_Capitan_Theatre%2C_Hollywood%2C_California_%282997200450%29.jpg",
+   "file": "toystory-2.jpg"
+  }
+ ],
+ "iras": [
+  {
+   "w": 851,
+   "h": 1000,
+   "caption": "IRAS being tested at the Jet Propulsion Laboratory.",
+   "date": "1982",
+   "author": "NASA/JPL-Caltech",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:IRAS_testing.jpg",
+   "file": "iras.jpg"
+  },
+  {
+   "w": 802,
+   "h": 1000,
+   "caption": "The Delta rocket carrying IRAS takes off.",
+   "date": "1983",
+   "author": "1369th audiovisual squadron of the US Air Force",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:IRAS_launch_USAF-1369th_audiovisual_squadron-%28MAC%29.jpg",
+   "file": "iras-2.jpg"
+  },
+  {
+   "w": 960,
+   "h": 481,
+   "caption": "Nearly the whole sky in infrared, as IRAS saw it.",
+   "date": "1983",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:IRAS_all-sky_infrared_survey.jpg",
+   "file": "iras-3.jpg"
+  }
+ ],
+ "cobe": [
+  {
+   "w": 937,
+   "h": 1000,
+   "caption": "COBE in orbit, in an artist's picture.",
+   "date": "",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Cosmic_Background_Explorer_spacecraft_model.png",
+   "file": "cobe.jpg"
+  },
+  {
+   "w": 937,
+   "h": 1000,
+   "caption": "A Delta rocket launches COBE.",
+   "date": "1989",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:COBELaunch.jpg",
+   "file": "cobe-2.jpg"
+  }
+ ],
+ "ssd": [
+  {
+   "w": 960,
+   "h": 480,
+   "caption": "A modern solid-state drive.",
+   "date": "",
+   "author": "User5515",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:NVMe_SSd.jpg",
+   "file": "ssd.jpg"
+  }
+ ],
+ "applem1": [
+  {
+   "w": 838,
+   "h": 1000,
+   "caption": "Apple's M1 chip. This is a drawing.",
+   "date": "2020",
+   "author": "Henriok",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Apple_M1.jpg",
+   "file": "applem1.jpg"
+  }
+ ],
+ "applewatch": [
+  {
+   "w": 889,
+   "h": 1000,
+   "caption": "An Apple Watch Series 4, front and back.",
+   "date": "",
+   "author": "— aconcagua",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Apple_Watch_Series_4_40mm_space_gray_Aluminum.jpg",
+   "file": "applewatch.jpg"
+  },
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "Two Apple Watches of the tenth version.",
+   "date": "",
+   "author": "KK IN HK",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Apple_Watch_Series_10.jpg",
+   "file": "applewatch-2.jpg"
+  }
+ ],
+ "vulcanrocket": [
+  {
+   "w": 498,
+   "h": 1000,
+   "caption": "The first Vulcan is moved to its launch pad.",
+   "date": "2024",
+   "author": "NASA Kennedy Space Center / NASA/Ben Smegelsky",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:CLPS_PM-1_Astrobotic-ULA_Rollout_for_Launch_%28KSC-20240105-PH-JBS01_0067%29_%28cropped%29.jpg",
+   "file": "vulcanrocket.jpg"
+  },
+  {
+   "w": 960,
+   "h": 639,
+   "caption": "A Vulcan takes off from Cape Canaveral on its second flight.",
+   "date": "2024",
+   "author": "U.S. Space Force photo by Airman 1st Class Collin Wesson",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Vulcan_Cert_2_Launch_%288699035%29.jpg",
+   "file": "vulcanrocket-2.jpg"
+  }
+ ],
+ "change5": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Chang'e 5 leaving its rocket, in a computer picture.",
+   "date": "2020",
+   "author": "China News Service",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Chang-e-5-assembly-CG-1-Cropped.jpg",
+   "file": "change5.jpg"
+  },
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "The lander being tested before the flight.",
+   "date": "2020",
+   "author": "China News Service",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Chang-e_5_lander_ascender_assembly_test.png",
+   "file": "change5-2.jpg"
+  }
+ ],
+ "vegemite": [
+  {
+   "w": 883,
+   "h": 1000,
+   "caption": "Vegemite on toast.",
+   "date": "2005",
+   "author": "Tristanb",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Vegemiteontoast_large.jpg",
+   "file": "vegemite.jpg"
+  }
+ ],
+ "mms": [
+  {
+   "w": 960,
+   "h": 728,
+   "caption": "A pile of M&M's.",
+   "date": "2012",
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Plain-M%26Ms-Pile.jpg",
+   "file": "mms.jpg"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "An M&M cut in half, beside a ruler marked in millimetres.",
+   "date": "2013",
+   "author": "Eli the Bearded",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:M%26M-with-mm-ruler.jpg",
+   "file": "mms-2.jpg"
+  }
+ ],
+ "mars": [
+  {
+   "w": 960,
+   "h": 598,
+   "caption": "A British Mars bar, cut open.",
+   "date": "2004",
+   "author": "Original uploader was Sannse at en.wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:MBar_700.jpg",
+   "file": "mars.jpg"
+  }
+ ],
+ "snickers": [
+  {
+   "w": 960,
+   "h": 378,
+   "caption": "A Snickers bar, broken in half.",
+   "date": "2010",
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Snickers-broken.png",
+   "file": "snickers.jpg"
+  }
+ ],
+ "hersheybar": [
+  {
+   "w": 960,
+   "h": 451,
+   "caption": "A Hershey bar.",
+   "date": "2010",
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Hershey-bar-open.JPG",
+   "file": "hersheybar.jpg"
+  }
+ ],
+ "sodastream": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A modern SodaStream machine and bottle.",
+   "date": "2009",
+   "author": "Meaghan O'Malley",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:SodaStream_and_bottle.jpg",
+   "file": "sodastream.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "SodaStream machines with a glass bottle.",
+   "date": "2017",
+   "author": "Wassersprudler.de",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:SodaStream_Crystal_2.0.jpg",
+   "file": "sodastream-2.jpg"
+  }
+ ],
+ "instantpot": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "An Instant Pot.",
+   "date": "2020",
+   "author": "Ajay Suresh from New York, NY, USA",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Instant_Pot_%2849907000991%29.jpg",
+   "file": "instantpot.jpg"
+  }
+ ],
+ "bluemarble": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "The Blue Marble.",
+   "date": "1972",
+   "author": "Harrison Schmitt / Apollo 17",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble%2C_AS17-148-22727.jpg",
+   "file": "bluemarble.jpg"
+  },
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "The same photograph uncropped, and the way up it was taken.",
+   "date": "1972",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Apollo_17_Blue_Marble_original_orientation_%28AS17-148-22727%29.jpg",
+   "file": "bluemarble-2.jpg"
+  }
+ ],
+ "apollo7": [
+  {
+   "w": 960,
+   "h": 752,
+   "caption": "Schirra and Eisele during the first live television broadcast from an American spacecraft.",
+   "date": "1968",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Apollo_7_during_the_first_live_television_transmission_from_space.jpg",
+   "file": "apollo7.jpg"
+  },
+  {
+   "w": 960,
+   "h": 768,
+   "caption": "The crew: Donn Eisele, Walter Schirra and Walter Cunningham.",
+   "date": "1968",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Apollo_7_Prime_Crew_-_GPN-2000-001160.jpg",
+   "file": "apollo7-2.jpg"
+  }
+ ],
+ "apollo9": [
+  {
+   "w": 960,
+   "h": 954,
+   "caption": "David Scott stands in the open hatch, photographed from the Moon lander.",
+   "date": "1969",
+   "author": "NASA / Russell L. Schweickart",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Gumdrop_Meets_Spider_-_GPN-2000-001100.jpg",
+   "file": "apollo9.jpg"
+  },
+  {
+   "w": 960,
+   "h": 758,
+   "caption": "The crew: James McDivitt, David Scott and Rusty Schweickart.",
+   "date": "1968",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Apollo9_Prime_Crew.jpg",
+   "file": "apollo9-2.jpg"
+  }
+ ],
+ "apollo10": [
+  {
+   "w": 960,
+   "h": 995,
+   "caption": "The Moon lander comes back up to join the main spacecraft.",
+   "date": "1969",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Apollo_10_Lunar_Module.jpg",
+   "file": "apollo10.jpg"
+  },
+  {
+   "w": 960,
+   "h": 718,
+   "caption": "The crew: Gene Cernan, Thomas Stafford and John Young.",
+   "date": "1969",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Apollo_10_Prime_Crew_-_GPN-2000-001163.jpg",
+   "file": "apollo10-2.jpg"
+  }
+ ],
+ "apollo14": [
+  {
+   "w": 960,
+   "h": 968,
+   "caption": "Alan Shepard on the Moon.",
+   "date": "1971",
+   "author": "Edgar D. Mitchell / NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Apollo_14_Shepard.jpg",
+   "file": "apollo14.jpg"
+  },
+  {
+   "w": 960,
+   "h": 721,
+   "caption": "The crew: Stuart Roosa, Alan Shepard and Edgar Mitchell.",
+   "date": "1970",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Apollo_14_crew.jpg",
+   "file": "apollo14-2.jpg"
+  }
+ ],
+ "apollo16": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "John Young jumps while saluting the flag.",
+   "date": "1972",
+   "author": "Charlie Duke",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:John_W._Young_on_the_Moon.jpg",
+   "file": "apollo16.jpg"
+  },
+  {
+   "w": 960,
+   "h": 692,
+   "caption": "The crew: Ken Mattingly, John Young and Charles Duke.",
+   "date": "1972",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Apollo_16_crew.jpg",
+   "file": "apollo16-2.jpg"
+  }
+ ],
+ "gemini7": [
+  {
+   "w": 960,
+   "h": 769,
+   "caption": "Gemini 7, photographed from Gemini 6A.",
+   "date": "1965",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Gemini_6_7.jpg",
+   "file": "gemini7.jpg"
+  },
+  {
+   "w": 960,
+   "h": 758,
+   "caption": "The crew, Jim Lovell and Frank Borman, with a model of their spacecraft.",
+   "date": "",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Gemini_7_Crew_%28Lovell_und_Borman%29.jpg",
+   "file": "gemini7-2.jpg"
+  }
+ ],
+ "gemini6a": [
+  {
+   "w": 960,
+   "h": 954,
+   "caption": "What the crew of Gemini 6A saw: Gemini 7, close by.",
+   "date": "1965",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Gemini_7_in_orbit_-_GPN-2006-000035.jpg",
+   "file": "gemini6a.jpg"
+  },
+  {
+   "w": 793,
+   "h": 1000,
+   "caption": "The crew: Thomas Stafford, left, and Wally Schirra.",
+   "date": "1965",
+   "author": "National Aeronautics and Space Administration",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Gemini_6A_%28GTA-6%29_crew.png",
+   "file": "gemini6a-2.jpg"
+  }
+ ],
+ "gemini12": [
+  {
+   "w": 960,
+   "h": 664,
+   "caption": "Buzz Aldrin standing in the open hatch.",
+   "date": "1966",
+   "author": "NASA/Jim Lovell",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:S66-63536.jpg",
+   "file": "gemini12.jpg"
+  },
+  {
+   "w": 960,
+   "h": 768,
+   "caption": "The crew: Buzz Aldrin, left, and Jim Lovell.",
+   "date": "1966",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Gemini12_crew.jpg",
+   "file": "gemini12-2.jpg"
+  }
+ ],
+ "soyuz4": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A model of Soyuz 4 and Soyuz 5 joined together.",
+   "date": "",
+   "author": "Lunokhod 2",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Soyuz45-1.jpg",
+   "file": "soyuz4.jpg"
+  },
+  {
+   "w": 960,
+   "h": 636,
+   "caption": "A much later Soyuz, launched in 2005.",
+   "date": "2005",
+   "author": "The original uploader was Thegreenj at English Wikipedia .",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Soyuz_TMA-7_spacecraft2edit1.jpg",
+   "file": "soyuz4-2.jpg"
+  }
+ ],
+ "artemis1": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Orion passes the far side of the Moon.",
+   "date": "2022",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Orion_Approaches_Moon_for_Outbound_Powered_Flyby.jpg",
+   "file": "artemis1.jpg"
+  },
+  {
+   "w": 960,
+   "h": 520,
+   "caption": "The Space Launch System takes off for the first time.",
+   "date": "2022",
+   "author": "NASA/Bill Ingalls Bill Ingalls",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Artemis_I_Launch_%28NHQ202211160203%29.jpeg",
+   "file": "artemis1-2.jpg"
+  }
+ ],
+ "artemis2": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The Earth sets behind the Moon, seen from Orion.",
+   "date": "2026",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Earthset_%28art002e009288%29.jpg",
+   "file": "artemis2.jpg"
+  },
+  {
+   "w": 800,
+   "h": 1000,
+   "caption": "The crew of Artemis II.",
+   "date": "",
+   "author": "NASA Josh Valcarcel",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Artemis_2_Crew_Portrait.jpg",
+   "file": "artemis2-2.jpg"
+  }
+ ],
+ "inspiration4": [
+  {
+   "w": 960,
+   "h": 480,
+   "caption": "The Falcon 9 carrying Inspiration4 takes off.",
+   "date": "2021",
+   "author": "U.S. Space Force Photo by Staff Sgt. JT Armstrong",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Inspiration4_Launch_%28210915-F-CG053-1004%29.jpg",
+   "file": "inspiration4.jpg"
+  },
+  {
+   "w": 960,
+   "h": 713,
+   "caption": "The crew on a later visit to NASA.",
+   "date": "2022",
+   "author": "NASA/Norah Moran",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Inspiration4_crew_visits_NASA%27s_JSC_%28cropped%29.jpg",
+   "file": "inspiration4-2.jpg"
+  }
+ ],
+ "unitymodule": [
+  {
+   "w": 960,
+   "h": 547,
+   "caption": "Unity, photographed from the Shuttle that brought it.",
+   "date": "1998",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:ISS_Unity_module_%28cropped%29.jpg",
+   "file": "unitymodule.jpg"
+  },
+  {
+   "w": 960,
+   "h": 636,
+   "caption": "Inside Unity.",
+   "date": "",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Unity_module_interior.jpg",
+   "file": "unitymodule-2.jpg"
+  }
+ ],
+ "destinymodule": [
+  {
+   "w": 960,
+   "h": 768,
+   "caption": "Destiny, held by the Shuttle's arm.",
+   "date": "2001",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:ISS_Destiny_Lab.jpg",
+   "file": "destinymodule.jpg"
+  },
+  {
+   "w": 960,
+   "h": 637,
+   "caption": "Robert Curbeam working outside while Destiny was being fitted.",
+   "date": "2001",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Curbeam_works_on_the_Destiny_module.jpg",
+   "file": "destinymodule-2.jpg"
+  }
+ ],
+ "columbuslab": [
+  {
+   "w": 960,
+   "h": 641,
+   "caption": "Columbus on the front of the space station.",
+   "date": "2009",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Columbus_module_-_cropped.jpg",
+   "file": "columbuslab.jpg"
+  },
+  {
+   "w": 960,
+   "h": 669,
+   "caption": "Columbus being loaded into a Beluga cargo plane at Bremen.",
+   "date": "2006",
+   "author": "Oliver Amend",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Columbus_beluga.jpg",
+   "file": "columbuslab-2.jpg"
+  }
+ ],
+ "kibo": [
+  {
+   "w": 960,
+   "h": 668,
+   "caption": "Kibō with its open platform on the right.",
+   "date": "2011",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Japanese_Experiment_Module_exterior_-_cropped.jpg",
+   "file": "kibo.jpg"
+  },
+  {
+   "w": 960,
+   "h": 637,
+   "caption": "Inside Kibō soon after it arrived.",
+   "date": "2008",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Kibo_PM_interior.jpg",
+   "file": "kibo-2.jpg"
+  }
+ ],
+ "zvezda": [
+  {
+   "w": 960,
+   "h": 365,
+   "caption": "Zvezda, with its long solar panels, joined to the young space station.",
+   "date": "2000",
+   "author": "NASA (Crew of STS-106)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Zvezda_%28tight_crop%29.jpg",
+   "file": "zvezda.jpg"
+  },
+  {
+   "w": 657,
+   "h": 1000,
+   "caption": "The Proton rocket carrying Zvezda takes off.",
+   "date": "2000",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Proton_rocket_launch.jpg",
+   "file": "zvezda-2.jpg"
+  }
+ ],
+ "salyut6": [
+  {
+   "w": 960,
+   "h": 412,
+   "caption": "A diagram of Salyut 6 with a Soyuz ferry at one end and a Progress cargo ship at the other.",
+   "date": "1995",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:F-S6P.png",
+   "file": "salyut6.jpg"
+  }
+ ],
+ "salyut7": [
+  {
+   "w": 960,
+   "h": 708,
+   "caption": "A drawing of Salyut 7 joined to the supply craft Cosmos 1686.",
+   "date": "",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Salyut_7_and_Cosmos_1686_drawing.png",
+   "file": "salyut7.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A piece of Salyut 7 that fell in Entre Ríos, Argentina.",
+   "date": "2007",
+   "author": "Carloszelayeta",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Restos_de_salyut_7.jpg",
+   "file": "salyut7-2.jpg"
+  }
+ ],
+ "pioneer4": [
+  {
+   "w": 667,
+   "h": 1000,
+   "caption": "A spare Pioneer 4, built for the flight but not used.",
+   "date": "",
+   "author": "Smithsonian",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Pioneer_IV_flight_spare_01.jpg",
+   "file": "pioneer4.jpg"
+  },
+  {
+   "w": 960,
+   "h": 614,
+   "caption": "Wernher von Braun, John Casani and James Van Allen with Pioneer 4.",
+   "date": "1959",
+   "author": "NASA Marshall Space Flight Center (NASA-MSFC)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Pioneer_4_von_Braun_inspection.jpg",
+   "file": "pioneer4-2.jpg"
+  }
+ ],
+ "luna1": [
+  {
+   "w": 789,
+   "h": 1000,
+   "caption": "Luna 1, or a copy of it, on show in Moscow.",
+   "date": "",
+   "author": "Alexander Mokletsov / RIA Novosti, edited by Craigboy",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:RIAN_archive_510848_Interplanetary_station_Luna_1_-_blacked.jpg",
+   "file": "luna1.jpg"
+  },
+  {
+   "w": 960,
+   "h": 680,
+   "caption": "A Soviet stamp showing the path past the Moon to an orbit of the Sun.",
+   "date": "1959",
+   "author": "Post of USSR",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:1959_CPA_2306.jpg",
+   "file": "luna1-2.jpg"
+  }
+ ],
+ "venera4": [
+  {
+   "w": 667,
+   "h": 1000,
+   "caption": "A model of Venera 4, one third of full size, in Moscow.",
+   "date": "2011",
+   "author": "Armael",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Venera_4_%28MMA_2011%29_%281%29.JPG",
+   "file": "venera4.jpg"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The capsule that went into the air of Venus, in a Moscow museum.",
+   "date": "2011",
+   "author": "Rave",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Venera-4_capsule_in_museum.JPG",
+   "file": "venera4-2.jpg"
+  }
+ ],
+ "surveyor3": [
+  {
+   "w": 960,
+   "h": 836,
+   "caption": "Surveyor 3 on the Moon, photographed by the crew of Apollo 12.",
+   "date": "1969",
+   "author": "Apollo 12 astronauts",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Surveyor_3_on_Moon.jpg",
+   "file": "surveyor3.jpg"
+  },
+  {
+   "w": 960,
+   "h": 686,
+   "caption": "The ground around Surveyor 3, pieced together from its own pictures.",
+   "date": "1967",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Surveyor_3_Fig_7-41b1.jpg",
+   "file": "surveyor3-2.jpg"
+  }
+ ],
+ "clementine": [
+  {
+   "w": 786,
+   "h": 1000,
+   "caption": "Clementine being tested before launch.",
+   "date": "",
+   "author": "U.S. Naval Research Laboratory",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Clementine_lunar.jpg",
+   "file": "clementine.jpg"
+  }
+ ],
+ "marsglobal": [
+  {
+   "w": 863,
+   "h": 1000,
+   "caption": "Mars Global Surveyor over Mars, in an artist's picture.",
+   "date": "1999",
+   "author": "NASA/JPL-Caltech/Corby Waste",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Mars_global_surveyor.jpg",
+   "file": "marsglobal.jpg"
+  }
+ ],
+ "marsodyssey": [
+  {
+   "w": 960,
+   "h": 621,
+   "caption": "Mars Odyssey, in an artist's picture.",
+   "date": "About 2000",
+   "author": "National Aeronautics and Space Administration (NASA)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Mars_Odyssey_spacecraft_model.png",
+   "file": "marsodyssey.jpg"
+  },
+  {
+   "w": 585,
+   "h": 1000,
+   "caption": "Mars Odyssey being closed inside the nose of its rocket.",
+   "date": "2001",
+   "author": "NASA/KSC",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:2001_Mars_Odyssey_being_encapsulated_in_Delta_II_rocket_fairing_%28KSC-01PP-0699%29.jpg",
+   "file": "marsodyssey-2.jpg"
+  }
+ ],
+ "mro": [
+  {
+   "w": 960,
+   "h": 760,
+   "caption": "Mars Reconnaissance Orbiter above Mars, in an artist's picture.",
+   "date": "2003",
+   "author": "NASA/JPL/Corby Waste",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Mars_Reconnaissance_Orbiter%2C_front_view%2C_artist%27s_concept_%28PIA07245%29.jpg",
+   "file": "mro.jpg"
+  },
+  {
+   "w": 669,
+   "h": 1000,
+   "caption": "An Atlas V launches the orbiter.",
+   "date": "2005",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:MRO_Liftoff.jpeg",
+   "file": "mro-2.jpg"
+  }
+ ],
+ "marsexpress": [
+  {
+   "w": 960,
+   "h": 776,
+   "caption": "Mars Express above Mars, in an artist's picture.",
+   "date": "",
+   "author": "NASA/JPL/Corby Waste",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Mars-express-volcanoes-sm.jpg",
+   "file": "marsexpress.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A copy of the lander, Beagle 2, in the Science Museum, London.",
+   "date": "2008",
+   "author": "user:geni",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Beagle_2_replica.jpg",
+   "file": "marsexpress-2.jpg"
+  }
+ ],
+ "psyche": [
+  {
+   "w": 960,
+   "h": 713,
+   "caption": "The spacecraft arriving at its asteroid, in an artist's picture.",
+   "date": "2017",
+   "author": "NASA/JPL-Caltech/Arizona State Univ./Space Systems Loral/Peter Rubin",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:PIA21499_-_Artist%27s_Concept_of_Psyche_Spacecraft_with_Five-Panel_Array.jpg",
+   "file": "psyche.jpg"
+  },
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "What the asteroid Psyche may look like. This is a drawing.",
+   "date": "2021",
+   "author": "NASA/JPL-Caltech/ASU",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Psyche_illustration.jpg",
+   "file": "psyche-2.jpg"
+  }
+ ],
+ "bepi": [
+  {
+   "w": 744,
+   "h": 1000,
+   "caption": "The two orbiters stacked on top of the part that carried them.",
+   "date": "2017",
+   "author": "ESA–C. Carreau",
+   "licence": "CC BY-SA 3.0 igo",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+   "page": "https://commons.wikimedia.org/wiki/File:BepiColombo_stack_cropped.jpg",
+   "file": "bepi.jpg"
+  }
+ ],
+ "hipparcos": [
+  {
+   "w": 846,
+   "h": 1000,
+   "caption": "Hipparcos being tested in light as strong as the Sun's.",
+   "date": "",
+   "author": "Michael Perryman",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Hipparcos-testing-estec.jpg",
+   "file": "hipparcos.jpg"
+  }
+ ],
+ "herschelobs": [
+  {
+   "w": 960,
+   "h": 659,
+   "caption": "A model of Herschel at the Paris Air Show.",
+   "date": "2013",
+   "author": "Pline",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Maquette_Herschel_salon_du_Bourget_2013_DSC_0217.JPG",
+   "file": "herschelobs.jpg"
+  },
+  {
+   "w": 665,
+   "h": 1000,
+   "caption": "Herschel being prepared for tests.",
+   "date": "2008",
+   "author": "Apoc2400",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Herschel_Space_Observatory_at_ESTEC.JPG",
+   "file": "herschelobs-2.jpg"
+  }
  ]
 }
