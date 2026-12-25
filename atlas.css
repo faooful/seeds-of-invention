@@ -77,3 +77,9 @@ body.framed::before{display:none}body #card{border-left:1px solid var(--line);bo
 body .print{border:0;padding:0}body #menu,body #finder,body #about,body #hist-tip,body #peek{box-shadow:0 2px 14px #0002}body .dark,body .light,body #card .dark,body #card .x .i{box-shadow:none}body .dark,body #card .dark{background:var(--ink);color:#fff}body #tools>.pill+.pill{border-left:0}
 
 body #card .where{padding:0;height:auto;margin-top:6px;font-size:14px;letter-spacing:0;color:var(--ox);text-transform:none}
+
+/* finishing touches: the kinds menu and event labels in the tree's own colours; the year line stops at the side panel */
+body #menu i[style*="#9fd0f0"]{background:#a9c4cf!important}body #menu i[style*="#c3e27c"]{background:#bccb98!important}body #menu i[style*="#f3e488"]{background:#e4cf8c!important}body #menu i[style*="#f5b39c"]{background:#dca68f!important}body #menu i[style*="#cdbdea"]{background:#c0b1cf!important}body #menu i[style*="#9adbd2"]{background:#a2cbbb!important}body #menu i[style*="#f7cf9a"]{background:#e1b882!important}body #menu i[style*="#f0b7cb"]{background:#d9a8b3!important}body #menu i[style*="#c2c6cc"]{background:#bfb9ad!important}
+body #menu i[style*="conic"]{background:conic-gradient(#a9c4cf 0 11%,#bccb98 0 22%,#e4cf8c 0 33%,#dca68f 0 44%,#c0b1cf 0 56%,#a2cbbb 0 67%,#e1b882 0 78%,#d9a8b3 0 89%,#bfb9ad 0)!important}
+body #hist-lines rect{fill:#fff;fill-opacity:.94;stroke:var(--ox);stroke-width:.8}body #hist-lines text{fill:var(--ink)}
+@media(min-width:760px){body.has-card #hist{right:414px}}
