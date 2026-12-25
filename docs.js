@@ -15344,6 +15344,380 @@ window.MORE={
 "Commons"
 ]
 ],
+"unionchain": [
+[
+"Wikidata record Q2494538",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2494538",
+"Wikidata"
+],
+[
+"Union Chain Bridge",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Union_Chain_Bridge",
+"Commons"
+]
+],
+"cliftonbridge": [
+[
+"Wikidata record Q162170",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q162170",
+"Wikidata"
+],
+[
+"Clifton Suspension Bridge",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Clifton_Suspension_Bridge",
+"Commons"
+]
+],
+"niagarabridge": [
+[
+"Wikidata record Q3397656",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3397656",
+"Wikidata"
+],
+[
+"Niagara Falls Suspension Bridge",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Niagara_Falls_Suspension_Bridge",
+"Commons"
+]
+],
+"gwbridge": [
+[
+"Wikidata record Q125821",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q125821",
+"Wikidata"
+],
+[
+"George Washington Bridge",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:George_Washington_Bridge",
+"Commons"
+]
+],
+"tacoma": [
+[
+"Wikidata record Q16985269",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q16985269",
+"Wikidata"
+],
+[
+"Tacoma Narrows Bridge (1940)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Tacoma_Narrows_Bridge_%281940%29",
+"Commons"
+]
+],
+"humber": [
+[
+"Wikidata record Q1141014",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1141014",
+"Wikidata"
+],
+[
+"Humber Bridge",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Humber_Bridge",
+"Commons"
+]
+],
+"grandcoulee": [
+[
+"Wikidata record Q930391",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q930391",
+"Wikidata"
+],
+[
+"Grand Coulee Dam",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Grand_Coulee_Dam",
+"Commons"
+]
+],
+"holbornviaduct": [
+[
+"Wikidata record Q30512313",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q30512313",
+"Wikidata"
+],
+[
+"Holborn Viaduct power station",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Holborn_Viaduct_power_station",
+"Commons"
+]
+],
+"deptford": [
+[
+"Wikidata record Q5260953",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5260953",
+"Wikidata"
+],
+[
+"Deptford Power Station",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Deptford_Power_Station",
+"Commons"
+]
+],
+"vulcanstreet": [
+[
+"Wikidata record Q7943493",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7943493",
+"Wikidata"
+]
+],
+"x10": [
+[
+"Wikidata record Q4133095",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4133095",
+"Wikidata"
+],
+[
+"X-10 Graphite Reactor",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:X-10_Graphite_Reactor",
+"Commons"
+]
+],
+"hanfordb": [
+[
+"Wikidata record Q2472490",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2472490",
+"Wikidata"
+],
+[
+"Hanford B Reactor",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Hanford_B_Reactor",
+"Commons"
+]
+],
+"windscale": [
+[
+"Wikidata record Q55637794",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q55637794",
+"Wikidata"
+],
+[
+"Windscale Piles",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Windscale_Piles",
+"Commons"
+]
+],
+"f1reactor": [
+[
+"Wikidata record Q4479886",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4479886",
+"Wikidata"
+],
+[
+"F-1 (nuclear reactor)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:F-1_%28nuclear_reactor%29",
+"Commons"
+]
+],
+"neworleans": [
+[
+"Wikidata record Q16982584",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q16982584",
+"Wikidata"
+]
+],
+"aaronmanby": [
+[
+"Wikidata record Q302307",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q302307",
+"Wikidata"
+]
+],
+"gymnote": [
+[
+"Wikidata record Q1476140",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1476140",
+"Wikidata"
+],
+[
+"Gymnote (submarine, 1888)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Gymnote_%28submarine%2C_1888%29",
+"Commons"
+]
+],
+"hosho": [
+[
+"Wikidata record Q860823",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q860823",
+"Wikidata"
+],
+[
+"Hōshō (ship, 1922)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:H%C5%8Dsh%C5%8D_%28ship%2C_1922%29",
+"Commons"
+]
+],
+"furious": [
+[
+"Wikidata record Q1515294",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1515294",
+"Wikidata"
+],
+[
+"HMS Furious (47)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:HMS_Furious_%2847%29",
+"Commons"
+]
+],
+"longbeachcgn": [
+[
+"Wikidata record Q1887991",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1887991",
+"Wikidata"
+],
+[
+"USS Long Beach (CGN-9)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:USS_Long_Beach_%28CGN-9%29",
+"Commons"
+]
+],
+"novelty": [
+[
+"Wikidata record Q2393776",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2393776",
+"Wikidata"
+],
+[
+"Novelty (locomotive)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Novelty_%28locomotive%29",
+"Commons"
+]
+],
+"sanspareil": [
+[
+"Wikidata record Q2123438",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2123438",
+"Wikidata"
+],
+[
+"Sans Pareil (early locomotive)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Sans_Pareil_%28early_locomotive%29",
+"Commons"
+]
+],
+"stourbridge": [
+[
+"Wikidata record Q6457925",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6457925",
+"Wikidata"
+],
+[
+"Stourbridge Lion (locomotive)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Stourbridge_Lion_%28locomotive%29",
+"Commons"
+]
+],
+"adler": [
+[
+"Wikidata record Q358107",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q358107",
+"Wikidata"
+],
+[
+"Adler (locomotive)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Adler_%28locomotive%29",
+"Commons"
+]
+],
+"cityoftruro": [
+[
+"Wikidata record Q5514946",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5514946",
+"Wikidata"
+],
+[
+"GWR 3440 City of Truro",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:GWR_3440_City_of_Truro",
+"Commons"
+]
+],
+"evening": [
+[
+"Wikidata record Q4034738",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4034738",
+"Wikidata"
+],
+[
+"BR Standard Class 9F 92220 Evening Star",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:BR_Standard_Class_9F_92220_Evening_Star",
+"Commons"
+]
+],
+"tornado": [
+[
+"Wikidata record Q1416779",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1416779",
+"Wikidata"
+],
+[
+"LNER Peppercorn Class A1 60163 Tornado",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:LNER_Peppercorn_Class_A1_60163_Tornado",
+"Commons"
+]
+],
+"transrapid": [
+[
+"Wikidata record Q157018",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q157018",
+"Wikidata"
+],
+[
+"Transrapid",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Transrapid",
+"Commons"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

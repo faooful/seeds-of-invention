@@ -16100,5 +16100,432 @@ window.PHOTOS={
 "page": "https://commons.wikimedia.org/wiki/File:Union_Pacific_Big_Boy_4014_in_Counsman%2C_CA.jpg",
 "file": "bigboy-2.jpg"
 }
+],
+"unionchain": [
+{
+"w": 960,
+"h": 605,
+"caption": "The Union Chain Bridge across the Tweed.",
+"date": "11 June 2019",
+"author": "DeFacto",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Union_Chain_Bridge_between_England_and_Scotland%2C_2019.jpg",
+"file": "unionchain.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "One of the bridge's stone towers, with the chains passing through.",
+"date": "12 December 2008",
+"author": "Joan Sykes",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Union_Chain_Bridge.jpg",
+"file": "unionchain-2.jpg"
+}
+],
+"cliftonbridge": [
+{
+"w": 960,
+"h": 640,
+"caption": "The Clifton Suspension Bridge over the Avon Gorge.",
+"date": "25 October 2009",
+"author": "Gothick",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Clifton_Suspension_Bridge-9350.jpg",
+"file": "cliftonbridge.jpg"
+},
+{
+"w": 960,
+"h": 579,
+"caption": "An 1870 engraving of the bridge by Henry Adlard.",
+"date": "1870",
+"author": "Henry Adlard",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Life_of_Brunel_-_Plate_I_-_Clifton_Suspension_Bridge_by_H_Adlard.jpg",
+"file": "cliftonbridge-2.jpg"
+}
+],
+"niagarabridge": [
+{
+"w": 960,
+"h": 658,
+"caption": "An 1856 lithograph of the bridge, with a train on the upper deck and carriages below.",
+"date": "1856",
+"author": "Charles Parsons",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Rail_Road_Suspension_Bridge_Near_Niagara_Falls_v2.jpg",
+"file": "niagarabridge.jpg"
+}
+],
+"gwbridge": [
+{
+"w": 960,
+"h": 720,
+"caption": "The George Washington Bridge seen from Fort Lee.",
+"date": "24 September 2013",
+"author": "Hudconja",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:GWBfromFortLeeHistoricPark.JPG",
+"file": "gwbridge.jpg"
+},
+{
+"w": 960,
+"h": 368,
+"caption": "The bridge lit at night.",
+"date": "2006",
+"author": "Eric Sorenson",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:George_Washington_Bridge_from_Riverside_Drive_Eric_Sorenson.jpg",
+"file": "gwbridge-2.jpg"
+}
+],
+"humber": [
+{
+"w": 960,
+"h": 529,
+"caption": "The Humber Bridge.",
+"date": "12 April 2007",
+"author": "Tonyharp",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Humber_Br%C3%A9ck_zu_Hull_w.jpg",
+"file": "humber.jpg"
+},
+{
+"w": 960,
+"h": 622,
+"caption": "The bridge under construction in May 1980, with the deck being hung.",
+"date": "May 1980",
+"author": "Stephen McKay",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Humber_Bridge_under_construction_-_geograph.org.uk_-_1599900.jpg",
+"file": "humber-2.jpg"
+}
+],
+"grandcoulee": [
+{
+"w": 960,
+"h": 572,
+"caption": "The Grand Coulee Dam in 2009.",
+"date": "6 September 2009",
+"author": "Gregg M. Erickson",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Grand_Coulee_Dam_Panorama.jpg",
+"file": "grandcoulee.jpg"
+},
+{
+"w": 960,
+"h": 740,
+"caption": "The dam under construction in 1938.",
+"date": "8 March 1938",
+"author": "U.S. Bureau of Reclamation",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Grand_Coulee_Dam_construction.jpg",
+"file": "grandcoulee-2.jpg"
+}
+],
+"deptford": [
+{
+"w": 960,
+"h": 751,
+"caption": "The riverfront at Greenwich in 1973, with the later Deptford power stations behind.",
+"date": "30 July 1973",
+"author": "Dr Neil Clifton",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Greenwich_Riverfront%2C_1973_-_geograph.org.uk_-_477402.jpg",
+"file": "deptford.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A related building: a substation of the London Electric Supply Corporation in Greenwich.",
+"date": "29 August 2009",
+"author": "Stephen Craven",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:LESC_sub-station%2C_Greenwich_High_Road_-_geograph.org.uk_-_1464261.jpg",
+"file": "deptford-2.jpg"
+}
+],
+"x10": [
+{
+"w": 950,
+"h": 1000,
+"caption": "Workers loading uranium slugs into the face of the X-10 reactor.",
+"date": "about 1943",
+"author": "Ed Westcott, US Army",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:X10_Reactor_Face.jpg",
+"file": "x10.jpg"
+},
+{
+"w": 833,
+"h": 1000,
+"caption": "Workers pushing uranium slugs into the reactor with a rod.",
+"date": "",
+"author": "Ed Westcott",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:GraphiteReactor.jpg",
+"file": "x10-2.jpg"
+}
+],
+"hanfordb": [
+{
+"w": 960,
+"h": 720,
+"caption": "The control room of the B Reactor in 2018.",
+"date": "19 July 2018",
+"author": "XXBuilderXx",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:B_reactor_control_room_2018.jpeg",
+"file": "hanfordb.jpg"
+}
+],
+"windscale": [
+{
+"w": 960,
+"h": 724,
+"caption": "The chimneys of the Windscale piles, about 1956.",
+"date": "about 1956",
+"author": "US Department of Energy",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:HD.15.003_%2811824034284%29_%28right_crop%29.jpg",
+"file": "windscale.jpg"
+},
+{
+"w": 960,
+"h": 606,
+"caption": "The Sellafield site from the air in 2005.",
+"date": "2 September 2005",
+"author": "Simon Ledingham",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Aerial_view_Sellafield%2C_Cumbria_-_geograph.org.uk_-_50827.jpg",
+"file": "windscale-2.jpg"
+}
+],
+"f1reactor": [
+{
+"w": 960,
+"h": 644,
+"caption": "The control panel of the F-1 reactor.",
+"date": "",
+"author": "Boris Prihodko",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:RIAN_archive_500897_Control_panel_of_the_first_Russian_nuclear_reactor.jpg",
+"file": "f1reactor.jpg"
+}
+],
+"neworleans": [
+{
+"w": 960,
+"h": 719,
+"caption": "An 1856 engraving of the New Orleans.",
+"date": "1856",
+"author": "David Scattergood",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:First_Boat_Built_on_the_Western_Waters%2C_1812.jpg",
+"file": "neworleans.jpg"
+}
+],
+"longbeachcgn": [
+{
+"w": 960,
+"h": 720,
+"caption": "USS Long Beach under way in 1973.",
+"date": "9 May 1973",
+"author": "E.L. Goligoski, U.S. Navy",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:USS_Long_Beach_%28CGN-9%29_underway_off_Oahu_on_9_May_1973.jpg",
+"file": "longbeachcgn.jpg"
+},
+{
+"w": 802,
+"h": 1000,
+"caption": "A missile launcher on Long Beach in 1961.",
+"date": "18 July 1961",
+"author": "U.S. Navy",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Talos_missile_launcher_on_USS_Long_Beach.jpg",
+"file": "longbeachcgn-2.jpg"
+}
+],
+"novelty": [
+{
+"w": 769,
+"h": 1000,
+"caption": "A replica of Novelty made in 1980.",
+"date": "11 September 2010",
+"author": "Urmelbeauftragter",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Novelty_Verkehrsmuseum_Nuernberg_12092010_side_view.JPG",
+"file": "novelty.jpg"
+}
+],
+"sanspareil": [
+{
+"w": 960,
+"h": 637,
+"caption": "The original Sans Pareil on display at Shildon.",
+"date": "28 July 2011",
+"author": "Ashley Dace",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sans_Pareil_-_geograph.org.uk_-_2532040.jpg",
+"file": "sanspareil.jpg"
+}
+],
+"stourbridge": [
+{
+"w": 960,
+"h": 629,
+"caption": "A later painting of the Stourbridge Lion's first run, by Clyde Osmer DeLand.",
+"date": "",
+"author": "Clyde Osmer DeLand",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Stourbridge_Lion.jpg",
+"file": "stourbridge.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A replica of the Stourbridge Lion at Honesdale.",
+"date": "23 August 2025",
+"author": "Kether83",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Stourbridge_Lion_Replica_at_Honesdale.jpg",
+"file": "stourbridge-2.jpg"
+}
+],
+"adler": [
+{
+"w": 960,
+"h": 536,
+"caption": "A replica of the Adler in steam in 2008.",
+"date": "4 May 2008",
+"author": "Magnus Gertkemper",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Adler_May_2008_Fuerth_3.jpg",
+"file": "adler.jpg"
+}
+],
+"cityoftruro": [
+{
+"w": 960,
+"h": 747,
+"caption": "City of Truro in steam in 2009.",
+"date": "4 September 2009",
+"author": "Ashley Dace",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:GWR_3440_City_of_Truro_-_geograph.org.uk_-_1479746.jpg",
+"file": "cityoftruro.jpg"
+},
+{
+"w": 960,
+"h": 771,
+"caption": "City of Truro hauling a train in Cornwall in 2004.",
+"date": "30 November 2004",
+"author": "roger geach",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:City_of_Truro_returns_to_Truro_-_geograph.org.uk_-_1663630.jpg",
+"file": "cityoftruro-2.jpg"
+}
+],
+"evening": [
+{
+"w": 960,
+"h": 538,
+"caption": "Evening Star at Swindon Works two days after its naming.",
+"date": "20 March 1960",
+"author": "RuthAS",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:BR_9F_92220_at_Swindon_March_1960.jpg",
+"file": "evening.jpg"
+},
+{
+"w": 960,
+"h": 535,
+"caption": "Evening Star in a museum.",
+"date": "11 February 2011",
+"author": "Tony Hisgett",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Evening_Star_%285441415938%29.jpg",
+"file": "evening-2.jpg"
+}
+],
+"tornado": [
+{
+"w": 960,
+"h": 640,
+"caption": "Tornado on the main line in 2016.",
+"date": "8 October 2016",
+"author": "Alan Wilson",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:LNER_Class_A1_4-6-2_No60163_%27Tornado%27_%2829903372180%29.jpg",
+"file": "tornado.jpg"
+},
+{
+"w": 960,
+"h": 453,
+"caption": "Tornado's nameplate.",
+"date": "16 May 2009",
+"author": "RuthAS",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:60163_Tornado_Nameplate_York_16.05.09R.jpg",
+"file": "tornado-2.jpg"
+}
+],
+"transrapid": [
+{
+"w": 960,
+"h": 640,
+"caption": "Transrapid 09 on the Emsland test track.",
+"date": "5 June 2009",
+"author": "Állatka",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Transrapid_09.jpg",
+"file": "transrapid.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "An earlier vehicle, Transrapid 05, at an exhibition in Hamburg in 1979.",
+"date": "30 June 1979",
+"author": "MPW57",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Transrapid05.JPG",
+"file": "transrapid-2.jpg"
+}
 ]
 };
