@@ -41977,5 +41977,599 @@
    "page": "https://commons.wikimedia.org/wiki/File:Canon_RC-701_img_0828.jpg",
    "file": "dslr-2.jpg"
   }
+ ],
+ "escapetower": [
+  {
+   "w": 777,
+   "h": 1000,
+   "caption": "The launch escape tower fires by mistake on Mercury-Redstone 1 and flies off without the capsule.",
+   "date": "21 November 1960",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Escape_rocket_of_Mercury-Redstone_1.jpg",
+   "file": "escapetower.jpg"
+  },
+  {
+   "w": 613,
+   "h": 1000,
+   "caption": "The escape tower of a Chinese Long March 2F rocket.",
+   "date": "2023",
+   "author": "Shujianyang",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Escape_tower_-_NMC.jpg",
+   "file": "escapetower-2.jpg"
+  }
+ ],
+ "flaps": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The wing of an Airbus A319 in flight. The orange pods cover the rails that the flaps slide on.",
+   "date": "",
+   "author": "Photographed by Adrian Pingstone",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Easyjet_a319_wing_g-ezav_arp.jpg",
+   "file": "flaps.jpg"
+  }
+ ],
+ "extrusion": [
+  {
+   "w": 960,
+   "h": 416,
+   "caption": "Three pieces of extruded aluminium.",
+   "date": "2007",
+   "author": "User Mike1024",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Extruded_aluminium_section_x3.jpg",
+   "file": "extrusion.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Plastic pipe coming out of an extruder.",
+   "date": "2018",
+   "author": "GordonJ86",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:HDPE_pipe_being_extruded.jpg",
+   "file": "extrusion-2.jpg"
+  }
+ ],
+ "regenbrake": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A London Underground train that can return about a fifth of its energy to the power supply when it brakes.",
+   "date": "2010",
+   "author": "Bengley (Ben Elias)",
+   "licence": "Free to use with credit",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:S_stock_northwood.JPG",
+   "file": "regenbrake.jpg"
+  }
+ ],
+ "thirdrail": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The third rail at a station in Toronto. It carries 600 volts.",
+   "date": "",
+   "author": "Saud",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Third_Rail_for_Toronto_Transit_Commission.jpg",
+   "file": "thirdrail.jpg"
+  },
+  {
+   "w": 960,
+   "h": 776,
+   "caption": "A drawing of a track with a third rail. Number 2 is the live rail.",
+   "date": "2020",
+   "author": "Charlie fong",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Thirdrailillustration.png",
+   "file": "thirdrail-2.jpg"
+  }
+ ],
+ "overheadline": [
+  {
+   "w": 960,
+   "h": 639,
+   "caption": "Overhead lines above a railway.",
+   "date": "2014",
+   "author": "XoMEoX",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Electricity_%2812308463104%29.jpg",
+   "file": "overheadline.jpg"
+  },
+  {
+   "w": 907,
+   "h": 1000,
+   "caption": "A trolleybus in Pardubice takes its power from two overhead wires.",
+   "date": "2006",
+   "author": "Gerfriedc",
+   "licence": "CC BY-SA 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Catenaryswitch.jpg",
+   "file": "overheadline-2.jpg"
+  }
+ ],
+ "railswitch": [
+  {
+   "w": 960,
+   "h": 751,
+   "caption": "Hand-worked railway points in Oulu, Finland.",
+   "date": "",
+   "author": "Uploaded by TeVe",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Railway_turnout_-_Oulu_Finland.jpg",
+   "file": "railswitch.jpg"
+  },
+  {
+   "w": 960,
+   "h": 791,
+   "caption": "Tracks and points at Frankfurt's main station at sunset.",
+   "date": "2011",
+   "author": "Arne Hückelheim",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:SunsetTracksCrop.JPG",
+   "file": "railswitch-2.jpg"
+  }
+ ],
+ "turboshaft": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "An Austin gas turbine engine, cut open to show its insides.",
+   "date": "2013",
+   "author": "Morio",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Austin_gasturbine_engine_%28cutaway%29_Heritage_Motor_Centre%2C_Gaydon.jpg",
+   "file": "turboshaft.jpg"
+  }
+ ],
+ "axialcomp": [
+  {
+   "w": 900,
+   "h": 1000,
+   "caption": "The axial compressor of a Pratt & Whitney TF30 jet engine, cut open.",
+   "date": "2007",
+   "author": "Greg Goebel",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:TF30_Side_Cut_Compressor_HP.jpeg",
+   "file": "axialcomp.jpg"
+  }
+ ],
+ "camshaft": [
+  {
+   "w": 192,
+   "h": 1000,
+   "caption": "A camshaft from an engine.",
+   "date": "2005",
+   "author": "Stahlkocher",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Nockenwelle_2005.jpg",
+   "file": "camshaft.jpg"
+  }
+ ],
+ "crankshaft": [
+  {
+   "w": 814,
+   "h": 1000,
+   "caption": "Crankshafts for ships' engines, stacked in an American factory.",
+   "date": "February 1942",
+   "author": "Alfred T. Palmer",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Marine_Crankshafts_8b03602r.jpg",
+   "file": "crankshaft.jpg"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A cast crankshaft from an engine.",
+   "date": "2009",
+   "author": "Alex Kovach, derivative work by Saibo",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Crankshaft_jap_grayscale.jpg",
+   "file": "crankshaft-2.jpg"
+  }
+ ],
+ "interferometer": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The Very Large Array in New Mexico, which works as one big radio interferometer.",
+   "date": "2004",
+   "author": "user:Hajor",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:USA.NM.VeryLargeArray.02.jpg",
+   "file": "interferometer.jpg"
+  }
+ ],
+ "bellows": [
+  {
+   "w": 450,
+   "h": 1000,
+   "caption": "Hand-made English bellows for a fireplace.",
+   "date": "2008",
+   "author": "Jongleur100",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:English_Bellows.jpg",
+   "file": "bellows.jpg"
+  },
+  {
+   "w": 667,
+   "h": 1000,
+   "caption": "Bamboo piston bellows in the Museum of the Filipino People, Manila.",
+   "date": "2016",
+   "author": "Gary Todd from Xinzheng, China",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mindanao_Bangsamoro_%26_Lumad_Piston_Bellows_%2825089066621%29.jpg",
+   "file": "bellows-2.jpg"
+  }
+ ],
+ "gimbal": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A motor-driven gimbal keeps a phone level.",
+   "date": "2024",
+   "author": "8joKeaton",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Gimbal_8jo_WATANABEhachijo.jpg",
+   "file": "gimbal.jpg"
+  }
+ ],
+ "pulley": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Two wooden pulleys in Kampen, the Netherlands.",
+   "date": "2006",
+   "author": "GK Bloemsma",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:PulleyShip.JPG",
+   "file": "pulley.jpg"
+  }
+ ],
+ "wormdrive": [
+  {
+   "w": 960,
+   "h": 961,
+   "caption": "A wooden model of a worm drive.",
+   "date": "2006",
+   "author": "Rama",
+   "licence": "CC BY-SA 2.0 fr",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/",
+   "page": "https://commons.wikimedia.org/wiki/File:Engrenage_%C3%A0_vis_creuse_CNAM-IMG_0602.jpg",
+   "file": "wormdrive.jpg"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A worm gear that works the weir of a hydroelectric plant.",
+   "date": "",
+   "author": "Markus Schweiss",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Schneckengetriebe02.jpg",
+   "file": "wormdrive-2.jpg"
+  }
+ ],
+ "analogstick": [
+  {
+   "w": 960,
+   "h": 832,
+   "caption": "The Cromemco JS-1 joystick.",
+   "date": "2014",
+   "author": "Pyre Link",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Cromemco_JS-1_joystick.jpg",
+   "file": "analogstick.jpg"
+  },
+  {
+   "w": 960,
+   "h": 753,
+   "caption": "A Sony PlayStation DualShock, a later controller with two analog sticks.",
+   "date": "2011",
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:PSX-DualShock-Controller.jpg",
+   "file": "analogstick-2.jpg"
+  }
+ ],
+ "smartwatch": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The Seiko Data-2000 in its case, with the keypad used to enter data.",
+   "date": "2013",
+   "author": "Joe Haupt from USA",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Seiko_Data-2000%2C_The_First_Computer_Watch%2C_Circa_1983-1984%2C_LCD_Watch_with_Docking_Station_%288515983575%29.jpg",
+   "file": "smartwatch.jpg"
+  }
+ ],
+ "altradar": [
+  {
+   "w": 669,
+   "h": 1000,
+   "caption": "How a radio altimeter works, drawn in the Bell Telephone Magazine.",
+   "date": "",
+   "author": "Internet Archive Book Images",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Bell_telephone_magazine_%281945%29_%2814569817878%29_%28cropped%29.jpg",
+   "file": "altradar.jpg"
+  }
+ ],
+ "bombsight": [
+  {
+   "w": 960,
+   "h": 913,
+   "caption": "A low-height drift sight on the side of an Airco DH.4 in the First World War.",
+   "date": "",
+   "author": "U.S. Air Force (more likely the US Army Air Service)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:US_Army_AF_Drift_Sight_Mk._I_on_DH4.jpeg",
+   "file": "bombsight.jpg"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The first of the Norden bombsights, built in 1923, in the National Air and Space Museum.",
+   "date": "2017",
+   "author": "Sanjay Acharya",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:1923_Norden_MK_XI_Bombsight_Prototype.jpg",
+   "file": "bombsight-2.jpg"
+  }
+ ],
+ "inconel": [
+  {
+   "w": 660,
+   "h": 1000,
+   "caption": "A cylinder of Inconel 718.",
+   "date": "2010",
+   "author": "Ascaron",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Inconel_718.JPG",
+   "file": "inconel.jpg"
+  }
+ ],
+ "davit": [
+  {
+   "w": 960,
+   "h": 715,
+   "caption": "Modern davits holding a rescue boat on a ferry.",
+   "date": "2007",
+   "author": "VanBuren",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Davits-starbrd.png",
+   "file": "davit.jpg"
+  }
+ ],
+ "radome": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The white radome of the radar station on Mont Ventoux, France.",
+   "date": "2024",
+   "author": "FrogsLegs71",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mt_Ventoux_radar_tower.jpg",
+   "file": "radome.jpg"
+  },
+  {
+   "w": 960,
+   "h": 958,
+   "caption": "Small radomes over satellite dishes on a yacht.",
+   "date": "2009",
+   "author": "en:Satbuff",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:KNS_radomes.jpg",
+   "file": "radome-2.jpg"
+  }
+ ],
+ "steeringwheel": [
+  {
+   "w": 960,
+   "h": 522,
+   "caption": "Steering wheels from different periods, shown in a Toyota showroom.",
+   "date": "",
+   "author": "Chris 73",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Steering_wheels_from_different_periods.jpg",
+   "file": "steeringwheel.jpg"
+  }
+ ],
+ "tapedrive": [
+  {
+   "w": 664,
+   "h": 1000,
+   "caption": "A Control Data 606 tape drive, a later machine, in the Living Computer Museum, Seattle.",
+   "date": "2014",
+   "author": "Joe Mabel",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:LCM_-_CDC_606_Tape_Transport_01.jpg",
+   "file": "tapedrive.jpg"
+  }
+ ],
+ "stellarator": [
+  {
+   "w": 960,
+   "h": 597,
+   "caption": "The magnet coils (blue) and hot gas (yellow) of the Wendelstein 7-X stellarator.",
+   "date": "2010",
+   "author": "Max-Planck Institut für Plasmaphysik",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:W7X-Spulen_Plasma_blau_gelb.jpg",
+   "file": "stellarator.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "HSX, a later stellarator experiment.",
+   "date": "2003",
+   "author": "The HSX Team, Jerahmie",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:HSX_picture.jpg",
+   "file": "stellarator-2.jpg"
+  }
+ ],
+ "east": [
+  {
+   "w": 960,
+   "h": 523,
+   "caption": "Inside the vessel of the EAST tokamak, with its wall materials labelled.",
+   "date": "2017",
+   "author": "Xiang Gao, Yao Yang, Tao Zhang and others",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:EAST_Tokamak_vacuum_vessel_2015.jpg",
+   "file": "east.jpg"
+  },
+  {
+   "w": 859,
+   "h": 1000,
+   "caption": "Glowing plasma in the EAST tokamak, filmed by a fast camera.",
+   "date": "2017",
+   "author": "Xiang Gao, Yao Yang, Tao Zhang and others",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:EAST_Tokamak_plasma_images.jpg",
+   "file": "east-2.jpg"
+  }
+ ],
+ "rubik": [
+  {
+   "w": 916,
+   "h": 1000,
+   "caption": "An original Rubik's Cube made in Hungary in 1980.",
+   "date": "2024",
+   "author": "Racomi",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Original_Rubik%27s_cube_from_1980.jpg",
+   "file": "rubik.jpg"
+  },
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A solved Rubik's Cube.",
+   "date": "2005",
+   "author": "Mike Gonzalez ( TheCoffee )",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Rubiks_cube_solved.jpg",
+   "file": "rubik-2.jpg"
+  }
+ ],
+ "cockcroftwalton": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A Cockcroft–Walton accelerator at the KEK laboratory in Tsukuba, Japan.",
+   "date": "2017",
+   "author": "Kestrel",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:KEK_Cockcroft-Walton_Accelerator_%281%29.jpg",
+   "file": "cockcroftwalton.jpg"
+  }
+ ],
+ "glasscockpit": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The glass cockpit of an Airbus A380.",
+   "date": "2007",
+   "author": "Naddsy",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Airbus_A380_cockpit.jpg",
+   "file": "glasscockpit.jpg"
+  }
+ ],
+ "leafspring": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A three-quarter elliptic leaf spring on a carriage in Seville.",
+   "date": "2019",
+   "author": "Rios",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Three-quarter-elliptic_leaf_spring.jpg",
+   "file": "leafspring.jpg"
+  },
+  {
+   "w": 960,
+   "h": 678,
+   "caption": "A leaf spring holding up the axle of a truck.",
+   "date": "",
+   "author": "Jim Gill",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Leafs1.jpg",
+   "file": "leafspring-2.jpg"
+  }
+ ],
+ "conveyor": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A conveyor belt frame from a Bavarian lignite mine, on display.",
+   "date": "2016",
+   "author": "HH58",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Heimat-_und_Braunkohlemuseum_Steinberg_am_See_-_F%C3%B6rderbandger%C3%BCst_BBI.jpg",
+   "file": "conveyor.jpg"
+  }
+ ],
+ "drydock": [
+  {
+   "w": 900,
+   "h": 1000,
+   "caption": "The sailing ship Tre Kronor af Stockholm in a dry dock on Beckholmen, Stockholm.",
+   "date": "2006",
+   "author": "Kalle1",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Stockholmsbriggen_i_Beckholmsdocka.jpg",
+   "file": "drydock.jpg"
+  }
  ]
 }
