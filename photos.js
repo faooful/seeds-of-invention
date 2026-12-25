@@ -44802,5 +44802,991 @@ window.PHOTOS={
 "page": "https://commons.wikimedia.org/wiki/File:CordlessDrill.jpg",
 "file": "electricdrill.jpg"
 }
+],
+"heroin": [
+{
+"w": 960,
+"h": 720,
+"caption": "Boxes of diamorphine, the medical name for heroin, for use in British hospitals.",
+"date": "2006",
+"author": "Pete Chapman",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Diamorphine_ampoules.JPG",
+"file": "heroin.jpg"
+}
+],
+"stm": [
+{
+"w": 960,
+"h": 640,
+"caption": "A scanning tunnelling microscope of 1986 in a Swiss museum.",
+"date": "1986",
+"author": "Rama",
+"licence": "CC BY-SA 3.0 fr",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/fr/",
+"page": "https://commons.wikimedia.org/wiki/File:Scanning_tunneling_microscope-MHS_2237-IMG_3819.JPG",
+"file": "stm.jpg"
+},
+{
+"w": 669,
+"h": 1000,
+"caption": "A large scanning tunnelling microscope at the London Centre for Nanotechnology.",
+"date": "2014",
+"author": "O. Usher (UCL MAPS)",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:STM_at_the_London_Centre_for_Nanotechnology.jpg",
+"file": "stm-2.jpg"
+}
+],
+"afm": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A modern atomic force microscope inside its quiet box.",
+"date": "2025",
+"author": "Gannu03",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Atomic_Force_Microscope_01.jpg",
+"file": "afm.jpg"
+},
+{
+"w": 960,
+"h": 735,
+"caption": "An atomic force microscope with the computer that runs it.",
+"date": "2007",
+"author": "Zureks",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Atomic_force_microscope_by_Zureks.jpg",
+"file": "afm-2.jpg"
+}
+],
+"glucosemeter": [
+{
+"w": 960,
+"h": 658,
+"caption": "Four blood glucose meters from different years.",
+"date": "2006",
+"author": "Christidy at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Glucose_meters.jpg",
+"file": "glucosemeter.jpg"
+}
+],
+"cgm": [
+{
+"w": 960,
+"h": 720,
+"caption": "A FreeStyle Libre reader held near its sensor, which stays on the arm.",
+"date": "2016",
+"author": "Sjö",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:BGM_twopart.JPG",
+"file": "cgm.jpg"
+},
+{
+"w": 960,
+"h": 671,
+"caption": "A FreeStyle Libre 2 sensor, with the thin thread that sits under the skin.",
+"date": "2024",
+"author": "Bubba73",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Libre_FreeStyle_2_sensor.jpg",
+"file": "cgm-2.jpg"
+}
+],
+"gammacamera": [
+{
+"w": 960,
+"h": 720,
+"caption": "A single-headed gamma camera at a cancer centre in Melbourne.",
+"date": "2000",
+"author": "Kieran Maher",
+"licence": "Free to use",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:GammaCamera.jpg",
+"file": "gammacamera.jpg"
+},
+{
+"w": 960,
+"h": 600,
+"caption": "Pictures of lungs made with a gamma camera.",
+"date": "2008",
+"author": "Mco44",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Lung_scintigraphy_keosys.JPG",
+"file": "gammacamera-2.jpg"
+}
+],
+"gammaknife": [
+{
+"w": 774,
+"h": 1000,
+"caption": "A drawing of the Gamma Knife, with cobalt beams meeting at one point in the head.",
+"date": "",
+"author": "NRC",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Gamma_Knife_Graphic.jpg",
+"file": "gammaknife.jpg"
+}
+],
+"holter": [
+{
+"w": 960,
+"h": 778,
+"caption": "A person wearing a Holter monitor, which records the heart all day.",
+"date": "2010",
+"author": "Misscurry",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Alex_CM4000.jpg",
+"file": "holter.jpg"
+},
+{
+"w": 770,
+"h": 1000,
+"caption": "NASA scientist Matthew Roper wearing a harness of ten heart leads.",
+"date": "2011",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Experiment_Support_Scientist_Matthew_Roper_demonstrating_Holter_Monitor_2_hardware_%28cropped%29.jpg",
+"file": "holter-2.jpg"
+}
+],
+"heartvalve": [
+{
+"w": 960,
+"h": 990,
+"caption": "A Starr-Edwards ball-and-cage heart valve.",
+"date": "2008",
+"author": "Dr. Mirko Junge",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Starr-Edwards-Mitral-Valve.jpg",
+"file": "heartvalve.jpg"
+},
+{
+"w": 941,
+"h": 1000,
+"caption": "Mechanical heart valves of several kinds in an American museum collection.",
+"date": "2015",
+"author": "Z22",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mechanical_heart_valves.jpg",
+"file": "heartvalve-2.jpg"
+}
+],
+"confocal": [
+{
+"w": 960,
+"h": 501,
+"caption": "A drawing from Marvin Minsky's patent for the confocal microscope.",
+"date": "1957",
+"author": "Marvin Minsky",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Minsky_Confocal_Reflection_Microscope.png",
+"file": "confocal.jpg"
+}
+],
+"josephson": [
+{
+"w": 960,
+"h": 593,
+"caption": "A one-volt standard chip packed with Josephson junctions, made at the US standards bureau in Boulder, Colorado.",
+"date": "about 1985",
+"author": "National Bureau of Standards (NBS)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:NISTvoltChip.jpg",
+"file": "josephson.jpg"
+}
+],
+"squid": [
+{
+"w": 960,
+"h": 801,
+"caption": "The part of a SQUID that senses magnetism, about one centimetre across.",
+"date": "2008",
+"author": "Zureks",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:SQUID_by_Zureks.jpg",
+"file": "squid.jpg"
+},
+{
+"w": 960,
+"h": 789,
+"caption": "An early trial SQUID in its metal case, with the lid off.",
+"date": "2006",
+"author": "Slicky",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Squid_prototype2.jpg",
+"file": "squid-2.jpg"
+}
+],
+"wirechamber": [
+{
+"w": 960,
+"h": 640,
+"caption": "A drift chamber, a later kind of wire chamber, from the UA1 detector at CERN, now in a Paris museum.",
+"date": "2006",
+"author": "Rama",
+"licence": "CC BY-SA 3.0 fr",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/fr/",
+"page": "https://commons.wikimedia.org/wiki/File:Chambre-a-derive-IMG_0523.jpg",
+"file": "wirechamber.jpg"
+}
+],
+"propranolol": [
+{
+"w": 960,
+"h": 592,
+"caption": "A Dutch box of propranolol tablets.",
+"date": "2018",
+"author": "Amin",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Propranolol_hci_sandoz_10mg.jpg",
+"file": "propranolol.jpg"
+}
+],
+"salbutamol": [
+{
+"w": 960,
+"h": 640,
+"caption": "Ventolin tablets, a brand of salbutamol.",
+"date": "2010",
+"author": "Kristoferb at en.wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ventolin_2mg.JPG",
+"file": "salbutamol.jpg"
+}
+],
+"jeans": [
+{
+"w": 960,
+"h": 638,
+"caption": "A copper rivet on a pair of blue jeans.",
+"date": "2006",
+"author": "Marcos André",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Closeup_of_copper_rivet_on_jeans.jpg",
+"file": "jeans.jpg"
+}
+],
+"aerogel": [
+{
+"w": 960,
+"h": 676,
+"caption": "A hand holding a piece of aerogel, which is almost all air.",
+"date": "1990s",
+"author": "Courtesy NASA/JPL-Caltech",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Aerogel_hand.jpg",
+"file": "aerogel.jpg"
+},
+{
+"w": 780,
+"h": 1000,
+"caption": "A flower kept safe from a flame by a thin slab of aerogel.",
+"date": "2009",
+"author": "Aerogelflower.jpg : No information. derivative work: JovanCormac",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Aerogelflower_filtered.jpg",
+"file": "aerogel-2.jpg"
+}
+],
+"chromatography": [
+{
+"w": 750,
+"h": 1000,
+"caption": "Paper chromatography pulling the colours of inks apart.",
+"date": "2019",
+"author": "Amitchell125",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Paper_chromatography_in_progress.jpg",
+"file": "chromatography.jpg"
+},
+{
+"w": 273,
+"h": 1000,
+"caption": "The green and yellow colours of a leaf, separated by chromatography.",
+"date": "2005",
+"author": "Flo~commonswiki",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Chromatography_of_chlorophyll_-_Step_7.jpg",
+"file": "chromatography-2.jpg"
+}
+],
+"carding": [
+{
+"w": 960,
+"h": 720,
+"caption": "A carding machine at Helmshore Mills in Lancashire, now a textile museum.",
+"date": "2023",
+"author": "Drew cyprus",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:William_Tatham_Breaker_Carding_engine.jpg",
+"file": "carding.jpg"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "A small carding machine combing wool, in a museum in Terrassa, Spain.",
+"date": "2008",
+"author": "Friviere",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Catalonia_Terrassa_mNATEC_CardaObridora.jpg",
+"file": "carding-2.jpg"
+}
+],
+"stockingframe": [
+{
+"w": 960,
+"h": 720,
+"caption": "A stocking frame, the first knitting machine, in a museum.",
+"date": "2005",
+"author": "John Beniston",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Stocking_Frame.jpg",
+"file": "stockingframe.jpg"
+}
+],
+"bobbinet": [
+{
+"w": 631,
+"h": 1000,
+"caption": "A drawing of the parts of a bobbinet machine, which twists thread into lace net.",
+"date": "1862",
+"author": "E. Lacroix",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:M%C3%A9tier_bobin.jpg",
+"file": "bobbinet.jpg"
+}
+],
+"robertsloom": [
+{
+"w": 960,
+"h": 724,
+"caption": "A drawing of a power loom from a book on cotton weaving.",
+"date": "1895",
+"author": "Richard Marsden, Cotton Weaving",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Roberts_loom-marsden_front.png",
+"file": "robertsloom.jpg"
+}
+],
+"northrop": [
+{
+"w": 960,
+"h": 669,
+"caption": "Draper looms, the American make of Northrop loom, in a South Carolina cotton mill.",
+"date": "1987",
+"author": "Jack E. Boucher, Historic American Engineering Record",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Draper_looms.jpg",
+"file": "northrop.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The Northrop battery, which drops a full bobbin into the loom by itself.",
+"date": "2014",
+"author": "Z22",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Northrop_Battery.JPG",
+"file": "northrop-2.jpg"
+}
+],
+"prussianblue": [
+{
+"w": 960,
+"h": 507,
+"caption": "Prussian blue powder.",
+"date": "2012",
+"author": "Saalebaer",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pigment_Berliner_Blau.JPG",
+"file": "prussianblue.jpg"
+},
+{
+"w": 960,
+"h": 657,
+"caption": "Hokusai's Great Wave, printed in Japan with Prussian blue.",
+"date": "about 1831",
+"author": "Katsushika Hokusai",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Great_Wave_off_Kanagawa2.jpg",
+"file": "prussianblue-2.jpg"
+}
+],
+"cyanotype": [
+{
+"w": 742,
+"h": 1000,
+"caption": "A cyanotype of seaweed by Anna Atkins, from her book of 1843.",
+"date": "1843",
+"author": "Anna Atkins",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Anna_Atkins_algae_cyanotype.jpg",
+"file": "cyanotype.jpg"
+},
+{
+"w": 960,
+"h": 596,
+"caption": "A blueprint of a petrol station in Toronto.",
+"date": "17 November 1936",
+"author": "Joy Oil Co Ltd",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Joy_Oil_gas_station_blueprints.jpg",
+"file": "cyanotype-2.jpg"
+}
+],
+"nomex": [
+{
+"w": 960,
+"h": 630,
+"caption": "A Toronto firefighter in protective gear, the kind of clothing Nomex is used for.",
+"date": "2007",
+"author": "Sherurcij",
+"licence": "Free to use with credit",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:TFS_Nomex_Hood.JPG",
+"file": "nomex.jpg"
+}
+],
+"dyneema": [
+{
+"w": 960,
+"h": 398,
+"caption": "A sailing rope braided from Dyneema.",
+"date": "2010",
+"author": "Justsail",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:LIROS_Dyneema_hollow.jpg",
+"file": "dyneema.jpg"
+}
+],
+"bleach": [
+{
+"w": 960,
+"h": 686,
+"caption": "Bottles of Clorox bleach.",
+"date": "2015",
+"author": "Adina Firestone",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Clorox_Bleach_products.jpg",
+"file": "bleach.jpg"
+},
+{
+"w": 696,
+"h": 1000,
+"caption": "A picture of the old way, bleaching cotton and linen by laying it in the sun.",
+"date": "1884",
+"author": "John Howard Appleton",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Old_method_of_Bleaching_Figure_20_Appleton_1884.tif",
+"file": "bleach-2.jpg"
+}
+],
+"cyanamid": [
+{
+"w": 960,
+"h": 638,
+"caption": "Rows of furnaces for making calcium cyanamide at Odda, Norway.",
+"date": "2010",
+"author": "David Aasen Sandved",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:325_Frank-Caro_kilns_Odda.jpg",
+"file": "cyanamid.jpg"
+}
+],
+"birkeland": [
+{
+"w": 960,
+"h": 638,
+"caption": "A Birkeland–Eyde arc furnace, shown in a park in Rjukan, Norway.",
+"date": "2010",
+"author": "David Aasen Sandved",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Rjukan_electric_arc_furnace.jpg",
+"file": "birkeland.jpg"
+},
+{
+"w": 747,
+"h": 1000,
+"caption": "A Birkeland–Eyde arc furnace outside the Norwegian technical museum in Oslo.",
+"date": "2013",
+"author": "Erik den yngre",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Birkeland-Eyde_lysbue.JPG",
+"file": "birkeland-2.jpg"
+}
+],
+"opticaltweezers": [
+{
+"w": 960,
+"h": 720,
+"caption": "A tiny speck, about one ten-thousandth of a millimetre across, held in the air by a laser.",
+"date": "2023",
+"author": "Bjschellenberg",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Silica_Nanosphere_in_Optical_Tweezer.jpg",
+"file": "opticaltweezers.jpg"
+}
+],
+"restriction": [
+{
+"w": 705,
+"h": 1000,
+"caption": "Pieces of DNA of different lengths, spread out in a gel.",
+"date": "2004",
+"author": "Sgroey",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:GelDoc_DNA_gel_electrophoresis_photograph_stained_with_ethidium_bromide_03.jpg",
+"file": "restriction.jpg"
+}
+],
+"rrdart": [
+{
+"w": 960,
+"h": 602,
+"caption": "A Rolls-Royce Dart engine at the RAF Museum, Cosford.",
+"date": "2009",
+"author": "Nimbus227",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:RRDart.JPG",
+"file": "rrdart.jpg"
+},
+{
+"w": 960,
+"h": 991,
+"caption": "A Rolls-Royce Dart on the wing of a Fokker F27.",
+"date": "2005",
+"author": "User:Stahlkocher",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Dart_Fokker_F_27.jpg",
+"file": "rrdart-2.jpg"
+}
+],
+"jt3d": [
+{
+"w": 960,
+"h": 717,
+"caption": "US Air Force technicians lower a JT3D engine from a Boeing 707.",
+"date": "1984-06-12",
+"author": "SSgt. John A. Pickett, USAF",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:TF33_engine_at_Davis-Monthan_AFB_1984.JPEG",
+"file": "jt3d.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Two JT3D engines under the wing of a Boeing 707, seen from a window in flight.",
+"date": "1980-12-05",
+"author": "Wal Nelowkin",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:P%26W_JT3D-3B_engines_on_a_RAAF_Boeing_707.jpg",
+"file": "jt3d-2.jpg"
+}
+],
+"proteus": [
+{
+"w": 960,
+"h": 718,
+"caption": "A Bristol Proteus engine at the Bristol Industrial Museum.",
+"date": "2004-08-11",
+"author": "Adrian Pingstone",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Bristol.proteus.arp.750pix.jpg",
+"file": "proteus.jpg"
+},
+{
+"w": 960,
+"h": 635,
+"caption": "A Bristol Britannia airliner, driven by four Proteus engines, at Manchester Airport.",
+"date": "1965-08-29",
+"author": "RuthAS",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bristol_175_Britannia_102_G-ANBO_BY_RWY_29.08.65_edited-3.jpg",
+"file": "proteus-2.jpg"
+}
+],
+"tf39": [
+{
+"w": 960,
+"h": 720,
+"caption": "A TF39 engine on a C-5 Galaxy cargo plane at the Berlin air show.",
+"date": "2008-05",
+"author": "ILA-boy",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:ILA_2008_PD_083.JPG",
+"file": "tf39.jpg"
+}
+],
+"cf6": [
+{
+"w": 960,
+"h": 440,
+"caption": "A CF6 engine cut open to show the fan and the core.",
+"date": "1976-05-18",
+"author": "Donald Huebler",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:General_Electric_GE_CF6-6_High-bypass_turbofan_engine_-_NARA_-_17447451_%28cropped%29.jpg",
+"file": "cf6.jpg"
+}
+],
+"phasecontrast": [
+{
+"w": 661,
+"h": 1000,
+"caption": "A phase contrast microscope.",
+"date": "2007-06-19",
+"author": "GcG",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Phase_contrast_microscope.jpg",
+"file": "phasecontrast.jpg"
+},
+{
+"w": 960,
+"h": 398,
+"caption": "The same cheek cells seen without phase contrast, on the left, and with it.",
+"date": "2007-06-20",
+"author": "GcG(WP-JA user)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Brightfield_phase_contrast_cell_image.jpg",
+"file": "phasecontrast-2.jpg"
+}
+],
+"canardwing": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Saab Viggen jet from above. The small wings behind the cockpit are its canards.",
+"date": "2013-07-06",
+"author": "Alan Wilson Description British photographer Aviation enthusiast from Weston, Spalding, Lincs, UK",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Saab_AJS-37_Viggen_37098_52_%28SE-DXN%29_%289256079273%29.jpg",
+"file": "canardwing.jpg"
+}
+],
+"thrustvector": [
+{
+"w": 960,
+"h": 971,
+"caption": "A drawing of the swivelling nozzle on the F135 engine, pointing back and then down.",
+"date": "2010-03-02",
+"author": "Tosaka",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Jet_engine_F135%28STOVL_variant%29%27s_thrust_vectoring_nozzle_N.PNG",
+"file": "thrustvector.jpg"
+},
+{
+"w": 960,
+"h": 540,
+"caption": "A Sukhoi Su-35 at the Paris Air Show. Its two engine nozzles can swivel.",
+"date": "2013-06-20",
+"author": "Julian Herzog ( Website )",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sukhoi_Su-35S_07_RED_PAS_2013_05.jpg",
+"file": "thrustvector-2.jpg"
+}
+],
+"apu": [
+{
+"w": 960,
+"h": 642,
+"caption": "A small auxiliary power unit in the tail of a Cessna Citation X jet.",
+"date": "2014-11-04",
+"author": "YSSYguy at English Wikipedia",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:AlliedSignal_%28Honeywell%29_GTCP36-150_APU2.JPG",
+"file": "apu.jpg"
+}
+],
+"atc": [
+{
+"w": 960,
+"h": 646,
+"caption": "The control booth at Washington National Airport.",
+"date": "1958-06-17",
+"author": "Warren K. Leffler",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Washington_National_Airport_ATC_1958.jpg",
+"file": "atc.jpg"
+},
+{
+"w": 783,
+"h": 1000,
+"caption": "The control tower at Birmingham Airport, England.",
+"date": "2004-06-27",
+"author": "Myself ( Adrian Pingstone ).",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Control_tower_at_Birmingham_Airport%2C_England_27June2019_arp.jpg",
+"file": "atc-2.jpg"
+}
+],
+"apollocsm": [
+{
+"w": 960,
+"h": 761,
+"caption": "Apollo 15's service module over the Moon, seen from the lunar module.",
+"date": "1971-08-02",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Apollo_CSM_lunar_orbit.jpg",
+"file": "apollocsm.jpg"
+},
+{
+"w": 664,
+"h": 1000,
+"caption": "A scale model of the Apollo command and service module, at the Euro Space Center in Belgium.",
+"date": "2016-04-03",
+"author": "SpaceMusk",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Scale_model_of_the_Apollo_command_and_service_module.jpg",
+"file": "apollocsm-2.jpg"
+}
+],
+"mc6800": [
+{
+"w": 960,
+"h": 594,
+"caption": "A Motorola MC6800 chip.",
+"date": "2010-04-30",
+"author": "Swtpc6800 en:User:Swtpc6800 Michael Holley",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Motorola_MC6800_microprocessor.jpg",
+"file": "mc6800.jpg"
+},
+{
+"w": 960,
+"h": 924,
+"caption": "The inside of a Motorola 6800 chip under a microscope.",
+"date": "2016-11-17",
+"author": "Pauli Rautakorpi",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Motorola_6800_die.jpg",
+"file": "mc6800-2.jpg"
+}
+],
+"win2000": [
+{
+"w": 960,
+"h": 974,
+"caption": "A French installation disc for Windows 2000.",
+"date": "2003",
+"author": "Don-vip",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Windows_2000_SP4_install_disc_%28French%29.jpg",
+"file": "win2000.jpg"
+}
+],
+"win8": [
+{
+"w": 960,
+"h": 900,
+"caption": "The box for Windows 8 Pro.",
+"date": "2014-09-06",
+"author": "Kim for sure",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Windows_8_Pro_DVD.jpg",
+"file": "win8.jpg"
+}
+],
+"os2": [
+{
+"w": 949,
+"h": 1000,
+"caption": "Floppy disks holding Microsoft's OS/2 1.3.",
+"date": "",
+"author": "User:Griffster77",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:MS-OS2-v1.0-diskettes.jpg",
+"file": "os2.jpg"
+}
+],
+"canal": [
+{
+"w": 669,
+"h": 1000,
+"caption": "A lock on the Basingstoke Canal in England.",
+"date": "2010-05-02",
+"author": "JHvW",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Basingstoke_Canal_-_Lock.JPG",
+"file": "canal.jpg"
+},
+{
+"w": 960,
+"h": 678,
+"caption": "The Saimaa Canal at Lappeenranta, Finland.",
+"date": "2009-09-20",
+"author": "Petritap",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Saimaa_canal_at_Lappeenranta_Finland.jpg",
+"file": "canal-2.jpg"
+}
+],
+"mcu": [
+{
+"w": 960,
+"h": 742,
+"caption": "The chip inside an Intel 8742 microcontroller.",
+"date": "2003-11-16",
+"author": "Ioan Sameli",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Intel_8742_153056995.jpg",
+"file": "mcu.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Microcontrollers with small windows, through which ultraviolet light wipes their memory.",
+"date": "2006-02-11",
+"author": "No machine-readable author provided. Camillo assumed (based on copyright claims).",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:PIC16CxxxWIN.JPG",
+"file": "mcu-2.jpg"
+}
+],
+"motherboard": [
+{
+"w": 960,
+"h": 637,
+"caption": "A 1990s Octek motherboard for a 386 computer.",
+"date": "2005-11-20",
+"author": "Appaloosa",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:386DX40_MB_Jaguar_V.jpg",
+"file": "motherboard.jpg"
+},
+{
+"w": 960,
+"h": 943,
+"caption": "The main board of a NeXTcube computer.",
+"date": "2015-04-20",
+"author": "Autopilot",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:NeXTcube_motherboard.jpg",
+"file": "motherboard-2.jpg"
+}
+],
+"sam": [
+{
+"w": 771,
+"h": 1000,
+"caption": "An American Nike Ajax missile on its launcher.",
+"date": "",
+"author": "U.S. Army",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Nike_ajax_32.jpg",
+"file": "sam.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Two Soviet S-75 missiles at the National Museum of Military History in Sofia.",
+"date": "2008-06-14",
+"author": "Tourbillon",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:SA-2_Guideline.JPG",
+"file": "sam-2.jpg"
+}
+],
+"uboat": [
+{
+"w": 945,
+"h": 1000,
+"caption": "The German U-boat U-995 on show on land.",
+"date": "2001",
+"author": "Darkone",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:U995_2001_1_b.jpg",
+"file": "uboat.jpg"
+}
+],
+"mepacrine": [
+{
+"w": 960,
+"h": 720,
+"caption": "An army sign from 1945 telling soldiers to take their mepacrine, sold as Atabrine, against malaria.",
+"date": "1945",
+"author": "National Museum of Health and Medicine",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Atabrine_and_mosquito_poster_-_%22Don%27t_be_a_jerk%22_%28MAMAS_D44-170-1%29%2C_National_Museum_of_Health_and_Medicine_%28302828613%29_%28cropped%29.jpg",
+"file": "mepacrine.jpg"
+}
 ]
 };
