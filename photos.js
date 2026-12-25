@@ -15845,5 +15845,260 @@ window.PHOTOS={
 "page": "https://commons.wikimedia.org/wiki/File:Ivy_Mike_Sausage_device.jpg",
 "file": "ivymike.jpg"
 }
+],
+"ibm1401": [
+{
+"w": 960,
+"h": 664,
+"caption": "An IBM 1401 system with its card reader, tape drives and printer.",
+"date": "16 April 2025",
+"author": "Lucaseverini66",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:IBM1401_729Tape_1405Disk_1407Console_COLOR.jpg",
+"file": "ibm1401.jpg"
+},
+{
+"w": 690,
+"h": 1000,
+"caption": "The operator's control panel of a restored 1401 at the Computer History Museum.",
+"date": "3 November 2007",
+"author": "Michael Holley",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:IBM_1401_Control_Panel.jpg",
+"file": "ibm1401-2.jpg"
+}
+],
+"trs80": [
+{
+"w": 960,
+"h": 837,
+"caption": "A TRS-80 Model I with its monitor and keyboard.",
+"date": "28 July 2014",
+"author": "Dave Jones",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Radio_Shack_Tandy_TRS-80_Model_I_System.JPG",
+"file": "trs80.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "A TRS-80 in a museum collection.",
+"date": "",
+"author": "Rama & Musée Bolo",
+"licence": "CC BY-SA 2.0 fr",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/",
+"page": "https://commons.wikimedia.org/wiki/File:Radioshack_TRS80-IMG_7206.jpg",
+"file": "trs80-2.jpg"
+}
+],
+"zx81": [
+{
+"w": 960,
+"h": 708,
+"caption": "The Sinclair ZX81.",
+"date": "31 January 2012",
+"author": "Evan-Amos",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sinclair-ZX81.png",
+"file": "zx81.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The ZX81's flat membrane keyboard.",
+"date": "25 April 2016",
+"author": "Binarysequence",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sinclair_ZX81_PCB_Revision_3_Keyboard.JPG",
+"file": "zx81-2.jpg"
+}
+],
+"zxspectrum": [
+{
+"w": 960,
+"h": 705,
+"caption": "A 48K ZX Spectrum of 1982.",
+"date": "29 May 2005",
+"author": "Bill Bertram",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:ZXSpectrum48k.jpg",
+"file": "zxspectrum.jpg"
+},
+{
+"w": 960,
+"h": 573,
+"caption": "The Spectrum's circuit board, from a machine made in 1984.",
+"date": "29 May 2005",
+"author": "Bill Bertram",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:ZXspectrum_mb.jpg",
+"file": "zxspectrum-2.jpg"
+}
+],
+"youtube": [
+{
+"w": 960,
+"h": 537,
+"caption": "A later home: the office building in San Bruno, California, that housed YouTube.",
+"date": "",
+"author": "Coolcaesar",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:901_Cherry_Avenue.jpg",
+"file": "youtube.jpg"
+}
+],
+"spaceinvaders": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A Space Invaders table cabinet.",
+"date": "28 May 2005",
+"author": "Tomomarusan",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Space_Invaders.JPG",
+"file": "spaceinvaders.jpg"
+},
+{
+"w": 960,
+"h": 721,
+"caption": "Tomohiro Nishikado, who designed the game, in 2011.",
+"date": "27 December 2011",
+"author": "Jordan",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tomohiro-nishikado.jpg",
+"file": "spaceinvaders-2.jpg"
+}
+],
+"pacman": [
+{
+"w": 960,
+"h": 780,
+"caption": "A related object: a handheld electronic Pac-Man game, labelled Puckman.",
+"date": "16 August 2022",
+"author": "うぃき野郎",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:TOMY_LSI_PACMAN_handheld_electronic_game.jpg",
+"file": "pacman.jpg"
+},
+{
+"w": 799,
+"h": 1000,
+"caption": "Toru Iwatani, who designed Pac-Man, in 2011.",
+"date": "2 March 2011",
+"author": "Official GDC",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Toru_Iwatani%2C_creator_of_Pac-Man%2C_at_GDC_2011_%28cropped_to_upper_body%29.jpg",
+"file": "pacman-2.jpg"
+}
+],
+"newhorizons": [
+{
+"w": 960,
+"h": 638,
+"caption": "New Horizons being prepared at Kennedy Space Center in 2005.",
+"date": "25 September 2005",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:New_Horizons_on_work_stand.jpg",
+"file": "newhorizons.jpg"
+},
+{
+"w": 808,
+"h": 1000,
+"caption": "An artist's picture of New Horizons passing Pluto.",
+"date": "",
+"author": "Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:15-011a-NewHorizons-PlutoFlyby-ArtistConcept-14July2015-20150115.jpg",
+"file": "newhorizons-2.jpg"
+}
+],
+"seikan": [
+{
+"w": 960,
+"h": 643,
+"caption": "A train arriving at an undersea station inside the tunnel.",
+"date": "29 July 2008",
+"author": "Risto Kaijaluoto",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Inside_seikan_tunnel.JPG",
+"file": "seikan.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "The tunnel mouth on the Honshu side, with dual-gauge track.",
+"date": "8 April 2015",
+"author": "Bmazerolles",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Seikan_Tunnel_entrance_-_dual-gauge_track.jpg",
+"file": "seikan-2.jpg"
+}
+],
+"towerbridge": [
+{
+"w": 960,
+"h": 640,
+"caption": "Tower Bridge lit up before dawn.",
+"date": "21 September 2014",
+"author": "Fuzzypiggy",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_at_Dawn.jpg",
+"file": "towerbridge.jpg"
+}
+],
+"flyingscotsman": [
+{
+"w": 960,
+"h": 640,
+"caption": "Flying Scotsman newly built at Doncaster Works.",
+"date": "1 December 1922",
+"author": "Frances Lyon",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Flying_Scotsman_Doncaster_1924.jpg",
+"file": "flyingscotsman.jpg"
+}
+],
+"bigboy": [
+{
+"w": 960,
+"h": 775,
+"caption": "Big Boy No. 4000 in 1941.",
+"date": "1941",
+"author": "Association of American Railroads",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Union_Pacific_Big_Boy_4000_1941.JPG",
+"file": "bigboy.jpg"
+},
+{
+"w": 960,
+"h": 540,
+"caption": "Big Boy No. 4014 running in 2024.",
+"date": "11 July 2024",
+"author": "Fan Railer",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Union_Pacific_Big_Boy_4014_in_Counsman%2C_CA.jpg",
+"file": "bigboy-2.jpg"
+}
 ]
 };

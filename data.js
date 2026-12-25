@@ -1001,7 +1001,20 @@ window.NODES=[
 ["diamondsutra","Diamond Sutra of 868",868,"11 May 868","Wang Jie","A woodblock-printed scroll in the British Library, the earliest printed book that bears an actual date."],
 ["hornsdale","Hornsdale Power Reserve",2017,"1 December 2017","Neoen, Tesla","A grid battery beside a wind farm in South Australia, known as the Tesla Big Battery."],
 ["ivymike","Ivy Mike",1952,"1 November 1952","Edward Teller, Stanisław Ulam","The first full test of a hydrogen bomb, on a Pacific island."],
-["britanniabridge","Britannia Bridge",1850,"1850","Robert Stephenson","A railway bridge over the Menai Strait, built as two great rectangular tubes of riveted wrought iron for trains to run through."]
+["britanniabridge","Britannia Bridge",1850,"1850","Robert Stephenson","A railway bridge over the Menai Strait, built as two great rectangular tubes of riveted wrought iron for trains to run through."],
+["ibm1401","IBM 1401",1959,"5 October 1959","IBM","A business computer built around punched cards and transistors. By the mid-1960s nearly half of all computer systems in the world were of its type."],
+["trs80","TRS-80",1977,"3 August 1977","Tandy Corporation, with Steve Leininger","A desktop microcomputer sold through Radio Shack stores, named for Tandy Radio Shack and its Z80 processor."],
+["zx81","Sinclair ZX81",1981,"5 March 1981","Sinclair Research","A very cheap home computer, sold ready-made or as a kit, meant as a first step into computing for the general public."],
+["zxspectrum","ZX Spectrum",1982,"23 April 1982","Clive Sinclair and his team","An 8-bit home computer with a colour display, one of the best-selling British computers ever."],
+["youtube","YouTube",2005,"14 February 2005","Chad Hurley, Jawed Karim, Steve Chen","A website where anyone can upload and watch video."],
+["spaceinvaders","Space Invaders",1978,"July 1978","Tomohiro Nishikado, Taito","An arcade shooting game that set off a boom in video games."],
+["pacman","Pac-Man",1980,"22 May 1980","Toru Iwatani, Namco","A maze arcade game in which the player eats dots while dodging four ghosts."],
+["hearttx","Heart transplant",1967,"3 December 1967","Christiaan Barnard","The first transplant of a human heart into another person."],
+["newhorizons","New Horizons",2006,"19 January 2006","Alan Stern, Johns Hopkins Applied Physics Laboratory, Southwest Research Institute","The first spacecraft to fly past Pluto and photograph it and its moons close up."],
+["seikan","Seikan Tunnel",1988,"13 March 1988","Japan","A 53.85-kilometre railway tunnel in Japan, with 23.3 kilometres of it under the seabed."],
+["towerbridge","Tower Bridge",1894,"30 June 1894","Horace Jones, John Wolfe Barry","A London bridge whose roadway lifts in two halves, with suspension spans on either side."],
+["flyingscotsman","Flying Scotsman",1923,"24 February 1923","Nigel Gresley","A British express steam locomotive, the first officially recorded at 100 miles per hour."],
+["bigboy","Union Pacific Big Boy",1941,"1941","American Locomotive Company","A giant articulated steam locomotive, built to haul freight over the Wasatch Range."]
 ].map(([id,name,year,date,who,line])=>({id,name,year,date,who,line}));
 // from, to, kind, what happened, Wikipedia page checked in Dec 2026
 window.EDGES=[
@@ -2319,7 +2332,22 @@ window.EDGES=[
 ["arpanet","illiac4","part","It was connected to the ARPANET in November 1975, becoming the first supercomputer available over a network.","ILLIAC_IV"],
 ["woodblock","diamondsutra","made","It is a woodblock-printed copy, the earliest that bears a date.","Diamond_Sutra"],
 ["liion","hornsdale","part","In 2017 it was the largest lithium-ion battery in the world.","Hornsdale_Power_Reserve"],
-["bomb","ivymike","part","In the two-stage design, X-rays from a fission bomb compress the fusion fuel.","Ivy_Mike"]
+["bomb","ivymike","part","In the two-stage design, X-rays from a fission bomb compress the fusion fuel.","Ivy_Mike"],
+["punchcard","ibm1401","grew","The 1401 offered improvements to the existing punched card environment.","IBM_1401"],
+["transistor","ibm1401","part","Most of its logic circuitry is diode–transistor logic.","IBM_1401"],
+["cpu","trs80","part","Its name refers to its Zilog Z80 8-bit microprocessor.","TRS-80"],
+["cassette","trs80","part","A cassette tape drive for program storage came in the original package.","TRS-80"],
+["cpu","zx81","part","It is built around a Z80A 8-bit microprocessor.","ZX81"],
+["zx81","zxspectrum","grew","The Spectrum followed the ZX81 and added a colour display.","ZX_Spectrum"],
+["paypal","youtube","grew","Its three founders were all former employees of PayPal.","YouTube"],
+["cpu","spaceinvaders","part","Nishikado designed custom hardware around the microprocessor.","Space_Invaders"],
+["spaceinvaders","pacman","grew","Japan's video game industry had surged with games such as Space Invaders; Pac-Man overtook it in 1980.","Pac-Man"],
+["transplant","hearttx","grew","Barnard performed the world's first human-to-human heart transplant.","Heart_transplantation"],
+["hubble","newhorizons","made","Only the Hubble Space Telescope was thought likely to find its next target in time, and it was given the search in 2014.","New_Horizons"],
+["tbm","seikan","made","It was built by blasting and with tunnel boring machines.","Seikan_Tunnel"],
+["suspbridge","towerbridge","part","It combines a lifting bascule bridge with suspension spans.","Tower_Bridge"],
+["loco","flyingscotsman","grew","A Pacific express steam locomotive designed by Nigel Gresley.","LNER_Class_A3_4472_Flying_Scotsman"],
+["loco","bigboy","grew","A simple articulated 4-8-8-4 steam locomotive.","Union_Pacific_Big_Boy"]
 ].map(([from,to,kind,text,page])=>({from,to,kind,text,src:"https://en.wikipedia.org/wiki/"+page}));
 // the same kinds worded for the page of one invention ("this"), looking back or forward ("it")
 window.KIND_TEXT={

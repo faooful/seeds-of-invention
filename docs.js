@@ -15168,6 +15168,182 @@ window.MORE={
 "Commons"
 ]
 ],
+"ibm1401": [
+[
+"Wikidata record Q1066933",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1066933",
+"Wikidata"
+]
+],
+"trs80": [
+[
+"Wikidata record Q610305",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q610305",
+"Wikidata"
+],
+[
+"TRS-80 Model I",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:TRS-80_Model_I",
+"Commons"
+]
+],
+"zx81": [
+[
+"Wikidata record Q263250",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q263250",
+"Wikidata"
+],
+[
+"Sinclair ZX81",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Sinclair_ZX81",
+"Commons"
+]
+],
+"zxspectrum": [
+[
+"Wikidata record Q23882",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q23882",
+"Wikidata"
+],
+[
+"Sinclair ZX Spectrum",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Sinclair_ZX_Spectrum",
+"Commons"
+]
+],
+"youtube": [
+[
+"Wikidata record Q866",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q866",
+"Wikidata"
+],
+[
+"YouTube",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:YouTube",
+"Commons"
+]
+],
+"spaceinvaders": [
+[
+"Wikidata record Q220665",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q220665",
+"Wikidata"
+],
+[
+"Space Invaders",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Space_Invaders",
+"Commons"
+]
+],
+"pacman": [
+[
+"Wikidata record Q173626",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q173626",
+"Wikidata"
+],
+[
+"Pac-Man",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Pac-Man",
+"Commons"
+]
+],
+"hearttx": [
+[
+"Wikidata record Q643396",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q643396",
+"Wikidata"
+],
+[
+"Heart transplantation",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Heart_transplantation",
+"Commons"
+]
+],
+"newhorizons": [
+[
+"Wikidata record Q48461",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q48461",
+"Wikidata"
+],
+[
+"New Horizons",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:New_Horizons",
+"Commons"
+]
+],
+"seikan": [
+[
+"Wikidata record Q99250",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q99250",
+"Wikidata"
+],
+[
+"Seikan Tunnel",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Seikan_Tunnel",
+"Commons"
+]
+],
+"towerbridge": [
+[
+"Wikidata record Q83125",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q83125",
+"Wikidata"
+],
+[
+"Tower Bridge",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Tower_Bridge",
+"Commons"
+]
+],
+"flyingscotsman": [
+[
+"Wikidata record Q3175270",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3175270",
+"Wikidata"
+],
+[
+"LNER Class A3 4472 Flying Scotsman",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:LNER_Class_A3_4472_Flying_Scotsman",
+"Commons"
+]
+],
+"bigboy": [
+[
+"Wikidata record Q933916",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q933916",
+"Wikidata"
+],
+[
+"Union Pacific Big Boy",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Union_Pacific_Big_Boy",
+"Commons"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
