@@ -44,14 +44,17 @@ const build=hist=>{if(document.getElementById("ruler"))return;
   if(pick===hitB)return;e.stopPropagation();e.preventDefault();re=1;pick.dispatchEvent(new MouseEvent("click",{bubbles:true,cancelable:true,clientX:e.clientX,clientY:e.clientY,detail:1}));re=0},true);
  new ResizeObserver(draw).observe(track);show()};
 const framed=()=>document.body.classList.toggle("framed",!!document.querySelector("#view.fixed"));
-// opening: once per page load, on the whole tree only. The wheel turns into place (the whole drawing is turned as one picture, so it stays light),
-// the year line draws from left to right and the event marks pop in as it passes. Any tap, key or scroll ends it at once.
-let intro=0;
+// opening: once per page load, on the whole tree only. The tree stays still while a clock hand sweeps once round from twelve, uncovering it
+// (a mask over the finished drawing, so no tile is redrawn); the year line draws left to right in step and event marks pop in as it passes.
+// Any tap, key or scroll ends it at once.
+let intro=0;const SWEEP=1900;
 const open=()=>{if(intro)return;const fan=document.getElementById("fan"),cam=fan&&fan.querySelector("#cam");if(!fan||!cam||!document.getElementById("ruler"))return;intro=1;
  if(!/^#?(tree-all)?$/.test(location.hash)||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
- const m=cam.getScreenCTM(),r=fan.getBoundingClientRect();if(!m)return;fan.style.transformOrigin=`${m.e-r.left}px ${m.f-r.top}px`;
- const b=document.body,end=()=>{b.classList.remove("intro");fan.style.transformOrigin="";for(const t of["pointerdown","keydown","wheel"])removeEventListener(t,end,true)};
- b.classList.add("intro");for(const t of["pointerdown","keydown","wheel"])addEventListener(t,end,true);setTimeout(end,1250)};
+ const m=cam.getScreenCTM(),r=fan.getBoundingClientRect(),c=cam.getBoundingClientRect();if(!m)return;const cx=m.e-r.left,cy=m.f-r.top,R=Math.max(m.e-c.left,c.right-m.e,m.f-c.top,c.bottom-m.f)+6;
+ fan.style.setProperty("--cx",cx+"px");fan.style.setProperty("--cy",cy+"px");
+ const hand=document.createElement("i");hand.id="in-hand";hand.style.cssText=`left:${m.e}px;top:${m.f-R}px;height:${R}px`;document.body.append(hand);
+ const b=document.body,end=()=>{b.classList.remove("intro");hand.remove();for(const t of["pointerdown","keydown","wheel"])removeEventListener(t,end,true)};
+ b.classList.add("intro");for(const t of["pointerdown","keydown","wheel"])addEventListener(t,end,true);setTimeout(end,SWEEP+80)};
 const look=()=>{framed();const hist=document.getElementById("hist");if(hist)build(hist);const fan=document.getElementById("fan");if(fan!==svgNow)gather();open()};
 new MutationObserver(look).observe(document.body,{childList:true,subtree:false});
 const view=document.getElementById("view");if(view)new MutationObserver(look).observe(view,{childList:true,attributes:true,attributeFilter:["class"]});
