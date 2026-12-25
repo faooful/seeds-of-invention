@@ -16642,6 +16642,408 @@ window.MORE={
 "Commons"
 ]
 ],
+"auclairdelalune": [
+[
+"Wikidata record Q758389",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q758389",
+"Wikidata"
+],
+[
+"Au clair de la lune",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Au_clair_de_la_lune",
+"Commons"
+]
+],
+"telharmonium": [
+[
+"Wikidata record Q133506",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q133506",
+"Wikidata"
+],
+[
+"Telharmonium",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Telharmonium",
+"Commons"
+]
+],
+"ondes": [
+[
+"Wikidata record Q862501",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q862501",
+"Wikidata"
+],
+[
+"Ondes Martenot",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Ondes_Martenot",
+"Commons"
+]
+],
+"minimoog": [
+[
+"Wikidata record Q734687",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q734687",
+"Wikidata"
+],
+[
+"Minimoog",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Minimoog",
+"Commons"
+]
+],
+"technics1200": [
+[
+"Wikidata record Q371601",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q371601",
+"Wikidata"
+],
+[
+"Technics SL-1200",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Technics_SL-1200",
+"Commons"
+]
+],
+"fairlight": [
+[
+"Wikidata record Q512222",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q512222",
+"Wikidata"
+],
+[
+"Fairlight CMI",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Fairlight_CMI",
+"Commons"
+]
+],
+"linnlm1": [
+[
+"Wikidata record Q1574458",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1574458",
+"Wikidata"
+],
+[
+"Linn LM-1",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Linn_LM-1",
+"Commons"
+]
+],
+"tr808": [
+[
+"Wikidata record Q1414221",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1414221",
+"Wikidata"
+],
+[
+"Roland TR-808",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Roland_TR-808",
+"Commons"
+]
+],
+"tb303": [
+[
+"Wikidata record Q507314",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q507314",
+"Wikidata"
+],
+[
+"Roland TB-303",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Roland_TB-303",
+"Commons"
+]
+],
+"autotune": [
+[
+"Wikidata record Q784762",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q784762",
+"Wikidata"
+],
+[
+"Auto-Tune",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Auto-Tune",
+"Commons"
+]
+],
+"radiophonic": [
+[
+"Wikidata record Q1778799",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1778799",
+"Wikidata"
+],
+[
+"BBC Radiophonic Workshop",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:BBC_Radiophonic_Workshop",
+"Commons"
+]
+],
+"blackmaria": [
+[
+"Wikidata record Q575024",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q575024",
+"Wikidata"
+],
+[
+"Edison's Black Maria",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Edison%27s_Black_Maria",
+"Commons"
+]
+],
+"becky": [
+[
+"Wikidata record Q613284",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q613284",
+"Wikidata"
+],
+[
+"Becky Sharp (film)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Becky_Sharp_%28film%29",
+"Commons"
+]
+],
+"alexandrapalace": [
+[
+"Wikidata record Q15179170",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q15179170",
+"Wikidata"
+],
+[
+"Alexandra Palace television station",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Alexandra_Palace_television_station",
+"Commons"
+]
+],
+"tennisfortwo": [
+[
+"Wikidata record Q858294",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q858294",
+"Wikidata"
+],
+[
+"Tennis for Two",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Tennis_for_Two",
+"Commons"
+]
+],
+"donkeykong": [
+[
+"Wikidata record Q12384",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12384",
+"Wikidata"
+],
+[
+"Donkey Kong (1981 video game)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Donkey_Kong_%281981_video_game%29",
+"Commons"
+]
+],
+"supermario": [
+[
+"Wikidata record Q11168",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11168",
+"Wikidata"
+],
+[
+"Super Mario Bros.",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Super_Mario_Bros.",
+"Commons"
+]
+],
+"wolfenstein": [
+[
+"Wikidata record Q18940",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q18940",
+"Wikidata"
+]
+],
+"playstation2": [
+[
+"Wikidata record Q10680",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q10680",
+"Wikidata"
+],
+[
+"PlayStation 2",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:PlayStation_2",
+"Commons"
+]
+],
+"xbox": [
+[
+"Wikidata record Q132020",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q132020",
+"Wikidata"
+],
+[
+"Xbox",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Xbox",
+"Commons"
+]
+],
+"wii": [
+[
+"Wikidata record Q8079",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q8079",
+"Wikidata"
+],
+[
+"Wii",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Wii",
+"Commons"
+]
+],
+"pokemongo": [
+[
+"Wikidata record Q20966579",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q20966579",
+"Wikidata"
+],
+[
+"Pokémon Go",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Pok%C3%A9mon_Go",
+"Commons"
+]
+],
+"magdeburghemi": [
+[
+"Wikidata record Q23361",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q23361",
+"Wikidata"
+],
+[
+"Magdeburg hemispheres",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Magdeburg_hemispheres",
+"Commons"
+]
+],
+"franklinkite": [
+[
+"Wikidata record Q3062485",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3062485",
+"Wikidata"
+]
+],
+"faradaycage": [
+[
+"Wikidata record Q208138",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q208138",
+"Wikidata"
+],
+[
+"Faraday cages",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Faraday_cages",
+"Commons"
+]
+],
+"foucault": [
+[
+"Wikidata record Q178841",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q178841",
+"Wikidata"
+],
+[
+"Foucault pendulums",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Foucault_pendulums",
+"Commons"
+]
+],
+"hersheychase": [
+[
+"Wikidata record Q152561",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q152561",
+"Wikidata"
+],
+[
+"Hershey–Chase experiment",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Hershey%E2%80%93Chase_experiment",
+"Commons"
+]
+],
+"etherdome": [
+[
+"Wikidata record Q257073",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q257073",
+"Wikidata"
+],
+[
+"Ether Dome",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Ether_Dome",
+"Commons"
+]
+],
+"hela": [
+[
+"Wikidata record Q847482",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q847482",
+"Wikidata"
+],
+[
+"HeLa cells",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:HeLa_cells",
+"Commons"
+]
+],
+"louisebrown": [
+[
+"Wikidata record Q234027",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q234027",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
