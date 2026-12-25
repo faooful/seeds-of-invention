@@ -288,7 +288,7 @@ const render=()=>{
   tools.innerHTML=at.view==="tree"&&!all?`<button class="pill" id="steps" aria-haspopup="menu">${icon("M8 2l6 3-6 3-6-3zM2 8l6 3 6-3M2 11l6 3 6-3")}${(n=>`${n} step${n===1?"":"s"}`)(Math.min(steps,deep(at.root,mode.tree)))}${icon("M4 6l4 4 4-4")}</button>${zoomPills}`:pickable?`<button class="pill" id="reg" aria-haspopup="menu">${region||"Everywhere"}${icon("M4 6l4 4 4-4")}</button><button class="pill" id="era" aria-haspopup="menu">${ERAS[era][0]}${icon("M4 6l4 4 4-4")}</button>${zoomPills}`:"";
   if(at.view==="tree")drawTree();else if(at.view==="places")drawMap();else{cam?.off();cam=null;view.className=at.view==="game"?"play":"";view.innerHTML=pages[at.view]();view.scrollTop=0;if(at.view==="game")Game.show(view)}
  }
- if(at.view==="tree"){const had=!!chosen||wasEvent;mark();if(Past.showing()&&at.root==="all"||!at.sel&&had&&!fresh)home(!fresh)}else{chosen=null;if(at.view==="places"&&!fresh)cam.redo()}
+ if(at.view==="tree"){const had=wasEvent;mark();if(Past.showing()&&at.root==="all"||!at.sel&&had&&!fresh)home(!fresh)}else{chosen=null;if(at.view==="places"&&!fresh)cam.redo()}
  wasEvent=Past.showing();
  drawCard();
  document.body.classList.toggle("has-card",!!at.sel);
