@@ -51186,5 +51186,525 @@ window.PHOTOS={
 "page": "https://commons.wikimedia.org/wiki/File:Shenzhou_5_landing_01.png",
 "file": "shenzhou5.jpg"
 }
+],
+"alvin": [
+{
+"w": 777,
+"h": 1000,
+"caption": "Alvin under water.",
+"date": "August 1978",
+"author": "NOAA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:ALVIN_submersible.jpg",
+"file": "alvin.jpg"
+}
+],
+"bailey": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Bailey bridge on the island of Réunion.",
+"date": "3 May 2026",
+"author": "MathiasEllpunkt",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bailey_Bridge_La_Reunion.jpg",
+"file": "bailey.jpg"
+}
+],
+"bayonne": [
+{
+"w": 960,
+"h": 540,
+"caption": "The Bayonne Bridge.",
+"date": "26 May 2019",
+"author": "Jim.henderson",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:High_BB_from_Bayonne_jeh.jpg",
+"file": "bayonne.jpg"
+}
+],
+"caledonian": [
+{
+"w": 950,
+"h": 1000,
+"caption": "Neptune's Staircase, a flight of locks near Fort William.",
+"date": "4 October 2017",
+"author": "aeroid",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Neptune%27s_Staircase_2017_left.jpg",
+"file": "caledonian.jpg"
+}
+],
+"cntower": [
+{
+"w": 392,
+"h": 1000,
+"caption": "The CN Tower in Toronto.",
+"date": "25 August 2025",
+"author": "Chris Woodrich",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:CN_Tower_from_Puente_de_Luz%2C_Toronto%2C_Ontario%2C_2025-08-25_01.jpg",
+"file": "cntower.jpg"
+}
+],
+"cyclone": [
+{
+"w": 960,
+"h": 720,
+"caption": "The Cyclone roller coaster at Coney Island.",
+"date": "23 July 2013",
+"author": "Leonard J. DeFrancisci",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cyclone_Roller_Coaster_%28Coney_Island%2C_New_York%29_001.jpg",
+"file": "cyclone.jpg"
+}
+],
+"bakingpowder": [
+{
+"w": 960,
+"h": 964,
+"caption": "A can of baking powder.",
+"date": "11 January 2014",
+"author": "Lou Sander",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:BakingPowder.jpg",
+"file": "bakingpowder.jpg"
+}
+],
+"brayton": [
+{
+"w": 784,
+"h": 1000,
+"caption": "A drawing of Brayton's walking beam engine.",
+"date": "",
+"author": "Georgebrayton",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Brayton_walking_beam_engine_1872.jpg",
+"file": "brayton.jpg"
+}
+],
+"debitcard": [
+{
+"w": 960,
+"h": 761,
+"caption": "Two debit cards from Indonesian banks.",
+"date": "25 August 2025",
+"author": "VulcanSphere",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Two_debit_cards_overlapping_%282025-08-25%29.jpg",
+"file": "debitcard.jpg"
+}
+],
+"degaussing": [
+{
+"w": 652,
+"h": 1000,
+"caption": "A US submarine moored in a magnetic silencing station.",
+"date": "",
+"author": "Master Chief Mass Communication Specialist Jerry McLain",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:USS_Jimmy_Carter_being_depermed.jpg",
+"file": "degaussing.jpg"
+}
+],
+"dipole": [
+{
+"w": 960,
+"h": 720,
+"caption": "A half-wave dipole antenna for measurements.",
+"date": "2 May 2007",
+"author": "Schwarzbeck Mess-Elektronik",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Half_%E2%80%93_Wave_Dipole.jpg",
+"file": "dipole.jpg"
+}
+],
+"drpepper": [
+{
+"w": 960,
+"h": 641,
+"caption": "A picture from the Dr Pepper Company's annual report.",
+"date": "1971",
+"author": "Click Americana",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Dr_Pepper_bottles_and_cans_as_of_1971.jpg",
+"file": "drpepper.jpg"
+}
+],
+"ferrite": [
+{
+"w": 960,
+"h": 884,
+"caption": "A stack of ferrite magnets holding iron objects.",
+"date": "17 March 2006",
+"author": "Omegatron",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ceramic_magnets.jpg",
+"file": "ferrite.jpg"
+}
+],
+"funicular": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A historic funicular in Fribourg, Switzerland.",
+"date": "27 April 2006",
+"author": "User:Pakeha",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fribourg_funicular.jpg",
+"file": "funicular.jpg"
+}
+],
+"lro": [
+{
+"w": 960,
+"h": 540,
+"caption": "An artist's view of the Lunar Reconnaissance Orbiter.",
+"date": "23 April 2008",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Lunar_Reconnaissance_Orbiter_001.jpg",
+"file": "lro.jpg"
+}
+],
+"luna16": [
+{
+"w": 960,
+"h": 960,
+"caption": "A model of Luna 16 in a Moscow museum.",
+"date": "3 August 2013",
+"author": "Bembmv",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Luna_16.jpg",
+"file": "luna16.jpg"
+}
+],
+"metroliner": [
+{
+"w": 960,
+"h": 650,
+"caption": "A Budd Metroliner car of the Pennsylvania Railroad.",
+"date": "About 1968",
+"author": "Lthomson1",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Metroliner1968.jpg",
+"file": "metroliner.jpg"
+}
+],
+"michelsonmorley": [
+{
+"w": 960,
+"h": 559,
+"caption": "The apparatus of the 1887 experiment.",
+"date": "About 1887",
+"author": "Case Western Reserve University",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Michelson_morley_experiment_1887.jpg",
+"file": "michelsonmorley.jpg"
+}
+],
+"moped": [
+{
+"w": 960,
+"h": 640,
+"caption": "A 1947 moped in a museum in Bangor, Maine.",
+"date": "5 July 2014",
+"author": "Billy Hathorn",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1947_Moped%2C_Bangor%2C_ME_IMG_2522.JPG",
+"file": "moped.jpg"
+}
+],
+"msg": [
+{
+"w": 960,
+"h": 639,
+"caption": "Crystals of monosodium glutamate.",
+"date": "8 June 2008",
+"author": "Ragesoss",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Monosodium_glutamate_crystals.jpg",
+"file": "msg.jpg"
+}
+],
+"oreo": [
+{
+"w": 960,
+"h": 584,
+"caption": "Two Oreo cookies.",
+"date": "16 February 2017",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Oreo-Two-Cookies.png",
+"file": "oreo.jpg"
+}
+],
+"planimeter": [
+{
+"w": 960,
+"h": 495,
+"caption": "An Amsler polar planimeter.",
+"date": "7 November 2010",
+"author": "Nol Aders",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Amsler-Polarplanimeter-2.jpg",
+"file": "planimeter.jpg"
+}
+],
+"prestressed": [
+{
+"w": 750,
+"h": 1000,
+"caption": "Steel cables anchored in the prestressed Weida valley bridge, Germany.",
+"date": "30 July 2005",
+"author": "Störfix",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Stressing_anchorage.jpg",
+"file": "prestressed.jpg"
+}
+],
+"bagel": [
+{
+"w": 960,
+"h": 720,
+"caption": "Sesame bagels.",
+"date": "",
+"author": "Shisma",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bagel_with_sesame_3.jpg",
+"file": "bagel.jpg"
+}
+],
+"frenchpress": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A French press.",
+"date": "",
+"author": "KoeppiK",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:French_press_2020.jpg",
+"file": "frenchpress.jpg"
+}
+],
+"anderton": [
+{
+"w": 960,
+"h": 720,
+"caption": "The Anderton Boat Lift in Cheshire.",
+"date": "15 September 2005",
+"author": "Tlusťa",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Anderton_Boat_Lift_2.jpg",
+"file": "anderton.jpg"
+}
+],
+"peanutbutter": [
+{
+"w": 960,
+"h": 720,
+"caption": "An open jar of peanut butter.",
+"date": "24 March 2020",
+"author": "Famartin",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2020-03-24_20_57_22_An_open_jar_of_Skippy_Creamy_Peanut_Butter_in_the_Dulles_section_of_Sterling%2C_Loudoun_County%2C_Virginia.jpg",
+"file": "peanutbutter.jpg"
+}
+],
+"instantcoffee": [
+{
+"w": 960,
+"h": 720,
+"caption": "Instant coffee granules.",
+"date": "21 April 2007",
+"author": "Editor at Large",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Instant_coffee.jpg",
+"file": "instantcoffee.jpg"
+}
+],
+"vizcaya": [
+{
+"w": 960,
+"h": 660,
+"caption": "A rowing boat passes under the hanging car of the Vizcaya Bridge.",
+"date": "19 July 2006",
+"author": "Javier Mediavilla Ezquibela",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Trainera_Transbordador_Vizcaya.jpg",
+"file": "vizcaya.jpg"
+}
+],
+"flightcontrol": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Blériot VIII at Issy-les-Moulineaux.",
+"date": "",
+"author": "Ville d'Issy-les-Moulineaux from Issy-les-Moulineaux, FRANCE",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sports_Aviation_-_Issy-les-Moulineaux_%2810_septembre%29_-_Le_Bl%C3%A9riot_VIII_%E2%80%A6_%287843390842%29.jpg",
+"file": "flightcontrol.jpg"
+}
+],
+"grandcentral": [
+{
+"w": 960,
+"h": 773,
+"caption": "The main concourse of Grand Central Terminal.",
+"date": "",
+"author": "D. Benjamin Miller Alternative names Daniel Benjamin Miller",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Main_Concourse%2C_Grand_Central_Terminal%2C_August_30%2C_2024_-_001_%28cropped%29.jpg",
+"file": "grandcentral.jpg"
+}
+],
+"metropolis": [
+{
+"w": 960,
+"h": 600,
+"caption": "The robot in a scene from Metropolis.",
+"date": "1926",
+"author": "Horst von Harbou Description German photographer",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Maschinenmensch_in_a_scene_from_Metropolis.jpg",
+"file": "metropolis.jpg"
+}
+],
+"papertowel": [
+{
+"w": 960,
+"h": 721,
+"caption": "A roll of paper towel.",
+"date": "4 January 2017",
+"author": "Santeri Viinamäki",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Paper_towel.jpg",
+"file": "papertowel.jpg"
+}
+],
+"recumbent": [
+{
+"w": 960,
+"h": 523,
+"caption": "A homemade recumbent bicycle with a long wheelbase.",
+"date": "18 March 2011",
+"author": "Barvinok",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:LWB_Lowrider_Recumbent.jpg",
+"file": "recumbent.jpg"
+}
+],
+"class05": [
+{
+"w": 960,
+"h": 720,
+"caption": "Class 05 locomotive number 05 001 in the DB Museum, Nuremberg.",
+"date": "4 August 2006",
+"author": "en:User:Doco",
+"licence": "CC BY-SA 2.0 de",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/de/",
+"page": "https://commons.wikimedia.org/wiki/File:05001_Nuernberg_2006-08.jpg",
+"file": "class05.jpg"
+}
+],
+"clothesdryer": [
+{
+"w": 796,
+"h": 1000,
+"caption": "A modern Whirlpool clothes dryer.",
+"date": "1 August 2023",
+"author": "Baron Maddock",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Whirlpool_Cabrio_Dryer.jpg",
+"file": "clothesdryer.jpg"
+}
+],
+"relay1": [
+{
+"w": 960,
+"h": 699,
+"caption": "An artist's view of the Relay 1 satellite.",
+"date": "",
+"author": "user:NH2501",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Relay_1.jpg",
+"file": "relay1.jpg"
+}
+],
+"m2f2": [
+{
+"w": 960,
+"h": 753,
+"caption": "The M2-F2 on the ramp at NASA's Dryden Flight Research Center.",
+"date": "24 February 1966",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Northrop_M2-F2.jpg",
+"file": "m2f2.jpg"
+}
+],
+"hancock": [
+{
+"w": 667,
+"h": 1000,
+"caption": "The John Hancock Center from North Michigan Avenue.",
+"date": "21 March 2022",
+"author": "Chris Rycroft from Madison, Wisconsin, United States",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Chicago_in_2022_John_Hancock_Center_%2852054925135%29.jpg",
+"file": "hancock.jpg"
+}
+],
+"wtc1": [
+{
+"w": 581,
+"h": 1000,
+"caption": "One World Trade Center in New York.",
+"date": "12 March 2017",
+"author": "Pedro Szekely from Los Angeles, USA",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:One_World_Trade_Center%2C_New_York_%2833224081040%29.jpg",
+"file": "wtc1.jpg"
+}
 ]
 };
