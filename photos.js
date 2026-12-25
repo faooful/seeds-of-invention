@@ -35835,5 +35835,1523 @@ window.PHOTOS={
 "page": "https://commons.wikimedia.org/wiki/File:Solar_Two_Heliostat.jpg",
 "file": "solarone.jpg"
 }
+],
+"ssh": [
+{
+"w": 960,
+"h": 480,
+"caption": "An SSH session, logged in to a home router from another computer.",
+"date": "2007",
+"author": "Casablanca",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:OpenWrtPuTTY.png",
+"file": "ssh.jpg"
+}
+],
+"eprom": [
+{
+"w": 960,
+"h": 721,
+"caption": "An EPROM chip seen through its little window.",
+"date": "2010",
+"author": "yellowcloud from Germany",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:4Mbit_EPROM_Texas_Instruments_TMS27C040_%281%29.jpg",
+"file": "eprom.jpg"
+},
+{
+"w": 960,
+"h": 501,
+"caption": "Intel's 1702, the first EPROM.",
+"date": "2005",
+"author": "Poil",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:EPROM_Intel_C1702A.jpg",
+"file": "eprom-2.jpg"
+}
+],
+"eeprom": [
+{
+"w": 960,
+"h": 960,
+"caption": "A small EEPROM chip.",
+"date": "2014",
+"author": "Nevit Dilmen",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:AT24C02_EEPROM_1480355_6_7_HDR_Enhancer.jpg",
+"file": "eeprom.jpg"
+}
+],
+"drummem": [
+{
+"w": 960,
+"h": 603,
+"caption": "The drum memory of the Swedish BESK computer, with core memory at top right.",
+"date": "2009",
+"author": "Liftarn",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:BESKmemories.jpg",
+"file": "drummem.jpg"
+}
+],
+"bubblemem": [
+{
+"w": 960,
+"h": 622,
+"caption": "An Intel bubble memory module from about 1982, next to an American quarter.",
+"date": "2011",
+"author": "DMGualtieri",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bubble_memory_module.jpg",
+"file": "bubblemem.jpg"
+},
+{
+"w": 942,
+"h": 1000,
+"caption": "A Texas Instruments bubble memory device put together in 1981.",
+"date": "2015",
+"author": "_brouhaha_",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:TI_TIBS0004_bubble_memory_device_%2818997455749%29.jpg",
+"file": "bubblemem-2.jpg"
+}
+],
+"compactflash": [
+{
+"w": 960,
+"h": 836,
+"caption": "A later 32 GB CompactFlash card.",
+"date": "2013",
+"author": "Coyau",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:SANDISK_Extreme_Pro_CompactFlash_card_32_GB_90_MBs.jpg",
+"file": "compactflash.jpg"
+}
+],
+"memorystick": [
+{
+"w": 773,
+"h": 1000,
+"caption": "Three sizes of Memory Stick.",
+"date": "2009",
+"author": "Leo13",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:MSst_duo_m2.jpg",
+"file": "memorystick.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A Memory Stick and an adapter that let a floppy disk drive read it.",
+"date": "2007",
+"author": "Plbcr",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Adaptateur_Memory_Stick.JPG",
+"file": "memorystick-2.jpg"
+}
+],
+"dat": [
+{
+"w": 960,
+"h": 840,
+"caption": "A small Aiwa DAT recorder and a Sony tape.",
+"date": "2014",
+"author": "Kippelboy",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Aiwa_DAT_recorder_and_Sony_DAT_tape_%28edited%29.jpg",
+"file": "dat.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A DAT cassette lying on an ordinary cassette.",
+"date": "2024",
+"author": "Inpriva",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:DAT_%26_Compact_Cassette_%28cropped%29.jpg",
+"file": "dat-2.jpg"
+}
+],
+"betacam": [
+{
+"w": 960,
+"h": 636,
+"caption": "A Betacam cassette.",
+"date": "2012",
+"author": "Schweizerische Nationalbibliothek, Miriam Bolliger Cavaglieri",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cassetta_Betacam_-_MbcFN-120612-150103-s.jpg",
+"file": "betacam.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A Sony Betacam SP camcorder from the late 1990s.",
+"date": "2009",
+"author": "Tungd31",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sony_UVW-100B_of_KRBC-TV_2009-06-26.jpg",
+"file": "betacam-2.jpg"
+}
+],
+"hddvd": [
+{
+"w": 960,
+"h": 939,
+"caption": "The back of an HD DVD.",
+"date": "2009",
+"author": "Ofahcuts",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hddvdback.png",
+"file": "hddvd.jpg"
+},
+{
+"w": 960,
+"h": 740,
+"caption": "The HD DVD drive sold for the Xbox 360.",
+"date": "2016",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Microsoft-Xbox-360-HD-DVD-Drive-Front.jpg",
+"file": "hddvd-2.jpg"
+}
+],
+"xwindow": [
+{
+"w": 960,
+"h": 720,
+"caption": "The first release of X version 11, running on a Sun workstation.",
+"date": "2020",
+"author": "Techfury90",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:X11R1.jpg",
+"file": "xwindow.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Windows on screen under X in 2006.",
+"date": "2006",
+"author": "Dmitry Makarov",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Twm.png",
+"file": "xwindow-2.jpg"
+}
+],
+"powerpoint": [
+{
+"w": 960,
+"h": 720,
+"caption": "A presentation in Hyderabad, India.",
+"date": "2011",
+"author": "saiteja",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Presentation_in_Progress.jpg",
+"file": "powerpoint.jpg"
+}
+],
+"blender3d": [
+{
+"w": 960,
+"h": 527,
+"caption": "Blender's opening screen in 2025.",
+"date": "2025",
+"author": "EnDeeDoubleYou, Blender Foundation",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Blender_4.5.1_startup_screen.png",
+"file": "blender3d.jpg"
+},
+{
+"w": 960,
+"h": 679,
+"caption": "A building drawn in Blender.",
+"date": "2015",
+"author": "Mtpanchal",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Architectural_render_02_%28Blender%29.jpg",
+"file": "blender3d-2.jpg"
+}
+],
+"zipdrive": [
+{
+"w": 960,
+"h": 640,
+"caption": "An Iomega Zip drive with a 100 MB disk.",
+"date": "2021",
+"author": "Yuri Litvinenko / 30pin",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Iomega_Zip_100_drive_with_a_disk.jpg",
+"file": "zipdrive.jpg"
+},
+{
+"w": 960,
+"h": 884,
+"caption": "A 100 MB Zip disk.",
+"date": "2023",
+"author": "RetroEditor",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Iomega_ZIP100_Disk.jpg",
+"file": "zipdrive-2.jpg"
+}
+],
+"morrisworm": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A floppy disk with the worm's source code, at the Museum of Science in Boston.",
+"date": "2006",
+"author": "Go Card USA from Boston, USA",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Morris_Worm.jpg",
+"file": "morrisworm.jpg"
+}
+],
+"desy": [
+{
+"w": 960,
+"h": 639,
+"caption": "The main entrance of DESY in Hamburg.",
+"date": "2014",
+"author": "Uvainio",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:DESY_main_entrance_2014.jpg",
+"file": "desy.jpg"
+},
+{
+"w": 960,
+"h": 796,
+"caption": "A map of DESY's accelerators.",
+"date": "2018",
+"author": "DESY, Britta Liebaug",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2018-12-16_DESY-Beschleuniger1.jpg",
+"file": "desy-2.jpg"
+}
+],
+"periscope": [
+{
+"w": 798,
+"h": 1000,
+"caption": "An officer at the periscope of an American submarine.",
+"date": "1942",
+"author": "U.S. Navy",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Submarine_periscope.jpg",
+"file": "periscope.jpg"
+},
+{
+"w": 494,
+"h": 1000,
+"caption": "A periscope drawn for the French submarine Gymnote.",
+"date": "1889",
+"author": "Rbmn",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:1889_Arthur_Krebs_%26_Jean_Rey_periscope_for_the_french_Gymnote_submarine.jpg",
+"file": "periscope-2.jpg"
+}
+],
+"cordless": [
+{
+"w": 960,
+"h": 720,
+"caption": "Three modern cordless phones.",
+"date": "2023",
+"author": "Urban Versis 32",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:VTech_Cordless_Phones.jpg",
+"file": "cordless.jpg"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "A Panasonic cordless phone on its base.",
+"date": "2024",
+"author": "Mk2010",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Panasonic_KX-TG2226B_2.4GHz_cordless_phone_with_answering_machine.jpg",
+"file": "cordless-2.jpg"
+}
+],
+"amiga": [
+{
+"w": 960,
+"h": 818,
+"caption": "A Commodore Amiga 1000 with its monitor.",
+"date": "2008",
+"author": "Kaiiv",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Amiga_1000DP.jpg",
+"file": "amiga.jpg"
+}
+],
+"usbc": [
+{
+"w": 960,
+"h": 640,
+"caption": "A USB-C plug, very close up.",
+"date": "2021",
+"author": "Tomato86",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:USB-C_plug%2C_focus_stacked.jpg",
+"file": "usbc.jpg"
+},
+{
+"w": 960,
+"h": 539,
+"caption": "A phone running a big screen through a USB-C dock.",
+"date": "2017",
+"author": "Maurizio Pesce from Milan, Italia",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Samsung_DeX_dock_with_S8%2C_plugged_into_monitor.jpg",
+"file": "usbc-2.jpg"
+}
+],
+"thunderbolt": [
+{
+"w": 960,
+"h": 720,
+"caption": "The plug on an early Thunderbolt cable.",
+"date": "",
+"author": "Heavysilence",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Thunderbolt-Connector.jpg",
+"file": "thunderbolt.jpg"
+},
+{
+"w": 960,
+"h": 814,
+"caption": "Two Thunderbolt 3 ports, which use the USB-C shape.",
+"date": "2018",
+"author": "Amin",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Thunderbolt_3_interface_USB-C_ports.jpg",
+"file": "thunderbolt-2.jpg"
+}
+],
+"firewire": [
+{
+"w": 960,
+"h": 651,
+"caption": "A FireWire 800 plug.",
+"date": "2010",
+"author": "Fadi",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:FireWire800_Stecker.jpeg",
+"file": "firewire.jpg"
+}
+],
+"trackball": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Kensington trackball.",
+"date": "2006",
+"author": "Suimasentyottohensyuushimasuyo",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Trackball-Kensington-ExpertMouse5.jpg",
+"file": "trackball.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "A trackball worked with the thumb.",
+"date": "2008",
+"author": "Brad Kennedy",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Trackman_marble_wheel.JPG",
+"file": "trackball-2.jpg"
+}
+],
+"lightpen": [
+{
+"w": 960,
+"h": 738,
+"caption": "A light pen in use on the Hypertext Editing System at Brown University.",
+"date": "1969",
+"author": "Gregory Lloyd",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:HypertextEditingSystemConsoleBrownUniv1969.jpg",
+"file": "lightpen.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A light pen pressed to a computer screen.",
+"date": "2026",
+"author": "Dgb32",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:A_light_pen_in_use_on_a_CGA_monitor.jpg",
+"file": "lightpen-2.jpg"
+}
+],
+"sata": [
+{
+"w": 960,
+"h": 640,
+"caption": "The end of a SATA cable.",
+"date": "2010",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:SATA-cable.jpg",
+"file": "sata.jpg"
+},
+{
+"w": 960,
+"h": 709,
+"caption": "SATA cables plugged in inside a computer.",
+"date": "2018",
+"author": "Hardyplants",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:SATA2.jpg",
+"file": "sata-2.jpg"
+}
+],
+"moonlighttower": [
+{
+"w": 960,
+"h": 659,
+"caption": "One of the moonlight towers in Austin, Texas, near the State Capitol.",
+"date": "2009",
+"author": "LoneStarMike",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:MoonlightTower2009-09-16.JPG",
+"file": "moonlighttower.jpg"
+},
+{
+"w": 960,
+"h": 628,
+"caption": "Electric light on the levee in New Orleans, drawn in 1883.",
+"date": "1883",
+"author": "Julian Oliver Davidson (died 1894)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:LeveeAtNightNewOrleans1883.jpg",
+"file": "moonlighttower-2.jpg"
+}
+],
+"roeblingcinc": [
+{
+"w": 960,
+"h": 720,
+"caption": "The bridge over the Ohio River today.",
+"date": "2021",
+"author": "w_lemay",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cincinnati_Skyline_and_Roebling_Bridge_from_Riverfront_Commons%2C_Covington%2C_KY_-_51400457956.jpg",
+"file": "roeblingcinc.jpg"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "One of the bridge's stone towers.",
+"date": "2015",
+"author": "EEJCC",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Closeup_Roebling_Bridge_Tower.jpg",
+"file": "roeblingcinc-2.jpg"
+}
+],
+"highlevel": [
+{
+"w": 741,
+"h": 1000,
+"caption": "The High Level Bridge in Newcastle.",
+"date": "2010",
+"author": "DarrelBirkett from Lanchester, Co Durham",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Newcastle_high_level_bridge%2C_12_September_2010.jpg",
+"file": "highlevel.jpg"
+}
+],
+"condmic": [
+{
+"w": 960,
+"h": 638,
+"caption": "A Neumann U 47.",
+"date": "2012",
+"author": "JacoTen",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Neumann_U47_Tube.jpg",
+"file": "condmic.jpg"
+}
+],
+"laryngoscope": [
+{
+"w": 960,
+"h": 846,
+"caption": "Laryngoscope handles with straight blades of different sizes.",
+"date": "2010",
+"author": "DiverDave",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Laryngoscopes-Miller_blades.JPG",
+"file": "laryngoscope.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A modern laryngoscope with a curved blade.",
+"date": "2014",
+"author": "ICUnurses",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Laryngoscope_%282%29.JPG",
+"file": "laryngoscope-2.jpg"
+}
+],
+"theatrum": [
+{
+"w": 960,
+"h": 654,
+"caption": "The world map from the atlas, in an edition of 1572.",
+"date": "1572",
+"author": "Abraham Ortelius",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Theatrum_Orbis_Terrarum%2C_by_Abraham_Ortelius%2C_World%2C_1572.jpg",
+"file": "theatrum.jpg"
+},
+{
+"w": 960,
+"h": 702,
+"caption": "Part of Africa and Arabia in a copy of the atlas from 1571.",
+"date": "1571",
+"author": "Abraham Ortelius",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Atlas_Ortelius_KB_PPN369376781-091av-091br.jpg",
+"file": "theatrum-2.jpg"
+}
+],
+"barlowwheel": [
+{
+"w": 960,
+"h": 578,
+"caption": "A double Barlow's wheel made in England in 1845.",
+"date": "2018",
+"author": "Chetvorno",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Double_Barlow_wheel_1845.jpg",
+"file": "barlowwheel.jpg"
+}
+],
+"gbadvance": [
+{
+"w": 960,
+"h": 663,
+"caption": "A Game Boy Advance.",
+"date": "2016",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Nintendo-Game-Boy-Advance-Purple-FL.png",
+"file": "gbadvance.jpg"
+},
+{
+"w": 960,
+"h": 763,
+"caption": "A Game Boy Advance cartridge with its label taken off.",
+"date": "2017",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Nintendo-Game-Boy-Advance-Cartridge.jpg",
+"file": "gbadvance-2.jpg"
+}
+],
+"nintendo3ds": [
+{
+"w": 960,
+"h": 868,
+"caption": "The first Nintendo 3DS.",
+"date": "2011",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Nintendo-3DS-AquaOpen.png",
+"file": "nintendo3ds.jpg"
+},
+{
+"w": 960,
+"h": 766,
+"caption": "The larger Nintendo 3DS XL.",
+"date": "2014",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Nintendo-3DS-XL-angled.jpg",
+"file": "nintendo3ds-2.jpg"
+}
+],
+"wiiu": [
+{
+"w": 960,
+"h": 463,
+"caption": "A Wii U and its screen controller.",
+"date": "2012",
+"author": "Takimata, edited by Tokyoship",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Wii_U_Console_and_Gamepad.png",
+"file": "wiiu.jpg"
+},
+{
+"w": 960,
+"h": 649,
+"caption": "A black Wii U console.",
+"date": "2017",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Nintendo-Wii-U-Console-FL.jpg",
+"file": "wiiu-2.jpg"
+}
+],
+"segasaturn": [
+{
+"w": 960,
+"h": 522,
+"caption": "The American Sega Saturn.",
+"date": "2010",
+"author": "Evan-Amos",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sega-Saturn-Console-Set-Mk2.png",
+"file": "segasaturn.jpg"
+},
+{
+"w": 960,
+"h": 541,
+"caption": "The first Japanese Sega Saturn.",
+"date": "2011",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sega-Saturn-JP-Mk1-Console-Set.png",
+"file": "segasaturn-2.jpg"
+}
+],
+"xboxone": [
+{
+"w": 960,
+"h": 638,
+"caption": "The Xbox One on show at the E3 fair before it went on sale.",
+"date": "2013",
+"author": "dalvenjah from USA",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Xbox_360_E_and_Xbox_One_-_E3_2013.jpg",
+"file": "xboxone.jpg"
+},
+{
+"w": 960,
+"h": 633,
+"caption": "The later, slimmer Xbox One S.",
+"date": "2016",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Microsoft-Xbox-One-S-Console-FL.jpg",
+"file": "xboxone-2.jpg"
+}
+],
+"ps4": [
+{
+"w": 960,
+"h": 638,
+"caption": "The PlayStation 4 on show in 2013, before it went on sale.",
+"date": "2013",
+"author": "dalvenjah from USA",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:The_PlayStation_4._%289021900367%29.jpg",
+"file": "ps4.jpg"
+},
+{
+"w": 960,
+"h": 849,
+"caption": "The PlayStation 4's controller.",
+"date": "2013",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:DualShock_4.jpg",
+"file": "ps4-2.jpg"
+}
+],
+"ps5": [
+{
+"w": 552,
+"h": 1000,
+"caption": "A PlayStation 5 and its controller.",
+"date": "2023",
+"author": "Howardcorn33",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Black_and_white_Playstation_5_base_edition_with_controller.png",
+"file": "ps5.jpg"
+}
+],
+"neogeo": [
+{
+"w": 960,
+"h": 317,
+"caption": "The Neo Geo home console and its joystick.",
+"date": "2012",
+"author": "Evan-Amos",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Neo-Geo-AES-Console-Set.png",
+"file": "neogeo.jpg"
+},
+{
+"w": 960,
+"h": 725,
+"caption": "The inside of a Neo Geo arcade machine.",
+"date": "2009",
+"author": "Beeblebrox",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Neogeoguts.JPG",
+"file": "neogeo-2.jpg"
+}
+],
+"turbografx": [
+{
+"w": 960,
+"h": 427,
+"caption": "The PC Engine, as sold in Japan.",
+"date": "2016",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:PC-Engine-Console-Set.jpg",
+"file": "turbografx.jpg"
+},
+{
+"w": 960,
+"h": 620,
+"caption": "The TurboGrafx-16, the American version.",
+"date": "2011",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:TurboGrafx16-Console-Set.jpg",
+"file": "turbografx-2.jpg"
+}
+],
+"sg1000": [
+{
+"w": 960,
+"h": 579,
+"caption": "A Sega SG-1000.",
+"date": "2012",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sega-SG-1000-Console-Set.jpg",
+"file": "sg1000.jpg"
+}
+],
+"famicomdisk": [
+{
+"w": 960,
+"h": 852,
+"caption": "A Famicom sitting on its disk drive.",
+"date": "2017",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Nintendo-Famicom-Disk-System.png",
+"file": "famicomdisk.jpg"
+}
+],
+"ngage": [
+{
+"w": 960,
+"h": 548,
+"caption": "The first Nokia N-Gage.",
+"date": "2014",
+"author": "Evan-Amos",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Nokia-NGage-LL.png",
+"file": "ngage.jpg"
+},
+{
+"w": 960,
+"h": 582,
+"caption": "The later N-Gage QD.",
+"date": "2014",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Nokia-NGage-QD-LFL.jpg",
+"file": "ngage-2.jpg"
+}
+],
+"microtac": [
+{
+"w": 960,
+"h": 578,
+"caption": "A Motorola MicroTAC 9800x with its flap open.",
+"date": "2008",
+"author": "Redrum0486",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:MicroTAC.jpg",
+"file": "microtac.jpg"
+},
+{
+"w": 960,
+"h": 945,
+"caption": "A later MicroTAC II with its battery off.",
+"date": "2007",
+"author": "Paul 1953",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Motorola_MicroTAC_II_Platinum.jpg",
+"file": "microtac-2.jpg"
+}
+],
+"galaxys": [
+{
+"w": 529,
+"h": 1000,
+"caption": "A white Samsung Galaxy S.",
+"date": "2014",
+"author": "Dj106",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S_White.png",
+"file": "galaxys.jpg"
+}
+],
+"bifocals": [
+{
+"w": 960,
+"h": 879,
+"caption": "A modern pair of bifocals. The small window is for reading.",
+"date": "2006",
+"author": "Frank C. Müller",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bifokalbrille_%28fcm%29.jpg",
+"file": "bifocals.jpg"
+}
+],
+"cruisecontrol": [
+{
+"w": 960,
+"h": 720,
+"caption": "The cruise control stalk in a Citroën.",
+"date": "2016",
+"author": "Santeri Viinamäki",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cruise_control_Citroen_Xsara.jpg",
+"file": "cruisecontrol.jpg"
+},
+{
+"w": 960,
+"h": 539,
+"caption": "Cruise control parts under the bonnet of a General Motors car.",
+"date": "2017",
+"author": "Hans Haase",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tempomat_Cruise_Control_IMG_20170712_182317674.jpg",
+"file": "cruisecontrol-2.jpg"
+}
+],
+"cmos": [
+{
+"w": 960,
+"h": 775,
+"caption": "One of the first CMOS camera chips.",
+"date": "2005",
+"author": "Michael Schmid",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Active_pixel_sensor_prototype.jpg",
+"file": "cmos.jpg"
+}
+],
+"dolby": [
+{
+"w": 960,
+"h": 420,
+"caption": "A Dolby A noise reduction unit for studios.",
+"date": "2011",
+"author": "PJ",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Dolby361.jpg",
+"file": "dolby.jpg"
+},
+{
+"w": 960,
+"h": 328,
+"caption": "Cassettes marked with the Dolby sign.",
+"date": "2021",
+"author": "Techn1ciaN-A1-",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Dolby_B_cassette_albums.jpg",
+"file": "dolby-2.jpg"
+}
+],
+"hoovervac": [
+{
+"w": 740,
+"h": 1000,
+"caption": "An advert for a later Hoover, the Model 29.",
+"date": "",
+"author": "INTV1980",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Hoover_model_29_ad.jpg",
+"file": "hoovervac.jpg"
+}
+],
+"toothbrush": [
+{
+"w": 960,
+"h": 452,
+"caption": "Three modern toothbrushes.",
+"date": "2005",
+"author": "Jonas Bergsten",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Toothbrush_x3_20050716_001.jpg",
+"file": "toothbrush.jpg"
+},
+{
+"w": 960,
+"h": 656,
+"caption": "What came before nylon: Napoleon's toothbrush, with horsehair bristles.",
+"date": "2013",
+"author": "Science Museum London / Science and Society Picture Library",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Napoleon%E2%80%99s_toothbrush%2C_c_1795._%289660576547%29.jpg",
+"file": "toothbrush-2.jpg"
+}
+],
+"crowncork": [
+{
+"w": 960,
+"h": 773,
+"caption": "An unused bottle cap.",
+"date": "2004",
+"author": "KMJ",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Kronenkorken_01_KMJ.jpg",
+"file": "crowncork.jpg"
+}
+],
+"gillette": [
+{
+"w": 751,
+"h": 1000,
+"caption": "King Camp Gillette.",
+"date": "1906",
+"author": "Benjamin Joseph Falk",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:King_Camp_Gillette.jpg",
+"file": "gillette.jpg"
+},
+{
+"w": 960,
+"h": 960,
+"caption": "A Gillette razor set made for the American army in the First World War.",
+"date": "2019",
+"author": "Joe Haupt",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Vintage_Gillette_Khaki_U.S._Army_Safety_Razor_Set%2C_Model_102_Razor%2C_Serial_No._G504335%2C_Made_In_USA_For_Use_By_Soldiers_In_World_War_I%2C_Marked_Property_U.S._Army%2C_Circa_1918.jpg",
+"file": "gillette-2.jpg"
+}
+],
+"sparkplug": [
+{
+"w": 960,
+"h": 965,
+"caption": "A spark jumping the gap of a spark plug.",
+"date": "2005",
+"author": "Ralf Schumacher",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Spark-plug01.jpeg",
+"file": "sparkplug.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A spark plug taken apart to show its white ceramic core.",
+"date": "2011",
+"author": "Industry shill",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Spark_plug_insulator.jpeg",
+"file": "sparkplug-2.jpg"
+}
+],
+"fuse": [
+{
+"w": 960,
+"h": 782,
+"caption": "A fuse melting on a power pole.",
+"date": "2025",
+"author": "Juandev",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Myslivna%2C_taven%C3%AD_pojistky_%28011%29_%28cropped%29.jpg",
+"file": "fuse.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "A large fuse for a factory.",
+"date": "2014",
+"author": "Medvedev",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Industrial_NH1_Fuse_100A.jpg",
+"file": "fuse-2.jpg"
+}
+],
+"thermostat": [
+{
+"w": 960,
+"h": 640,
+"caption": "Honeywell's round thermostat.",
+"date": "2007",
+"author": "Flickr user midnightcomm",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Honeywell_round_thermostat.jpg",
+"file": "thermostat.jpg"
+}
+],
+"jackhammer": [
+{
+"w": 960,
+"h": 720,
+"caption": "An air-powered jackhammer.",
+"date": "2006",
+"author": "Anthony Appleyard",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pneumatic_drill.jpeg",
+"file": "jackhammer.jpg"
+}
+],
+"binoculars": [
+{
+"w": 960,
+"h": 658,
+"caption": "Modern binoculars.",
+"date": "2021",
+"author": "Andreas Klehr",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Binocular_with_8x_magnification_and_42_mm_lens_diameter.jpg",
+"file": "binoculars.jpg"
+},
+{
+"w": 960,
+"h": 713,
+"caption": "Binoculars with Porro prisms, which give them their zigzag shape.",
+"date": "2020",
+"author": "Jacek Halicki",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2020_Lornetka_Baigish_8x30.jpg",
+"file": "binoculars-2.jpg"
+}
+],
+"breathalyzer": [
+{
+"w": 960,
+"h": 643,
+"caption": "A breathalyser used in Brazil.",
+"date": "2007",
+"author": "Elza Fiúza/ABr",
+"licence": "CC BY 3.0 br",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/br/",
+"page": "https://commons.wikimedia.org/wiki/File:Bafometro.JPG",
+"file": "breathalyzer.jpg"
+}
+],
+"disposablecamera": [
+{
+"w": 960,
+"h": 637,
+"caption": "A Fujifilm throwaway camera from 2003.",
+"date": "2017",
+"author": "Jud McCranie",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fujifilm_QuickSnap_Flash.jpg",
+"file": "disposablecamera.jpg"
+}
+],
+"fountainpen": [
+{
+"w": 960,
+"h": 704,
+"caption": "A fountain pen writing in Russian.",
+"date": "2017",
+"author": "Petar Milošević",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fountain_pen_writing_%28literacy%29.jpg",
+"file": "fountainpen.jpg"
+},
+{
+"w": 960,
+"h": 583,
+"caption": "A row of modern fountain pens.",
+"date": "2016",
+"author": "Ilkin Santak",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Different_fountain_pens.jpg",
+"file": "fountainpen-2.jpg"
+}
+],
+"gramstain": [
+{
+"w": 960,
+"h": 720,
+"caption": "Two kinds of bacteria after a Gram stain: one purple, one pink.",
+"date": "2010",
+"author": "Y tambe",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Gram_stain_01.jpg",
+"file": "gramstain.jpg"
+}
+],
+"headlamp": [
+{
+"w": 750,
+"h": 1000,
+"caption": "The headlamps of a 1929 Cord.",
+"date": "2012",
+"author": "dave_7 from Lethbridge, Canada",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1929_Cord_L-29_%287398770610%29.jpg",
+"file": "headlamp.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "An early car headlamp with a yellow glass lens.",
+"date": "2007",
+"author": "Scheinwerfermann",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Corning_Conaphore_y.jpg",
+"file": "headlamp-2.jpg"
+}
+],
+"ibook": [
+{
+"w": 960,
+"h": 720,
+"caption": "The first iBook, open and closed.",
+"date": "2006",
+"author": "Ocmey",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:IBookG3_Palourde2.png",
+"file": "ibook.jpg"
+}
+],
+"ipodtouch": [
+{
+"w": 561,
+"h": 1000,
+"caption": "A drawing of the first iPod Touch.",
+"date": "2014",
+"author": "Guess Who",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:IPod_touch_1st_generation.png",
+"file": "ipodtouch.jpg"
+}
+],
+"g4cube": [
+{
+"w": 865,
+"h": 1000,
+"caption": "A Power Mac G4 Cube.",
+"date": "2000",
+"author": "Steve Shaner",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Power_mac_g4_cube.png",
+"file": "g4cube.jpg"
+},
+{
+"w": 960,
+"h": 691,
+"caption": "A G4 Cube with its screen and speakers.",
+"date": "2005",
+"author": "Uelef",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:PowerMac_Cube.jpg",
+"file": "g4cube-2.jpg"
+}
+],
+"chromebook": [
+{
+"w": 951,
+"h": 1000,
+"caption": "The Cr-48, a test Chromebook from Google.",
+"date": "2011",
+"author": "Adam Brewer",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cr-48_Chromebook_cropped.jpg",
+"file": "chromebook.jpg"
+},
+{
+"w": 816,
+"h": 1000,
+"caption": "A later Chromebook, the Pixel.",
+"date": "2013",
+"author": "Pmsyyz",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Chromebook_Pixel_%28WiFi%29_open.JPG",
+"file": "chromebook-2.jpg"
+}
+],
+"roku": [
+{
+"w": 960,
+"h": 590,
+"caption": "A Roku XDS and its remote.",
+"date": "2011",
+"author": "Mattnad",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Roku_XDS_with_Remote.jpg",
+"file": "roku.jpg"
+}
+],
+"choleravac": [
+{
+"w": 960,
+"h": 720,
+"caption": "A bottle of a modern cholera vaccine that you drink.",
+"date": "2008",
+"author": "Dvermeirre",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Dukoral_package_vaccine_vial.jpg",
+"file": "choleravac.jpg"
+}
+],
+"fluvac": [
+{
+"w": 960,
+"h": 626,
+"caption": "A flu jab in the American navy.",
+"date": "2004",
+"author": "Joseph R Schmitt, U.S. Navy",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_041028-N-9864S-021.jpg",
+"file": "fluvac.jpg"
+}
+],
+"anglepoise": [
+{
+"w": 663,
+"h": 1000,
+"caption": "An Anglepoise lamp.",
+"date": "2006",
+"author": "CATMANUM",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Anglepoise1227.jpg",
+"file": "anglepoise.jpg"
+},
+{
+"w": 667,
+"h": 1000,
+"caption": "The springs of a later Anglepoise lamp.",
+"date": "2023",
+"author": "TheGoodEndedHappily",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Anglepoise_90_close_up_springs.jpg",
+"file": "anglepoise-2.jpg"
+}
+],
+"alufoil": [
+{
+"w": 960,
+"h": 532,
+"caption": "A roll of aluminium foil.",
+"date": "2012",
+"author": "MdeVicente",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Aluminio.jpg",
+"file": "alufoil.jpg"
+},
+{
+"w": 960,
+"h": 764,
+"caption": "Measuring how thin a sheet of aluminium foil is.",
+"date": "2005",
+"author": "Splarka",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Aluminium_foil_micrometer.jpg",
+"file": "alufoil-2.jpg"
+}
+],
+"bikehelmet": [
+{
+"w": 960,
+"h": 661,
+"caption": "A modern bicycle helmet.",
+"date": "2020",
+"author": "Ashley Pomeroy",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bicycle_Helmet_0085.jpg",
+"file": "bikehelmet.jpg"
+},
+{
+"w": 640,
+"h": 1000,
+"caption": "What came before: the cyclist Nat Butler in a padded racing helmet.",
+"date": "1910",
+"author": "Agence Rol",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Nat_Butler_1910b.jpg",
+"file": "bikehelmet-2.jpg"
+}
+],
+"breaker": [
+{
+"w": 847,
+"h": 1000,
+"caption": "The front of a large circuit breaker.",
+"date": "2004",
+"author": "Ali@gwc.org.uk",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:LargeCircuitBreaker.jpg",
+"file": "breaker.jpg"
+},
+{
+"w": 960,
+"h": 636,
+"caption": "Four small circuit breakers in a meter box.",
+"date": "2009",
+"author": "Bidgee",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Four_1_pole_circuit_breakers_fitted_in_a_meter_box.jpg",
+"file": "breaker-2.jpg"
+}
+],
+"panama": [
+{
+"w": 960,
+"h": 989,
+"caption": "Digging the Culebra Cut for the Panama Canal.",
+"date": "1907",
+"author": "H.C. White Co.",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Panama_Canal_under_construction%2C_1907.jpg",
+"file": "panama.jpg"
+}
+],
+"steamshovel": [
+{
+"w": 960,
+"h": 684,
+"caption": "A steam shovel kept near Kitee, Finland.",
+"date": "2016",
+"author": "Htm",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Orenstein_Koppel_steam_shovel_Kitee_3.jpg",
+"file": "steamshovel.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "An abandoned steam shovel in Zamora, California.",
+"date": "2014",
+"author": "Peyre",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Abandoned_steam_shovel_in_Zamora%2C_CA.jpg",
+"file": "steamshovel-2.jpg"
+}
 ]
 };

@@ -26140,6 +26140,694 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"telnet": [
+[
+"Wikidata record Q160470",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q160470",
+"Wikidata"
+]
+],
+"smtp": [
+[
+"Wikidata record Q160453",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q160453",
+"Wikidata"
+]
+],
+"ssh": [
+[
+"Wikidata record Q170460",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q170460",
+"Wikidata"
+]
+],
+"eprom": [
+[
+"Wikidata record Q378210",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q378210",
+"Wikidata"
+]
+],
+"eeprom": [
+[
+"Wikidata record Q205908",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q205908",
+"Wikidata"
+]
+],
+"drummem": [
+[
+"Wikidata record Q908463",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q908463",
+"Wikidata"
+]
+],
+"bubblemem": [
+[
+"Wikidata record Q1752093",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1752093",
+"Wikidata"
+]
+],
+"compactflash": [
+[
+"Wikidata record Q678615",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q678615",
+"Wikidata"
+]
+],
+"memorystick": [
+[
+"Wikidata record Q733906",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q733906",
+"Wikidata"
+]
+],
+"dat": [
+[
+"Wikidata record Q597615",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q597615",
+"Wikidata"
+]
+],
+"betacam": [
+[
+"Wikidata record Q830910",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q830910",
+"Wikidata"
+]
+],
+"hddvd": [
+[
+"Wikidata record Q178990",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q178990",
+"Wikidata"
+]
+],
+"xwindow": [
+[
+"Wikidata record Q178481",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q178481",
+"Wikidata"
+]
+],
+"craigslist": [
+[
+"Wikidata record Q788500",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q788500",
+"Wikidata"
+]
+],
+"msword": [
+[
+"Wikidata record Q11261",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11261",
+"Wikidata"
+]
+],
+"powerpoint": [
+[
+"Wikidata record Q11266",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11266",
+"Wikidata"
+]
+],
+"wordpress": [
+[
+"Wikidata record Q13166",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13166",
+"Wikidata"
+]
+],
+"blender3d": [
+[
+"Wikidata record Q173136",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q173136",
+"Wikidata"
+]
+],
+"reactjs": [
+[
+"Wikidata record Q19399674",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q19399674",
+"Wikidata"
+]
+],
+"teams": [
+[
+"Wikidata record Q28406404",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q28406404",
+"Wikidata"
+]
+],
+"zipdrive": [
+[
+"Wikidata record Q335185",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q335185",
+"Wikidata"
+]
+],
+"morrisworm": [
+[
+"Wikidata record Q831351",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q831351",
+"Wikidata"
+]
+],
+"desy": [
+[
+"Wikidata record Q311801",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q311801",
+"Wikidata"
+]
+],
+"periscope": [
+[
+"Wikidata record Q183122",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q183122",
+"Wikidata"
+]
+],
+"cordless": [
+[
+"Wikidata record Q1195934",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1195934",
+"Wikidata"
+]
+],
+"amiga": [
+[
+"Wikidata record Q471089",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q471089",
+"Wikidata"
+]
+],
+"usbc": [
+[
+"Wikidata record Q20026619",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q20026619",
+"Wikidata"
+]
+],
+"thunderbolt": [
+[
+"Wikidata record Q329003",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q329003",
+"Wikidata"
+]
+],
+"firewire": [
+[
+"Wikidata record Q181693",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q181693",
+"Wikidata"
+]
+],
+"trackball": [
+[
+"Wikidata record Q20140",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q20140",
+"Wikidata"
+]
+],
+"lightpen": [
+[
+"Wikidata record Q20139",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q20139",
+"Wikidata"
+]
+],
+"sata": [
+[
+"Wikidata record Q188639",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q188639",
+"Wikidata"
+]
+],
+"moonlighttower": [
+[
+"Wikidata record Q6907896",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6907896",
+"Wikidata"
+]
+],
+"roeblingcinc": [
+[
+"Wikidata record Q153672",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q153672",
+"Wikidata"
+]
+],
+"highlevel": [
+[
+"Wikidata record Q1617778",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1617778",
+"Wikidata"
+]
+],
+"condmic": [
+[
+"Wikidata record Q7876190",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7876190",
+"Wikidata"
+]
+],
+"laryngoscope": [
+[
+"Wikidata record Q2357917",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2357917",
+"Wikidata"
+]
+],
+"theatrum": [
+[
+"Wikidata record Q1368633",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1368633",
+"Wikidata"
+]
+],
+"barlowwheel": [
+[
+"Wikidata record Q808334",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q808334",
+"Wikidata"
+]
+],
+"gbadvance": [
+[
+"Wikidata record Q188642",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q188642",
+"Wikidata"
+]
+],
+"nintendo3ds": [
+[
+"Wikidata record Q203597",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q203597",
+"Wikidata"
+]
+],
+"wiiu": [
+[
+"Wikidata record Q56942",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q56942",
+"Wikidata"
+]
+],
+"segasaturn": [
+[
+"Wikidata record Q200912",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q200912",
+"Wikidata"
+]
+],
+"xboxone": [
+[
+"Wikidata record Q13361286",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13361286",
+"Wikidata"
+]
+],
+"ps4": [
+[
+"Wikidata record Q5014725",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5014725",
+"Wikidata"
+]
+],
+"ps5": [
+[
+"Wikidata record Q63184502",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q63184502",
+"Wikidata"
+]
+],
+"neogeo": [
+[
+"Wikidata record Q1054350",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1054350",
+"Wikidata"
+]
+],
+"turbografx": [
+[
+"Wikidata record Q1057377",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1057377",
+"Wikidata"
+]
+],
+"sg1000": [
+[
+"Wikidata record Q1136956",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1136956",
+"Wikidata"
+]
+],
+"famicomdisk": [
+[
+"Wikidata record Q135321",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q135321",
+"Wikidata"
+]
+],
+"ngage": [
+[
+"Wikidata record Q336434",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q336434",
+"Wikidata"
+]
+],
+"microtac": [
+[
+"Wikidata record Q3866425",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3866425",
+"Wikidata"
+]
+],
+"galaxys": [
+[
+"Wikidata record Q264059",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q264059",
+"Wikidata"
+]
+],
+"bifocals": [
+[
+"Wikidata record Q858340",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q858340",
+"Wikidata"
+]
+],
+"cruisecontrol": [
+[
+"Wikidata record Q507295",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q507295",
+"Wikidata"
+]
+],
+"cmos": [
+[
+"Wikidata record Q210745",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q210745",
+"Wikidata"
+]
+],
+"dolby": [
+[
+"Wikidata record Q2707153",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2707153",
+"Wikidata"
+]
+],
+"hoovervac": [
+[
+"Wikidata record Q1535858",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1535858",
+"Wikidata"
+]
+],
+"toothbrush": [
+[
+"Wikidata record Q134205",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q134205",
+"Wikidata"
+]
+],
+"crowncork": [
+[
+"Wikidata record Q13845007",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13845007",
+"Wikidata"
+]
+],
+"gillette": [
+[
+"Wikidata record Q503592",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q503592",
+"Wikidata"
+]
+],
+"sparkplug": [
+[
+"Wikidata record Q193340",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q193340",
+"Wikidata"
+]
+],
+"fuse": [
+[
+"Wikidata record Q182221",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q182221",
+"Wikidata"
+]
+],
+"thermostat": [
+[
+"Wikidata record Q187665",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q187665",
+"Wikidata"
+]
+],
+"jackhammer": [
+[
+"Wikidata record Q19766",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q19766",
+"Wikidata"
+]
+],
+"binoculars": [
+[
+"Wikidata record Q102626",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q102626",
+"Wikidata"
+]
+],
+"breathalyzer": [
+[
+"Wikidata record Q754230",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q754230",
+"Wikidata"
+]
+],
+"disposablecamera": [
+[
+"Wikidata record Q313658",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q313658",
+"Wikidata"
+]
+],
+"fountainpen": [
+[
+"Wikidata record Q192401",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q192401",
+"Wikidata"
+]
+],
+"gramstain": [
+[
+"Wikidata record Q188990",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q188990",
+"Wikidata"
+]
+],
+"headlamp": [
+[
+"Wikidata record Q869713",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q869713",
+"Wikidata"
+]
+],
+"echosounder": [
+[
+"Wikidata record Q1164536",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1164536",
+"Wikidata"
+]
+],
+"ibook": [
+[
+"Wikidata record Q305889",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q305889",
+"Wikidata"
+]
+],
+"ipodtouch": [
+[
+"Wikidata record Q14094",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q14094",
+"Wikidata"
+]
+],
+"g4cube": [
+[
+"Wikidata record Q428888",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q428888",
+"Wikidata"
+]
+],
+"chromebook": [
+[
+"Wikidata record Q861508",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q861508",
+"Wikidata"
+]
+],
+"roku": [
+[
+"Wikidata record Q15995436",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q15995436",
+"Wikidata"
+]
+],
+"choleravac": [
+[
+"Wikidata record Q1812946",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1812946",
+"Wikidata"
+]
+],
+"plaguevac": [
+[
+"Wikidata record Q4007173",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4007173",
+"Wikidata"
+]
+],
+"fluvac": [
+[
+"Wikidata record Q383260",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q383260",
+"Wikidata"
+]
+],
+"anglepoise": [
+[
+"Wikidata record Q540352",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q540352",
+"Wikidata"
+]
+],
+"alufoil": [
+[
+"Wikidata record Q447349",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q447349",
+"Wikidata"
+]
+],
+"bikehelmet": [
+[
+"Wikidata record Q1127483",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1127483",
+"Wikidata"
+]
+],
+"breaker": [
+[
+"Wikidata record Q211058",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q211058",
+"Wikidata"
+]
+],
+"steamshovel": [
+[
+"Wikidata record Q7605386",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7605386",
+"Wikidata"
+]
+],
+"panama": [
+[
+"Wikidata record Q7350",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7350",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

@@ -1,6 +1,6 @@
 # Seeds of Invention
 
-A visual explorer of 2096 inventions and what they went on to help invent.
+A visual explorer of 2182 inventions and what they went on to help invent.
 
 A strip along the tree shows 51 historical events and the inventions that had a hand in them. Rest the pointer on one, or tap it, to draw the links.
 
@@ -13,4 +13,4 @@ It is a plain static site with no build step. To run it, serve this folder, for 
 
 ## Sources and credits
 
-The facts, places and links come mainly from Wikipedia, and each card lists its sources. The 2902 pictures come from Wikimedia Commons and from the Smithsonian and keep their own licences, listed in [CREDITS.md](CREDITS.md).
+The facts, places and links come mainly from Wikipedia, and each card lists its sources. The 3026 pictures come from Wikimedia Commons and from the Smithsonian and keep their own licences, listed in [CREDITS.md](CREDITS.md).
