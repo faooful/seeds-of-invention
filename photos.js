@@ -44216,5 +44216,591 @@ window.PHOTOS={
 "page": "https://commons.wikimedia.org/wiki/File:United_Airlines%2C_Boeing_757-33N%28WL%29%2C_N77865_-_LAX_%2819250114029%29.jpg",
 "file": "b757-2.jpg"
 }
+],
+"atarijaguar": [
+{
+"w": 960,
+"h": 413,
+"caption": "The Atari Jaguar console and its controller.",
+"date": "",
+"author": "Evan-Amos",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Atari-Jaguar-Console-Set.png",
+"file": "atarijaguar.jpg"
+},
+{
+"w": 960,
+"h": 782,
+"caption": "The main circuit board of an Atari Jaguar.",
+"date": "",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Atari-Jaguar-Motherboard-Flat.jpg",
+"file": "atarijaguar-2.jpg"
+}
+],
+"chromeos": [
+{
+"w": 960,
+"h": 727,
+"caption": "A Samsung laptop running ChromeOS.",
+"date": "2011",
+"author": "Closari",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Samsung_Chromebook.jpg",
+"file": "chromeos.jpg"
+}
+],
+"xboxseries": [
+{
+"w": 750,
+"h": 1000,
+"caption": "An Xbox Series X with its controller.",
+"date": "2020",
+"author": "Der. Bellemer",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Xbox_Series_X_mit_Controller_%28transparent_background%29.png",
+"file": "xboxseries.jpg"
+},
+{
+"w": 960,
+"h": 960,
+"caption": "The smaller Xbox Series S with its controller.",
+"date": "2021",
+"author": "AsmodeanUnderscore",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Xbox_Series_S_with_controller_%28transparent_background%29.png",
+"file": "xboxseries-2.jpg"
+}
+],
+"switch2": [
+{
+"w": 960,
+"h": 434,
+"caption": "A Nintendo Switch 2 in handheld mode.",
+"date": "2025",
+"author": "Crisco 1492",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Handheld_Mode.png",
+"file": "switch2.jpg"
+},
+{
+"w": 960,
+"h": 215,
+"caption": "The first Nintendo Switch, left, next to the larger Switch 2.",
+"date": "2025",
+"author": "Myst",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_and_1_compared_%28with_clean_screens%29.png",
+"file": "switch2-2.jpg"
+}
+],
+"an2": [
+{
+"w": 960,
+"h": 720,
+"caption": "The view from an An-2 biplane as it sprays wheat fields in northern Iraq.",
+"date": "May 2006",
+"author": "U.S. Army photo",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:An-2_plane_spraying_wheat_crops.jpg",
+"file": "an2.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "An An-2 fitted with skis for landing on snow.",
+"date": "",
+"author": "Dmitry A. Mottl",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:An-2_on_skis.jpg",
+"file": "an2-2.jpg"
+}
+],
+"beaver": [
+{
+"w": 960,
+"h": 720,
+"caption": "A DHC-2 Beaver on floats, for use on water.",
+"date": "2007",
+"author": "Phasmatisnox at English Wikipedia",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Beaver_floatplane.jpg",
+"file": "beaver.jpg"
+}
+],
+"corsair": [
+{
+"w": 960,
+"h": 623,
+"caption": "The prototype of the Corsair fighter, under test.",
+"date": "about 1941",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:XF4U-1_NACA_1940.jpeg",
+"file": "corsair.jpg"
+},
+{
+"w": 859,
+"h": 1000,
+"caption": "US Navy F4U-1 Corsairs flying in line.",
+"date": "1943",
+"author": "USN",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Vought_F4U-1_Corsairs_of_VF-17_in_flight%2C_1943.jpg",
+"file": "corsair-2.jpg"
+}
+],
+"bristolboxkite": [
+{
+"w": 960,
+"h": 718,
+"caption": "A replica of the Bristol Boxkite, hanging in Bristol Museum.",
+"date": "",
+"author": "Myself ( Adrian Pingstone ).",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Bristol_Boxkite_replica_%281964%29_in_Bristol_Museum%2C_England_arp.jpg",
+"file": "bristolboxkite.jpg"
+}
+],
+"djiphantom": [
+{
+"w": 960,
+"h": 640,
+"caption": "A DJI Phantom 2 Vision+, a later model, hovering over grass.",
+"date": "2014",
+"author": "B Ystebo",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:DJI_Phantom_2_Vision%2B_hovering_over_grass_%2814539721843%29_%28cropped%29.jpg",
+"file": "djiphantom.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "A DJI Phantom 4, a later model, in the air.",
+"date": "2019",
+"author": "Suyash Dwivedi",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:DJI_Phantom_4K_drone_in_action.jpg",
+"file": "djiphantom-2.jpg"
+}
+],
+"chromecast": [
+{
+"w": 960,
+"h": 720,
+"caption": "The first Chromecast, with its HDMI plug.",
+"date": "2022",
+"author": "Raimond Spekking",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Chromecast_%281st_generation%29-0869.jpg",
+"file": "chromecast.jpg"
+}
+],
+"cheerios": [
+{
+"w": 960,
+"h": 691,
+"caption": "A bowl of Cheerios with milk.",
+"date": "2022",
+"author": "Th78blue",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cheerios_with_Happy_Heart_Shapes.jpg",
+"file": "cheerios.jpg"
+}
+],
+"deltaivheavy": [
+{
+"w": 667,
+"h": 1000,
+"caption": "NASA's Orion capsule on top of a Delta IV Heavy, before its first test flight.",
+"date": "December 2014",
+"author": "NASA/Kim Shiflett Kim Shiflett Description photographer",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Delta_IV_Heavy_on_pad_with_Orion_EFT-1_%28KSC-2014-4686%29.jpg",
+"file": "deltaivheavy.jpg"
+},
+{
+"w": 800,
+"h": 1000,
+"caption": "A Delta IV Heavy lifting off from California.",
+"date": "August 2013",
+"author": "U.S. Air Force/Joe Davila",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Delta_IV_launch_2013-08-28.jpg",
+"file": "deltaivheavy-2.jpg"
+}
+],
+"usbflash": [
+{
+"w": 960,
+"h": 558,
+"caption": "A SanDisk USB flash drive with a sliding plug.",
+"date": "2010",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:SanDisk-Cruzer-USB-4GB-ThumbDrive.jpg",
+"file": "usbflash.jpg"
+}
+],
+"mp3player": [
+{
+"w": 911,
+"h": 1000,
+"caption": "An early Archos player that could store music and video.",
+"date": "2004",
+"author": "Michiel1972 at Dutch Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Archos.jpg",
+"file": "mp3player.jpg"
+}
+],
+"atlascentaur": [
+{
+"w": 800,
+"h": 1000,
+"caption": "An Atlas-Centaur launching the Moon lander Surveyor 1.",
+"date": "30 May 1966",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Surveyor_1_launch.jpg",
+"file": "atlascentaur.jpg"
+},
+{
+"w": 960,
+"h": 756,
+"caption": "An Atlas-Centaur on the pad before launching Pioneer 10 to Jupiter.",
+"date": "February 1972",
+"author": "NASA/Ames Research Center",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Atlas_Centaur_27_with_Pioneer_10_on_launch_pad.jpg",
+"file": "atlascentaur-2.jpg"
+}
+],
+"ledlamp": [
+{
+"w": 960,
+"h": 640,
+"caption": "An LED bulb made to fit an ordinary lamp socket.",
+"date": "2015",
+"author": "Zátonyi Sándor, (ifj.) Fizped",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Led-lampa.jpg",
+"file": "ledlamp.jpg"
+},
+{
+"w": 666,
+"h": 1000,
+"caption": "A clear LED bulb with glowing strips that look like filaments.",
+"date": "2015",
+"author": "Liebeskind",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:LEDfilamentLightBulbE27.jpg",
+"file": "ledlamp-2.jpg"
+}
+],
+"cga": [
+{
+"w": 960,
+"h": 383,
+"caption": "An IBM Color Graphics Adapter card.",
+"date": "2016",
+"author": "Malvineous",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:IBM_Color_Graphics_Adapter.jpg",
+"file": "cga.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A simulation of a trick that drew extra colours on a television with CGA.",
+"date": "2023",
+"author": "4throck",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cga_composite_640.png",
+"file": "cga-2.jpg"
+}
+],
+"x29": [
+{
+"w": 960,
+"h": 606,
+"caption": "The second Grumman X-29 on a test flight, with its wings swept forwards.",
+"date": "1990",
+"author": "NASA / Larry Sammons",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Grumman-X29-InFlight.jpg",
+"file": "x29.jpg"
+},
+{
+"w": 960,
+"h": 612,
+"caption": "A Grumman X-29A at the National Museum of the US Air Force.",
+"date": "",
+"author": "U.S. Air Force",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Grumman_X-29A_USAF.jpg",
+"file": "x29-2.jpg"
+}
+],
+"saab92": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Saab 92B, built in 1953.",
+"date": "2022",
+"author": "Damian B Oh",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1953_Saab_92B_Sky_Blue_%282%29.jpg",
+"file": "saab92.jpg"
+},
+{
+"w": 960,
+"h": 643,
+"caption": "A Saab 92 of 1950 from the Saab Car Museum, being driven outdoors.",
+"date": "2008",
+"author": "Jelger Groeneveld",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Saab_92_Rally_%281950%29.jpg",
+"file": "saab92-2.jpg"
+}
+],
+"chickenpoxvac": [
+{
+"w": 683,
+"h": 1000,
+"caption": "A vial of Varivax, a chickenpox vaccine, as sold today.",
+"date": "2022",
+"author": "Whispyhistory",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Varivax_vial.jpg",
+"file": "chickenpoxvac.jpg"
+}
+],
+"ladee": [
+{
+"w": 960,
+"h": 765,
+"caption": "An artist's picture of LADEE in orbit round the Moon.",
+"date": "2013",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:LADEE_w_flare_-_cropped.jpg",
+"file": "ladee.jpg"
+},
+{
+"w": 807,
+"h": 1000,
+"caption": "LADEE lifting off from Wallops, Virginia, on a Minotaur V rocket.",
+"date": "7 September 2013",
+"author": "NASA/Carla Cioffi",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Minotaur_V_-_LADEE_launch.jpg",
+"file": "ladee-2.jpg"
+}
+],
+"autofocus": [
+{
+"w": 960,
+"h": 573,
+"caption": "A Canon Sure Shot, an early camera that focused itself, bought around 1980.",
+"date": "2009",
+"author": "E Magnuson",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:My_Canon_AF35M_%284307694589%29.jpg",
+"file": "autofocus.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "A Pentax ME-F with its self-focusing zoom lens.",
+"date": "2009",
+"author": "ZanderZ",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pentax_ME-F_autofocus.jpg",
+"file": "autofocus-2.jpg"
+}
+],
+"mpeg": [
+{
+"w": 960,
+"h": 640,
+"caption": "An ASPEC 91 sound coder from the Fraunhofer Institute in Erlangen, made while MPEG's sound formats were being worked out.",
+"date": "2016",
+"author": "Ziko van Dijk",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2016-07_ASPEC_91_Bonn.jpg",
+"file": "mpeg.jpg"
+}
+],
+"stealth": [
+{
+"w": 960,
+"h": 655,
+"caption": "A Lockheed F-117 Nighthawk, the first aircraft built around stealth.",
+"date": "14 April 2003",
+"author": "U.S. Air Force photo by Staff Sgt. DERRICK C. GOODE",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:US_Air_Force_F-117_Nighthawk.jpg",
+"file": "stealth.jpg"
+},
+{
+"w": 835,
+"h": 1000,
+"caption": "A piece of the outer skin of a B-2 stealth bomber, on show in Chicago.",
+"date": "2014",
+"author": "Daderot",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:B-2_Stealth_Bomber_Skin%2C_2009_-_Museum_of_Science_and_Industry_%28Chicago%29_-_DSC06496.JPG",
+"file": "stealth-2.jpg"
+}
+],
+"thyratron": [
+{
+"w": 960,
+"h": 940,
+"caption": "Two small Philips Z806W tubes of the thyratron type, beside a 20-cent coin.",
+"date": "2008",
+"author": "Socram8888",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Z806W.JPG",
+"file": "thyratron.jpg"
+},
+{
+"w": 960,
+"h": 683,
+"caption": "A particle counter built from thyratrons by C. E. Wynn-Williams at the Cavendish Laboratory.",
+"date": "2012",
+"author": "Cavendish Collection",
+"licence": "CC BY 2.0 uk",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/uk/",
+"page": "https://commons.wikimedia.org/wiki/File:Wynn-Williams_Scale-of_-Two_Counter_from_the_Cavendish_Laboratory%2C_University_of_Cambridge%2CUK.jpg",
+"file": "thyratron-2.jpg"
+}
+],
+"hourglass": [
+{
+"w": 700,
+"h": 1000,
+"caption": "Ambrogio Lorenzetti's painting in Siena of 1338, one of the first pictures of an hourglass.",
+"date": "1338",
+"author": "Ambrogio Lorenzetti",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ambrogio_Lorenzetti_002-detail-Temperance.jpg",
+"file": "hourglass.jpg"
+},
+{
+"w": 636,
+"h": 1000,
+"caption": "A German half-hour sandglass of gilded bronze and silver, made in the early 1500s.",
+"date": "early 16th century",
+"author": "The Metropolitan Museum of Art",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Half-hour_sand_glass_MET_ES268.jpg",
+"file": "hourglass-2.jpg"
+}
+],
+"archbridge": [
+{
+"w": 960,
+"h": 640,
+"caption": "The Arkadiko bridge in Greece, built around 1300 BC and still standing.",
+"date": "2004",
+"author": "David Gavin",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Arkadiko2.jpg",
+"file": "archbridge.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The Ponte Vecchio in Florence, a stone arch bridge of the 14th century.",
+"date": "2005",
+"author": "Georges Jansoone (JoJan)",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Firenze.Ponte_Vecchio01.jpg",
+"file": "archbridge-2.jpg"
+}
+],
+"winch": [
+{
+"w": 746,
+"h": 1000,
+"caption": "A worker in wartime Britain with a hand-wound lifting truck for barrels.",
+"date": "1918",
+"author": "George P. Lewis",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:The_Employment_of_Women_in_Britain_1914-1918_Q28530.jpg",
+"file": "winch.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A winch on a tow truck pulling a car up a ramp.",
+"date": "2006",
+"author": "Jelson25",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Flat_Bed_Tow_Truck.jpg",
+"file": "winch-2.jpg"
+}
+],
+"electricdrill": [
+{
+"w": 960,
+"h": 768,
+"caption": "A modern cordless drill with its battery in the foot.",
+"date": "2005",
+"author": "Greg Hume",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:CordlessDrill.jpg",
+"file": "electricdrill.jpg"
+}
 ]
 };
