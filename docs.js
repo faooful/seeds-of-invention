@@ -19676,6 +19676,834 @@ window.MORE={
 "Commons"
 ]
 ],
+"calutron": [
+[
+"Wikidata record Q605089",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q605089",
+"Wikidata"
+],
+[
+"Calutron",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Calutron",
+"Commons"
+]
+],
+"smalltalk": [
+[
+"Wikidata record Q235086",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q235086",
+"Wikidata"
+],
+[
+"Smalltalk (programming language)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Smalltalk_%28programming_language%29",
+"Commons"
+]
+],
+"cpm": [
+[
+"Wikidata record Q219528",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q219528",
+"Wikidata"
+],
+[
+"CP/M",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:CP/M",
+"Commons"
+]
+],
+"lotus123": [
+[
+"Wikidata record Q653999",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q653999",
+"Wikidata"
+],
+[
+"Lotus 1-2-3",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Lotus_1-2-3",
+"Commons"
+]
+],
+"excel": [
+[
+"Wikidata record Q11272",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11272",
+"Wikidata"
+],
+[
+"Microsoft Excel",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Microsoft_Excel",
+"Commons"
+]
+],
+"s360": [
+[
+"Wikidata record Q609843",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q609843",
+"Wikidata"
+],
+[
+"IBM System/360 mainframe line",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:IBM_System/360_mainframe_line",
+"Commons"
+]
+],
+"xerox914": [
+[
+"Wikidata record Q3570933",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3570933",
+"Wikidata"
+]
+],
+"stereoscope": [
+[
+"Wikidata record Q11723296",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11723296",
+"Wikidata"
+],
+[
+"Stereoscopes",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Stereoscopes",
+"Commons"
+]
+],
+"fenderstrat": [
+[
+"Wikidata record Q208173",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q208173",
+"Wikidata"
+],
+[
+"Fender Stratocaster",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Fender_Stratocaster",
+"Commons"
+]
+],
+"lespaul": [
+[
+"Wikidata record Q322625",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q322625",
+"Wikidata"
+],
+[
+"Gibson Les Paul",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Gibson_Les_Paul",
+"Commons"
+]
+],
+"mountwilson": [
+[
+"Wikidata record Q466863",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q466863",
+"Wikidata"
+],
+[
+"Mount Wilson Observatory",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Mount_Wilson_Observatory",
+"Commons"
+]
+],
+"rhic": [
+[
+"Wikidata record Q1076995",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1076995",
+"Wikidata"
+],
+[
+"Relativistic Heavy Ion Collider",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Relativistic_Heavy_Ion_Collider",
+"Commons"
+]
+],
+"photoshop": [
+[
+"Wikidata record Q129793",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q129793",
+"Wikidata"
+],
+[
+"Adobe Photoshop",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Adobe_Photoshop",
+"Commons"
+]
+],
+"parkingmeter": [
+[
+"Wikidata record Q953960",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q953960",
+"Wikidata"
+],
+[
+"Parking meters",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Parking_meters",
+"Commons"
+]
+],
+"transfusion": [
+[
+"Wikidata record Q183605",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q183605",
+"Wikidata"
+],
+[
+"Blood transfusion",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Blood_transfusion",
+"Commons"
+]
+],
+"thermopylae": [
+[
+"Wikidata record Q1432113",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1432113",
+"Wikidata"
+],
+[
+"Thermopylae (ship, 1868)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Thermopylae_%28ship%2C_1868%29",
+"Commons"
+]
+],
+"r101": [
+[
+"Wikidata record Q926227",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q926227",
+"Wikidata"
+],
+[
+"R101",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:R101",
+"Commons"
+]
+],
+"sohofoundry": [
+[
+"Wikidata record Q2297906",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2297906",
+"Wikidata"
+],
+[
+"Soho Foundry",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Soho_Foundry",
+"Commons"
+]
+],
+"monotype": [
+[
+"Wikidata record Q4897699",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4897699",
+"Wikidata"
+],
+[
+"Monotype machines",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Monotype_machines",
+"Commons"
+]
+],
+"illumina": [
+[
+"Wikidata record Q13564012",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13564012",
+"Wikidata"
+]
+],
+"roomba": [
+[
+"Wikidata record Q74050",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q74050",
+"Wikidata"
+],
+[
+"Roomba",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Roomba",
+"Commons"
+]
+],
+"crystaldetector": [
+[
+"Wikidata record Q1851257",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1851257",
+"Wikidata"
+],
+[
+"Cat's-whisker detector",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Cat%27s-whisker_detector",
+"Commons"
+]
+],
+"hvdc": [
+[
+"Wikidata record Q370607",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q370607",
+"Wikidata"
+],
+[
+"HVDC",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:HVDC",
+"Commons"
+]
+],
+"stpancras": [
+[
+"Wikidata record Q720102",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q720102",
+"Wikidata"
+],
+[
+"St Pancras railway station",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:St_Pancras_railway_station",
+"Commons"
+]
+],
+"doom": [
+[
+"Wikidata record Q189784",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q189784",
+"Wikidata"
+],
+[
+"Doom (video game)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Doom_%28video_game%29",
+"Commons"
+]
+],
+"manchestership": [
+[
+"Wikidata record Q935570",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q935570",
+"Wikidata"
+],
+[
+"Manchester Ship Canal",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Manchester_Ship_Canal",
+"Commons"
+]
+],
+"royalgreenwich": [
+[
+"Wikidata record Q192988",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q192988",
+"Wikidata"
+],
+[
+"Royal Observatory, Greenwich",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Royal_Observatory%2C_Greenwich",
+"Commons"
+]
+],
+"queensmessenger": [
+[
+"Wikidata record Q20084487",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q20084487",
+"Wikidata"
+],
+[
+"The Queen's Messenger",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:The_Queen%27s_Messenger",
+"Commons"
+]
+],
+"segway": [
+[
+"Wikidata record Q214893",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q214893",
+"Wikidata"
+],
+[
+"Segways",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Segways",
+"Commons"
+]
+],
+"stratoliner": [
+[
+"Wikidata record Q890178",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q890178",
+"Wikidata"
+],
+[
+"Boeing 307",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Boeing_307",
+"Commons"
+]
+],
+"santosdumont6": [
+[
+"Wikidata record Q2496602",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2496602",
+"Wikidata"
+],
+[
+"Santos-Dumont No. 6 airship",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Santos-Dumont_No._6_airship",
+"Commons"
+]
+],
+"change3": [
+[
+"Wikidata record Q1061879",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1061879",
+"Wikidata"
+],
+[
+"Chang'e 3",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Chang%27e_3",
+"Commons"
+]
+],
+"change4": [
+[
+"Wikidata record Q723045",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q723045",
+"Wikidata"
+],
+[
+"Chang'e 4",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Chang%27e_4",
+"Commons"
+]
+],
+"pioneer11": [
+[
+"Wikidata record Q59113",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q59113",
+"Wikidata"
+],
+[
+"Pioneer 11",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Pioneer_11",
+"Commons"
+]
+],
+"voyager2": [
+[
+"Wikidata record Q48475",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q48475",
+"Wikidata"
+],
+[
+"Voyager 2",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Voyager_2",
+"Commons"
+]
+],
+"europaclipper": [
+[
+"Wikidata record Q15637513",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q15637513",
+"Wikidata"
+],
+[
+"Europa Clipper",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Europa_Clipper",
+"Commons"
+]
+],
+"juice": [
+[
+"Wikidata record Q63350",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q63350",
+"Wikidata"
+],
+[
+"JUICE (spacecraft)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:JUICE_%28spacecraft%29",
+"Commons"
+]
+],
+"euclid": [
+[
+"Wikidata record Q578497",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q578497",
+"Wikidata"
+],
+[
+"Euclid (spacecraft)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Euclid_%28spacecraft%29",
+"Commons"
+]
+],
+"tess": [
+[
+"Wikidata record Q1323537",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1323537",
+"Wikidata"
+],
+[
+"Transiting Exoplanet Survey Satellite",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Transiting_Exoplanet_Survey_Satellite",
+"Commons"
+]
+],
+"compton": [
+[
+"Wikidata record Q41519",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q41519",
+"Wikidata"
+],
+[
+"Compton Gamma Ray Observatory",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Compton_Gamma_Ray_Observatory",
+"Commons"
+]
+],
+"fermigamma": [
+[
+"Wikidata record Q726648",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q726648",
+"Wikidata"
+],
+[
+"Fermi Gamma-ray Space Telescope",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Fermi_Gamma-ray_Space_Telescope",
+"Commons"
+]
+],
+"spitzer": [
+[
+"Wikidata record Q201953",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q201953",
+"Wikidata"
+],
+[
+"Spitzer Space Telescope",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Spitzer_Space_Telescope",
+"Commons"
+]
+],
+"xmm": [
+[
+"Wikidata record Q693861",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q693861",
+"Wikidata"
+],
+[
+"XMM-Newton",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:XMM-Newton",
+"Commons"
+]
+],
+"wmap": [
+[
+"Wikidata record Q274106",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q274106",
+"Wikidata"
+],
+[
+"WMAP",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:WMAP",
+"Commons"
+]
+],
+"planck": [
+[
+"Wikidata record Q725309",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q725309",
+"Wikidata"
+],
+[
+"Planck (spacecraft)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Planck_%28spacecraft%29",
+"Commons"
+]
+],
+"ulysses": [
+[
+"Wikidata record Q156081",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q156081",
+"Wikidata"
+],
+[
+"Ulysses (spacecraft)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Ulysses_%28spacecraft%29",
+"Commons"
+]
+],
+"hornantenna": [
+[
+"Wikidata record Q5883312",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5883312",
+"Wikidata"
+],
+[
+"Holmdel Horn Antenna",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Holmdel_Horn_Antenna",
+"Commons"
+]
+],
+"ranger7": [
+[
+"Wikidata record Q862558",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q862558",
+"Wikidata"
+],
+[
+"Ranger 7",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Ranger_7",
+"Commons"
+]
+],
+"surveyor1": [
+[
+"Wikidata record Q837692",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q837692",
+"Wikidata"
+],
+[
+"Surveyor 1",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Surveyor_1",
+"Commons"
+]
+],
+"lunarorbiter1": [
+[
+"Wikidata record Q932976",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q932976",
+"Wikidata"
+],
+[
+"Lunar Orbiter program",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Lunar_Orbiter_program",
+"Commons"
+]
+],
+"corona": [
+[
+"Wikidata record Q256812",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q256812",
+"Wikidata"
+],
+[
+"CORONA and Discoverer",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:CORONA_and_Discoverer",
+"Commons"
+]
+],
+"mariner9": [
+[
+"Wikidata record Q203801",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q203801",
+"Wikidata"
+],
+[
+"Mariner 9",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Mariner_9",
+"Commons"
+]
+],
+"spiritrover": [
+[
+"Wikidata record Q176276",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q176276",
+"Wikidata"
+],
+[
+"Spirit rover",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Spirit_rover",
+"Commons"
+]
+],
+"opportunity": [
+[
+"Wikidata record Q193538",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q193538",
+"Wikidata"
+],
+[
+"Opportunity rover",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Opportunity_rover",
+"Commons"
+]
+],
+"phoenix": [
+[
+"Wikidata record Q129091",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q129091",
+"Wikidata"
+],
+[
+"Phoenix mission",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Phoenix_mission",
+"Commons"
+]
+],
+"insight": [
+[
+"Wikidata record Q1660590",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1660590",
+"Wikidata"
+],
+[
+"InSight",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:InSight",
+"Commons"
+]
+],
+"orion": [
+[
+"Wikidata record Q211727",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q211727",
+"Wikidata"
+],
+[
+"Orion (spacecraft)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Orion_%28spacecraft%29",
+"Commons"
+]
+],
+"gaia": [
+[
+"Wikidata record Q767805",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q767805",
+"Wikidata"
+],
+[
+"Gaia (spacecraft)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Gaia_%28spacecraft%29",
+"Commons"
+]
+],
+"vera": [
+[
+"Wikidata record Q672021",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q672021",
+"Wikidata"
+],
+[
+"Vera C. Rubin Observatory",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Vera_C._Rubin_Observatory",
+"Commons"
+]
+],
+"newshepard": [
+[
+"Wikidata record Q3339012",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3339012",
+"Wikidata"
+],
+[
+"New Shepard",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:New_Shepard",
+"Commons"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

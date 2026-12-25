@@ -21949,5 +21949,1210 @@ window.PHOTOS={
 "page": "https://commons.wikimedia.org/wiki/File:PowerBook_redjar.jpg",
 "file": "powerbook-2.jpg"
 }
+],
+"calutron": [
+{
+"w": 960,
+"h": 692,
+"caption": "A racetrack of calutrons at the Y-12 plant, Oak Ridge.",
+"date": "About 1950",
+"author": "James Edward Westcott",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Y-12_Calutron_Alpha_racetrack.jpg",
+"file": "calutron.jpg"
+},
+{
+"w": 677,
+"h": 1000,
+"caption": "A C-shaped tank lifted out of its magnet to collect the uranium.",
+"date": "",
+"author": "James Edward Westcott",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Alpha_calutron_tank.jpg",
+"file": "calutron-2.jpg"
+}
+],
+"smalltalk": [
+{
+"w": 960,
+"h": 638,
+"caption": "A code browser in Squeak, a modern version of Smalltalk.",
+"date": "9 July 2024",
+"author": "Eliotmiranda",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Squeak_System_Browser_Fraction.png",
+"file": "smalltalk.jpg"
+}
+],
+"cpm": [
+{
+"w": 734,
+"h": 1000,
+"caption": "An advertisement for CP/M graphics software, in InfoWorld magazine.",
+"date": "29 November 1982",
+"author": "Digital Research",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:CP%E2%81%84M_Ad%2C_InfoWorld%2C_November_29%2C_1982.jpg",
+"file": "cpm.jpg"
+},
+{
+"w": 960,
+"h": 727,
+"caption": "A card and manual that let an Apple II run CP/M.",
+"date": "15 June 2007",
+"author": "StromBer",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:M_Karte.JPG",
+"file": "cpm-2.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A Sanco 8001 computer from 1982, running CP/M.",
+"date": "7 September 2011",
+"author": "Michael Specht",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sanco_8001.jpg",
+"file": "cpm-3.jpg"
+}
+],
+"lotus123": [
+{
+"w": 666,
+"h": 1000,
+"caption": "A Lotus 1-2-3 box at the Computer History Museum, California.",
+"date": "9 December 2008",
+"author": "Marcin Wichary",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1-2-3_Floppy_Disk_Set.jpg",
+"file": "lotus123.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A Lotus 1-2-3 table on the screen.",
+"date": "",
+"author": "Odacir Blanco",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Lotus-123-3.0-MSDOS.png",
+"file": "lotus123-2.jpg"
+}
+],
+"excel": [
+{
+"w": 960,
+"h": 602,
+"caption": "A table and chart made in a later version of Excel.",
+"date": "6 August 2010",
+"author": "Brews ohare",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Excel_chart.PNG",
+"file": "excel.jpg"
+}
+],
+"s360": [
+{
+"w": 960,
+"h": 720,
+"caption": "A small System/360 at the Computer History Museum, California.",
+"date": "24 May 2008",
+"author": "Dave Ross",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:IBM_System360_Model_30.jpg",
+"file": "s360.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "A System/360 Model 20 with its panels off, at the Deutsches Museum, Munich.",
+"date": "4 August 2006",
+"author": "Ben Franske",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:DM_IBM_S360.jpg",
+"file": "s360-2.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A System/360 Model 30.",
+"date": "",
+"author": "ArnoldReinhold",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:IBM_System_360_model_30_profile.agr.jpg",
+"file": "s360-3.jpg"
+}
+],
+"stereoscope": [
+{
+"w": 960,
+"h": 633,
+"caption": "A hand-held Underwood & Underwood stereoscope, a later kind.",
+"date": "30 May 2018",
+"author": "Bubba73",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:U%26U_Stereoscope_%2802%29.jpg",
+"file": "stereoscope.jpg"
+},
+{
+"w": 960,
+"h": 676,
+"caption": "A folding Zeiss pocket stereoscope, a later kind.",
+"date": "October 2006",
+"author": "Joaquim Alves Gaspar",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pocket_stereoscope.jpg",
+"file": "stereoscope-2.jpg"
+}
+],
+"fenderstrat": [
+{
+"w": 552,
+"h": 1000,
+"caption": "A Fender Stratocaster.",
+"date": "",
+"author": "Fender_Stratocaster_004.JPG : Stra2caster derivative work: Atlantictire",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Fender_Stratocaster_004-2.jpg",
+"file": "fenderstrat.jpg"
+},
+{
+"w": 511,
+"h": 1000,
+"caption": "The black Stratocaster played by David Gilmour of Pink Floyd.",
+"date": "25 June 2023",
+"author": "Teno",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Black_Strat.jpg",
+"file": "fenderstrat-2.jpg"
+}
+],
+"lespaul": [
+{
+"w": 612,
+"h": 1000,
+"caption": "A Gibson Les Paul with a sunburst finish.",
+"date": "2 November 2016",
+"author": "User:Lightburst",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Full_front_R9_Les_Paul.jpg",
+"file": "lespaul.jpg"
+},
+{
+"w": 779,
+"h": 1000,
+"caption": "Les Paul and Mary Ford, in TV Guide.",
+"date": "January 1954",
+"author": "TV Guide",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Les_Paul_and_Mary_Ford_1954.jpg",
+"file": "lespaul-2.jpg"
+}
+],
+"mountwilson": [
+{
+"w": 598,
+"h": 1000,
+"caption": "The 60-inch telescope at Mount Wilson.",
+"date": "27 June 2014",
+"author": "Heven729",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:60-inch_Telescope.JPG",
+"file": "mountwilson.jpg"
+},
+{
+"w": 645,
+"h": 1000,
+"caption": "The 150-foot solar tower.",
+"date": "13 August 2011",
+"author": "Davefoc",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:The_150-Foot_Solar_Tower_Observatory_on_Mt._Wilson_as_seen_from_near_the_base.jpg",
+"file": "mountwilson-2.jpg"
+}
+],
+"rhic": [
+{
+"w": 960,
+"h": 640,
+"caption": "A section of the ring, in its tunnel.",
+"date": "6 August 2017",
+"author": "Z22",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:A_section_of_Relativistic_Heavy_Ion_Collider.jpg",
+"file": "rhic.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A look down the beam tube, which bends slightly.",
+"date": "6 August 2017",
+"author": "Z22",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Curvature_of_beam_tube_of_Relativistic_Heavy_Ion_Collider_arc_dipole_magnet.jpg",
+"file": "rhic-2.jpg"
+}
+],
+"parkingmeter": [
+{
+"w": 771,
+"h": 1000,
+"caption": "A parking meter in Long Beach, California.",
+"date": "About 1940",
+"author": "Los Angeles Daily News",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Parking_meter-1940.jpg",
+"file": "parkingmeter.jpg"
+},
+{
+"w": 667,
+"h": 1000,
+"caption": "A modern meter with a coin slot.",
+"date": "12 August 2014",
+"author": "Angelsharum",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Parking_Meter_Front.JPG",
+"file": "parkingmeter-2.jpg"
+}
+],
+"transfusion": [
+{
+"w": 960,
+"h": 960,
+"caption": "A drawing of a blood transfusion today.",
+"date": "30 September 2013",
+"author": "BruceBlaus . When using this image in external sources it can be cited as: Blausen.com staff. \" Medical gallery of Blausen Medical 2014 \". WikiJournal of Medicine 1 (2). DOI : 10.15347/wjm/2014.010 . ISSN 2002-4436 .",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Blausen_0087_Blood_Transfusion.png",
+"file": "transfusion.jpg"
+}
+],
+"thermopylae": [
+{
+"w": 960,
+"h": 639,
+"caption": "A model of Thermopylae at the Aberdeen Maritime Museum.",
+"date": "18 September 2019",
+"author": "Stephencdickson",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Scale_model_of_Thermopylae%2C_Aberdeen_Maritime_Museum.jpg",
+"file": "thermopylae.jpg"
+}
+],
+"r101": [
+{
+"w": 960,
+"h": 555,
+"caption": "R101 in flight.",
+"date": "About 1929",
+"author": "Victor A. Chapman, c1929. From collection owned by SkyeWaye",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:R101_in_flight.jpg",
+"file": "r101.jpg"
+},
+{
+"w": 707,
+"h": 1000,
+"caption": "R101, seen on the day of its first flight.",
+"date": "14 October 1929",
+"author": "U.K. Government",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:R101.jpg",
+"file": "r101-2.jpg"
+}
+],
+"sohofoundry": [
+{
+"w": 960,
+"h": 720,
+"caption": "The gates of the Soho Foundry.",
+"date": "22 April 2007",
+"author": "Original uploader was Oosoom at en.wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Soho_Foundry.jpg",
+"file": "sohofoundry.jpg"
+}
+],
+"monotype": [
+{
+"w": 960,
+"h": 994,
+"caption": "A Monotype caster at the Deutsches Museum.",
+"date": "13 July 2004",
+"author": "The original uploader was Softeis at German Wikipedia .",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Monotype-machine.jpg",
+"file": "monotype.jpg"
+}
+],
+"illumina": [
+{
+"w": 960,
+"h": 960,
+"caption": "A diagram: coloured letters join a strand of DNA one by one.",
+"date": "25 September 2015",
+"author": "DMLapato",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sequence_By_Synthesis.png",
+"file": "illumina.jpg"
+}
+],
+"roomba": [
+{
+"w": 960,
+"h": 884,
+"caption": "A first-generation Roomba.",
+"date": "",
+"author": "Larry D. Moore",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Roomba_original.jpg",
+"file": "roomba.jpg"
+},
+{
+"w": 960,
+"h": 895,
+"caption": "The underside of a later Roomba, from 2014.",
+"date": "12 January 2016",
+"author": "CEphoto, Uwe Aranas",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:IRobot-Roomba-Bottom-view-01.jpg",
+"file": "roomba-2.jpg"
+}
+],
+"crystaldetector": [
+{
+"w": 960,
+"h": 632,
+"caption": "A drawing of a crystal detector.",
+"date": "1914",
+"author": "Alfred Powell Morgan",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Precision_cat%27s_whisker_detector.jpg",
+"file": "crystaldetector.jpg"
+}
+],
+"hvdc": [
+{
+"w": 960,
+"h": 720,
+"caption": "The end of a direct-current line at Rosser, Manitoba, Canada.",
+"date": "23 August 2005",
+"author": "J. Lindsay",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Nelson_River_Bipoles_1_and_2_Terminus_at_Rosser.jpg",
+"file": "hvdc.jpg"
+}
+],
+"stpancras": [
+{
+"w": 960,
+"h": 662,
+"caption": "The great roof being built, in the Illustrated London News.",
+"date": "February 1868",
+"author": "Illustrated London News",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:St_Pancras_station_train_shed_under_construction_in_1868_%28cropped%29.jpg",
+"file": "stpancras.jpg"
+},
+{
+"w": 960,
+"h": 810,
+"caption": "The hotel at the front of St Pancras station.",
+"date": "23 June 2012",
+"author": "Colin",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:St_Pancras_Railway_Station_2012-06-23.jpg",
+"file": "stpancras-2.jpg"
+}
+],
+"doom": [
+{
+"w": 960,
+"h": 959,
+"caption": "John Carmack, who wrote Doom's engine.",
+"date": "11 May 2006",
+"author": "Rob Fahey",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:John_Carmack_E3_2006.jpg",
+"file": "doom.jpg"
+},
+{
+"w": 766,
+"h": 1000,
+"caption": "John Romero, one of Doom's designers.",
+"date": "4 March 2012",
+"author": "Jason Scott",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:John_Romero_-_Jason_Scott_interview_%286951215353%29_%28cropped%29.jpg",
+"file": "doom-2.jpg"
+}
+],
+"manchestership": [
+{
+"w": 960,
+"h": 691,
+"caption": "A tanker on the ship canal, at Warrington.",
+"date": "21 June 2005",
+"author": "John Eyres",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tanker_ship_canal.jpg",
+"file": "manchestership.jpg"
+},
+{
+"w": 960,
+"h": 571,
+"caption": "A plan of part of the canal, from Eastham to Runcorn.",
+"date": "1894",
+"author": "Dock Office, Manchester",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:The_Manchester_ship_canal_-_btv1b8441263p_%282_of_4%29.jpg",
+"file": "manchestership-2.jpg"
+}
+],
+"royalgreenwich": [
+{
+"w": 960,
+"h": 720,
+"caption": "The observatory drawn on a star map by Johan Gabriel Doppelmayr.",
+"date": "1730",
+"author": "Johan Gabriel Doppelmayr",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Illustration_of_Greenwich_Observatory_by_Johann_Doppelmayr.jpg",
+"file": "royalgreenwich.jpg"
+},
+{
+"w": 748,
+"h": 1000,
+"caption": "The observatory and its red time ball, which drops at one o'clock.",
+"date": "",
+"author": "ChrisO",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Royal_observatory_greenwich.jpg",
+"file": "royalgreenwich-2.jpg"
+}
+],
+"queensmessenger": [
+{
+"w": 960,
+"h": 687,
+"caption": "The play being broadcast by WGY.",
+"date": "September 1928",
+"author": "WGY",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:The_Queen%27s_Messenger_TV_play.jpg",
+"file": "queensmessenger.jpg"
+}
+],
+"segway": [
+{
+"w": 865,
+"h": 1000,
+"caption": "Two kinds of Segway.",
+"date": "22 October 2010",
+"author": "aleehk82, edited by 丁",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Black_x2_and_white_i2.jpg",
+"file": "segway.jpg"
+},
+{
+"w": 861,
+"h": 1000,
+"caption": "A police officer on a Segway in Sweden.",
+"date": "26 October 2020",
+"author": "Adville",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Segway_police_Sweden.jpg",
+"file": "segway-2.jpg"
+}
+],
+"stratoliner": [
+{
+"w": 960,
+"h": 620,
+"caption": "Stratoliners being built in the factory.",
+"date": "",
+"author": "SDASM Archives",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Boeing_S-307_Stratoliner_production_line.jpg",
+"file": "stratoliner.jpg"
+}
+],
+"change3": [
+{
+"w": 960,
+"h": 612,
+"caption": "Its rover, Yutu, on the Moon.",
+"date": "",
+"author": "Institute of High Energy Physics, Chinese Academy of Sciences",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Yutu_rover.jpg",
+"file": "change3.jpg"
+},
+{
+"w": 960,
+"h": 778,
+"caption": "A map of the Moon with the landing site marked.",
+"date": "",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Chang%27e-3_lunar_landing_site.jpg",
+"file": "change3-2.jpg"
+}
+],
+"change4": [
+{
+"w": 960,
+"h": 578,
+"caption": "The Chang'e 4 lander, photographed by its rover on the far side of the Moon.",
+"date": "",
+"author": "CSNA/Siyu Zhang/ Kevin M. Gill",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:ChangE-4_-_PCAM.png",
+"file": "change4.jpg"
+},
+{
+"w": 960,
+"h": 608,
+"caption": "Its rover, Yutu-2.",
+"date": "",
+"author": "CSNA/Siyu Zhang/ Kevin M. Gill",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:ChangE-4%2C_Yutu-2_%28cropped%29.png",
+"file": "change4-2.jpg"
+}
+],
+"pioneer11": [
+{
+"w": 690,
+"h": 1000,
+"caption": "A full-size model of the twin Pioneer 10 and 11 spacecraft.",
+"date": "",
+"author": "TRW, Inc",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pioneer_10_-_11%2C_reconstructed_full-scale_mock-up_-_DPLA_-_0ee5410618161a495925d68f2fc5e1fb_%28page_9%29.jpg",
+"file": "pioneer11.jpg"
+},
+{
+"w": 960,
+"h": 793,
+"caption": "A NASA painting of its twin, Pioneer 10.",
+"date": "1983",
+"author": "NASA/Don Davis",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:An_artist%27s_impression_of_a_Pioneer_spacecraft_on_its_way_to_interstellar_space.jpg",
+"file": "pioneer11-2.jpg"
+}
+],
+"voyager2": [
+{
+"w": 960,
+"h": 976,
+"caption": "A Voyager spacecraft being tested.",
+"date": "18 November 1976",
+"author": "NASA/JPL",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Voyager_Testing_1976_PIA21732.jpg",
+"file": "voyager2.jpg"
+}
+],
+"europaclipper": [
+{
+"w": 960,
+"h": 811,
+"caption": "Europa Clipper in the clean room, with its instruments fitted.",
+"date": "January 2024",
+"author": "NASA/JPL-Caltech",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Europa_Clipper.jpg",
+"file": "europaclipper.jpg"
+},
+{
+"w": 960,
+"h": 796,
+"caption": "A computer picture of Europa Clipper with its solar panels open.",
+"date": "2016",
+"author": "National Aeronautics and Space Administration (NASA) · Jet Propulsion Laboratory",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Europa_Clipper_spacecraft_model.png",
+"file": "europaclipper-2.jpg"
+}
+],
+"juice": [
+{
+"w": 668,
+"h": 1000,
+"caption": "Juice at Airbus in Toulouse, France, before its launch.",
+"date": "19 January 2023",
+"author": "Don-vip",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:JUICE_inside_Airbus_Defence_and_Space_Astrolabe_facilities_08.jpg",
+"file": "juice.jpg"
+}
+],
+"euclid": [
+{
+"w": 697,
+"h": 1000,
+"caption": "Euclid being made ready for launch.",
+"date": "June 2023",
+"author": "NASA Jet Propulsion Laboratory",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Euclid_Spacecraft_in_Cleanroom_%28PIA25783%29_%28cropped%29.jpg",
+"file": "euclid.jpg"
+},
+{
+"w": 960,
+"h": 480,
+"caption": "An artist's picture of Euclid in space.",
+"date": "2023",
+"author": "European Space Agency",
+"licence": "CC BY-SA 3.0 igo",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+"page": "https://commons.wikimedia.org/wiki/File:Euclid_looking_into_the_Universe_ESA24697255.jpeg",
+"file": "euclid-2.jpg"
+}
+],
+"tess": [
+{
+"w": 960,
+"h": 641,
+"caption": "TESS, fully built, before its launch.",
+"date": "2017",
+"author": "Orbital ATK / NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:TESS_alone_high_res.jpg",
+"file": "tess.jpg"
+},
+{
+"w": 960,
+"h": 992,
+"caption": "One of the first pictures TESS took, of the Large Magellanic Cloud.",
+"date": "7 August 2018",
+"author": "NASA/MIT/TESS",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:TESS-FirstLight20180807-Released20180917.jpg",
+"file": "tess-2.jpg"
+}
+],
+"compton": [
+{
+"w": 960,
+"h": 931,
+"caption": "Compton drifting away from the Shuttle Atlantis.",
+"date": "7 April 1991",
+"author": "NASA/Ken Cameron",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:CGRO_s37-96-010.jpg",
+"file": "compton.jpg"
+},
+{
+"w": 960,
+"h": 540,
+"caption": "A NASA drawing of Compton and its four instruments.",
+"date": "",
+"author": "NASA/Goddard Space Flight Center",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Compton_Gamma_Ray_Observatory_cutaway_%28labelled%29.jpg",
+"file": "compton-2.jpg"
+}
+],
+"fermigamma": [
+{
+"w": 671,
+"h": 1000,
+"caption": "The telescope before its launch.",
+"date": "15 May 2008",
+"author": "NASA/Kim Shiflett",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:GLAST_on_the_payload_attach_fitting.jpg",
+"file": "fermigamma.jpg"
+},
+{
+"w": 960,
+"h": 550,
+"caption": "An artist's picture of the telescope in space.",
+"date": "",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Fermi_Gamma-ray_Space_Telescope_spacecraft_model.png",
+"file": "fermigamma-2.jpg"
+}
+],
+"spitzer": [
+{
+"w": 960,
+"h": 720,
+"caption": "An artist's picture of Spitzer.",
+"date": "",
+"author": "NASA/JPL-Caltech",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Spitzer_space_telescope.jpg",
+"file": "spitzer.jpg"
+},
+{
+"w": 534,
+"h": 1000,
+"caption": "Spitzer being unwrapped in a clean room at the Kennedy Space Center.",
+"date": "6 March 2003",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ksc_arrive04.jpg",
+"file": "spitzer-2.jpg"
+}
+],
+"xmm": [
+{
+"w": 960,
+"h": 360,
+"caption": "An artist's picture of XMM-Newton.",
+"date": "About 2005",
+"author": "ESA/XMM-Newton",
+"licence": "CC BY-SA 3.0 igo",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+"page": "https://commons.wikimedia.org/wiki/File:XMM-Newton_spacecraft_model.png",
+"file": "xmm.jpg"
+},
+{
+"w": 960,
+"h": 419,
+"caption": "A model of XMM-Newton at the Cité de l'espace in Toulouse, France.",
+"date": "14 April 2006",
+"author": "Poppy",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:XMM-Newton.jpg",
+"file": "xmm-2.jpg"
+}
+],
+"wmap": [
+{
+"w": 944,
+"h": 1000,
+"caption": "A NASA drawing of WMAP.",
+"date": "",
+"author": "NASA / WMAP Science Team",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:WMAP_spacecraft.jpg",
+"file": "wmap.jpg"
+}
+],
+"santosdumont6": [
+{
+"w": 960,
+"h": 618,
+"caption": "A postcard of the airship at Longchamp, Paris, in 1901.",
+"date": "1902",
+"author": "ND Phot",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Santos-Dumont_dirigeable_1901.jpg",
+"file": "santosdumont6.jpg"
+}
+],
+"planck": [
+{
+"w": 960,
+"h": 960,
+"caption": "A model of Planck, shown at an astronomy meeting.",
+"date": "20 April 2009",
+"author": "Mike Peel",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Model_of_the_Planck_Satellite.jpg",
+"file": "planck.jpg"
+}
+],
+"ulysses": [
+{
+"w": 960,
+"h": 775,
+"caption": "Ulysses being prepared for launch.",
+"date": "",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ulysses_spacecraft.jpg",
+"file": "ulysses.jpg"
+},
+{
+"w": 704,
+"h": 1000,
+"caption": "Ulysses on top of its rocket stages at the Kennedy Space Center.",
+"date": "",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ulysses_sits_atop_the_PAM-S_and_IUS_combination.jpg",
+"file": "ulysses-2.jpg"
+}
+],
+"hornantenna": [
+{
+"w": 960,
+"h": 755,
+"caption": "The horn antenna at Holmdel, New Jersey.",
+"date": "June 1962",
+"author": "NASA, restored by Bammesk",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Horn_Antenna-in_Holmdel%2C_New_Jersey_-_restoration1.jpg",
+"file": "hornantenna.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The antenna with its plaque.",
+"date": "April 2007",
+"author": "Fabioj",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bell_Labs_Horn_Antenna_Crawford_Hill_NJ.jpg",
+"file": "hornantenna-2.jpg"
+}
+],
+"ranger7": [
+{
+"w": 798,
+"h": 1000,
+"caption": "Technicians with a Ranger spacecraft.",
+"date": "",
+"author": "NASA/JPL-Caltech",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:PIA23520_Ranger_7.jpg",
+"file": "ranger7.jpg"
+},
+{
+"w": 820,
+"h": 1000,
+"caption": "A Ranger spacecraft with its solar panels open.",
+"date": "",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:The_Ranger_Spacecraft_GPN-2000-001979.jpg",
+"file": "ranger7-2.jpg"
+},
+{
+"w": 782,
+"h": 1000,
+"caption": "The cameras of a Ranger spacecraft of the same kind.",
+"date": "1964",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ranger_7_cameras.jpg",
+"file": "ranger7-3.jpg"
+}
+],
+"surveyor1": [
+{
+"w": 901,
+"h": 1000,
+"caption": "A NASA picture of a Surveyor lander.",
+"date": "1966",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Surveyor_NASA_lunar_lander.jpg",
+"file": "surveyor1.jpg"
+},
+{
+"w": 960,
+"h": 960,
+"caption": "Surveyor 1 on the Moon, seen from orbit by the Lunar Reconnaissance Orbiter.",
+"date": "",
+"author": "Lunar Reconnaissance Orbiter",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:390497main_surveyor1_enlarged.jpg",
+"file": "surveyor1-2.jpg"
+},
+{
+"w": 800,
+"h": 1000,
+"caption": "The launch of Surveyor 1.",
+"date": "30 May 1966",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Surveyor_1_launch.jpg",
+"file": "surveyor1-3.jpg"
+}
+],
+"lunarorbiter1": [
+{
+"w": 960,
+"h": 381,
+"caption": "The first view of Earth from near the Moon, sent back by Lunar Orbiter 1.",
+"date": "23 August 1966",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:First_View_of_Earth_from_Moon.jpg",
+"file": "lunarorbiter1.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "An engineering model of Lunar Orbiter at the National Air and Space Museum.",
+"date": "",
+"author": "National Air and Space Museum",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:NASM-A19700318000-NASM2018-00097.jpg",
+"file": "lunarorbiter1-2.jpg"
+}
+],
+"corona": [
+{
+"w": 960,
+"h": 744,
+"caption": "A US Air Force plane catching a Corona film capsule in the air.",
+"date": "1960",
+"author": "U.S. Air Force",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Fairchild_C-119J_Flying_Boxcar_recovers_CORONA_Capsule_1960_USAF_040314-O-9999R-001.jpg",
+"file": "corona.jpg"
+},
+{
+"w": 960,
+"h": 639,
+"caption": "A chart of a later Corona satellite, the KH-4B.",
+"date": "",
+"author": "National Reconnaissance Office",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Kh-4b_corona.jpg",
+"file": "corona-2.jpg"
+},
+{
+"w": 769,
+"h": 1000,
+"caption": "The launch of Discoverer 14, whose film capsule was caught in the air.",
+"date": "18 August 1960",
+"author": "United States Air Force",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Discoverer_14_Launch.jpg",
+"file": "corona-3.jpg"
+}
+],
+"mariner9": [
+{
+"w": 960,
+"h": 719,
+"caption": "A spacecraft of the Mariner 9 kind, with its solar panels open.",
+"date": "1971",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Mariner09.jpg",
+"file": "mariner9.jpg"
+}
+],
+"spiritrover": [
+{
+"w": 960,
+"h": 626,
+"caption": "Spirit being tested at the Kennedy Space Center.",
+"date": "March 2003",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:KSC-03PD-0786.jpg",
+"file": "spiritrover.jpg"
+}
+],
+"opportunity": [
+{
+"w": 960,
+"h": 768,
+"caption": "An artist's picture of the rover on Mars.",
+"date": "2003",
+"author": "NASA/JPL/Cornell University, Maas Digital LLC",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:NASA_Mars_Rover.jpg",
+"file": "opportunity.jpg"
+},
+{
+"w": 960,
+"h": 781,
+"caption": "Opportunity's first picture of its whole self, on Mars.",
+"date": "February 2018",
+"author": "NASA/JPL-Caltech",
+"licence": "Free to use with credit",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:PIA22222-Mars-OpportunityRover-FirstSelfie-20180220.jpg",
+"file": "opportunity-2.jpg"
+}
+],
+"phoenix": [
+{
+"w": 960,
+"h": 886,
+"caption": "An artist's picture of Phoenix landing on Mars.",
+"date": "2007",
+"author": "NASA/JPL/Corby Waste",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Phoenix_landing.jpg",
+"file": "phoenix.jpg"
+}
+],
+"insight": [
+{
+"w": 960,
+"h": 640,
+"caption": "InSight with its solar panels open, before its launch.",
+"date": "30 April 2015",
+"author": "NASA/JPL-Caltech/Lockheed Martin",
+"licence": "Free to use with credit",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:PIA19664-MarsInSightLander-Assembly-20150430.jpg",
+"file": "insight.jpg"
+}
+],
+"orion": [
+{
+"w": 750,
+"h": 1000,
+"caption": "Orion in space during Artemis II, photographed by its own camera.",
+"date": "3 April 2026",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Orion_Snaps_a_Selfie_During_External_Inspection_%28vertical%29.jpg",
+"file": "orion.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The inside of a practice model of Orion.",
+"date": "20 August 2021",
+"author": "Jessica Meir / Jason Hutt",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Orion_Spacecraft_Outfitted_Interior_2021_%28labeled%29.jpg",
+"file": "orion-2.jpg"
+}
+],
+"gaia": [
+{
+"w": 960,
+"h": 818,
+"caption": "An artist's picture of Gaia.",
+"date": "",
+"author": "European Space Agency",
+"licence": "CC BY-SA 3.0 igo",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+"page": "https://commons.wikimedia.org/wiki/File:Gaia_spacecraft.jpeg",
+"file": "gaia.jpg"
+},
+{
+"w": 960,
+"h": 954,
+"caption": "A model of Gaia at the Paris Air Show.",
+"date": "23 June 2013",
+"author": "Pline",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Maquette_de_Gaia_salon_du_Bourget_2013_DSC_0191.JPG",
+"file": "gaia-2.jpg"
+}
+],
+"vera": [
+{
+"w": 960,
+"h": 519,
+"caption": "The observatory under the Milky Way.",
+"date": "February 2022",
+"author": "Rubin Observatory/NSF/AURA/B. Quint",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Rubin_Observatory_and_Its_Target.jpg",
+"file": "vera.jpg"
+}
+],
+"newshepard": [
+{
+"w": 750,
+"h": 1000,
+"caption": "New Shepard on show at Oshkosh, Wisconsin.",
+"date": "24 July 2017",
+"author": "LunchboxLarry",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:New_Shepard_booster_at_Oshkosh_Airventure_2017_03_%2836103651636%29.jpg",
+"file": "newshepard.jpg"
+}
 ]
 };
