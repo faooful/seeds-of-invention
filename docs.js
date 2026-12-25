@@ -34954,6 +34954,462 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"gasolinepump": [
+[
+"Wikidata record Q147366",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q147366",
+"Wikidata"
+]
+],
+"gasholder": [
+[
+"Wikidata record Q962715",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q962715",
+"Wikidata"
+]
+],
+"garbagedisposal": [
+[
+"Wikidata record Q693492",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q693492",
+"Wikidata"
+]
+],
+"genegun": [
+[
+"Wikidata record Q1502320",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1502320",
+"Wikidata"
+]
+],
+"hairdye": [
+[
+"Wikidata record Q3991639",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3991639",
+"Wikidata"
+]
+],
+"hgh": [
+[
+"Wikidata record Q29956617",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q29956617",
+"Wikidata"
+]
+],
+"petbottle": [
+[
+"Wikidata record Q145863",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q145863",
+"Wikidata"
+]
+],
+"formica": [
+[
+"Wikidata record Q1846692",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1846692",
+"Wikidata"
+]
+],
+"fullerene": [
+[
+"Wikidata record Q178026",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q178026",
+"Wikidata"
+]
+],
+"highspeedsteel": [
+[
+"Wikidata record Q1127242",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1127242",
+"Wikidata"
+]
+],
+"hydraulicjack": [
+[
+"Wikidata record Q272882",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q272882",
+"Wikidata"
+]
+],
+"htsc": [
+[
+"Wikidata record Q846667",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q846667",
+"Wikidata"
+]
+],
+"invar": [
+[
+"Wikidata record Q898215",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q898215",
+"Wikidata"
+]
+],
+"intercooler": [
+[
+"Wikidata record Q1127694",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1127694",
+"Wikidata"
+]
+],
+"janneycoupler": [
+[
+"Wikidata record Q1383761",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1383761",
+"Wikidata"
+]
+],
+"lngcarrier": [
+[
+"Wikidata record Q15247",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q15247",
+"Wikidata"
+]
+],
+"liquidcrystal": [
+[
+"Wikidata record Q203989",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q203989",
+"Wikidata"
+]
+],
+"miniskirt": [
+[
+"Wikidata record Q230823",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q230823",
+"Wikidata"
+]
+],
+"masonjar": [
+[
+"Wikidata record Q289340",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q289340",
+"Wikidata"
+]
+],
+"metallicglass": [
+[
+"Wikidata record Q527601",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q527601",
+"Wikidata"
+]
+],
+"mixer": [
+[
+"Wikidata record Q954087",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q954087",
+"Wikidata"
+]
+],
+"macphersonstrut": [
+[
+"Wikidata record Q1068191",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1068191",
+"Wikidata"
+]
+],
+"mortarandpestle": [
+[
+"Wikidata record Q18341850",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q18341850",
+"Wikidata"
+]
+],
+"motel": [
+[
+"Wikidata record Q216212",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q216212",
+"Wikidata"
+]
+],
+"multimeter": [
+[
+"Wikidata record Q189996",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q189996",
+"Wikidata"
+]
+],
+"multistoreycarpark": [
+[
+"Wikidata record Q13218805",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13218805",
+"Wikidata"
+]
+],
+"mousetrap": [
+[
+"Wikidata record Q658353",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q658353",
+"Wikidata"
+]
+],
+"nebulizer": [
+[
+"Wikidata record Q2281580",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2281580",
+"Wikidata"
+]
+],
+"noodle": [
+[
+"Wikidata record Q192874",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q192874",
+"Wikidata"
+]
+],
+"nailgun": [
+[
+"Wikidata record Q77257",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q77257",
+"Wikidata"
+]
+],
+"nomogram": [
+[
+"Wikidata record Q721129",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q721129",
+"Wikidata"
+]
+],
+"nichrome": [
+[
+"Wikidata record Q1072385",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1072385",
+"Wikidata"
+]
+],
+"oilrefinery": [
+[
+"Wikidata record Q12353044",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12353044",
+"Wikidata"
+]
+],
+"oilplatform": [
+[
+"Wikidata record Q689880",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q689880",
+"Wikidata"
+]
+],
+"permalloy": [
+[
+"Wikidata record Q1061375",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1061375",
+"Wikidata"
+]
+],
+"paragliding": [
+[
+"Wikidata record Q178380",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q178380",
+"Wikidata"
+]
+],
+"handplane": [
+[
+"Wikidata record Q204260",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q204260",
+"Wikidata"
+]
+],
+"piledriver": [
+[
+"Wikidata record Q1339821",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1339821",
+"Wikidata"
+]
+],
+"oilpipeline": [
+[
+"Wikidata record Q25471856",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q25471856",
+"Wikidata"
+]
+],
+"goniometer": [
+[
+"Wikidata record Q1126161",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1126161",
+"Wikidata"
+]
+],
+"plumbbob": [
+[
+"Wikidata record Q12826066",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12826066",
+"Wikidata"
+]
+],
+"radiosonde": [
+[
+"Wikidata record Q852817",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q852817",
+"Wikidata"
+]
+],
+"railsemaphore": [
+[
+"Wikidata record Q862562",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q862562",
+"Wikidata"
+]
+],
+"rearviewmirror": [
+[
+"Wikidata record Q1334379",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1334379",
+"Wikidata"
+]
+],
+"rebreather": [
+[
+"Wikidata record Q1428339",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1428339",
+"Wikidata"
+]
+],
+"potentiometer": [
+[
+"Wikidata record Q187868",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q187868",
+"Wikidata"
+]
+],
+"reversetranscriptase": [
+[
+"Wikidata record Q28774",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q28774",
+"Wikidata"
+]
+],
+"retinalimplant": [
+[
+"Wikidata record Q3149439",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3149439",
+"Wikidata"
+]
+],
+"ringspinning": [
+[
+"Wikidata record Q7334820",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7334820",
+"Wikidata"
+]
+],
+"rollingmill": [
+[
+"Wikidata record Q452648",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q452648",
+"Wikidata"
+]
+],
+"centreline": [
+[
+"Wikidata record Q1392287",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1392287",
+"Wikidata"
+]
+],
+"safe": [
+[
+"Wikidata record Q471898",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q471898",
+"Wikidata"
+]
+],
+"rope": [
+[
+"Wikidata record Q31029",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q31029",
+"Wikidata"
+]
+],
+"pavedrunway": [
+[
+"Wikidata record Q184590",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q184590",
+"Wikidata"
+]
+],
+"saw": [
+[
+"Wikidata record Q125356",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q125356",
+"Wikidata"
+]
+],
+"scintillation": [
+[
+"Wikidata record Q718145",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q718145",
+"Wikidata"
+]
+],
+"sandpaper": [
+[
+"Wikidata record Q142274",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q142274",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

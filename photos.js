@@ -51706,5 +51706,642 @@ window.PHOTOS={
 "page": "https://commons.wikimedia.org/wiki/File:One_World_Trade_Center%2C_New_York_%2833224081040%29.jpg",
 "file": "wtc1.jpg"
 }
+],
+"alcantara": [
+{
+"w": 960,
+"h": 643,
+"caption": "The Alcántara Bridge over the Tagus.",
+"date": "December 2016",
+"author": "Alonso de Mendoza",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:El_puente_de_Alc%C3%A1ntara%2C_C%C3%A1ceres.jpg",
+"file": "alcantara.jpg"
+}
+],
+"talgo": [
+{
+"w": 960,
+"h": 635,
+"caption": "A Catalan Talgo train at Perpignan.",
+"date": "June 2003",
+"author": "Falk2",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bf_Perpignan%2C_Talgo_RD.jpg",
+"file": "talgo.jpg"
+}
+],
+"monopoly": [
+{
+"w": 643,
+"h": 1000,
+"caption": "The patent drawing of The Landlord's Game, an ancestor of Monopoly.",
+"date": "1904",
+"author": "U.S. National Archives",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:BoardGamePatentMagie.png",
+"file": "monopoly.jpg"
+}
+],
+"ussconstitution": [
+{
+"w": 960,
+"h": 686,
+"caption": "USS Constitution fires a salute in Boston.",
+"date": "4 July 2014",
+"author": "(U.S. Navy photo by Seaman Matthew R. Fairchild/Released) 140704-N-OG138-866",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:USS_Constitution_fires_a_17-gun_salute.jpg",
+"file": "ussconstitution.jpg"
+}
+],
+"tabasco": [
+{
+"w": 361,
+"h": 1000,
+"caption": "A bottle of Tabasco sauce.",
+"date": "5 March 2013",
+"author": "Skb8721",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tabasco_bottle_2013.jpeg",
+"file": "tabasco.jpg"
+}
+],
+"pilatus": [
+{
+"w": 960,
+"h": 467,
+"caption": "The Pilatus Railway climbs the mountain in Switzerland.",
+"date": "31 October 2020",
+"author": "Pascal Niederberger",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pilatus_Cogwheel_Railway.jpg",
+"file": "pilatus.jpg"
+}
+],
+"underwood5": [
+{
+"w": 960,
+"h": 642,
+"caption": "An Underwood typewriter in the Children's Museum of Indianapolis.",
+"date": "",
+"author": "Underwood",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:The_Childrens_Museum_of_Indianapolis_-_Typewriter.jpg",
+"file": "underwood5.jpg"
+}
+],
+"u9": [
+{
+"w": 960,
+"h": 643,
+"caption": "U-9 docked at Sassnitz, with a portrait set into the photograph.",
+"date": "",
+"author": "Johannes Spiess",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:U-9_docked_in_Sassnitz.jpg",
+"file": "u9.jpg"
+}
+],
+"hmscolossus": [
+{
+"w": 960,
+"h": 562,
+"caption": "HMS Colossus when completed.",
+"date": "1911",
+"author": "Symonds & Co",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:British_Battleships_of_the_First_World_War_Q38500.jpg",
+"file": "hmscolossus.jpg"
+}
+],
+"warfarin": [
+{
+"w": 960,
+"h": 595,
+"caption": "Warfarin tablets of 5, 3 and 1 mg.",
+"date": "4 December 2004",
+"author": "Gonegonegone at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Warfarintablets5-3-1.jpg",
+"file": "warfarin.jpg"
+}
+],
+"kenwoodchef": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Kenwood Chef, model A700.",
+"date": "3 January 2007",
+"author": "Vikki Haffenden",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Kenwood_Chef_Model_700.jpg",
+"file": "kenwoodchef.jpg"
+}
+],
+"drmartens": [
+{
+"w": 960,
+"h": 640,
+"caption": "The yellow stitching on a pair of Doc Martens.",
+"date": "",
+"author": "User Pixel23 on en.wikipedia",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:DM_stitching.jpg",
+"file": "drmartens.jpg"
+}
+],
+"ferrari250gto": [
+{
+"w": 960,
+"h": 536,
+"caption": "A 1962 Ferrari 250 GTO at a show.",
+"date": "30 August 2025",
+"author": "MrWalkr",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1962_Ferrari_250_GTO_SP25.jpg",
+"file": "ferrari250gto.jpg"
+}
+],
+"bart": [
+{
+"w": 960,
+"h": 720,
+"caption": "A BART train in the San Francisco Bay Area.",
+"date": "",
+"author": "Pi.1415926535",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:BART_train_from_Farallones_Street_footbridge_%281%29%2C_July_2023.JPG",
+"file": "bart.jpg"
+}
+],
+"steadicam": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A camera operator wearing a Steadicam.",
+"date": "23 June 2005",
+"author": "Mike1024",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Steadicam_and_operator_in_front_of_crowd.jpg",
+"file": "steadicam.jpg"
+}
+],
+"nespresso": [
+{
+"w": 960,
+"h": 643,
+"caption": "Nespresso coffee capsules.",
+"date": "27 February 2008",
+"author": "Joe Shlabotnik",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Nespressotab.jpg",
+"file": "nespresso.jpg"
+}
+],
+"oresund": [
+{
+"w": 960,
+"h": 720,
+"caption": "The Øresund Bridge from the air.",
+"date": "28 September 2015",
+"author": "Nick-D",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:%C3%98resund_Bridge_from_the_air_in_September_2015.jpg",
+"file": "oresund.jpg"
+}
+],
+"laerdal": [
+{
+"w": 960,
+"h": 640,
+"caption": "A cave lit in blue inside the Lærdal Tunnel.",
+"date": "4 August 2009",
+"author": "Patrick Reijnders",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:L%C3%A6rdalstunnel.jpg",
+"file": "laerdal.jpg"
+}
+],
+"gherkin": [
+{
+"w": 750,
+"h": 1000,
+"caption": "30 St Mary Axe, the Gherkin, in London.",
+"date": "24 December 2007",
+"author": "Paste at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:30_St_Mary_Axe%2C_%27Gherkin%27.JPG",
+"file": "gherkin.jpg"
+}
+],
+"millau": [
+{
+"w": 741,
+"h": 1000,
+"caption": "The Millau Viaduct in southern France.",
+"date": "1 November 2005",
+"author": "Nepomuk at French Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Viaduc_de_Millau_%287%29.jpg",
+"file": "millau.jpg"
+}
+],
+"shanghaitower": [
+{
+"w": 487,
+"h": 1000,
+"caption": "The Shanghai Tower.",
+"date": "14 November 2019",
+"author": "Balon Greyjoy",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:20191114_Shanghai_Tower_%282%29.jpg",
+"file": "shanghaitower.jpg"
+}
+],
+"khufuship": [
+{
+"w": 960,
+"h": 720,
+"caption": "The Khufu ship in the Grand Egyptian Museum.",
+"date": "8 November 2025",
+"author": "Matthäus Wander",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:GEM_Khufus_Boat_front_2025.jpg",
+"file": "khufuship.jpg"
+}
+],
+"rialtobridge": [
+{
+"w": 960,
+"h": 640,
+"caption": "The Rialto Bridge in Venice.",
+"date": "13 June 2025",
+"author": "kallerna",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Rialto_2025_4.jpg",
+"file": "rialtobridge.jpg"
+}
+],
+"rothamsted": [
+{
+"w": 960,
+"h": 335,
+"caption": "Rothamsted Research in Harpenden.",
+"date": "3 May 2015",
+"author": "HMN",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Rothamsted_Research.jpg",
+"file": "rothamsted.jpg"
+}
+],
+"hmschallenger": [
+{
+"w": 960,
+"h": 661,
+"caption": "HMS Challenger, painted by William Frederick Mitchell.",
+"date": "",
+"author": "William Frederick Mitchell Alternative names W. F. Mitchell; William Mitchell",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:HMS_challenger_William_Frederick_Mitchell.jpg",
+"file": "hmschallenger.jpg"
+}
+],
+"nyc999": [
+{
+"w": 960,
+"h": 720,
+"caption": "Locomotive 999 in the Museum of Science and Industry, Chicago.",
+"date": "6 November 2003",
+"author": "Photo by Sean Lamb ( User:Slambo )",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:999_at_Chicago_Museum.jpg",
+"file": "nyc999.jpg"
+}
+],
+"garabitviaduct": [
+{
+"w": 960,
+"h": 720,
+"caption": "The Garabit Viaduct in southern France.",
+"date": "July 2005",
+"author": "J. Thurion",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Garabit.jpg",
+"file": "garabitviaduct.jpg"
+}
+],
+"greattrainrobbery": [
+{
+"w": 960,
+"h": 768,
+"caption": "A scene from The Great Train Robbery.",
+"date": "December 1903",
+"author": "Edwin S. Porter",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:The_Great_Train_Robbery_0006.jpg",
+"file": "greattrainrobbery.jpg"
+}
+],
+"velveeta": [
+{
+"w": 960,
+"h": 748,
+"caption": "A block of Velveeta.",
+"date": "1 June 2010",
+"author": "PeRshGo",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Velveeta_Cheese.JPG",
+"file": "velveeta.jpg"
+}
+],
+"bmwr32": [
+{
+"w": 960,
+"h": 719,
+"caption": "A BMW R32.",
+"date": "",
+"author": "Stahlkocher",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:BMW_R32_vl_TCE.jpg",
+"file": "bmwr32.jpg"
+}
+],
+"type35": [
+{
+"w": 960,
+"h": 720,
+"caption": "A 1929 Bugatti Type 35 C.",
+"date": "3 February 2023",
+"author": "Pelicanactor",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1929_Bugatti_Type_35_C.jpg",
+"file": "type35.jpg"
+}
+],
+"zippo": [
+{
+"w": 960,
+"h": 580,
+"caption": "Two Zippo lighters.",
+"date": "22 March 2008",
+"author": "Zippo at Romanian Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Zippo_1.jpg",
+"file": "zippo.jpg"
+}
+],
+"cord810": [
+{
+"w": 960,
+"h": 735,
+"caption": "A 1937 Cord 812, the model that followed the 810.",
+"date": "17 September 2006",
+"author": "Stephen Foskett (Wikipedia User: sfoskett )",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1937_Cord_812.JPG",
+"file": "cord810.jpg"
+}
+],
+"setun": [
+{
+"w": 960,
+"h": 640,
+"caption": "Scientists at work on the Setun computer.",
+"date": "1959",
+"author": "USSR state-owned publisher \"Sputnik\"",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Setun_computer%2C_from_Sputnik_in_1959.png",
+"file": "setun.jpg"
+}
+],
+"ampicillin": [
+{
+"w": 960,
+"h": 730,
+"caption": "A model of the ampicillin molecule.",
+"date": "28 June 2022",
+"author": "Ben Mills",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ampicillin-from-xtal-3D-bs-17.png",
+"file": "ampicillin.jpg"
+}
+],
+"ostankino": [
+{
+"w": 667,
+"h": 1000,
+"caption": "The Ostankino Tower in Moscow at night.",
+"date": "10 October 2014",
+"author": "Pavel Kazachkov from Moscow, Russia",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%81%D1%82%D0%B0%D0%BD%D0%BA%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D1%82%D0%B5%D0%BB%D0%B5%D0%B1%D0%B0%D1%88%D0%BD%D1%8F_%2815325051660%29.jpg",
+"file": "ostankino.jpg"
+}
+],
+"artemisinin": [
+{
+"w": 698,
+"h": 1000,
+"caption": "Artemisia annua, the plant that artemisinin comes from.",
+"date": "",
+"author": "Jorge Ferreira",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Artemisia_annua.jpg",
+"file": "artemisinin.jpg"
+}
+],
+"ats6": [
+{
+"w": 960,
+"h": 757,
+"caption": "A test model of ATS-6 in a test chamber.",
+"date": "",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Applications_Technology_Satellite_Testing_-_GPN-2000-001264.jpg",
+"file": "ats6.jpg"
+}
+],
+"arktika": [
+{
+"w": 960,
+"h": 720,
+"caption": "The nuclear icebreaker Arktika.",
+"date": "",
+"author": "Nikolai Zaytsev / Николай Зайцев",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:RIAN_archive_186141_Nuclear_icebreaker_Arktika_%28cropped%29.jpg",
+"file": "arktika.jpg"
+}
+],
+"aptp": [
+{
+"w": 960,
+"h": 633,
+"caption": "APT-P power car 370003 at Carlisle.",
+"date": "1 March 2007",
+"author": "Phil Sangwell",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:370003_Carlisle_1.jpg",
+"file": "aptp.jpg"
+}
+],
+"nao": [
+{
+"w": 751,
+"h": 1000,
+"caption": "A Nao robot at RoboCup.",
+"date": "3 July 2016",
+"author": "ubahnverleih",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Nao_Robot_%28Robocup_2016%29.jpg",
+"file": "nao.jpg"
+}
+],
+"chandrayaan1": [
+{
+"w": 960,
+"h": 621,
+"caption": "A drawing of the Chandrayaan-1 spacecraft.",
+"date": "About 2008",
+"author": "Vikram Sarabhai Space Centre",
+"licence": "GODL-India",
+"licence_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+"page": "https://commons.wikimedia.org/wiki/File:CY1_2007_%28cropped%29.jpg",
+"file": "chandrayaan1.jpg"
+}
+],
+"cryosat": [
+{
+"w": 960,
+"h": 746,
+"caption": "A life-size replica of CryoSat outside Space Expo.",
+"date": "27 September 2017",
+"author": "European Space Agency",
+"licence": "CC BY-SA 3.0 igo",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+"page": "https://commons.wikimedia.org/wiki/File:CryoSat_model_ESA384323.jpg",
+"file": "cryosat.jpg"
+}
+],
+"aerovelo": [
+{
+"w": 960,
+"h": 720,
+"caption": "The AeroVelo team receives the Sikorsky Prize.",
+"date": "11 July 2013",
+"author": "Vertiflite",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Award_of_the_AHS_Sikorsky_Prize.jpg",
+"file": "aerovelo.jpg"
+}
+],
+"mangalyaan": [
+{
+"w": 960,
+"h": 638,
+"caption": "The Mars Orbiter Mission spacecraft in a clean room.",
+"date": "19 October 2013",
+"author": "Indian Space Research Organisation",
+"licence": "GODL-India",
+"licence_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+"page": "https://commons.wikimedia.org/wiki/File:Mars_Orbiter_Mission_in_cleanroom_%281%29.jpg",
+"file": "mangalyaan.jpg"
+}
+],
+"sentinel1": [
+{
+"w": 960,
+"h": 960,
+"caption": "A model of Sentinel-1, without its radar antenna.",
+"date": "14 March 2012",
+"author": "Rama",
+"licence": "CC BY-SA 2.0 fr",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/",
+"page": "https://commons.wikimedia.org/wiki/File:Sentinel_1-IMG_5874-white.jpg",
+"file": "sentinel1.jpg"
+}
+],
+"electronrocket": [
+{
+"w": 667,
+"h": 1000,
+"caption": "An Electron rocket lifts off with a NASA PREFIRE satellite.",
+"date": "5 June 2024",
+"author": "NASA Kennedy Space Center / Rocket Lab",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Rocket_Lab_PREFIRE_and_Ice_Launch_%28KSC-20240605-PH-RKL01_0005%29.jpg",
+"file": "electronrocket.jpg"
+}
+],
+"f150lightning": [
+{
+"w": 960,
+"h": 529,
+"caption": "A Ford F-150 Lightning.",
+"date": "6 August 2022",
+"author": "Elise240SX",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2022_Ford_F-150_Lightning_Lariat_in_Atlas_Blue_Metallic%2C_Front_Right%2C_08-06-2022.jpg",
+"file": "f150lightning.jpg"
+}
+],
+"chandrayaan3": [
+{
+"w": 480,
+"h": 1000,
+"caption": "A drawing of Chandrayaan-3 inside the rocket's nose cone.",
+"date": "10 July 2023",
+"author": "Indian Space Research Organisation",
+"licence": "GODL-India",
+"licence_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+"page": "https://commons.wikimedia.org/wiki/File:LVM3_M4%2C_Chandrayaan-3_-_Render_of_Encapsulated_Payload_Fairing_with_Chandrayaan-3_composite_stack.png",
+"file": "chandrayaan3.jpg"
+}
 ]
 };
