@@ -37298,7 +37298,7 @@
    "h": 1000,
    "caption": "The front of a large circuit breaker.",
    "date": "2004",
-   "author": "Ali@gwc.org.uk",
+   "author": "Ali",
    "licence": "CC BY-SA 2.5",
    "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
    "page": "https://commons.wikimedia.org/wiki/File:LargeCircuitBreaker.jpg",
@@ -39963,6 +39963,738 @@
    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
    "page": "https://commons.wikimedia.org/wiki/File:Trinitrotoluen.JPG",
    "file": "tnt-2.jpg"
+  }
+ ],
+ "busrapid": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A modern trolleybus in Shanghai.",
+   "date": "2025",
+   "author": "N509FZ",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:S5A-0062_at_Wusong_Rd%2C_Tanggu_Rd_%2820251029065137%29.jpg",
+   "file": "busrapid.jpg"
+  }
+ ],
+ "rudder": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A pottery boat from Han dynasty China, with its rudder at the back.",
+   "date": "2009",
+   "author": "Gary Lee Todd",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Eastern_Han_pottery_boat.JPG",
+   "file": "rudder.jpg"
+  },
+  {
+   "w": 757,
+   "h": 1000,
+   "caption": "The rudder and propellers of the liner Olympic.",
+   "date": "1911",
+   "author": "Robert Welch",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Olympic_stern_and_rudder.jpg",
+   "file": "rudder-2.jpg"
+  }
+ ],
+ "sequencer": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A Korg SQ-10 sequencer.",
+   "date": "2008",
+   "author": "Spantax",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Korg_SQ-10.JPG",
+   "file": "sequencer.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "An Atari ST computer used as a music sequencer.",
+   "date": "2006",
+   "author": "Marcin Wichary",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Atari_ST_%2B_TerraTec-Profimedia_Midi_Smart_TMS3.jpg",
+   "file": "sequencer-2.jpg"
+  }
+ ],
+ "alternator": [
+  {
+   "w": 960,
+   "h": 868,
+   "caption": "Alternators built in Budapest, in a hydroelectric station.",
+   "date": "1911",
+   "author": "Sergei Prokudin-Gorskii",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Gorskii_04414u.jpg",
+   "file": "alternator.jpg"
+  },
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "The alternator on a Jeep engine.",
+   "date": "2009",
+   "author": "CZmarlin — Christopher Ziemnowicz, releases all rights but a photo credit would be appreciated if this image is used anywhere other than Wikipedia. Please leave a note at Wikipedia here . Thank you!",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Jeep_2.5_liter_4-cylinder_engine_chromed_e.jpg",
+   "file": "alternator-2.jpg"
+  }
+ ],
+ "glonass": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A handheld receiver for GLONASS and GPS.",
+   "date": "2007",
+   "author": "Kiranana9 at English Wikipedia",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Glonass-receiver.jpg",
+   "file": "glonass.jpg"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A model of a GLONASS satellite on show.",
+   "date": "2015",
+   "author": "Vitaly V. Kuzmin",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Glonass-K_-_MAKS2015part8-12.jpg",
+   "file": "glonass-2.jpg"
+  }
+ ],
+ "bazooka": [
+  {
+   "w": 960,
+   "h": 774,
+   "caption": "A soldier with an M1 bazooka.",
+   "date": "1943",
+   "author": "U.S. Army Signal Corps photograph..",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Soldier_with_Bazooka_M1.jpg",
+   "file": "bazooka.jpg"
+  },
+  {
+   "w": 960,
+   "h": 609,
+   "caption": "An M1 bazooka and its rockets.",
+   "date": "",
+   "author": "Carl Malamud",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bazookasmithsonian.jpg",
+   "file": "bazooka-2.jpg"
+  }
+ ],
+ "bremen": [
+  {
+   "w": 960,
+   "h": 641,
+   "caption": "The Bremen being built.",
+   "date": "1928",
+   "author": "Georg Pahl",
+   "licence": "CC BY-SA 3.0 de",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-06403%2C_Bremen%2C_Stapellauf_des_Dampfers_%22Bremen%22.jpg",
+   "file": "bremen.jpg"
+  }
+ ],
+ "dlp": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Inside a DLP projector from 1998, with its colour wheel.",
+   "date": "",
+   "author": "DMahalko , Dale Mahalko, Gilman, WI, USA",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:InFocus_LP425z_Single_Chip_DLP_-_internal_components.JPG",
+   "file": "dlp.jpg"
+  }
+ ],
+ "turtleship": [
+  {
+   "w": 933,
+   "h": 1000,
+   "caption": "A turtle ship drawn in a Korean book of 1795.",
+   "date": "",
+   "author": "国立国会図書館",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Geobukseon2.jpg",
+   "file": "turtleship.jpg"
+  }
+ ],
+ "tiger1": [
+  {
+   "w": 960,
+   "h": 868,
+   "caption": "A Tiger I with its crew.",
+   "date": "1944",
+   "author": "Scheck",
+   "licence": "CC BY-SA 3.0 de",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-299-1805-16%2C_Nordfrankreich%2C_Panzer_VI_%28Tiger_I%29.2.jpg",
+   "file": "tiger1.jpg"
+  },
+  {
+   "w": 636,
+   "h": 1000,
+   "caption": "Soldiers servicing a Tiger in Russia.",
+   "date": "1943",
+   "author": "Altvater",
+   "licence": "CC BY-SA 3.0 de",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-022-2936-27%2C_Russland%2C_Panzer_VI_%28Tiger_I%29%2C_Wartung.jpg",
+   "file": "tiger1-2.jpg"
+  }
+ ],
+ "slideprojector": [
+  {
+   "w": 960,
+   "h": 641,
+   "caption": "A Kodak Carousel, with its ring of slides.",
+   "date": "2016",
+   "author": "Steve Morgan",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Kodak_Carousel_4400_projector_with_140-slide_tray.jpg",
+   "file": "slideprojector.jpg"
+  },
+  {
+   "w": 723,
+   "h": 1000,
+   "caption": "An earlier lantern that moved its slides along by itself.",
+   "date": "1895",
+   "author": "Sloane, T. O'Conor.",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Continuous-Slide_Lantern.jpg",
+   "file": "slideprojector-2.jpg"
+  }
+ ],
+ "balancewheel": [
+  {
+   "w": 960,
+   "h": 723,
+   "caption": "The balance wheel and spring in a 1950s alarm clock.",
+   "date": "2007",
+   "author": "Chris Burks Chetvorno",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Alarm_Clock_Balance_Wheel.jpg",
+   "file": "balancewheel.jpg"
+  },
+  {
+   "w": 913,
+   "h": 1000,
+   "caption": "The balance wheel inside a wristwatch.",
+   "date": "",
+   "author": "Hustvedt",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Chinese_movement_escapement_and_jewels.jpg",
+   "file": "balancewheel-2.jpg"
+  }
+ ],
+ "repeater": [
+  {
+   "w": 960,
+   "h": 691,
+   "caption": "Emile Guarini's early repeater for radio signals.",
+   "date": "",
+   "author": "swadim",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Repetitor_Guarini.jpg",
+   "file": "repeater.jpg"
+  }
+ ],
+ "cnc": [
+  {
+   "w": 960,
+   "h": 721,
+   "caption": "A computer-run machine shaping wood for furniture.",
+   "date": "2010",
+   "author": "Elma Verhouden",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:CNC_machine.jpg",
+   "file": "cnc.jpg"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A machine that cuts with a jet of water, steered by computer.",
+   "date": "2019",
+   "author": "Lebouteillerb",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Waterjet_cutting_machine.jpg",
+   "file": "cnc-2.jpg"
+  }
+ ],
+ "gaugeblock": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A box of 112 gauge blocks.",
+   "date": "2018",
+   "author": "Speedy1910",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Herbert_Hoffmann_GmbH%2C_112_pcs.jpg",
+   "file": "gaugeblock.jpg"
+  },
+  {
+   "w": 960,
+   "h": 427,
+   "caption": "Thirty-six blocks clinging together with no glue.",
+   "date": "1907",
+   "author": "Clarence Leon Goodrich and Frank Arthur Stanley",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Gauge_block_adhesion.jpg",
+   "file": "gaugeblock-2.jpg"
+  }
+ ],
+ "iol": [
+  {
+   "w": 960,
+   "h": 687,
+   "caption": "An artificial lens on a fingertip.",
+   "date": "",
+   "author": "Photograph: Frank C. Müller , Baden-Baden",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Hinterkammerlinse_01_%28fcm%29.jpg",
+   "file": "iol.jpg"
+  }
+ ],
+ "farman": [
+  {
+   "w": 960,
+   "h": 768,
+   "caption": "Louis Paulhan flying a Farman with a passenger, near Los Angeles.",
+   "date": "1910",
+   "author": "C.C. Pierce & Co.",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Louis_Paulhan_flying_with_a_passenger_%28Mrs._Dick_Ferris%3F%29_in_his_Henry_Farman_biplane%2C_at_the_Dominguez_Field_Air_Meet%2C_Los_Angeles%2C_January_1910_%28CHS-5602%29.jpg",
+   "file": "farman.jpg"
+  },
+  {
+   "w": 960,
+   "h": 639,
+   "caption": "A Farman biplane on a postcard.",
+   "date": "1909",
+   "author": "Molynk, A.",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Biplan_farman_m613mz47b_0_qj72p8351.tiff",
+   "file": "farman-2.jpg"
+  }
+ ],
+ "avro504": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "An Avro 504K, still flying.",
+   "date": "2015",
+   "author": "Airwolfhound from Hertfordshire, UK",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Avro_504K_-_Shuttleworth_Uncovered_2015_%2823172958672%29.jpg",
+   "file": "avro504.jpg"
+  }
+ ],
+ "arduino": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "An Arduino Uno board.",
+   "date": "2013",
+   "author": "SparkFun Electronics from Boulder, USA",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Arduino_Uno_-_R3.jpg",
+   "file": "arduino.jpg"
+  },
+  {
+   "w": 960,
+   "h": 717,
+   "caption": "The first Arduino ever made.",
+   "date": "2012",
+   "author": "Philliptorrone",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:The_first_Arduino.jpeg",
+   "file": "arduino-2.jpg"
+  }
+ ],
+ "lotus25": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A Lotus 25 at a historic race.",
+   "date": "2014",
+   "author": "Chris Peeters",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:1964_Lotus-Climax_25.jpg",
+   "file": "lotus25.jpg"
+  }
+ ],
+ "mclarenf1": [
+  {
+   "w": 960,
+   "h": 522,
+   "caption": "A 1996 McLaren F1.",
+   "date": "2019",
+   "author": "Chelsea Jay",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:1996_McLaren_F1_Chassis_No_63_6.1_Front.jpg",
+   "file": "mclarenf1.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The driver sits in the middle, with a passenger on each side.",
+   "date": "2006",
+   "author": "Eliot from Las Vegas",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Orange_McLaren_F1_interior.jpg",
+   "file": "mclarenf1-2.jpg"
+  }
+ ],
+ "roverbrm": [
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "The Rover-BRM in a museum.",
+   "date": "2009",
+   "author": "David Merrett from Daventry, England",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Rover_BRM_-_Gas_Turbine_Heritage_Motor_Centre%2C_Gaydon_%281%29.jpg",
+   "file": "roverbrm.jpg"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Inside the Rover-BRM.",
+   "date": "2015",
+   "author": "Matthias v.d. Elbe",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Rover-BRM-3.jpg",
+   "file": "roverbrm-2.jpg"
+  }
+ ],
+ "taube": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A Taube seen from below.",
+   "date": "",
+   "author": "Brown & Dawson to National Geographic",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Rumpler_Taube_monoplane.jpg",
+   "file": "taube.jpg"
+  },
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "The gliding seed that gave the Taube its wings.",
+   "date": "2011",
+   "author": "Scott Zona from Miami, Florida, USA",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Alsomitra_macrocarpa_seed_%28syn._Zanonia_macrocarpa%29.jpg",
+   "file": "taube-2.jpg"
+  }
+ ],
+ "rover": [
+  {
+   "w": 960,
+   "h": 718,
+   "caption": "JET1 in the Science Museum in London.",
+   "date": "",
+   "author": "User Jbattersby on en.wikipedia",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Rover.jet1.jpg",
+   "file": "rover.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The front of JET1.",
+   "date": "2015",
+   "author": "Eagleash",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Rover_Jet_Car_%28Science_Museum%29.JPG",
+   "file": "rover-2.jpg"
+  }
+ ],
+ "fugaku": [
+  {
+   "w": 960,
+   "h": 479,
+   "caption": "Inside the Fugaku computer hall in Kobe.",
+   "date": "2020",
+   "author": "文部科学省",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Fugaku_20200809_3.jpg",
+   "file": "fugaku.jpg"
+  }
+ ],
+ "airbrake": [
+  {
+   "w": 960,
+   "h": 889,
+   "caption": "The driver's brake handle from a Westinghouse air brake.",
+   "date": "1909",
+   "author": "William Wallace Wood",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Westinghouse_Air_Brake_control_handle_and_valve.jpg",
+   "file": "airbrake.jpg"
+  },
+  {
+   "w": 960,
+   "h": 587,
+   "caption": "A plan of the pipes in a Westinghouse air brake.",
+   "date": "1909",
+   "author": "William Wallace Wood",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Westinghouse_Air_Brake_piping_diagram.jpg",
+   "file": "airbrake-2.jpg"
+  }
+ ],
+ "gasballoon": [
+  {
+   "w": 684,
+   "h": 1000,
+   "caption": "Charles launches the first gas balloon in Paris, on a picture card from the 1890s.",
+   "date": "",
+   "author": "Created/published: Paris : Romanet & Cie., imp. edit.,",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Early_flight_02562u_%283%29.jpg",
+   "file": "gasballoon.jpg"
+  },
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A pilot getting a hydrogen balloon ready in Germany.",
+   "date": "2024",
+   "author": "Space.tracker.nerd",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Modern_Hydrogen_Gas_Balloon.jpg",
+   "file": "gasballoon-2.jpg"
+  }
+ ],
+ "sar": [
+  {
+   "w": 960,
+   "h": 581,
+   "caption": "The Teide volcano on Tenerife, seen by radar from space.",
+   "date": "1994",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:TEIDE.JPG",
+   "file": "sar.jpg"
+  }
+ ],
+ "flywheel": [
+  {
+   "w": 960,
+   "h": 884,
+   "caption": "An old Landini tractor. The yellow wheel on its side is the flywheel.",
+   "date": "2004",
+   "author": "Späth Chr. (user ChiemseeMan )",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Landini_VL30%28Italien%292.JPG",
+   "file": "flywheel.jpg"
+  }
+ ],
+ "commutator": [
+  {
+   "w": 960,
+   "h": 564,
+   "caption": "The commutator in a vacuum cleaner's motor, marked A.",
+   "date": "2015",
+   "author": "Original work: Ulfbastel Derived work: Chetvorno",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Universal_motor_commutator.jpg",
+   "file": "commutator.jpg"
+  }
+ ],
+ "vlt": [
+  {
+   "w": 960,
+   "h": 672,
+   "caption": "The four telescopes at sunset, high above the Pacific.",
+   "date": "2015",
+   "author": "ESO/G. Hüdepohl ( atacamaphoto.com )",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Paranal_and_the_Pacific_at_sunset_%28dsc4088%2C_retouched%2C_cropped%29.jpg",
+   "file": "vlt.jpg"
+  },
+  {
+   "w": 960,
+   "h": 639,
+   "caption": "A laser beam from one of the telescopes makes a false star to steer by.",
+   "date": "2010",
+   "author": "G. Hüdepohl/ESO",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:The_VLT%C2%B4s_Laser_Guide_Star.jpg",
+   "file": "vlt-2.jpg"
+  }
+ ],
+ "esrf": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Inside the ring building.",
+   "date": "2008",
+   "author": "Rama",
+   "licence": "CC BY-SA 2.0 fr",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/",
+   "page": "https://commons.wikimedia.org/wiki/File:ESRF_mg_2251.jpg",
+   "file": "esrf.jpg"
+  },
+  {
+   "w": 960,
+   "h": 521,
+   "caption": "The ring seen from a mountain above Grenoble.",
+   "date": "2004",
+   "author": "Christian Hendrich",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Esrf_grenoble.jpg",
+   "file": "esrf-2.jpg"
+  }
+ ],
+ "diamond": [
+  {
+   "w": 960,
+   "h": 363,
+   "caption": "The silver ring building from outside.",
+   "date": "2013",
+   "author": "Steve Daniels",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Diamond_Light_Source_building_-_3338870_ff7a8854.jpg",
+   "file": "diamond.jpg"
+  },
+  {
+   "w": 960,
+   "h": 343,
+   "caption": "Inside the ring building.",
+   "date": "2018",
+   "author": "Prosthetic Head",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Diamond_Inside_Panorama.jpg",
+   "file": "diamond-2.jpg"
+  }
+ ],
+ "mi8": [
+  {
+   "w": 960,
+   "h": 661,
+   "caption": "A Mi-8 over Saint Petersburg.",
+   "date": "2010",
+   "author": "Igor Dvurekov",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mil_Mi-8P%2C_Baltic_Airlines_%28cropped%29.jpg",
+   "file": "mi8.jpg"
+  },
+  {
+   "w": 960,
+   "h": 576,
+   "caption": "A Finnish Mi-8.",
+   "date": "2005",
+   "author": "J-P Kärnä",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mi-8_kuljetushelikopteri.jpg",
+   "file": "mi8-2.jpg"
+  }
+ ],
+ "p911": [
+  {
+   "w": 960,
+   "h": 641,
+   "caption": "An early 911, when it was still called the 901.",
+   "date": "2019",
+   "author": "Matti Blume",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Porsche_901%2C_GIMS_2019%2C_Le_Grand-Saconnex_%28GIMS1277%29.jpg",
+   "file": "p911.jpg"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A 1964 Porsche 911.",
+   "date": "2018",
+   "author": "Alexander Migl",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Porsche_911_2.0_Coupe_IMG_0819.jpg",
+   "file": "p911-2.jpg"
+  }
+ ],
+ "voodoo": [
+  {
+   "w": 960,
+   "h": 627,
+   "caption": "The 3dfx chip under the microscope.",
+   "date": "2017",
+   "author": "Fritzchens Fritz from Berlin",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:3Dfx%40500nm%40Fixed-pipeline%40SST-1_%28TMU%29%40Voodoo_Graphics%40500-0004-02_F805021.1_TMU_9802_20005_Taiwan_Stack-DSC09872-DSC09942_-_ZS-retouched_%2834576593233%29.jpg",
+   "file": "voodoo.jpg"
+  },
+  {
+   "w": 960,
+   "h": 601,
+   "caption": "Two cards of the next model, Voodoo2, joined together.",
+   "date": "2006",
+   "author": "Swaaye at English Wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:STBVoodoo2SLIcards.jpg",
+   "file": "voodoo-2.jpg"
   }
  ]
 }

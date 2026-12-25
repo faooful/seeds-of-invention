@@ -27980,6 +27980,310 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"busrapid": [
+[
+"Wikidata record Q5639",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5639",
+"Wikidata"
+]
+],
+"rudder": [
+[
+"Wikidata record Q209760",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q209760",
+"Wikidata"
+]
+],
+"sequencer": [
+[
+"Wikidata record Q646683",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q646683",
+"Wikidata"
+]
+],
+"alternator": [
+[
+"Wikidata record Q58430",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q58430",
+"Wikidata"
+]
+],
+"cam": [
+[
+"Wikidata record Q495933",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q495933",
+"Wikidata"
+]
+],
+"glonass": [
+[
+"Wikidata record Q486250",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q486250",
+"Wikidata"
+]
+],
+"bazooka": [
+[
+"Wikidata record Q319432",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q319432",
+"Wikidata"
+]
+],
+"bremen": [
+[
+"Wikidata record Q700339",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q700339",
+"Wikidata"
+]
+],
+"dlp": [
+[
+"Wikidata record Q523366",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q523366",
+"Wikidata"
+]
+],
+"turtleship": [
+[
+"Wikidata record Q695959",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q695959",
+"Wikidata"
+]
+],
+"tiger1": [
+[
+"Wikidata record Q151221",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q151221",
+"Wikidata"
+]
+],
+"slideprojector": [
+[
+"Wikidata record Q846668",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q846668",
+"Wikidata"
+]
+],
+"balancewheel": [
+[
+"Wikidata record Q1928854",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1928854",
+"Wikidata"
+]
+],
+"repeater": [
+[
+"Wikidata record Q273693",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q273693",
+"Wikidata"
+]
+],
+"cnc": [
+[
+"Wikidata record Q190247",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q190247",
+"Wikidata"
+]
+],
+"gaugeblock": [
+[
+"Wikidata record Q1340688",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1340688",
+"Wikidata"
+]
+],
+"iol": [
+[
+"Wikidata record Q32806",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q32806",
+"Wikidata"
+]
+],
+"farman": [
+[
+"Wikidata record Q166410",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q166410",
+"Wikidata"
+]
+],
+"avro504": [
+[
+"Wikidata record Q730283",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q730283",
+"Wikidata"
+]
+],
+"arduino": [
+[
+"Wikidata record Q175957",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q175957",
+"Wikidata"
+]
+],
+"lotus25": [
+[
+"Wikidata record Q583089",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q583089",
+"Wikidata"
+]
+],
+"mclarenf1": [
+[
+"Wikidata record Q849607",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q849607",
+"Wikidata"
+]
+],
+"rituximab": [
+[
+"Wikidata record Q412323",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q412323",
+"Wikidata"
+]
+],
+"rover": [
+[
+"Wikidata record Q848620",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q848620",
+"Wikidata"
+]
+],
+"roverbrm": [
+[
+"Wikidata record Q10657379",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q10657379",
+"Wikidata"
+]
+],
+"taube": [
+[
+"Wikidata record Q694460",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q694460",
+"Wikidata"
+]
+],
+"fugaku": [
+[
+"Wikidata record Q64008087",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q64008087",
+"Wikidata"
+]
+],
+"sar": [
+[
+"Wikidata record Q740686",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q740686",
+"Wikidata"
+]
+],
+"voodoo": [
+[
+"Wikidata record Q229698",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q229698",
+"Wikidata"
+]
+],
+"airbrake": [
+[
+"Wikidata record Q1196198",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1196198",
+"Wikidata"
+]
+],
+"gasballoon": [
+[
+"Wikidata record Q537420",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q537420",
+"Wikidata"
+]
+],
+"flywheel": [
+[
+"Wikidata record Q183576",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q183576",
+"Wikidata"
+]
+],
+"commutator": [
+[
+"Wikidata record Q840916",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q840916",
+"Wikidata"
+]
+],
+"vlt": [
+[
+"Wikidata record Q265628",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q265628",
+"Wikidata"
+]
+],
+"esrf": [
+[
+"Wikidata record Q901751",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q901751",
+"Wikidata"
+]
+],
+"diamond": [
+[
+"Wikidata record Q652731",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q652731",
+"Wikidata"
+]
+],
+"mi8": [
+[
+"Wikidata record Q155635",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q155635",
+"Wikidata"
+]
+],
+"p911": [
+[
+"Wikidata record Q219357",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q219357",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
