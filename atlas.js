@@ -44,17 +44,30 @@ const build=hist=>{if(document.getElementById("ruler"))return;
   if(pick===hitB)return;e.stopPropagation();e.preventDefault();re=1;pick.dispatchEvent(new MouseEvent("click",{bubbles:true,cancelable:true,clientX:e.clientX,clientY:e.clientY,detail:1}));re=0},true);
  new ResizeObserver(draw).observe(track);show()};
 const framed=()=>document.body.classList.toggle("framed",!!document.querySelector("#view.fixed"));
-// opening: once per page load, on the whole tree only. The tree stays still while a clock hand sweeps once round from twelve, uncovering it
-// (a mask over the finished drawing, so no tile is redrawn); the year line draws left to right in step and event marks pop in as it passes.
-// Any tap, key or scroll ends it at once.
-let intro=0;const SWEEP=1900;
+// opening: once per page load, on the whole tree only. The tree stays still under a white cover; a clock hand sweeps once round from twelve,
+// gathering speed and settling, and the cover is wiped away behind it with a soft edge. The cover is a small canvas, so the tree itself is
+// never redrawn. The year line draws left to right in step, the count ticks up and event marks pop in. Any tap, key or scroll ends it at once.
+let intro=0;const SWEEP=1700,OUT=450;
 const open=()=>{if(intro)return;const fan=document.getElementById("fan"),cam=fan&&fan.querySelector("#cam");if(!fan||!cam||!document.getElementById("ruler"))return;intro=1;
  if(!/^#?(tree-all)?$/.test(location.hash)||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
- const m=cam.getScreenCTM(),r=fan.getBoundingClientRect(),c=cam.getBoundingClientRect();if(!m)return;const cx=m.e-r.left,cy=m.f-r.top,R=Math.max(m.e-c.left,c.right-m.e,m.f-c.top,c.bottom-m.f)+6;
- fan.style.setProperty("--cx",cx+"px");fan.style.setProperty("--cy",cy+"px");
- const hand=document.createElement("i");hand.id="in-hand";hand.style.cssText=`left:${m.e}px;top:${m.f-R}px;height:${R}px`;document.body.append(hand);
- const b=document.body,end=()=>{b.classList.remove("intro");hand.remove();for(const t of["pointerdown","keydown","wheel"])removeEventListener(t,end,true)};
- b.classList.add("intro");for(const t of["pointerdown","keydown","wheel"])addEventListener(t,end,true);setTimeout(end,SWEEP+80)};
+ const m=cam.getScreenCTM(),r=fan.getBoundingClientRect(),c=cam.getBoundingClientRect();if(!m||!r.width)return;
+ const cx=m.e-r.left,cy=m.f-r.top,R=Math.min(Math.max(m.e-c.left,c.right-m.e,m.f-c.top,c.bottom-m.f)+6,Math.hypot(r.width,r.height));
+ const cv=document.createElement("canvas"),g=cv.getContext("2d");if(!g.createConicGradient)return;cv.id="in-cover";const Q=.5;cv.width=Math.ceil(r.width*Q);cv.height=Math.ceil(r.height*Q);cv.style.cssText=`left:${r.left}px;top:${r.top}px;width:${r.width}px;height:${r.height}px`;
+ const hand=document.createElement("i");hand.id="in-hand";hand.style.cssText=`left:${m.e}px;top:${m.f-R}px;height:${R}px`;
+ const count=head&&head.querySelector("em"),total=xs.length,b=document.body;let raf=0,t0=0,done=0,tick=0;
+ const cover=a=>{g.clearRect(0,0,cv.width,cv.height);if(a>=1)return;const soft=Math.min(.09,a*.6),gr=g.createConicGradient(-Math.PI/2,cx*Q,cy*Q);
+  gr.addColorStop(0,"rgba(255,255,255,0)");gr.addColorStop(Math.max(0,a-soft),"rgba(255,255,255,0)");gr.addColorStop(a,"#fff");gr.addColorStop(1,"#fff");g.fillStyle=gr;g.fillRect(0,0,cv.width,cv.height)};
+ const end=()=>{if(done)return;done=1;cancelAnimationFrame(raf);b.classList.remove("intro","wait");cv.remove();hand.remove();if(count)count.textContent=total.toLocaleString("en");for(const t of["pointerdown","keydown","wheel"])removeEventListener(t,end,true)};
+ const ease=u=>u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2;
+ const step=t=>{if(done)return;if(!t0)t0=t;const el=t-t0,u=Math.min(1,el/SWEEP),a=ease(u);
+  if(u<1){cover(a);hand.style.transform=`rotate(${a*360}deg)`;if(count&&!(tick++%4))count.textContent=Math.round(total*a).toLocaleString("en")}
+  else{const v=Math.min(1,(el-SWEEP)/OUT),o=1-v;if(!step.wiped){step.wiped=1;cover(1);if(count)count.textContent=total.toLocaleString("en")}
+   hand.style.transform=`rotate(${360+10*Math.sin(v*Math.PI)*o}deg) scaleY(${1-v*v})`;hand.style.opacity=o;if(v>=1)return end()}
+  raf=requestAnimationFrame(step)};
+ cover(0);document.body.append(cv,hand);b.classList.add("intro","wait");for(const t of["pointerdown","keydown","wheel"])addEventListener(t,end,true);
+ // the page is still settling when this starts, so hold under the cover until it is quiet, then sweep
+ const start=()=>{if(done)return;b.classList.remove("wait");raf=requestAnimationFrame(step);setTimeout(end,SWEEP+OUT+400)};
+ requestAnimationFrame(()=>requestAnimationFrame(()=>window.requestIdleCallback?requestIdleCallback(start,{timeout:700}):setTimeout(start,120)))};
 const look=()=>{framed();const hist=document.getElementById("hist");if(hist)build(hist);const fan=document.getElementById("fan");if(fan!==svgNow)gather();open()};
 new MutationObserver(look).observe(document.body,{childList:true,subtree:false});
 const view=document.getElementById("view");if(view)new MutationObserver(look).observe(view,{childList:true,attributes:true,attributeFilter:["class"]});
