@@ -39046,5 +39046,924 @@ window.PHOTOS={
 "page": "https://commons.wikimedia.org/wiki/File:F1_turbopump.png",
 "file": "turbopump-2.jpg"
 }
+],
+"polyurethane": [
+{
+"w": 607,
+"h": 1000,
+"caption": "Otto Bayer shows off a cup of his foam.",
+"date": "1952",
+"author": "Bayer AG",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:1937_1952_Prof_Otto_Bayer_Polyurethan.jpg",
+"file": "polyurethane.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A washing-up sponge. The yellow part is polyurethane.",
+"date": "",
+"author": "Pieria(Uploader and Photographer)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Urethane_sponge1.jpg",
+"file": "polyurethane-2.jpg"
+}
+],
+"absplastic": [
+{
+"w": 960,
+"h": 798,
+"caption": "The red Valentine typewriter of 1969, with a plastic body.",
+"date": "2007",
+"author": "Folletto at Italian Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Olivetti-Valentine.jpg",
+"file": "absplastic.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "Lego bricks, which are made of ABS.",
+"date": "2025",
+"author": "Christian Ursilva from København, Danmark",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Lego_by_Christian_Ursilva_%282025%29.jpg",
+"file": "absplastic-2.jpg"
+}
+],
+"tungstencarbide": [
+{
+"w": 960,
+"h": 821,
+"caption": "Tungsten carbide tips for cutting tools.",
+"date": "2024",
+"author": "Mauro Cateb",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tungsten_carbide_inserts.jpg",
+"file": "tungstencarbide.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Rock drills studded with hard buttons.",
+"date": "2006",
+"author": "Dexcel at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Drill_bit_2-italy.JPG",
+"file": "tungstencarbide-2.jpg"
+}
+],
+"dryice": [
+{
+"w": 960,
+"h": 540,
+"caption": "Dry ice smoking in a pot of water.",
+"date": "2014",
+"author": "Ghukill",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Dry_Ice_in_Water.jpg",
+"file": "dryice.jpg"
+},
+{
+"w": 960,
+"h": 733,
+"caption": "A block of dry ice slowly turning into gas.",
+"date": "2015",
+"author": "KarolinaHalatek",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Dry_Ice_1_%28cropped%29.jpg",
+"file": "dryice-2.jpg"
+}
+],
+"rivet": [
+{
+"w": 960,
+"h": 611,
+"caption": "Two solid rivets before use.",
+"date": "2005",
+"author": "No machine-readable author provided. Miaow Miaow assumed (based on copyright claims).",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Rivet01.jpg",
+"file": "rivet.jpg"
+}
+],
+"dpad": [
+{
+"w": 960,
+"h": 960,
+"caption": "The cross-shaped pad on a Nintendo controller.",
+"date": "2014",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:NES_D-pad.jpg",
+"file": "dpad.jpg"
+},
+{
+"w": 960,
+"h": 763,
+"caption": "The pad on a Sega Master System controller.",
+"date": "2011",
+"author": "Evan-Amos",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sega_master_system_d-pad.jpg",
+"file": "dpad-2.jpg"
+}
+],
+"lightgung": [
+{
+"w": 960,
+"h": 462,
+"caption": "The Nintendo Zapper, a light gun for home use.",
+"date": "2016",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Nintendo-Entertainment-System-NES-Zapper-Orange-L.jpg",
+"file": "lightgung.jpg"
+}
+],
+"computervirus": [
+{
+"w": 960,
+"h": 636,
+"caption": "The message a virus left on Macintosh computers in 1988.",
+"date": "1988",
+"author": "Mike Evangelist",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1988-03_Universal_Peace_virus_on_my_Mac.jpg",
+"file": "computervirus.jpg"
+}
+],
+"scsi": [
+{
+"w": 960,
+"h": 717,
+"caption": "An Adaptec disk controller card using SASI, which came before SCSI.",
+"date": "2019",
+"author": "Nixdorf",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Adaptec_ACB-4000A_SASI_card.jpg",
+"file": "scsi.jpg"
+},
+{
+"w": 960,
+"h": 651,
+"caption": "Four kinds of SCSI plug.",
+"date": "2008",
+"author": "Shieldforyoureyes Dave Fischer w:Very-high-density cable interconnect",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Scsi-connectors.jpg",
+"file": "scsi-2.jpg"
+}
+],
+"pccard": [
+{
+"w": 960,
+"h": 375,
+"caption": "PC Cards, including a modem.",
+"date": "2008",
+"author": "Hannes Grobe",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Various_PC_Cards.jpg",
+"file": "pccard.jpg"
+},
+{
+"w": 960,
+"h": 583,
+"caption": "An early PC Card.",
+"date": "2015",
+"author": "NobbiP",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:PCMCIA_R%C3%BCckseite_5038.jpg",
+"file": "pccard-2.jpg"
+}
+],
+"framebuffer": [
+{
+"w": 960,
+"h": 550,
+"caption": "A framebuffer card for a Sun workstation.",
+"date": "2006",
+"author": "Caroline Ford",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sun_sbus_cgsix_framebuffer.jpg",
+"file": "framebuffer.jpg"
+}
+],
+"raytracing": [
+{
+"w": 960,
+"h": 960,
+"caption": "A ray-traced picture of coloured balls.",
+"date": "2008",
+"author": "Tim Babb",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Recursive_raytrace_of_a_sphere.png",
+"file": "raytracing.jpg"
+}
+],
+"speechsynth": [
+{
+"w": 832,
+"h": 1000,
+"caption": "The case for a speech synthesiser used by Stephen Hawking, 1999.",
+"date": "2013",
+"author": "Science Museum London / Science and Society Picture Library",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Computer_and_speech_synthesiser_housing%2C_19_%289663804888%29.jpg",
+"file": "speechsynth.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A kit from Bell for building your own talking circuit.",
+"date": "2006",
+"author": "Andrew Filer from Seattle (ex-Minneapolis)",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Electronic_Vowel_Synthesizer%2C_Bell_System_Science_Experiment_No.3.jpg",
+"file": "speechsynth-2.jpg"
+}
+],
+"regex": [
+{
+"w": 702,
+"h": 1000,
+"caption": "Stephen Kleene, who thought up regular expressions.",
+"date": "1978",
+"author": "Konrad Jacobs, Erlangen, Copyright is MFO",
+"licence": "CC BY-SA 2.0 de",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/de/",
+"page": "https://commons.wikimedia.org/wiki/File:Stephen_Cole_Kleene.jpg",
+"file": "regex.jpg"
+}
+],
+"cctv": [
+{
+"w": 960,
+"h": 780,
+"caption": "Security cameras on the corner of a building.",
+"date": "2008",
+"author": "Hustvedt",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Three_Surveillance_cameras.jpg",
+"file": "cctv.jpg"
+}
+],
+"sampler": [
+{
+"w": 960,
+"h": 716,
+"caption": "An Akai MPC2000 sampler.",
+"date": "2005",
+"author": "Original uploader was Alkivar",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Akai_MPC2000.jpg",
+"file": "sampler.jpg"
+}
+],
+"stopmotion": [
+{
+"w": 960,
+"h": 492,
+"caption": "Pictures from Helena Smith-Dayton's clay films.",
+"date": "1917",
+"author": "Helena Smith-Dayton",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Stills_from_Helena_Smith-Dayton_films_%281917-02_Popular_Science_Monthly_V_90_p._257%29.jpg",
+"file": "stopmotion.jpg"
+},
+{
+"w": 960,
+"h": 737,
+"caption": "A clay chicken from a Finnish television advert.",
+"date": "2006",
+"author": "User Janke on en.wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Claychick.jpg",
+"file": "stopmotion-2.jpg"
+}
+],
+"movieprojector": [
+{
+"w": 960,
+"h": 647,
+"caption": "A 35 mm film projector running.",
+"date": "2008",
+"author": "This photo was taken by Roman Bonnefoy ( Romanceor [parlons-en] ) . Feel free to use my pictures, but please credit me as the author (as required by the license). An email or a message would be welcome. More free-licensed pictures on my french Wikipedia account . My website : www.romanceor.net .",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Projecteur_cin%C3%A9matographique_35mm.jpg",
+"file": "movieprojector.jpg"
+},
+{
+"w": 960,
+"h": 638,
+"caption": "The inside of a film projector, with its parts labelled.",
+"date": "2005",
+"author": "Girolamo Savonarola at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Projmech.jpg",
+"file": "movieprojector-2.jpg"
+}
+],
+"chainpump": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A rope pump in the Science Museum in Milan.",
+"date": "2018",
+"author": "Maproom",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Rope_pump_in_Museo_Nazionale_Scienza_e_Tecnologia_Leonardo_da_Vinci.jpg",
+"file": "chainpump.jpg"
+}
+],
+"waterturbine": [
+{
+"w": 960,
+"h": 840,
+"caption": "The spinning part of a water turbine.",
+"date": "",
+"author": "Audrius Meskauskas",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:WaterTurbineRotor.jpg",
+"file": "waterturbine.jpg"
+},
+{
+"w": 960,
+"h": 842,
+"caption": "Building a turbine at the Grand Coulee Dam.",
+"date": "",
+"author": "U.S. Bureau of Reclamation",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Water_turbine_grandcoulee.jpg",
+"file": "waterturbine-2.jpg"
+}
+],
+"curtainwall": [
+{
+"w": 869,
+"h": 1000,
+"caption": "Oriel Chambers in Liverpool, built in 1864.",
+"date": "2018",
+"author": "Rodhullandemu",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Oriel_Chambers%2C_Liverpool_2018.jpg",
+"file": "curtainwall.jpg"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "16 Cook Street in Liverpool, also by Peter Ellis.",
+"date": "2008",
+"author": "RHaworth",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:16_Cook_Street_256.jpg",
+"file": "curtainwall-2.jpg"
+}
+],
+"gunturret": [
+{
+"w": 960,
+"h": 553,
+"caption": "Captain Cowper Coles's plan for a warship with turrets, 1860.",
+"date": "",
+"author": "Capt Sydney Eardley-Wilmot RN",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Gun_or_Mortar_cask_raft_and_proposed_Cupola_ship.png",
+"file": "gunturret.jpg"
+},
+{
+"w": 960,
+"h": 663,
+"caption": "HMS Captain, a turret ship that capsized in 1870.",
+"date": "",
+"author": "William Frederick Mitchell Alternative names W. F. Mitchell; William Mitchell",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:HMS_captainWilliam_Frederick_Mitchell.jpg",
+"file": "gunturret-2.jpg"
+}
+],
+"cruisemissile": [
+{
+"w": 960,
+"h": 618,
+"caption": "A Tomahawk, a modern cruise missile, on a test flight.",
+"date": "2002",
+"author": "U.S. Navy derivative work: The High Fin Sperm Whale",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Tomahawk_Block_IV_cruise_missile_-crop.jpg",
+"file": "cruisemissile.jpg"
+}
+],
+"cellculture": [
+{
+"w": 960,
+"h": 640,
+"caption": "Cells growing in a tiny dish.",
+"date": "2008",
+"author": "kaibara87",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cell_Culture_in_a_tiny_Petri_dish.jpg",
+"file": "cellculture.jpg"
+},
+{
+"w": 708,
+"h": 1000,
+"caption": "The liquid food that cells are grown in.",
+"date": "2011",
+"author": "Lilly_M",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:DMEM_cell_culture_medium.jpg",
+"file": "cellculture-2.jpg"
+}
+],
+"crystalosc": [
+{
+"w": 960,
+"h": 640,
+"caption": "A quartz crystal for a circuit, in its metal case.",
+"date": "2009",
+"author": "oomlout",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:16MHZ_Crystal.jpg",
+"file": "crystalosc.jpg"
+}
+],
+"flipflop": [
+{
+"w": 675,
+"h": 1000,
+"caption": "Eccles and Jordan's patent drawing.",
+"date": "1918",
+"author": "Eccles and Jordan",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Eccles-Jordan_trigger_circuit_flip-flip_drawings.png",
+"file": "flipflop.jpg"
+}
+],
+"synchrotron": [
+{
+"w": 960,
+"h": 487,
+"caption": "A drawing of the Cosmotron, a synchrotron on Long Island.",
+"date": "",
+"author": "Pearson Scott Foresman",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Cosmotron_%28PSF%29.png",
+"file": "synchrotron.jpg"
+}
+],
+"magnetometer": [
+{
+"w": 750,
+"h": 1000,
+"caption": "NASA's Juno spacecraft, which carries magnetometers to Jupiter.",
+"date": "",
+"author": "Image credit: NASA/JPL-Caltech/LMSS",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Juno_mag_boom3.jpg",
+"file": "magnetometer.jpg"
+},
+{
+"w": 794,
+"h": 1000,
+"caption": "A magnetometer used by surveyors in the United States.",
+"date": "1897",
+"author": "William Bullock Clark",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Coast_and_Geodetic_Survey_Magnetometer_Plate_XV_Fig_1_WBClark_1897.jpg",
+"file": "magnetometer-2.jpg"
+}
+],
+"altazimuth": [
+{
+"w": 594,
+"h": 1000,
+"caption": "Jesse Ramsden's great theodolite, drawn in 1790.",
+"date": "1790",
+"author": "William Roy",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:RamsdenRS_theodolite_of_1787.jpg",
+"file": "altazimuth.jpg"
+},
+{
+"w": 774,
+"h": 1000,
+"caption": "A small theodolite made before 1915.",
+"date": "2020",
+"author": "Colgill",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Troughton_%26_Simms_Theodolite.jpg",
+"file": "altazimuth-2.jpg"
+}
+],
+"rotaryengine": [
+{
+"w": 960,
+"h": 720,
+"caption": "Félix Millet's motorcycle, with its engine inside the back wheel.",
+"date": "",
+"author": "Gérard Delafond",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Felix_Millet.jpg",
+"file": "rotaryengine.jpg"
+},
+{
+"w": 960,
+"h": 975,
+"caption": "A Le Rhône aircraft engine, built in Japan in 1922.",
+"date": "2004",
+"author": "Paul Richter",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Le_Rhone_9C.jpg",
+"file": "rotaryengine-2.jpg"
+}
+],
+"stagedcomb": [
+{
+"w": 960,
+"h": 378,
+"caption": "Testing a preburner for SpaceX's Raptor rocket engine.",
+"date": "2015",
+"author": "NASA/Stennis Space Center",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:SpaceX%27s_Raptor_oxygen_preburner_testing_at_Stennis_%282015%29.jpg",
+"file": "stagedcomb.jpg"
+}
+],
+"fibreglass": [
+{
+"w": 960,
+"h": 906,
+"caption": "Glass beads, cut fibres and woven glass cloth.",
+"date": "2009",
+"author": "Cjp24",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Glass_reinforcements.jpg",
+"file": "fibreglass.jpg"
+}
+],
+"gasturbine": [
+{
+"w": 904,
+"h": 1000,
+"caption": "John Barber's gas turbine, from his patent.",
+"date": "1791",
+"author": "John Barber himself",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:John_Barber%27s_gas_turbine.jpg",
+"file": "gasturbine.jpg"
+},
+{
+"w": 960,
+"h": 635,
+"caption": "An Olympus gas turbine made for ships.",
+"date": "2024",
+"author": "Billy McCrorie",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Olympus_Marine_Gas_Turbine_-_geograph.org.uk_-_7879345.jpg",
+"file": "gasturbine-2.jpg"
+}
+],
+"silicone": [
+{
+"w": 960,
+"h": 760,
+"caption": "Silicone sealant squeezed from a tube.",
+"date": "2007",
+"author": "Achim Hering",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Caulking.jpg",
+"file": "silicone.jpg"
+},
+{
+"w": 960,
+"h": 540,
+"caption": "A bendy silicone chessboard.",
+"date": "2017",
+"author": "Jv2080",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Silicone_Chessboard_Folded.jpg",
+"file": "silicone-2.jpg"
+}
+],
+"suez": [
+{
+"w": 660,
+"h": 1000,
+"caption": "The southern end of the canal, seen from the space station.",
+"date": "2007",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Iss016e019375.jpg",
+"file": "suez.jpg"
+}
+],
+"adaptiveoptics": [
+{
+"w": 960,
+"h": 871,
+"caption": "A laser makes a false star for a telescope in Chile to steer by.",
+"date": "2010",
+"author": "ESO/ Yuri Beletsky ( ybialets at eso.org )",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Laser_Towards_Milky_Ways_Centre.jpg",
+"file": "adaptiveoptics.jpg"
+},
+{
+"w": 960,
+"h": 762,
+"caption": "A bendable mirror only 2 millimetres thick.",
+"date": "2014",
+"author": "ESO",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Second_adaptive_thin_shell_mirror_delivered_to_ESO.jpg",
+"file": "adaptiveoptics-2.jpg"
+}
+],
+"trackpad": [
+{
+"w": 960,
+"h": 720,
+"caption": "The trackpad on a 2015 MacBook.",
+"date": "2020",
+"author": "Juancarlovieri",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Macbook_touchpad.jpg",
+"file": "trackpad.jpg"
+},
+{
+"w": 960,
+"h": 721,
+"caption": "The tiny trackpad on a BlackBerry phone.",
+"date": "",
+"author": "Balanarahul",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Curve8520TrackPad.jpg",
+"file": "trackpad-2.jpg"
+}
+],
+"fpga": [
+{
+"w": 960,
+"h": 986,
+"caption": "A Xilinx chip under the microscope.",
+"date": "2024",
+"author": "BGcrain03",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Xilinx_Spartan_FPGA_die_shot.jpg",
+"file": "fpga.jpg"
+}
+],
+"manualtrans": [
+{
+"w": 960,
+"h": 720,
+"caption": "A gearbox from a 1998 Ford pickup.",
+"date": "2014",
+"author": "J.C. Fields ( Talk ) ( Uploads )",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:M5OD_transmission.jpg",
+"file": "manualtrans.jpg"
+}
+],
+"drumbrake": [
+{
+"w": 960,
+"h": 720,
+"caption": "A drum brake on a motorcycle wheel.",
+"date": "2011",
+"author": "Centovalli",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:W800_drum_brake.jpg",
+"file": "drumbrake.jpg"
+},
+{
+"w": 960,
+"h": 768,
+"caption": "The back plate of a drum brake.",
+"date": "2011",
+"author": "Nimal Kumar",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Backplate.jpg",
+"file": "drumbrake-2.jpg"
+}
+],
+"differentialgear": [
+{
+"w": 733,
+"h": 1000,
+"caption": "Onésiphore Pecqueur's differential.",
+"date": "1827",
+"author": "Onésiphore Pecqueur",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Pecqueur_Differential_1827.jpg",
+"file": "differentialgear.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A modern differential, cut open.",
+"date": "2004",
+"author": "Aconcagua",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:BAUMA_2004_ZF_Differentialgetriebe.jpg",
+"file": "differentialgear-2.jpg"
+}
+],
+"fuelinjection": [
+{
+"w": 960,
+"h": 720,
+"caption": "A BMW engine cut open to show the injector.",
+"date": "2006",
+"author": "Ton1~commonswiki",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:PetrolDirectInjectionBMW.JPG",
+"file": "fuelinjection.jpg"
+},
+{
+"w": 960,
+"h": 641,
+"caption": "The engine of an Antoinette aeroplane of 1909.",
+"date": "2009",
+"author": "Pline",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Moteur_de_l_Antoinette_VII_Musee_du_Bourget_P1010360.JPG",
+"file": "fuelinjection-2.jpg"
+}
+],
+"thermistor": [
+{
+"w": 960,
+"h": 866,
+"caption": "A small thermistor on two wires.",
+"date": "2005",
+"author": "Ansgar Hellwig",
+"licence": "CC BY-SA 2.0 de",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/de/",
+"page": "https://commons.wikimedia.org/wiki/File:NTC_bead.jpg",
+"file": "thermistor.jpg"
+}
+],
+"fordflathead": [
+{
+"w": 960,
+"h": 720,
+"caption": "A flathead V8 in a 1937 Ford.",
+"date": "2006",
+"author": "Stephen Foskett (Wikipedia User: sfoskett )",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1937_Ford_coupe_engine.JPG",
+"file": "fordflathead.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "A Ford flathead V8, fitted with later parts for more speed.",
+"date": "2014",
+"author": "LarryStevens",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:FordFlathead_hop-up.JPG",
+"file": "fordflathead-2.jpg"
+}
+],
+"autotrans": [
+{
+"w": 960,
+"h": 717,
+"caption": "An automatic gearbox, cut open.",
+"date": "2009",
+"author": "Silverxxx",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Automatic_transmission_cut.jpg",
+"file": "autotrans.jpg"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "The lever in an automatic car: park, reverse, neutral, drive.",
+"date": "2007",
+"author": "Krzysztof Maria Różański, ( Upior polnocy )",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ford_Escort_1.9_1992-autotrans.jpg",
+"file": "autotrans-2.jpg"
+}
+],
+"jurassicpark": [
+{
+"w": 960,
+"h": 643,
+"caption": "One of the film's jeeps on show.",
+"date": "2011",
+"author": "rebelcan",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Jeep_Wrangler_Jurassic_Park.jpg",
+"file": "jurassicpark.jpg"
+},
+{
+"w": 861,
+"h": 1000,
+"caption": "Steven Spielberg, who directed the film, at Venice in 1993.",
+"date": "1993",
+"author": "GianAngelo Pistoia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Steven_Spielberg_portrait.jpg",
+"file": "jurassicpark-2.jpg"
+}
+],
+"tnt": [
+{
+"w": 794,
+"h": 1000,
+"caption": "TNT melting. It melts well before it would explode.",
+"date": "2013",
+"author": "Daniel Grohmann",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:T%C3%A1n%C3%AD_TNT_p%C5%99i_81_%C2%B0C.JPG",
+"file": "tnt.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Lumps of TNT in a glass dish.",
+"date": "2013",
+"author": "Daniel Grohmann",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Trinitrotoluen.JPG",
+"file": "tnt-2.jpg"
+}
 ]
 };
