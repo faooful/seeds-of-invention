@@ -18808,6 +18808,874 @@ window.MORE={
 "Commons"
 ]
 ],
+"sofia": [
+[
+"Wikidata record Q261229",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q261229",
+"Wikidata"
+],
+[
+"Stratospheric Observatory for Infrared Astronomy",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Stratospheric_Observatory_for_Infrared_Astronomy",
+"Commons"
+]
+],
+"spacelab": [
+[
+"Wikidata record Q166008",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q166008",
+"Wikidata"
+],
+[
+"Spacelab",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Spacelab",
+"Commons"
+]
+],
+"waccorporal": [
+[
+"Wikidata record Q27345",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q27345",
+"Wikidata"
+],
+[
+"WAC Corporal",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:WAC_Corporal",
+"Commons"
+]
+],
+"bumper": [
+[
+"Wikidata record Q27382",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q27382",
+"Wikidata"
+],
+[
+"Bumper Project",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Bumper_Project",
+"Commons"
+]
+],
+"mw18014": [
+[
+"Wikidata record Q21187528",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q21187528",
+"Wikidata"
+]
+],
+"atlantis": [
+[
+"Wikidata record Q54381",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q54381",
+"Wikidata"
+],
+[
+"Space Shuttle Atlantis",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Space_Shuttle_Atlantis",
+"Commons"
+]
+],
+"ariane6": [
+[
+"Wikidata record Q15720682",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q15720682",
+"Wikidata"
+],
+[
+"Ariane 6",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Ariane_6",
+"Commons"
+]
+],
+"yutu": [
+[
+"Wikidata record Q15273284",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q15273284",
+"Wikidata"
+],
+[
+"Yutu 1",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Yutu_1",
+"Commons"
+]
+],
+"teslasemi": [
+[
+"Wikidata record Q40008974",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q40008974",
+"Wikidata"
+],
+[
+"Tesla Semi",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Tesla_Semi",
+"Commons"
+]
+],
+"supercharger": [
+[
+"Wikidata record Q17089620",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q17089620",
+"Wikidata"
+],
+[
+"Tesla Supercharger",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Tesla_Supercharger",
+"Commons"
+]
+],
+"citroenh": [
+[
+"Wikidata record Q1093703",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1093703",
+"Wikidata"
+],
+[
+"Citroën HY",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Citro%C3%ABn_HY",
+"Commons"
+]
+],
+"bloodhound": [
+[
+"Wikidata record Q885217",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q885217",
+"Wikidata"
+],
+[
+"Bloodhound SSC",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Bloodhound_SSC",
+"Commons"
+]
+],
+"santajusta": [
+[
+"Wikidata record Q168001",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q168001",
+"Wikidata"
+],
+[
+"Elevador de Santa Justa",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Elevador_de_Santa_Justa",
+"Commons"
+]
+],
+"hammetschwand": [
+[
+"Wikidata record Q1573891",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1573891",
+"Wikidata"
+],
+[
+"Hammetschwandlift",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Hammetschwandlift",
+"Commons"
+]
+],
+"mulberry": [
+[
+"Wikidata record Q426875",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q426875",
+"Wikidata"
+],
+[
+"Mulberry harbours",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Mulberry_harbours",
+"Commons"
+]
+],
+"pluto": [
+[
+"Wikidata record Q966383",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q966383",
+"Wikidata"
+],
+[
+"Operation Pluto",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Operation_Pluto",
+"Commons"
+]
+],
+"ddtank": [
+[
+"Wikidata record Q703405",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q703405",
+"Wikidata"
+],
+[
+"DD tank",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:DD_tank",
+"Commons"
+]
+],
+"littlewillie": [
+[
+"Wikidata record Q943358",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q943358",
+"Wikidata"
+],
+[
+"Little Willie",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Little_Willie",
+"Commons"
+]
+],
+"ft17": [
+[
+"Wikidata record Q207734",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q207734",
+"Wikidata"
+],
+[
+"Renault FT",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Renault_FT",
+"Commons"
+]
+],
+"t34": [
+[
+"Wikidata record Q172233",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q172233",
+"Wikidata"
+],
+[
+"T-34 tanks",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:T-34_tanks",
+"Commons"
+]
+],
+"sherman": [
+[
+"Wikidata record Q191643",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q191643",
+"Wikidata"
+],
+[
+"M4 Sherman",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:M4_Sherman",
+"Commons"
+]
+],
+"bouncingbomb": [
+[
+"Wikidata record Q583515",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q583515",
+"Wikidata"
+],
+[
+"Bouncing bombs",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Bouncing_bombs",
+"Commons"
+]
+],
+"chainhome": [
+[
+"Wikidata record Q1059083",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1059083",
+"Wikidata"
+],
+[
+"Chain Home radars",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Chain_Home_radars",
+"Commons"
+]
+],
+"h2s": [
+[
+"Wikidata record Q521916",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q521916",
+"Wikidata"
+],
+[
+"H2S radar",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:H2S_radar",
+"Commons"
+]
+],
+"oboe": [
+[
+"Wikidata record Q1760015",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1760015",
+"Wikidata"
+]
+],
+"geenav": [
+[
+"Wikidata record Q1485121",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1485121",
+"Wikidata"
+],
+[
+"Gee (navigation)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Gee_%28navigation%29",
+"Commons"
+]
+],
+"proximityfuze": [
+[
+"Wikidata record Q333133",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q333133",
+"Wikidata"
+]
+],
+"he280": [
+[
+"Wikidata record Q698685",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q698685",
+"Wikidata"
+],
+[
+"Heinkel He 280",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Heinkel_He_280",
+"Commons"
+]
+],
+"jetliner": [
+[
+"Wikidata record Q218077",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q218077",
+"Wikidata"
+],
+[
+"Avro Canada C102 Jetliner",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Avro_Canada_C102_Jetliner",
+"Commons"
+]
+],
+"fd2": [
+[
+"Wikidata record Q1393143",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1393143",
+"Wikidata"
+],
+[
+"Fairey Delta 2",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Fairey_Delta_2",
+"Commons"
+]
+],
+"xv15": [
+[
+"Wikidata record Q815751",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q815751",
+"Wikidata"
+],
+[
+"Bell XV-15",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Bell_XV-15",
+"Commons"
+]
+],
+"gossamerpenguin": [
+[
+"Wikidata record Q5587472",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5587472",
+"Wikidata"
+],
+[
+"Gossamer Penguin",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Gossamer_Penguin",
+"Commons"
+]
+],
+"solarchallenger": [
+[
+"Wikidata record Q3605983",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3605983",
+"Wikidata"
+],
+[
+"Solar Challenger",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Solar_Challenger",
+"Commons"
+]
+],
+"daedalus": [
+[
+"Wikidata record Q1157053",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1157053",
+"Wikidata"
+],
+[
+"MIT Daedalus",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:MIT_Daedalus",
+"Commons"
+]
+],
+"micral": [
+[
+"Wikidata record Q3082403",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3082403",
+"Wikidata"
+],
+[
+"Micral",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Micral",
+"Commons"
+]
+],
+"datapoint2200": [
+[
+"Wikidata record Q1172276",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1172276",
+"Wikidata"
+],
+[
+"Datapoint 2200",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Datapoint_2200",
+"Commons"
+]
+],
+"kim1": [
+[
+"Wikidata record Q151863",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q151863",
+"Wikidata"
+],
+[
+"KIM-1",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:KIM-1",
+"Commons"
+]
+],
+"commodorepet": [
+[
+"Wikidata record Q946661",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q946661",
+"Wikidata"
+],
+[
+"Commodore PET",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Commodore_PET",
+"Commons"
+]
+],
+"bellx2": [
+[
+"Wikidata record Q81651",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q81651",
+"Wikidata"
+],
+[
+"Bell X-2",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Bell_X-2",
+"Commons"
+]
+],
+"damocles": [
+[
+"Wikidata record Q7767749",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7767749",
+"Wikidata"
+]
+],
+"powerglove": [
+[
+"Wikidata record Q1326011",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1326011",
+"Wikidata"
+],
+[
+"Power Glove",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Power_Glove",
+"Commons"
+]
+],
+"kinect": [
+[
+"Wikidata record Q474334",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q474334",
+"Wikidata"
+],
+[
+"Kinect",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Kinect",
+"Commons"
+]
+],
+"gbcolor": [
+[
+"Wikidata record Q203992",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q203992",
+"Wikidata"
+],
+[
+"Game Boy Color",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Game_Boy_Color",
+"Commons"
+]
+],
+"nintendods": [
+[
+"Wikidata record Q170323",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q170323",
+"Wikidata"
+],
+[
+"Nintendo DS",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Nintendo_DS",
+"Commons"
+]
+],
+"nintendoswitch": [
+[
+"Wikidata record Q19610114",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q19610114",
+"Wikidata"
+],
+[
+"Nintendo Switch",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Nintendo_Switch",
+"Commons"
+]
+],
+"dreamcast": [
+[
+"Wikidata record Q184198",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q184198",
+"Wikidata"
+],
+[
+"Sega Dreamcast",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Sega_Dreamcast",
+"Commons"
+]
+],
+"channelf": [
+[
+"Wikidata record Q1053294",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1053294",
+"Wikidata"
+],
+[
+"Fairchild Channel F",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Fairchild_Channel_F",
+"Commons"
+]
+],
+"computerspace": [
+[
+"Wikidata record Q1122324",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1122324",
+"Wikidata"
+],
+[
+"Computer Space",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Computer_Space",
+"Commons"
+]
+],
+"galaxygame": [
+[
+"Wikidata record Q386386",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q386386",
+"Wikidata"
+],
+[
+"Galaxy Game",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Galaxy_Game",
+"Commons"
+]
+],
+"alphazero": [
+[
+"Wikidata record Q44860007",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q44860007",
+"Wikidata"
+]
+],
+"frontier": [
+[
+"Wikidata record Q55231581",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q55231581",
+"Wikidata"
+],
+[
+"Frontier (supercomputer)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Frontier_%28supercomputer%29",
+"Commons"
+]
+],
+"cray2": [
+[
+"Wikidata record Q1139175",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1139175",
+"Wikidata"
+],
+[
+"Cray-2",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Cray-2",
+"Commons"
+]
+],
+"craymp": [
+[
+"Wikidata record Q266882",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q266882",
+"Wikidata"
+],
+[
+"Cray X-MP",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Cray_X-MP",
+"Commons"
+]
+],
+"stretch": [
+[
+"Wikidata record Q984038",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q984038",
+"Wikidata"
+],
+[
+"IBM 7030",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:IBM_7030",
+"Commons"
+]
+],
+"z1": [
+[
+"Wikidata record Q230810",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q230810",
+"Wikidata"
+],
+[
+"Zuse Z1",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Zuse_Z1",
+"Commons"
+]
+],
+"elektro": [
+[
+"Wikidata record Q1112027",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1112027",
+"Wikidata"
+]
+],
+"stanfordarm": [
+[
+"Wikidata record Q55080184",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q55080184",
+"Wikidata"
+]
+],
+"amazonecho": [
+[
+"Wikidata record Q18511815",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q18511815",
+"Wikidata"
+],
+[
+"Amazon Echo",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Amazon_Echo",
+"Commons"
+]
+],
+"visionpro": [
+[
+"Wikidata record Q117715451",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q117715451",
+"Wikidata"
+],
+[
+"Apple Vision Pro",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Apple_Vision_Pro",
+"Commons"
+]
+],
+"virtualboy": [
+[
+"Wikidata record Q164651",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q164651",
+"Wikidata"
+],
+[
+"Virtual Boy",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Virtual_Boy",
+"Commons"
+]
+],
+"atarist": [
+[
+"Wikidata record Q627302",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q627302",
+"Wikidata"
+],
+[
+"Atari ST",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Atari_ST",
+"Commons"
+]
+],
+"archimedespc": [
+[
+"Wikidata record Q41357",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q41357",
+"Wikidata"
+],
+[
+"Acorn Archimedes",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Acorn_Archimedes",
+"Commons"
+]
+],
+"nokia1011": [
+[
+"Wikidata record Q840441",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q840441",
+"Wikidata"
+],
+[
+"Nokia 1011",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Nokia_1011",
+"Commons"
+]
+],
+"nokia9000": [
+[
+"Wikidata record Q3505209",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3505209",
+"Wikidata"
+],
+[
+"Nokia 9000 Communicator",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Nokia_9000_Communicator",
+"Commons"
+]
+],
+"powerbook": [
+[
+"Wikidata record Q621317",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q621317",
+"Wikidata"
+],
+[
+"PowerBook",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:PowerBook",
+"Commons"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
