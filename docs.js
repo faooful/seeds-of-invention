@@ -17558,6 +17558,600 @@ window.MORE={
 "Commons"
 ]
 ],
+"eiffeltower": [
+[
+"Wikidata record Q243",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q243",
+"Wikidata"
+],
+[
+"Eiffel Tower",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Eiffel_Tower",
+"Commons"
+]
+],
+"crystalpalace": [
+[
+"Wikidata record Q202902",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q202902",
+"Wikidata"
+],
+[
+"Crystal Palace (building)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Crystal_Palace_%28building%29",
+"Commons"
+]
+],
+"sydneyopera": [
+[
+"Wikidata record Q45178",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q45178",
+"Wikidata"
+],
+[
+"Sydney Opera House",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Sydney_Opera_House",
+"Commons"
+]
+],
+"willistower": [
+[
+"Wikidata record Q29294",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q29294",
+"Wikidata"
+],
+[
+"Willis Tower",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Willis_Tower",
+"Commons"
+]
+],
+"chryslerbuilding": [
+[
+"Wikidata record Q11274",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11274",
+"Wikidata"
+],
+[
+"Chrysler Building",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Chrysler_Building",
+"Commons"
+]
+],
+"flatiron": [
+[
+"Wikidata record Q220728",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q220728",
+"Wikidata"
+],
+[
+"Flatiron Building (New York City)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Flatiron_Building_%28New_York_City%29",
+"Commons"
+]
+],
+"monadnock": [
+[
+"Wikidata record Q1199833",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1199833",
+"Wikidata"
+],
+[
+"Monadnock Building, Chicago",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Monadnock_Building%2C_Chicago",
+"Commons"
+]
+],
+"wainwright": [
+[
+"Wikidata record Q1143548",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1143548",
+"Wikidata"
+],
+[
+"Wainwright Building",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Wainwright_Building",
+"Commons"
+]
+],
+"ingalls": [
+[
+"Wikidata record Q14690693",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q14690693",
+"Wikidata"
+],
+[
+"Ingalls Building",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Ingalls_Building",
+"Commons"
+]
+],
+"petronas": [
+[
+"Wikidata record Q83063",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q83063",
+"Wikidata"
+],
+[
+"Petronas Towers",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Petronas_Towers",
+"Commons"
+]
+],
+"taipei101": [
+[
+"Wikidata record Q83101",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q83101",
+"Wikidata"
+],
+[
+"Taipei 101",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Taipei_101",
+"Commons"
+]
+],
+"colosseum": [
+[
+"Wikidata record Q10285",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q10285",
+"Wikidata"
+],
+[
+"Colosseum",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Colosseum",
+"Commons"
+]
+],
+"fallingwater": [
+[
+"Wikidata record Q463179",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q463179",
+"Wikidata"
+],
+[
+"Fallingwater",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Fallingwater",
+"Commons"
+]
+],
+"habitat67": [
+[
+"Wikidata record Q1032248",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1032248",
+"Wikidata"
+],
+[
+"Habitat 67",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Habitat_67",
+"Commons"
+]
+],
+"astrodome": [
+[
+"Wikidata record Q1025406",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1025406",
+"Wikidata"
+],
+[
+"Astrodome",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Astrodome",
+"Commons"
+]
+],
+"oldbess": [
+[
+"Wikidata record Q7083463",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7083463",
+"Wikidata"
+],
+[
+"Old Bess (beam engine)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Old_Bess_%28beam_engine%29",
+"Commons"
+]
+],
+"smethwick": [
+[
+"Wikidata record Q7544485",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7544485",
+"Wikidata"
+],
+[
+"Smethwick Engine",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Smethwick_Engine",
+"Commons"
+]
+],
+"whitbreadengine": [
+[
+"Wikidata record Q4949765",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4949765",
+"Wikidata"
+],
+[
+"Boulton and Watt steam engine (Powerhouse Museum)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Boulton_and_Watt_steam_engine_%28Powerhouse_Museum%29",
+"Commons"
+]
+],
+"albionmills": [
+[
+"Wikidata record Q18204979",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q18204979",
+"Wikidata"
+]
+],
+"edgarthomson": [
+[
+"Wikidata record Q5337490",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5337490",
+"Wikidata"
+],
+[
+"Edgar Thomson Steel Works",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Edgar_Thomson_Steel_Works",
+"Commons"
+]
+],
+"highlandpark": [
+[
+"Wikidata record Q5758972",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5758972",
+"Wikidata"
+],
+[
+"Highland Park Ford Plant",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Highland_Park_Ford_Plant",
+"Commons"
+]
+],
+"giganevada": [
+[
+"Wikidata record Q17182894",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q17182894",
+"Wikidata"
+],
+[
+"Tesla Gigafactory 1",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Tesla_Gigafactory_1",
+"Commons"
+]
+],
+"menlopark": [
+[
+"Wikidata record Q20657326",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q20657326",
+"Wikidata"
+]
+],
+"smithputnam": [
+[
+"Wikidata record Q7544927",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7544927",
+"Wikidata"
+]
+],
+"hornsea": [
+[
+"Wikidata record Q23013079",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q23013079",
+"Wikidata"
+],
+[
+"Hornsea Wind Farm",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Hornsea_Wind_Farm",
+"Commons"
+]
+],
+"superphenix": [
+[
+"Wikidata record Q1739389",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1739389",
+"Wikidata"
+],
+[
+"Superphenix",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Superphenix",
+"Commons"
+]
+],
+"chernobyl": [
+[
+"Wikidata record Q215419",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q215419",
+"Wikidata"
+],
+[
+"Chernobyl Nuclear Power Plant",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Chernobyl_Nuclear_Power_Plant",
+"Commons"
+]
+],
+"fukushima": [
+[
+"Wikidata record Q114295",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q114295",
+"Wikidata"
+],
+[
+"Fukushima I Nuclear Power Plant",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Fukushima_I_Nuclear_Power_Plant",
+"Commons"
+]
+],
+"crossness": [
+[
+"Wikidata record Q5188737",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5188737",
+"Wikidata"
+],
+[
+"Crossness Pumping Station",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Crossness_Pumping_Station",
+"Commons"
+]
+],
+"brigham": [
+[
+"Wikidata record Q2900977",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2900977",
+"Wikidata"
+],
+[
+"Brigham and Women's Hospital",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Brigham_and_Women%27s_Hospital",
+"Commons"
+]
+],
+"heartscontent": [
+[
+"Wikidata record Q46285865",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q46285865",
+"Wikidata"
+],
+[
+"Heart's Content Cable Station",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Heart%27s_Content_Cable_Station",
+"Commons"
+]
+],
+"csfaraday": [
+[
+"Wikidata record Q1396125",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1396125",
+"Wikidata"
+],
+[
+"Faraday (ship, 1874)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Faraday_%28ship%2C_1874%29",
+"Commons"
+]
+],
+"clifden": [
+[
+"Wikidata record Q1024913",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1024913",
+"Wikidata"
+],
+[
+"Clifden",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Clifden",
+"Commons"
+]
+],
+"naa": [
+[
+"Wikidata record Q30612868",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q30612868",
+"Wikidata"
+]
+],
+"pneumaticmail": [
+[
+"Wikidata record Q16983616",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q16983616",
+"Wikidata"
+]
+],
+"marea": [
+[
+"Wikidata record Q24254372",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q24254372",
+"Wikidata"
+]
+],
+"voyagerrecord": [
+[
+"Wikidata record Q156315",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q156315",
+"Wikidata"
+],
+[
+"Voyager Golden Record",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Voyager_Golden_Record",
+"Commons"
+]
+],
+"hasselblad": [
+[
+"Wikidata record Q64545",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q64545",
+"Wikidata"
+],
+[
+"Hasselblad",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Hasselblad",
+"Commons"
+]
+],
+"quicktake": [
+[
+"Wikidata record Q621335",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q621335",
+"Wikidata"
+],
+[
+"Apple QuickTake",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Apple_QuickTake",
+"Commons"
+]
+],
+"wd40": [
+[
+"Wikidata record Q898762",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q898762",
+"Wikidata"
+],
+[
+"WD-40",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:WD-40",
+"Commons"
+]
+],
+"chikinramen": [
+[
+"Wikidata record Q11172466",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11172466",
+"Wikidata"
+],
+[
+"Nissin Chicken Ramen",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Nissin_Chicken_Ramen",
+"Commons"
+]
+],
+"cupnoodles": [
+[
+"Wikidata record Q1143401",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1143401",
+"Wikidata"
+],
+[
+"Nissin Cup Noodle",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Nissin_Cup_Noodle",
+"Commons"
+]
+],
+"toblerone": [
+[
+"Wikidata record Q215707",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q215707",
+"Wikidata"
+],
+[
+"Toblerone (chocolate bar)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Toblerone_%28chocolate_bar%29",
+"Commons"
+]
+],
+"kitkat": [
+[
+"Wikidata record Q367251",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q367251",
+"Wikidata"
+],
+[
+"Kit Kat",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Kit_Kat",
+"Commons"
+]
+],
+"impossibleburger": [
+[
+"Wikidata record Q21515382",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q21515382",
+"Wikidata"
+],
+[
+"Impossible Foods",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Impossible_Foods",
+"Commons"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

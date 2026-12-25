@@ -19106,5 +19106,808 @@ window.PHOTOS={
 "page": "https://commons.wikimedia.org/wiki/File:Gokstadskipet1.jpg",
 "file": "gokstad.jpg"
 }
+],
+"eiffeltower": [
+{
+"w": 600,
+"h": 1000,
+"caption": "The Eiffel Tower.",
+"date": "1 June 2009",
+"author": "Benh LIEU SONG",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg",
+"file": "eiffeltower.jpg"
+},
+{
+"w": 691,
+"h": 1000,
+"caption": "Koechlin and Nouguier's first drawing of the tower, with other monuments beside it for scale.",
+"date": "1884",
+"author": "Maurice Koechlin, Émile Nouguier",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Maurice_koechlin_pylone.jpg",
+"file": "eiffeltower-2.jpg"
+}
+],
+"crystalpalace": [
+{
+"w": 960,
+"h": 730,
+"caption": "The palace after it was rebuilt in south London.",
+"date": "1854",
+"author": "Philip Henry Delamotte",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Crystal_Palace_General_view_from_Water_Temple.jpg",
+"file": "crystalpalace.jpg"
+},
+{
+"w": 960,
+"h": 636,
+"caption": "A print of the building in Hyde Park during the Great Exhibition.",
+"date": "1851",
+"author": "Read & Co. Engravers & Printers",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:The_Crystal_Palace_in_Hyde_Park_for_Grand_International_Exhibition_of_1851.jpg",
+"file": "crystalpalace-2.jpg"
+}
+],
+"sydneyopera": [
+{
+"w": 960,
+"h": 640,
+"caption": "The Sydney Opera House from the water.",
+"date": "19 July 2005",
+"author": "Matthew Field",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sydney_opera_house_side_view.jpg",
+"file": "sydneyopera.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The Concert Hall during a performance of Verdi's Requiem.",
+"date": "11 August 2017",
+"author": "BennyG3255",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Interior_of_Sydney_Opera_House_Concert_Hall_during_performance.jpg",
+"file": "sydneyopera-2.jpg"
+}
+],
+"willistower": [
+{
+"w": 750,
+"h": 1000,
+"caption": "The Willis Tower in Chicago.",
+"date": "14 June 2024",
+"author": "w_lemay",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sears_Tower%2C_Wacker_Drive_and_Jackson_Boulevard%2C_Chicago%2C_IL_-_54189600901.jpg",
+"file": "willistower.jpg"
+},
+{
+"w": 648,
+"h": 1000,
+"caption": "The tower shortly before it was finished.",
+"date": "",
+"author": "Steveboerger",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sears_Willis_Tower.jpg",
+"file": "willistower-2.jpg"
+}
+],
+"chryslerbuilding": [
+{
+"w": 339,
+"h": 1000,
+"caption": "The Chrysler Building.",
+"date": "",
+"author": "David Shankbone, edited by Overand",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Chrysler_Building_by_David_Shankbone_Retouched.jpg",
+"file": "chryslerbuilding.jpg"
+}
+],
+"flatiron": [
+{
+"w": 528,
+"h": 1000,
+"caption": "The Flatiron Building from above.",
+"date": "9 January 2010",
+"author": "Imelenchon",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Edificio_Fuller_%28Flatiron%29_en_2010_desde_el_Empire_State_crop_boxin.jpg",
+"file": "flatiron.jpg"
+}
+],
+"monadnock": [
+{
+"w": 650,
+"h": 1000,
+"caption": "The Monadnock Building.",
+"date": "30 December 2005",
+"author": "David K. Staub",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Monadnock.jpg",
+"file": "monadnock.jpg"
+},
+{
+"w": 922,
+"h": 1000,
+"caption": "One of its aluminium staircases.",
+"date": "1893",
+"author": "Winslow Brothers",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Monadnock_Aluminum_Staircase_1893.JPG",
+"file": "monadnock-2.jpg"
+}
+],
+"wainwright": [
+{
+"w": 750,
+"h": 1000,
+"caption": "The Wainwright Building.",
+"date": "23 March 2023",
+"author": "w_lemay",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Wainwright_Building%2C_7th_Street_and_Chestnut_Street%2C_St._Louis%2C_MO_-_53051647915.jpg",
+"file": "wainwright.jpg"
+}
+],
+"ingalls": [
+{
+"w": 960,
+"h": 720,
+"caption": "A former bank vault inside the Ingalls Building.",
+"date": "21 October 2021",
+"author": "Antony-22",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ingalls_Building_2021a.jpg",
+"file": "ingalls.jpg"
+}
+],
+"petronas": [
+{
+"w": 562,
+"h": 1000,
+"caption": "The Petronas Towers at dusk.",
+"date": "December 2019",
+"author": "James Kerwin from Tbilisi",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:The_Twins_SE_Asia_2019_%2849171985716%29_%28cropped%29_2.jpg",
+"file": "petronas.jpg"
+}
+],
+"taipei101": [
+{
+"w": 499,
+"h": 1000,
+"caption": "Taipei 101 from Elephant Mountain.",
+"date": "27 September 2026",
+"author": "Sinsyuan",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Taipei_101_from_Xiangshan_20260927_%28cropped%29.jpg",
+"file": "taipei101.jpg"
+},
+{
+"w": 960,
+"h": 638,
+"caption": "The 660-tonne ball that steadies the tower.",
+"date": "2 June 2010",
+"author": "Armand du Plessis",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Taipei_101_Tuned_Mass_Damper_2010.jpg",
+"file": "taipei101-2.jpg"
+}
+],
+"colosseum": [
+{
+"w": 960,
+"h": 673,
+"caption": "The Colosseum.",
+"date": "2020",
+"author": "FeaturedPics",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
+"file": "colosseum.jpg"
+},
+{
+"w": 960,
+"h": 959,
+"caption": "A coin of the emperor Titus celebrating the opening of the Colosseum.",
+"date": "80 CE",
+"author": "Rc 13",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Colosseum_Ses_Titus_80AD.JPG",
+"file": "colosseum-2.jpg"
+}
+],
+"fallingwater": [
+{
+"w": 960,
+"h": 630,
+"caption": "Fallingwater above its waterfall.",
+"date": "5 March 2017",
+"author": "lachrimae72",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fallingwater3.jpg",
+"file": "fallingwater.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "The terraces from the side.",
+"date": "",
+"author": "R london",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Falling_water_-_panoramio_%281%29.jpg",
+"file": "fallingwater-2.jpg"
+}
+],
+"habitat67": [
+{
+"w": 960,
+"h": 788,
+"caption": "Habitat 67 from the ground.",
+"date": "19 May 2019",
+"author": "Dllu",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Habitat_67_2019_dllu_01.jpg",
+"file": "habitat67.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "Habitat 67.",
+"date": "8 August 2017",
+"author": "Thomas Ledl",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Habitat_67%2C_southwest_view.jpg",
+"file": "habitat67-2.jpg"
+}
+],
+"astrodome": [
+{
+"w": 960,
+"h": 540,
+"caption": "The Astrodome.",
+"date": "January 2014",
+"author": "EricEnfermero",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Reliant_Astrodome_in_January_2014.jpg",
+"file": "astrodome.jpg"
+}
+],
+"oldbess": [
+{
+"w": 960,
+"h": 725,
+"caption": "Old Bess in the Science Museum, London.",
+"date": "May 2015",
+"author": "Geni",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Old_bess_beam_engine_may_2015.JPG",
+"file": "oldbess.jpg"
+}
+],
+"smethwick": [
+{
+"w": 667,
+"h": 1000,
+"caption": "The Smethwick Engine at Thinktank, Birmingham.",
+"date": "14 February 2014",
+"author": "IMechE1",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Smethwick_Engine_at_ThinkTank_Museum.jpg",
+"file": "smethwick.jpg"
+}
+],
+"whitbreadengine": [
+{
+"w": 960,
+"h": 643,
+"caption": "The Whitbread Engine in the Powerhouse Museum, Sydney.",
+"date": "2014",
+"author": "David Maciulaitis from Auckland, New Zealand",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Boulton_%26_Watt_steam_engine%2C_Sydney_Powerhouse_Museum%2C_2014_%2815240699214%29.jpg",
+"file": "whitbreadengine.jpg"
+}
+],
+"albionmills": [
+{
+"w": 960,
+"h": 788,
+"caption": "Thomas Rowlandson's picture of the fire that destroyed the mill.",
+"date": "1808 to 1811",
+"author": "Thomas Rowlandson",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fire_at_Albion_Mill_-_Microcosm_of_London_%281808-1811%29%2C_35_-_BL.jpg",
+"file": "albionmills.jpg"
+}
+],
+"edgarthomson": [
+{
+"w": 960,
+"h": 720,
+"caption": "The works seen from across the river.",
+"date": "7 July 2023",
+"author": "Bernini123",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Edgar_Thomson_Works.jpg",
+"file": "edgarthomson.jpg"
+},
+{
+"w": 960,
+"h": 628,
+"caption": "The plant in the 1990s.",
+"date": "Mid-1990s",
+"author": "David Rochberg",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Edgar_Thomson.jpg",
+"file": "edgarthomson-2.jpg"
+}
+],
+"highlandpark": [
+{
+"w": 960,
+"h": 375,
+"caption": "The plant as it looked in 1922.",
+"date": "1922",
+"author": "Bernard L. Johnson",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Farm_Mechanics_1922_Ford_Highland_Park_cropped.png",
+"file": "highlandpark.jpg"
+},
+{
+"w": 960,
+"h": 520,
+"caption": "What is left of the plant.",
+"date": "3 February 2008",
+"author": "Andrew Jameson",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Highland_Park_Ford_plant.jpg",
+"file": "highlandpark-2.jpg"
+}
+],
+"giganevada": [
+{
+"w": 960,
+"h": 599,
+"caption": "Gigafactory Nevada from the air.",
+"date": "December 2019",
+"author": "Smnt",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tesla_Gigafactory_1_-_December_2019.jpg",
+"file": "giganevada.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The factory from orbit while it was being built.",
+"date": "8 August 2017",
+"author": "Planet Labs, Inc.",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tesla%27s_Gigafactory_on_2017-08-08_by_Planet_Labs.jpg",
+"file": "giganevada-2.jpg"
+}
+],
+"menlopark": [
+{
+"w": 960,
+"h": 720,
+"caption": "The Edison Memorial Tower in Menlo Park, from above.",
+"date": "8 April 2018",
+"author": "Groovemeister007",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Thomas_Edison_Tower.jpg",
+"file": "menlopark.jpg"
+}
+],
+"smithputnam": [
+{
+"w": 669,
+"h": 1000,
+"caption": "The turbine on Grandpa's Knob.",
+"date": "1941",
+"author": "United States Government",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Wind_turbine_1941.jpg",
+"file": "smithputnam.jpg"
+}
+],
+"superphenix": [
+{
+"w": 960,
+"h": 632,
+"caption": "Superphénix after it closed.",
+"date": "31 July 2007",
+"author": "Yann Forget",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Superph%C3%A9nix.jpg",
+"file": "superphenix.jpg"
+},
+{
+"w": 960,
+"h": 660,
+"caption": "A model of the power station.",
+"date": "26 October 2006",
+"author": "Marshall Astor from San Pedro, United States",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Superphenix.jpg",
+"file": "superphenix-2.jpg"
+}
+],
+"chernobyl": [
+{
+"w": 651,
+"h": 1000,
+"caption": "The wrecked reactor building after the accident.",
+"date": "1986",
+"author": "IAEA Imagebank",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:IAEA_02790015_%285613115146%29.jpg",
+"file": "chernobyl.jpg"
+}
+],
+"fukushima": [
+{
+"w": 960,
+"h": 742,
+"caption": "The plant before the tsunami.",
+"date": "",
+"author": "IAEA Imagebank",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fukushima_Daiichi_04780015_%288388174045%29.jpg",
+"file": "fukushima.jpg"
+}
+],
+"crossness": [
+{
+"w": 960,
+"h": 720,
+"caption": "The engine called Prince Consort.",
+"date": "2 June 2007",
+"author": "Steve Cadman from London, U.K.",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Prince_Consort%2C_Crossness_Pumping_Station.jpg",
+"file": "crossness.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The pumping station from outside.",
+"date": "",
+"author": "Ethan Doyle White",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Exterior_of_Crossness_Pumping_Station.JPG",
+"file": "crossness-2.jpg"
+}
+],
+"brigham": [
+{
+"w": 960,
+"h": 720,
+"caption": "Another building of today's Brigham and Women's Hospital, once the Boston Lying-In Hospital.",
+"date": "17 March 2005",
+"author": "JosephBarillari at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bwh-longwood.jpg",
+"file": "brigham.jpg"
+}
+],
+"heartscontent": [
+{
+"w": 960,
+"h": 720,
+"caption": "The cable station.",
+"date": "26 August 2012",
+"author": "Robthepiper",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Heart%27s_Content_Cable_Station.JPG",
+"file": "heartscontent.jpg"
+}
+],
+"csfaraday": [
+{
+"w": 960,
+"h": 573,
+"caption": "The Faraday in the year it was launched.",
+"date": "1874",
+"author": "Davis Bros., Portsmouth, New Hampshire",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:CS_Faraday.jpg",
+"file": "csfaraday.jpg"
+}
+],
+"clifden": [
+{
+"w": 960,
+"h": 720,
+"caption": "Remains of Marconi's station in the bog near Clifden.",
+"date": "20 November 2010",
+"author": "El Bubi",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Remains_of_the_Marconi_transatlantic_wireless_station.JPG",
+"file": "clifden.jpg"
+}
+],
+"naa": [
+{
+"w": 725,
+"h": 1000,
+"caption": "The three towers of NAA.",
+"date": "9 December 1913",
+"author": "US NAVY",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Naa-1913.jpg",
+"file": "naa.jpg"
+}
+],
+"pneumaticmail": [
+{
+"w": 960,
+"h": 836,
+"caption": "A newspaper drawing of the ends of the tube.",
+"date": "",
+"author": "New York Tribune",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Pneumatic-tube-mail.png",
+"file": "pneumaticmail.jpg"
+},
+{
+"w": 960,
+"h": 766,
+"caption": "A newspaper drawing of the sending and receiving machine.",
+"date": "",
+"author": "New York Tribune",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Pneumatic-tube-mail-apparatus.png",
+"file": "pneumaticmail-2.jpg"
+}
+],
+"marea": [
+{
+"w": 960,
+"h": 581,
+"caption": "The route of the cable.",
+"date": "28 May 2016",
+"author": "Green Zero",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:MAREA.png",
+"file": "marea.jpg"
+}
+],
+"voyagerrecord": [
+{
+"w": 960,
+"h": 960,
+"caption": "The Golden Record.",
+"date": "1977",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_-_GPN-2000-001976.jpg",
+"file": "voyagerrecord.jpg"
+},
+{
+"w": 960,
+"h": 960,
+"caption": "The cover, with instructions for playing the record.",
+"date": "1977",
+"author": "NASA/JPL",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg",
+"file": "voyagerrecord-2.jpg"
+}
+],
+"hasselblad": [
+{
+"w": 894,
+"h": 1000,
+"caption": "A Hasselblad 1600 F.",
+"date": "",
+"author": "Eugene Ilchenko",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hasselblad_1600F.jpg",
+"file": "hasselblad.jpg"
+},
+{
+"w": 960,
+"h": 678,
+"caption": "A later motor-driven Hasselblad of the kind used in the Apollo programme.",
+"date": "",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Hasselblad_500_EL-M_camera_with_motor_drive_used_in_the_Apollo_space_program.jpg",
+"file": "hasselblad-2.jpg"
+}
+],
+"quicktake": [
+{
+"w": 960,
+"h": 720,
+"caption": "An Apple QuickTake 100.",
+"date": "14 December 2006",
+"author": "jaqian from Dublin, Ireland",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Apple_Quicktake_100_%28329044100%29.jpg",
+"file": "quicktake.jpg"
+},
+{
+"w": 960,
+"h": 718,
+"caption": "A QuickTake with its cables, case and battery pack.",
+"date": "17 September 2009",
+"author": "moparx",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Apple_Quicktake_150_%283928816703%29.jpg",
+"file": "quicktake-2.jpg"
+}
+],
+"wd40": [
+{
+"w": 430,
+"h": 1000,
+"caption": "A modern can of WD-40.",
+"date": "22 December 2009",
+"author": "ZooFari",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:WD-40_Smart_Straw.JPG",
+"file": "wd40.jpg"
+}
+],
+"chikinramen": [
+{
+"w": 910,
+"h": 1000,
+"caption": "A bowl of Chikin Ramen with egg and chives.",
+"date": "October 2014",
+"author": "Nesnad",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Nissanchickenrameninabowl-oct-2014.jpg",
+"file": "chikinramen.jpg"
+}
+],
+"cupnoodles": [
+{
+"w": 960,
+"h": 595,
+"caption": "Seafood and curry Cup Noodles.",
+"date": "6 January 2009",
+"author": "Yumi Kimura",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cup_Noodles_%28cropped%29.jpg",
+"file": "cupnoodles.jpg"
+},
+{
+"w": 849,
+"h": 1000,
+"caption": "A prepared cup.",
+"date": "28 January 2008",
+"author": "Rainer Zenz",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cup-Noodles-2.jpg",
+"file": "cupnoodles-2.jpg"
+}
+],
+"toblerone": [
+{
+"w": 960,
+"h": 606,
+"caption": "A Toblerone bar.",
+"date": "2016",
+"author": "Ashley Pomeroy",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Toblerone_3362.jpg",
+"file": "toblerone.jpg"
+}
+],
+"kitkat": [
+{
+"w": 960,
+"h": 208,
+"caption": "A Kit Kat split in half.",
+"date": "26 October 2010",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Kit-Kat-Split.jpg",
+"file": "kitkat.jpg"
+},
+{
+"w": 562,
+"h": 1000,
+"caption": "Japanese flavours of Kit Kat in a shop in Osaka.",
+"date": "5 May 2018",
+"author": "Haha169",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Japanese_kit_Kat_varieties.jpg",
+"file": "kitkat-2.jpg"
+}
+],
+"impossibleburger": [
+{
+"w": 960,
+"h": 720,
+"caption": "An Impossible Burger with fries at a restaurant in Napa, California.",
+"date": "",
+"author": "Missvain",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Impossible_Burger_-_Gott%27s_Roadside-_2018_-_Stierch.jpg",
+"file": "impossibleburger.jpg"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "The inside of an Impossible Burger.",
+"date": "21 August 2019",
+"author": "Gfoxwood",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Impossible_Burger_showing_juice.jpg",
+"file": "impossibleburger-2.jpg"
+}
 ]
 };
