@@ -43331,5 +43331,419 @@ window.PHOTOS={
 "page": "https://commons.wikimedia.org/wiki/File:Ford_GT40_%28rear%29.jpg",
 "file": "fordgt40-2.jpg"
 }
+],
+"containercrane": [
+{
+"w": 757,
+"h": 1000,
+"caption": "The first high-speed crane for shipping containers, built by PACECO.",
+"date": "",
+"author": "American Society of Mechanical Engineers",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:PACECO_Container_Crane_2.jpg",
+"file": "containercrane.jpg"
+},
+{
+"w": 651,
+"h": 1000,
+"caption": "Three container cranes in the port of Bremerhaven, Germany.",
+"date": "2009",
+"author": "Godot13",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cranes_in_the_Port_of_Bremerhaven.jpg",
+"file": "containercrane-2.jpg"
+}
+],
+"outrigger": [
+{
+"w": 960,
+"h": 720,
+"caption": "Modern outrigger canoes of the Polynesian kind on a beach. The side float stops them tipping over.",
+"date": "2004",
+"author": "No machine-readable author provided. Ohanahoe assumed (based on copyright claims).",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Outriggercanoe.jpg",
+"file": "outrigger.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A ship with outriggers, carved at Borobudur in Java.",
+"date": "2013",
+"author": "Photo Dharma from Penang, Malaysia",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Borobudur_-_Divyavadana_-_086_N%2C_The_Landing_of_Hiru_and_foundation_of_Hiruka_%28detail_3%29_%2811706466016%29.jpg",
+"file": "outrigger-2.jpg"
+}
+],
+"wordproc": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Xerox Memorywriter, a later electric typewriter that could store text.",
+"date": "2013",
+"author": "Sina-fallen-nephilim",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:XEROX_6016_Memorywriter_Word_Processor.jpg",
+"file": "wordproc.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The Toshiba JW-10 of 1978, the first Japanese word processor.",
+"date": "2007",
+"author": "Dddeco",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:TOSHIBA_JW-10.JPG",
+"file": "wordproc-2.jpg"
+}
+],
+"vga": [
+{
+"w": 960,
+"h": 326,
+"caption": "An IBM display card from 1987, the year VGA arrived.",
+"date": "2020",
+"author": "Vlask",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:IBM_VGA_graphics_card.jpg",
+"file": "vga.jpg"
+},
+{
+"w": 960,
+"h": 688,
+"caption": "A VGA cable, once found on almost every computer screen.",
+"date": "2010",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Vga-cable.jpg",
+"file": "vga-2.jpg"
+}
+],
+"css": [
+{
+"w": 750,
+"h": 1000,
+"caption": "Håkon Wium Lie, who proposed CSS.",
+"date": "2007",
+"author": "Franco Folini from San Francisco, USA",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:H%C3%A5kon_Wium_Lie.jpg",
+"file": "css.jpg"
+}
+],
+"json": [
+{
+"w": 750,
+"h": 1000,
+"caption": "Douglas Crockford, who specified JSON.",
+"date": "2007",
+"author": "Franco Folini from San Francisco, USA",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Douglas_Crockford.jpg",
+"file": "json.jpg"
+}
+],
+"tanker": [
+{
+"w": 960,
+"h": 592,
+"caption": "The German tanker Glückauf, stranded at Blue Point beach, New York, in 1893.",
+"date": "1893",
+"author": "Benjamin T. West",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Gl%C3%BCckauf.jpg",
+"file": "tanker.jpg"
+},
+{
+"w": 960,
+"h": 349,
+"caption": "The oil tanker AbQaiq, which can carry about two million barrels.",
+"date": "28 June 2003",
+"author": "Kevin H. Tierney, US Navy",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Supertanker_AbQaiq.jpg",
+"file": "tanker-2.jpg"
+}
+],
+"ferry": [
+{
+"w": 960,
+"h": 720,
+"caption": "A car waits to drive onto the ferry at Newhaven, England.",
+"date": "2024",
+"author": "FrogsLegs71",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:DFDS_Transmanche_Ferry_loading_at_Newhaven_Harbour.jpg",
+"file": "ferry.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "A Caledonian MacBrayne car ferry in Scotland.",
+"date": "2015",
+"author": "Alan Jamieson from Aberdeen, Scotland",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Loch_Seaforth_%2819845792160%29.jpg",
+"file": "ferry-2.jpg"
+}
+],
+"lifejacket": [
+{
+"w": 777,
+"h": 1000,
+"caption": "An inflatable \"Mae West\" life jacket at a Civil Air Patrol base in Maine.",
+"date": "June 1943",
+"author": "John Collier (photographer)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Mae_West_life_preserver.jpg",
+"file": "lifejacket.jpg"
+}
+],
+"diveregulator": [
+{
+"w": 800,
+"h": 1000,
+"caption": "A modern diving regulator with its hoses, mouthpieces and gauges.",
+"date": "2005",
+"author": "Alexander Z.",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Scuba_01.jpg",
+"file": "diveregulator.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A two-hose diving valve made by Dräger.",
+"date": "2009",
+"author": "Peter Southwood",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Draeger_twin_hose_demand_valve_P4284341.jpg",
+"file": "diveregulator-2.jpg"
+}
+],
+"aqualung": [
+{
+"w": 960,
+"h": 960,
+"caption": "A computer drawing of an old two-hose Aqua-Lung on a diver's back.",
+"date": "2013",
+"author": "Anthony Appleyard at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Aqualung_old_type.jpg",
+"file": "aqualung.jpg"
+}
+],
+"wetsuit": [
+{
+"w": 960,
+"h": 695,
+"caption": "Divers in wetsuits getting ready for a deep dive.",
+"date": "2006",
+"author": "DiverDave",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Decompression_Dive-Preparation.JPG",
+"file": "wetsuit.jpg"
+}
+],
+"snorkel": [
+{
+"w": 806,
+"h": 1000,
+"caption": "The former German submarine U-3008.",
+"date": "25 July 1947",
+"author": "USN",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:U-3008_Key_West.jpg",
+"file": "snorkel.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "A submarine snorkel head in the naval museum at Karlskrona, Sweden.",
+"date": "2014",
+"author": "Daderot",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Submarine_snorkel%2C_1942%2C_the_first_used_by_the_Swedish_Navy%2C_used_on_Neptun_and_later_Nacken_-_Marinmuseum%2C_Karlskrona%2C_Sweden_-_DSC08950.JPG",
+"file": "snorkel-2.jpg"
+}
+],
+"delaval": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A rocket engine cut open to show its De Laval nozzle, which narrows and then widens.",
+"date": "2014",
+"author": "Albina-belenkaya",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Laval-nozzle-%28longitudinal-section-of-RD-107-jet-engine%29.jpg",
+"file": "delaval.jpg"
+}
+],
+"droptank": [
+{
+"w": 960,
+"h": 686,
+"caption": "Sailors wheel a drop tank across the deck of an aircraft carrier.",
+"date": "26 November 2006",
+"author": "Rafael Figueroa Medina",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Drop_tank.jpg",
+"file": "droptank.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A 1951 racing car built from an aircraft's drop tank, in the Henry Ford museum.",
+"date": "2012",
+"author": "Michael Barera",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Henry_Ford_Museum_August_2012_29_%281951_Beatty_belly_tank_lakester%29.jpg",
+"file": "droptank-2.jpg"
+}
+],
+"film135": [
+{
+"w": 960,
+"h": 639,
+"caption": "A replica of the Ur-Leica, the small camera that led to the Leica and made 35 mm film popular.",
+"date": "2007",
+"author": "Rama",
+"licence": "CC BY-SA 2.0 fr",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/",
+"page": "https://commons.wikimedia.org/wiki/File:Ur-Leica_IMG_0259.JPG",
+"file": "film135.jpg"
+},
+{
+"w": 833,
+"h": 1000,
+"caption": "A cartridge of Kodak 35 mm film.",
+"date": "2016",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Kodak-Max-400-35mm-Film.jpg",
+"file": "film135-2.jpg"
+},
+{
+"w": 960,
+"h": 689,
+"caption": "A strip of 35 mm film, with holes along both edges, beside a ruler.",
+"date": "2006",
+"author": "Airport 1975 at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:135film.jpg",
+"file": "film135-3.jpg"
+}
+],
+"gear": [
+{
+"w": 960,
+"h": 640,
+"caption": "An ancient Chinese gear with its catch, in the Luoyang museum.",
+"date": "2014",
+"author": "Gary Todd",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Eastern_Zhou_Bronze_Ratchet_Gear.jpg",
+"file": "gear.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "Two gear wheels of the Han dynasty, in the Shaanxi museum, Xi'an.",
+"date": "2009",
+"author": "Gary Todd from Xinzheng, China",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Han_Iron_Gears_%289947881746%29.jpg",
+"file": "gear-2.jpg"
+},
+{
+"w": 960,
+"h": 913,
+"caption": "A model of a Chinese south-pointing chariot, which used gears to keep its figure facing south.",
+"date": "2008",
+"author": "Andy Dingley",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:South-pointing_chariot_%28Science_Museum_model%29.jpg",
+"file": "gear-3.jpg"
+}
+],
+"spring": [
+{
+"w": 960,
+"h": 723,
+"caption": "The balance wheel of a 1950s alarm clock. The red arrow marks its fine spiral spring.",
+"date": "2007",
+"author": "Chris Burks Chetvorno",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Alarm_Clock_Balance_Wheel.jpg",
+"file": "spring.jpg"
+}
+],
+"truck": [
+{
+"w": 960,
+"h": 410,
+"caption": "A Daimler motor truck of 1898, in the Mercedes-Benz Museum in Stuttgart.",
+"date": "2010",
+"author": "Martin Dürrschnabel",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:DMG-Lastwagen_von_1896.jpg",
+"file": "truck.jpg"
+},
+{
+"w": 960,
+"h": 719,
+"caption": "A British Sentinel steam lorry built in 1924.",
+"date": "2010",
+"author": "Salmanazar",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1924-Super-Sentinel.jpg",
+"file": "truck-2.jpg"
+}
+],
+"nfc": [
+{
+"w": 909,
+"h": 1000,
+"caption": "A magnified security chip from a device with NFC.",
+"date": "2017",
+"author": "Kawe Mazidjatari",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:PXE1.jpg",
+"file": "nfc.jpg"
+}
 ]
 };

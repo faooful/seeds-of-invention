@@ -29444,6 +29444,198 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"containercrane": [
+[
+"Wikidata record Q500327",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q500327",
+"Wikidata"
+]
+],
+"outrigger": [
+[
+"Wikidata record Q639140",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q639140",
+"Wikidata"
+]
+],
+"wordproc": [
+[
+"Wikidata record Q54277",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q54277",
+"Wikidata"
+]
+],
+"vga": [
+[
+"Wikidata record Q17194",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q17194",
+"Wikidata"
+]
+],
+"raid": [
+[
+"Wikidata record Q179299",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q179299",
+"Wikidata"
+]
+],
+"css": [
+[
+"Wikidata record Q46441",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q46441",
+"Wikidata"
+]
+],
+"json": [
+[
+"Wikidata record Q2063",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2063",
+"Wikidata"
+]
+],
+"xml": [
+[
+"Wikidata record Q2115",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2115",
+"Wikidata"
+]
+],
+"utf8": [
+[
+"Wikidata record Q193537",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q193537",
+"Wikidata"
+]
+],
+"tanker": [
+[
+"Wikidata record Q14928",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q14928",
+"Wikidata"
+]
+],
+"ferry": [
+[
+"Wikidata record Q25653",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q25653",
+"Wikidata"
+]
+],
+"lifejacket": [
+[
+"Wikidata record Q1262971",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1262971",
+"Wikidata"
+]
+],
+"diveregulator": [
+[
+"Wikidata record Q754360",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q754360",
+"Wikidata"
+]
+],
+"aqualung": [
+[
+"Wikidata record Q2362604",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2362604",
+"Wikidata"
+]
+],
+"wetsuit": [
+[
+"Wikidata record Q13450283",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13450283",
+"Wikidata"
+]
+],
+"snorkel": [
+[
+"Wikidata record Q196683",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q196683",
+"Wikidata"
+]
+],
+"nfc": [
+[
+"Wikidata record Q273353",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q273353",
+"Wikidata"
+]
+],
+"pinnumber": [
+[
+"Wikidata record Q674050",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q674050",
+"Wikidata"
+]
+],
+"delaval": [
+[
+"Wikidata record Q902354",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q902354",
+"Wikidata"
+]
+],
+"droptank": [
+[
+"Wikidata record Q336368",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q336368",
+"Wikidata"
+]
+],
+"film135": [
+[
+"Wikidata record Q1051557",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1051557",
+"Wikidata"
+]
+],
+"gear": [
+[
+"Wikidata record Q143873",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q143873",
+"Wikidata"
+]
+],
+"spring": [
+[
+"Wikidata record Q102836",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q102836",
+"Wikidata"
+]
+],
+"truck": [
+[
+"Wikidata record Q43193",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q43193",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
