@@ -29132,6 +29132,318 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"waterjet": [
+[
+"Wikidata record Q660875",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q660875",
+"Wikidata"
+]
+],
+"db605": [
+[
+"Wikidata record Q1157613",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1157613",
+"Wikidata"
+]
+],
+"multistage": [
+[
+"Wikidata record Q1161829",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1161829",
+"Wikidata"
+]
+],
+"waveguide": [
+[
+"Wikidata record Q11233438",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11233438",
+"Wikidata"
+]
+],
+"superconmagnet": [
+[
+"Wikidata record Q120120",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q120120",
+"Wikidata"
+]
+],
+"rackpinion": [
+[
+"Wikidata record Q144004",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q144004",
+"Wikidata"
+]
+],
+"hatchback": [
+[
+"Wikidata record Q216762",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q216762",
+"Wikidata"
+]
+],
+"servo": [
+[
+"Wikidata record Q640815",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q640815",
+"Wikidata"
+]
+],
+"aileron": [
+[
+"Wikidata record Q509379",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q509379",
+"Wikidata"
+]
+],
+"sidewinder": [
+[
+"Wikidata record Q235396",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q235396",
+"Wikidata"
+]
+],
+"ttl": [
+[
+"Wikidata record Q173451",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q173451",
+"Wikidata"
+]
+],
+"eclogic": [
+[
+"Wikidata record Q173552",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q173552",
+"Wikidata"
+]
+],
+"cmoslogic": [
+[
+"Wikidata record Q173431",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q173431",
+"Wikidata"
+]
+],
+"solenoid": [
+[
+"Wikidata record Q245739",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q245739",
+"Wikidata"
+]
+],
+"piezo": [
+[
+"Wikidata record Q183759",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q183759",
+"Wikidata"
+]
+],
+"cabinpress": [
+[
+"Wikidata record Q2389519",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2389519",
+"Wikidata"
+]
+],
+"microcode": [
+[
+"Wikidata record Q175869",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q175869",
+"Wikidata"
+]
+],
+"rs232": [
+[
+"Wikidata record Q191895",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q191895",
+"Wikidata"
+]
+],
+"virtualmachine": [
+[
+"Wikidata record Q192726",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q192726",
+"Wikidata"
+]
+],
+"photodiode": [
+[
+"Wikidata record Q175943",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q175943",
+"Wikidata"
+]
+],
+"webserver": [
+[
+"Wikidata record Q11288",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11288",
+"Wikidata"
+]
+],
+"navalmine": [
+[
+"Wikidata record Q189929",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q189929",
+"Wikidata"
+]
+],
+"honeycomb": [
+[
+"Wikidata record Q1934298",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1934298",
+"Wikidata"
+]
+],
+"opticalmouse": [
+[
+"Wikidata record Q364747",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q364747",
+"Wikidata"
+]
+],
+"autostrada": [
+[
+"Wikidata record Q789153",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q789153",
+"Wikidata"
+]
+],
+"shellac": [
+[
+"Wikidata record Q429659",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q429659",
+"Wikidata"
+]
+],
+"motorway": [
+[
+"Wikidata record Q313301",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q313301",
+"Wikidata"
+]
+],
+"heatshield": [
+[
+"Wikidata record Q279349",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q279349",
+"Wikidata"
+]
+],
+"odometer": [
+[
+"Wikidata record Q745105",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q745105",
+"Wikidata"
+]
+],
+"speedometer": [
+[
+"Wikidata record Q475241",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q475241",
+"Wikidata"
+]
+],
+"carhorn": [
+[
+"Wikidata record Q1146163",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1146163",
+"Wikidata"
+]
+],
+"speedcamera": [
+[
+"Wikidata record Q2450622",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2450622",
+"Wikidata"
+]
+],
+"hypergolic": [
+[
+"Wikidata record Q81614",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q81614",
+"Wikidata"
+]
+],
+"ionengine": [
+[
+"Wikidata record Q1402795",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1402795",
+"Wikidata"
+]
+],
+"trafficcone": [
+[
+"Wikidata record Q694547",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q694547",
+"Wikidata"
+]
+],
+"scooter": [
+[
+"Wikidata record Q193234",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q193234",
+"Wikidata"
+]
+],
+"taxi": [
+[
+"Wikidata record Q82650",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q82650",
+"Wikidata"
+]
+],
+"sidecar": [
+[
+"Wikidata record Q1051405",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1051405",
+"Wikidata"
+]
+],
+"fordgt40": [
+[
+"Wikidata record Q291149",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q291149",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

@@ -42571,5 +42571,764 @@
    "page": "https://commons.wikimedia.org/wiki/File:Stockholmsbriggen_i_Beckholmsdocka.jpg",
    "file": "drydock.jpg"
   }
+ ],
+ "waterjet": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A water jet cutting machine.",
+   "date": "2019",
+   "author": "Lebouteillerb",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Waterjet_cutting_machine.jpg",
+   "file": "waterjet.jpg"
+  },
+  {
+   "w": 960,
+   "h": 742,
+   "caption": "Patent drawings of water jet nozzles from the 1930s beside a modern one, cut in half.",
+   "date": "2012",
+   "author": "cbr",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Evolution_of_the_Abrasive_Waterjet_Nozzle.jpg",
+   "file": "waterjet-2.jpg"
+  }
+ ],
+ "db605": [
+  {
+   "w": 960,
+   "h": 847,
+   "caption": "A DB 605 engine seen from the front, in the Kermit Weeks collection, Florida.",
+   "date": "2009",
+   "author": "Ssaco",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Daimler-Benz_DB_605_showing_crankshaft_for_motorkanone.jpg",
+   "file": "db605.jpg"
+  },
+  {
+   "w": 960,
+   "h": 612,
+   "caption": "A DB 605 engine in the RAF Museum, London.",
+   "date": "",
+   "author": "Max Smith",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Daimler-Benz_DB_605_airplane_engine.jpg",
+   "file": "db605-2.jpg"
+  }
+ ],
+ "multistage": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The first stage of Apollo 11's Saturn V falls away as the next one takes over.",
+   "date": "16 July 1969",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Apollo_11_first_stage_separation.jpg",
+   "file": "multistage.jpg"
+  },
+  {
+   "w": 960,
+   "h": 798,
+   "caption": "The stages of the Saturn I, Saturn IB and Saturn V rockets, in a NASA drawing.",
+   "date": "",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Saturn_family_of_rockets.jpg",
+   "file": "multistage-2.jpg"
+  },
+  {
+   "w": 960,
+   "h": 985,
+   "caption": "The second stage of Apollo 6's Saturn V is lowered onto the first.",
+   "date": "1967",
+   "author": "This media: Sam8 ; Original work: NASA; Subject work of original work :",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Ap6-MSFC-6758331.jpg",
+   "file": "multistage-3.jpg"
+  }
+ ],
+ "waveguide": [
+  {
+   "w": 960,
+   "h": 641,
+   "caption": "Waveguides at the Advanced Photon Source, Argonne National Laboratory.",
+   "date": "2001",
+   "author": "Ralph Bechtold",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Waveguide.aps.anl.gov.jpg",
+   "file": "waveguide.jpg"
+  },
+  {
+   "w": 960,
+   "h": 847,
+   "caption": "A waveguide carries the waves to the dish of this military radar.",
+   "date": "2012",
+   "author": "FDominec",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Radar_waveguide.JPG",
+   "file": "waveguide-2.jpg"
+  }
+ ],
+ "superconmagnet": [
+  {
+   "w": 698,
+   "h": 1000,
+   "caption": "A diagram of a very strong superconducting magnet at Los Alamos.",
+   "date": "",
+   "author": "US Department of Energy",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:20T_superconducting_magnet.png",
+   "file": "superconmagnet.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "An MRI scanner. The large ring holds a superconducting magnet.",
+   "date": "2006",
+   "author": "User:KasugaHuang",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Modern_3T_MRI.JPG",
+   "file": "superconmagnet-2.jpg"
+  }
+ ],
+ "rackpinion": [
+  {
+   "w": 430,
+   "h": 1000,
+   "caption": "An iron rack and pinion for drawing a crossbow, made in southern Germany in the late 15th century.",
+   "date": "",
+   "author": "Sandstein",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:HJRK_A_2269_-_Crossbow_windlass%2C_late_15th_century.jpg",
+   "file": "rackpinion.jpg"
+  },
+  {
+   "w": 742,
+   "h": 1000,
+   "caption": "A rack and pinion that lifts a lock gate on the Montgomery Canal.",
+   "date": "2010",
+   "author": "Dave Croker",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Lock_gate_cogs%2C_Montgomery_Canal_-_geograph.org.uk_-_1806427.jpg",
+   "file": "rackpinion-2.jpg"
+  }
+ ],
+ "hatchback": [
+  {
+   "w": 960,
+   "h": 621,
+   "caption": "A Citroën 11 Commerciale from about 1952, a later version of the first hatchback.",
+   "date": "2006",
+   "author": "PLawrence99cx",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:1938_Citroen_hatchback.JPG",
+   "file": "hatchback.jpg"
+  },
+  {
+   "w": 960,
+   "h": 717,
+   "caption": "A 1951 Kaiser-Frazer Vagabond, an American hatchback.",
+   "date": "2013",
+   "author": "CZmarlin (Christopher Ziemnowicz)",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:1951_Kaiser-Frazer_Vagabond_hatchback_2013_FL_AACA-2.jpg",
+   "file": "hatchback-2.jpg"
+  }
+ ],
+ "servo": [
+  {
+   "w": 960,
+   "h": 685,
+   "caption": "A helmsman at the wheel of a ship.",
+   "date": "2006",
+   "author": "Fishdecoy",
+   "licence": "CC BY-SA 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Scross_helmsman.jpg",
+   "file": "servo.jpg"
+  }
+ ],
+ "aileron": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The aileron at the back of a light aircraft's wing.",
+   "date": "2014",
+   "author": "YSSYguy at English Wikipedia",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Light_aircraft_aileron_and_trim_tab.JPG",
+   "file": "aileron.jpg"
+  },
+  {
+   "w": 642,
+   "h": 1000,
+   "caption": "The title page of Boulton's paper On Aërial Locomotion.",
+   "date": "1864",
+   "author": "Matthew Piers Watt Boulton",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_Locomotion_coverpage%2C_1864.jpg",
+   "file": "aileron-2.jpg"
+  }
+ ],
+ "sidewinder": [
+  {
+   "w": 960,
+   "h": 647,
+   "caption": "A Sidewinder training missile on the wingtip of an F-16.",
+   "date": "1982",
+   "author": "Sr. Airman Theodore J. Koniares",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:AIM-9L_DF-ST-82-10199.jpg",
+   "file": "sidewinder.jpg"
+  },
+  {
+   "w": 960,
+   "h": 754,
+   "caption": "A US Navy Cougar jet tests Sidewinder missiles over California.",
+   "date": "26 November 1956",
+   "author": "U.S. Navy",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:F9F-8_with_Sidewinder_missiles_1956.jpg",
+   "file": "sidewinder-2.jpg"
+  }
+ ],
+ "solenoid": [
+  {
+   "w": 703,
+   "h": 1000,
+   "caption": "William Sturgeon's electromagnet, a solenoid bent into a horseshoe.",
+   "date": "1824",
+   "author": "William Sturgeon",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Sturgeon_electromagnet.png",
+   "file": "solenoid.jpg"
+  }
+ ],
+ "piezo": [
+  {
+   "w": 666,
+   "h": 1000,
+   "caption": "A piezoelectric balance that Pierre Curie gave to Lord Kelvin, in the Hunterian Museum, Glasgow.",
+   "date": "2018",
+   "author": "Stephencdickson",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Piezoelectric_balance_presented_by_Pierre_Curie_to_Lord_Kelvin%2C_Hunterian_Museum%2C_Glasgow.jpg",
+   "file": "piezo.jpg"
+  },
+  {
+   "w": 749,
+   "h": 1000,
+   "caption": "The sparking part of a cigarette lighter, which uses a squeezed crystal.",
+   "date": "2025",
+   "author": "Suyash Dwivedi",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Butane_lighter_piezo_%283%29.jpg",
+   "file": "piezo-2.jpg"
+  }
+ ],
+ "cabinpress": [
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "Two sealed bottles in a Boeing 747. The one closed at cruising height was squashed as the aircraft came down.",
+   "date": "2017",
+   "author": "Michaelpchoi",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:CabinAltitudeQF744.jpg",
+   "file": "cabinpress.jpg"
+  },
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "Boeing 737 fuselages on railway wagons. The round tube holds the cabin's pressure.",
+   "date": "2010",
+   "author": "Dan Bennett from Seattle, USA",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Boeing_737_fuselage_train_hull_3473.jpg",
+   "file": "cabinpress-2.jpg"
+  }
+ ],
+ "microcode": [
+  {
+   "w": 960,
+   "h": 849,
+   "caption": "A Motorola 68000 chip seen through a microscope. Its instructions are carried out by microcode.",
+   "date": "2014",
+   "author": "Pauli Rautakorpi",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Motorola_68000_die.JPG",
+   "file": "microcode.jpg"
+  }
+ ],
+ "rs232": [
+  {
+   "w": 960,
+   "h": 927,
+   "caption": "A computer card that adds an RS-232 port, the wide plug at the edge.",
+   "date": "2007",
+   "author": "Towel401 (Wikipedia), later version",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:RS232_PCI-E.jpg",
+   "file": "rs232.jpg"
+  },
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A US Robotics modem, the kind of device RS-232 was made to connect.",
+   "date": "2015",
+   "author": "Erkaha",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Modem_US_Robotics_Courier_Dual_Standard.jpg",
+   "file": "rs232-2.jpg"
+  }
+ ],
+ "photodiode": [
+  {
+   "w": 896,
+   "h": 1000,
+   "caption": "A phototransistor, a close relative of the photodiode, with its chip under glass.",
+   "date": "2025",
+   "author": "Ashkananisi7",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:PhotoTransistor.jpg",
+   "file": "photodiode.jpg"
+  }
+ ],
+ "webserver": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The NeXT computer that Tim Berners-Lee used as the first web server, at CERN.",
+   "date": "2005",
+   "author": "User:Coolcaesar at en.wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:First_Web_Server.jpg",
+   "file": "webserver.jpg"
+  },
+  {
+   "w": 960,
+   "h": 958,
+   "caption": "A copy of Berners-Lee's proposal that led to the web, on show in Geneva.",
+   "date": "2014",
+   "author": "Sailko",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ginevra%2C_centro_visitatori_del_cern%2C_primo_server_della_storia_%281989%29%2C_02.JPG",
+   "file": "webserver-2.jpg"
+  }
+ ],
+ "navalmine": [
+  {
+   "w": 730,
+   "h": 1000,
+   "caption": "A naval mine in the Huolongjing, a Chinese military book of the 14th century.",
+   "date": "14th century",
+   "author": "PericlesofAthens",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Chinese_Naval_Mine.JPG",
+   "file": "navalmine.jpg"
+  },
+  {
+   "w": 687,
+   "h": 1000,
+   "caption": "Mines found in Potomac waters during the American Civil War, drawn by Alfred Waud.",
+   "date": "7 July 1861",
+   "author": "Alfred Waud",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Waud_-_infernal_machines.jpg",
+   "file": "navalmine-2.jpg"
+  },
+  {
+   "w": 960,
+   "h": 830,
+   "caption": "A Polish naval mine from 1939, on show in Hel, Poland. The horns set it off when a ship touches them.",
+   "date": "",
+   "author": "Topory",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mina_morska_typu_M_1908-39.jpg",
+   "file": "navalmine-3.jpg"
+  }
+ ],
+ "honeycomb": [
+  {
+   "w": 960,
+   "h": 628,
+   "caption": "A close view of a honeycomb of thin cells, the shape that makes light panels stiff.",
+   "date": "2007",
+   "author": "Jonbeebe",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Aluminum_Honeycomb_Sheet.jpg",
+   "file": "honeycomb.jpg"
+  },
+  {
+   "w": 960,
+   "h": 756,
+   "caption": "The XB-70 bomber, built largely of stainless steel honeycomb panels.",
+   "date": "1968",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:North_American_XB-70_in_Flight_EC68-2131.jpg",
+   "file": "honeycomb-2.jpg"
+  }
+ ],
+ "opticalmouse": [
+  {
+   "w": 960,
+   "h": 583,
+   "caption": "The chip from Xerox PARC's optical mouse of 1981, designed by Richard Lyon and Martin Haeberli.",
+   "date": "2008",
+   "author": "Richard F. Lyon",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Xerox_Optical_Mouse_Chip.jpg",
+   "file": "opticalmouse.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "An early optical mouse from the 1990s, which only worked on its own patterned pad.",
+   "date": "2010",
+   "author": "Dl8dtl",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Old_optical_mouse.jpeg",
+   "file": "opticalmouse-2.jpg"
+  }
+ ],
+ "shellac": [
+  {
+   "w": 596,
+   "h": 1000,
+   "caption": "The lac insect, whose resin makes shellac, in a book on Indian insects.",
+   "date": "1909",
+   "author": "Harold Maxwell-Lefroy; artist F.M. Howlett",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:02-Indian-Insect-Life_-_Harold_Maxwell-Lefroy_-_Kerria-Lacca.jpg",
+   "file": "shellac.jpg"
+  },
+  {
+   "w": 960,
+   "h": 969,
+   "caption": "Flakes of pale shellac, ready to dissolve in alcohol.",
+   "date": "2008",
+   "author": "Ivory",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Schellak.jpg",
+   "file": "shellac-2.jpg"
+  },
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "Raw lac on a branch, left there by the insects.",
+   "date": "2012",
+   "author": "Jeffrey W. Lotz",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Kerria-lacca.jpg",
+   "file": "shellac-3.jpg"
+  }
+ ],
+ "motorway": [
+  {
+   "w": 960,
+   "h": 714,
+   "caption": "A modern German autobahn, the A3 near Frankfurt airport.",
+   "date": "2013",
+   "author": "Simsalabimbam",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Autobahn-A3-Flughafen-Rhein-Main-2013-Ffm-035.jpg",
+   "file": "motorway.jpg"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The A9 autobahn near Garching, north of Munich.",
+   "date": "2007",
+   "author": "Rl91",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Garching_Bundesautobahn_9.jpg",
+   "file": "motorway-2.jpg"
+  }
+ ],
+ "heatshield": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Scorched heat shield from the Apollo 12 capsule, on show in Virginia.",
+   "date": "2010",
+   "author": "RadioFan",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Apollo_12_heat_shield.JPG",
+   "file": "heatshield.jpg"
+  },
+  {
+   "w": 960,
+   "h": 897,
+   "caption": "The finished heat shield of NASA's Mars Science Laboratory, which carried the Curiosity rover.",
+   "date": "2009",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:MSL_HeatShield.jpg",
+   "file": "heatshield-2.jpg"
+  }
+ ],
+ "odometer": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A modern reconstruction of the Roman odometer described by Vitruvius, in Thessaloniki.",
+   "date": "2017",
+   "author": "Gts-tg",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Vitruve%27s_odometer%2C_1st_century_BC%2C_Roma_%28reconstruction%29.jpg",
+   "file": "odometer.jpg"
+  },
+  {
+   "w": 960,
+   "h": 724,
+   "caption": "A rubbing of a Chinese stone carving from the Han dynasty, showing a cart that measured distance.",
+   "date": "Han dynasty",
+   "author": "An artist from the Han Dynasty",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Han_dynasty_odometer_cart.jpg",
+   "file": "odometer-2.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A modern odometer fixed to the hub of a lorry's wheel.",
+   "date": "2009",
+   "author": "Martin Meise",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Hubodometer_on_a_wheel_of_a_semitrailer.jpg",
+   "file": "odometer-3.jpg"
+  }
+ ],
+ "speedometer": [
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "The speedometer of a 2016 Toyota Corolla.",
+   "date": "2017",
+   "author": "Kskhh",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_2016_speedometer.jpg",
+   "file": "speedometer.jpg"
+  }
+ ],
+ "carhorn": [
+  {
+   "w": 960,
+   "h": 771,
+   "caption": "A Klaxon horn from 1915 on a Ford Model T.",
+   "date": "2024",
+   "author": "V-Hantarex",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Lovell-McConnell_Klaxon.jpg",
+   "file": "carhorn.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Bulb taxi horns of the kind Gershwin used in \"An American in Paris\".",
+   "date": "2011",
+   "author": "vxla from Chicago, US",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Taxi_Horns_for_Gershwin%27s_%22American_in_Paris%22.jpg",
+   "file": "carhorn-2.jpg"
+  }
+ ],
+ "speedcamera": [
+  {
+   "w": 774,
+   "h": 1000,
+   "caption": "A Gatso speed camera in Cambridge, England.",
+   "date": "26 June 2005",
+   "author": "Andrew Dunn",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Gatso_Camera.jpg",
+   "file": "speedcamera.jpg"
+  }
+ ],
+ "hypergolic": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A Walter HWK 109-509 rocket engine, which burned two liquids that lit on contact, in a Berlin museum.",
+   "date": "2003",
+   "author": "Denis Apel",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Walter_Triebwerk_HWK109-509_A_Luftwaffenmuseum_Berlin-Gatow_Denis_Apel.JPG",
+   "file": "hypergolic.jpg"
+  },
+  {
+   "w": 665,
+   "h": 1000,
+   "caption": "A worker in a sealed suit checks the hydrazine fuel for the MESSENGER spacecraft, bound for Mercury.",
+   "date": "2 July 2004",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Hypergolic_Fuel_for_MESSENGER.jpg",
+   "file": "hypergolic-2.jpg"
+  }
+ ],
+ "trafficcone": [
+  {
+   "w": 960,
+   "h": 930,
+   "caption": "Blue and orange plastic traffic cones in Britain, taped off.",
+   "date": "",
+   "author": "Norman Rogers",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Cones.jpg",
+   "file": "trafficcone.jpg"
+  },
+  {
+   "w": 703,
+   "h": 1000,
+   "caption": "Traffic cones in London. The yellow ones mean no waiting.",
+   "date": "2005",
+   "author": "Secretlondon",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Traffic_cones_london.jpg",
+   "file": "trafficcone-2.jpg"
+  }
+ ],
+ "scooter": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "An early motor scooter with its engine on the front wheel, kept by a Dutch motorcycle dealer.",
+   "date": "2005",
+   "author": "Piero at Dutch Wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Autoped_1919_Ever_Ready_1.jpg",
+   "file": "scooter.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A Skootamota, an early motor scooter with a seat and the engine at the back.",
+   "date": "2005",
+   "author": "The original uploader was Piero at Dutch Wikipedia .",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:ABC_Scootamota_2.jpg",
+   "file": "scooter-2.jpg"
+  }
+ ],
+ "taxi": [
+  {
+   "w": 960,
+   "h": 627,
+   "caption": "A yellow New York style Ford Crown Victoria taxi with a British number plate.",
+   "date": "2024",
+   "author": "Calreyn88",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:2007_Ford_Crown_Victoria_New_York_Taxi_1.jpg",
+   "file": "taxi.jpg"
+  }
+ ],
+ "sidecar": [
+  {
+   "w": 960,
+   "h": 742,
+   "caption": "British soldiers with a machine gun mounted on a motorcycle sidecar, on the Western Front.",
+   "date": "22 June 1918",
+   "author": "David McLellan",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:The_British_Army_on_the_Western_Front%2C_1914-1918_Q9001.jpg",
+   "file": "sidecar.jpg"
+  },
+  {
+   "w": 960,
+   "h": 742,
+   "caption": "A modern sidecar with a closed cabin.",
+   "date": "2014",
+   "author": "NordhornerII",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Moto_Guzzi_closed_sidecar.jpg",
+   "file": "sidecar-2.jpg"
+  }
+ ],
+ "fordgt40": [
+  {
+   "w": 960,
+   "h": 414,
+   "caption": "A 1964 prototype of the Ford GT40, at a car show in Greenwich.",
+   "date": "2013",
+   "author": "Mr.choppers",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:1964_Ford_GT40_proto_GT.104.jpg",
+   "file": "fordgt40.jpg"
+  },
+  {
+   "w": 960,
+   "h": 562,
+   "caption": "The back of a Ford GT40, showing its twin exhausts, at the Goodwood Festival of Speed.",
+   "date": "2003",
+   "author": "SamH",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ford_GT40_%28rear%29.jpg",
+   "file": "fordgt40-2.jpg"
+  }
  ]
 }
