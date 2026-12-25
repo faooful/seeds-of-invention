@@ -14670,6 +14670,504 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"spitfire": [
+[
+"Wikidata record Q29190",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q29190",
+"Wikidata"
+],
+[
+"Supermarine Spitfire",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Supermarine_Spitfire",
+"Commons"
+]
+],
+"lancaster": [
+[
+"Wikidata record Q203622",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q203622",
+"Wikidata"
+],
+[
+"Avro Lancaster",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Avro_Lancaster",
+"Commons"
+]
+],
+"mosquito": [
+[
+"Wikidata record Q221344",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q221344",
+"Wikidata"
+],
+[
+"De Havilland DH.98 Mosquito",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:De_Havilland_DH.98_Mosquito",
+"Commons"
+]
+],
+"chunnel": [
+[
+"Wikidata record Q10257",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q10257",
+"Wikidata"
+],
+[
+"Channel Tunnel",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Channel_Tunnel",
+"Commons"
+]
+],
+"brooklyn": [
+[
+"Wikidata record Q125006",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q125006",
+"Wikidata"
+],
+[
+"Brooklyn Bridge",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Brooklyn_Bridge",
+"Commons"
+]
+],
+"goldengate": [
+[
+"Wikidata record Q44440",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q44440",
+"Wikidata"
+],
+[
+"Golden Gate Bridge",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Golden_Gate_Bridge",
+"Commons"
+]
+],
+"menai": [
+[
+"Wikidata record Q581526",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q581526",
+"Wikidata"
+],
+[
+"Menai Suspension Bridge",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Menai_Suspension_Bridge",
+"Commons"
+]
+],
+"savannah": [
+[
+"Wikidata record Q1264583",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1264583",
+"Wikidata"
+],
+[
+"Savannah (ship, 1818)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Savannah_%28ship%2C_1818%29",
+"Commons"
+]
+],
+"galileo": [
+[
+"Wikidata record Q105425030",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q105425030",
+"Wikidata"
+],
+[
+"Galileo mission",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Galileo_mission",
+"Commons"
+]
+],
+"apollo13": [
+[
+"Wikidata record Q182252",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q182252",
+"Wikidata"
+],
+[
+"Apollo 13",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Apollo_13",
+"Commons"
+]
+],
+"n1": [
+[
+"Wikidata record Q622762",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q622762",
+"Wikidata"
+],
+[
+"N-1 (rocket)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:N-1_%28rocket%29",
+"Commons"
+]
+],
+"energia": [
+[
+"Wikidata record Q731859",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q731859",
+"Wikidata"
+],
+[
+"Energia (rocket)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Energia_%28rocket%29",
+"Commons"
+]
+],
+"sputnik2": [
+[
+"Wikidata record Q190555",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q190555",
+"Wikidata"
+],
+[
+"Sputnik-2",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Sputnik-2",
+"Commons"
+]
+],
+"cassini": [
+[
+"Wikidata record Q165585",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q165585",
+"Wikidata"
+],
+[
+"Cassini-Huygens",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Cassini-Huygens",
+"Commons"
+]
+],
+"tu144": [
+[
+"Wikidata record Q188513",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q188513",
+"Wikidata"
+],
+[
+"Tupolev Tu-144",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Tupolev_Tu-144",
+"Commons"
+]
+],
+"jeep": [
+[
+"Wikidata record Q495075",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q495075",
+"Wikidata"
+],
+[
+"Willys MB / Ford GPW",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Willys_MB_/_Ford_GPW",
+"Commons"
+]
+],
+"hollandsub": [
+[
+"Wikidata record Q1209110",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1209110",
+"Wikidata"
+],
+[
+"USS Holland (SS-1)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:USS_Holland_%28SS-1%29",
+"Commons"
+]
+],
+"empirestate": [
+[
+"Wikidata record Q9188",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q9188",
+"Wikidata"
+],
+[
+"Empire State Building",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Empire_State_Building",
+"Commons"
+]
+],
+"transcon": [
+[
+"Wikidata record Q1753108",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1753108",
+"Wikidata"
+],
+[
+"First Transcontinental Railroad",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:First_Transcontinental_Railroad",
+"Commons"
+]
+],
+"threegorges": [
+[
+"Wikidata record Q12514",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12514",
+"Wikidata"
+],
+[
+"Three Gorges Dam",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Three_Gorges_Dam",
+"Commons"
+]
+],
+"a320": [
+[
+"Wikidata record Q6475",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6475",
+"Wikidata"
+],
+[
+"Airbus A320 family",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Airbus_A320_family",
+"Commons"
+]
+],
+"calderhall": [
+[
+"Wikidata record Q1753259",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1753259",
+"Wikidata"
+],
+[
+"Calder Hall nuclear power station",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Calder_Hall_nuclear_power_station",
+"Commons"
+]
+],
+"shippingport": [
+[
+"Wikidata record Q727399",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q727399",
+"Wikidata"
+],
+[
+"Shippingport Atomic Power Station",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Shippingport_Atomic_Power_Station",
+"Commons"
+]
+],
+"vindeby": [
+[
+"Wikidata record Q23585880",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q23585880",
+"Wikidata"
+],
+[
+"Vindeby Offshore Wind Farm",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Vindeby_Offshore_Wind_Farm",
+"Commons"
+]
+],
+"duomo": [
+[
+"Wikidata record Q191739",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q191739",
+"Wikidata"
+],
+[
+"Santa Maria del Fiore (Florence)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Santa_Maria_del_Fiore_%28Florence%29",
+"Commons"
+]
+],
+"aswan": [
+[
+"Wikidata record Q38891",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q38891",
+"Wikidata"
+],
+[
+"Aswan High Dam",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Aswan_High_Dam",
+"Commons"
+]
+],
+"yerkes": [
+[
+"Wikidata record Q14310",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q14310",
+"Wikidata"
+],
+[
+"Yerkes Observatory",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Yerkes_Observatory",
+"Commons"
+]
+],
+"leviathan": [
+[
+"Wikidata record Q459970",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q459970",
+"Wikidata"
+],
+[
+"Leviathan of Parsonstown",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Leviathan_of_Parsonstown",
+"Commons"
+]
+],
+"alma": [
+[
+"Wikidata record Q725364",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q725364",
+"Wikidata"
+],
+[
+"Atacama Large Millimeter Array",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Atacama_Large_Millimeter_Array",
+"Commons"
+]
+],
+"fast": [
+[
+"Wikidata record Q1827255",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1827255",
+"Wikidata"
+],
+[
+"Five hundred meter Aperture Spherical Telescope",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Five_hundred_meter_Aperture_Spherical_Telescope",
+"Commons"
+]
+],
+"gutenbergbible": [
+[
+"Wikidata record Q158075",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q158075",
+"Wikidata"
+],
+[
+"Gutenberg Bible",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Gutenberg_Bible",
+"Commons"
+]
+],
+"illiac4": [
+[
+"Wikidata record Q935306",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q935306",
+"Wikidata"
+],
+[
+"ILLIAC IV",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:ILLIAC_IV",
+"Commons"
+]
+],
+"diamondsutra": [
+[
+"Wikidata record Q494235",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q494235",
+"Wikidata"
+],
+[
+"Diamond Sutra",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Diamond_Sutra",
+"Commons"
+]
+],
+"hornsdale": [
+[
+"Wikidata record Q51636003",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q51636003",
+"Wikidata"
+]
+],
+"ivymike": [
+[
+"Wikidata record Q248542",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q248542",
+"Wikidata"
+],
+[
+"Ivy Mike",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Ivy_Mike",
+"Commons"
+]
+],
+"britanniabridge": [
+[
+"Wikidata record Q918066",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q918066",
+"Wikidata"
+],
+[
+"Britannia Bridge",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Britannia_Bridge",
+"Commons"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

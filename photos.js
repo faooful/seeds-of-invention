@@ -15174,5 +15174,676 @@ window.PHOTOS={
 "page": "https://commons.wikimedia.org/wiki/File:Ultrasonicdelayline.jpg",
 "file": "delayline.jpg"
 }
+],
+"spitfire": [
+{
+"w": 960,
+"h": 657,
+"caption": "The prototype Spitfire, K5054, in 1936.",
+"date": "1936",
+"author": "Air Historical Branch, RAF",
+"licence": "OGL v1.0",
+"licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+"page": "https://commons.wikimedia.org/wiki/File:Prototype_Spitfire_K5054.jpg",
+"file": "spitfire.jpg"
+},
+{
+"w": 960,
+"h": 477,
+"caption": "A Spitfire IIA with its squadron commander in 1941.",
+"date": "January 1941",
+"author": "P.H.F. Tovey, Royal Air Force official photographer",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Spitfire_IIA_P7666.jpg",
+"file": "spitfire-2.jpg"
+}
+],
+"lancaster": [
+{
+"w": 960,
+"h": 665,
+"caption": "The Lancaster of the Battle of Britain Memorial Flight in the air.",
+"date": "29 September 2014",
+"author": "Cpl Phil Major ABIPP",
+"licence": "OGL v1.0",
+"licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+"page": "https://commons.wikimedia.org/wiki/File:Battle_of_Britain_Memorial_flight_Avro_Lancaster_%28cropped%29.jpg",
+"file": "lancaster.jpg"
+}
+],
+"mosquito": [
+{
+"w": 960,
+"h": 648,
+"caption": "A Mosquito B Mk IV in flight during the war.",
+"date": "1942–1945",
+"author": "Royal Netherlands Air Force photo prints; restored by Chris Woodrich",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:De_Havilland_DH.98_Mosquito_B_Mk_IV_Series_2_%28restoration%29.jpg",
+"file": "mosquito.jpg"
+}
+],
+"chunnel": [
+{
+"w": 960,
+"h": 615,
+"caption": "A Eurostar train leaving the tunnel at Coquelles in France.",
+"date": "20 August 2014",
+"author": "Billy69150",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:TGV_TMST_3011-2_-_Sortie_Tunnel_sous_la_Manche_%C3%A0_Coquelles.jpg",
+"file": "chunnel.jpg"
+},
+{
+"w": 960,
+"h": 507,
+"caption": "A tunnel boring shield in one of the tunnel's crossover chambers.",
+"date": "19 March 2010",
+"author": "Tambo",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:A_d%C3%A9li_pajzs_a_keresztez%C5%91kamr%C3%A1ban.jpg",
+"file": "chunnel-2.jpg"
+}
+],
+"brooklyn": [
+{
+"w": 960,
+"h": 320,
+"caption": "The Brooklyn Bridge and Lower Manhattan.",
+"date": "17 April 2026",
+"author": "Christian David",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg",
+"file": "brooklyn.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "One of the towers, with its web of vertical and diagonal cables.",
+"date": "27 April 2013",
+"author": "Ingfbruno",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:USA-NYC-Brooklyn_Bridge3.jpg",
+"file": "brooklyn-2.jpg"
+}
+],
+"goldengate": [
+{
+"w": 960,
+"h": 600,
+"caption": "The Golden Gate Bridge seen from the San Francisco side.",
+"date": "24 June 2017",
+"author": "Frank Schulenburg",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg",
+"file": "goldengate.jpg"
+},
+{
+"w": 960,
+"h": 271,
+"caption": "The bridge at dusk in 2015.",
+"date": "15 December 2015",
+"author": "Don Ramey Logan",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_Dec_15_2015_by_Don_Ramey_Logan.jpg",
+"file": "goldengate-2.jpg"
+}
+],
+"menai": [
+{
+"w": 960,
+"h": 720,
+"caption": "The Menai Suspension Bridge.",
+"date": "26 May 2017",
+"author": "Reading Tom",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:The_Menai_Suspension_Bridge_%2835349065306%29.jpg",
+"file": "menai.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The bridge at dusk.",
+"date": "8 August 2010",
+"author": "Tickopa",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Menai_Bridge_at_dusk.jpg",
+"file": "menai-2.jpg"
+}
+],
+"savannah": [
+{
+"w": 960,
+"h": 710,
+"caption": "A painting of the Savannah under sail and steam, by Hunter Wood.",
+"date": "",
+"author": "Hunter Wood",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:SS-Savannah.jpg",
+"file": "savannah.jpg"
+},
+{
+"w": 960,
+"h": 796,
+"caption": "A 1919 drawing of the ship's lines and rig.",
+"date": "1919",
+"author": "G. B. Douglas",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Diagram_of_SS_Savannah.jpg",
+"file": "savannah-2.jpg"
+}
+],
+"galileo": [
+{
+"w": 800,
+"h": 1000,
+"caption": "Galileo being prepared before launch in 1989.",
+"date": "3 August 1989",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Galileo_Preparations_-_GPN-2000-000672.jpg",
+"file": "galileo.jpg"
+},
+{
+"w": 809,
+"h": 1000,
+"caption": "Space Shuttle Atlantis lifting off with Galileo aboard.",
+"date": "18 October 1989",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:STS-34_Launch_2.jpg",
+"file": "galileo-2.jpg"
+}
+],
+"apollo13": [
+{
+"w": 587,
+"h": 1000,
+"caption": "The damaged service module, photographed by the crew after they cast it off.",
+"date": "17 April 1970",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Apollo_13_Service_Module_%28lossless_crop%29.jpg",
+"file": "apollo13.jpg"
+},
+{
+"w": 960,
+"h": 649,
+"caption": "Mission Control in Houston during the flight.",
+"date": "13 April 1970",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:1970_Mission_Control_Apollo_13.jpg",
+"file": "apollo13-2.jpg"
+}
+],
+"n1": [
+{
+"w": 611,
+"h": 1000,
+"caption": "A full-size mock-up of the N1 on the pad at Baikonur in late 1967.",
+"date": "1967",
+"author": "National Reconnaissance Office",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:N1_1M1_mockup_on_the_launch_pad_at_the_Baikonur_Cosmodrome_in_late_1967.jpg",
+"file": "n1.jpg"
+},
+{
+"w": 759,
+"h": 1000,
+"caption": "An N1 on its pad, photographed by an American reconnaissance satellite.",
+"date": "19 September 1968",
+"author": "U.S. Air Force",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:KH-8_N1.jpg",
+"file": "n1-2.jpg"
+}
+],
+"energia": [
+{
+"w": 960,
+"h": 936,
+"caption": "Models of Energia with Buran, shown beside the American Space Shuttle.",
+"date": "2016",
+"author": "Christo",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Gateway_to_space_2016%2C_Budapest%2C_Buran_-_Russian_reusable_space_plane_%28model%29_2.jpg",
+"file": "energia.jpg"
+},
+{
+"w": 562,
+"h": 1000,
+"caption": "A drawing of Energia from several sides.",
+"date": "17 February 2026",
+"author": "Galopujacyjez , Liquidhype777",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Energia_Render_3_corrected.png",
+"file": "energia-2.jpg"
+}
+],
+"sputnik2": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A replica of Sputnik 2 with Laika's cabin.",
+"date": "8 March 2012",
+"author": "Laika ac",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Laika_ac_Sputnik_2_Replica_%286995685051%29.jpg",
+"file": "sputnik2.jpg"
+}
+],
+"cassini": [
+{
+"w": 960,
+"h": 640,
+"caption": "An artist's picture of Cassini entering orbit around Saturn.",
+"date": "11 December 2002",
+"author": "NASA/JPL",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Cassini_Saturn_Orbit_Insertion.jpg",
+"file": "cassini.jpg"
+},
+{
+"w": 960,
+"h": 960,
+"caption": "Titan in natural colour, photographed by Cassini.",
+"date": "30 January 2012",
+"author": "NASA/JPL-Caltech/Space Science Institute",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Titan_in_true_color.jpg",
+"file": "cassini-2.jpg"
+}
+],
+"tu144": [
+{
+"w": 960,
+"h": 633,
+"caption": "An Aeroflot Tu-144 taking off.",
+"date": "",
+"author": "clipperarctic",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tupolev_TU-144_%286060104119%29.jpg",
+"file": "tu144.jpg"
+}
+],
+"jeep": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Willys MB or Ford GPW jeep at an air show in 2007.",
+"date": "18 August 2007",
+"author": "BrokenSphere",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Covered_Willy%27s_jeep_Wings_Over_Wine_Country_2007.JPG",
+"file": "jeep.jpg"
+},
+{
+"w": 960,
+"h": 502,
+"caption": "A Bantam jeep in mid-air while towing a gun, 1941.",
+"date": "1941",
+"author": "U.S. Army Signal Corps.",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Bantam_jeep_flying_37mm_sm_%28cropped%29.jpg",
+"file": "jeep-2.jpg"
+}
+],
+"hollandsub": [
+{
+"w": 960,
+"h": 734,
+"caption": "USS Holland under way in 1900.",
+"date": "1900",
+"author": "Official U.S. Navy photograph",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:USs_Holland_SS-1_80-G-703837.jpg",
+"file": "hollandsub.jpg"
+},
+{
+"w": 960,
+"h": 768,
+"caption": "Holland out of the water, from Scientific American.",
+"date": "April 1898",
+"author": "Scientific American",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:USS_Holland_%28SS-1%29_-_Scientific_American_1898.jpg",
+"file": "hollandsub-2.jpg"
+}
+],
+"empirestate": [
+{
+"w": 666,
+"h": 1000,
+"caption": "The Empire State Building from the air.",
+"date": "17 July 2012",
+"author": "Sam Valadi",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Empire_State_Building_%28aerial_view%29.jpg",
+"file": "empirestate.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The Fifth Avenue entrance.",
+"date": "1 January 2020",
+"author": "DanielPenfield",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:EmpireStateBuilding20205thAvenueEntrance.jpg",
+"file": "empirestate-2.jpg"
+}
+],
+"transcon": [
+{
+"w": 960,
+"h": 731,
+"caption": "The two companies' locomotives meeting at Promontory Summit, photographed by Andrew J. Russell.",
+"date": "10 May 1869",
+"author": "Andrew J. Russell",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:East_and_West_Shaking_hands_at_the_laying_of_last_rail_Union_Pacific_Railroad_-_Restoration.jpg",
+"file": "transcon.jpg"
+},
+{
+"w": 753,
+"h": 1000,
+"caption": "A later marker: the monument at the railroad's eastern end.",
+"date": "29 March 2024",
+"author": "Skiba, Justin M.",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Golden_Spike_monument_in_Council_Bluffs%2C_Iowa_-_the_Eastern_Terminus_of_the_Union_Pacific_Railroad.jpg",
+"file": "transcon-2.jpg"
+}
+],
+"threegorges": [
+{
+"w": 960,
+"h": 596,
+"caption": "The Three Gorges Dam on the Yangtze in 2009.",
+"date": "20 September 2009",
+"author": "Le Grand Portage; derivative work by Rehman",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:ThreeGorgesDam-China2009.jpg",
+"file": "threegorges.jpg"
+}
+],
+"a320": [
+{
+"w": 960,
+"h": 640,
+"caption": "The first A320 prototype, in September 1988.",
+"date": "September 1988",
+"author": "Ken Fielding; derivative work by Lämpel",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:F-WWAI_A320-131_Airbus_Industrie%28prototype%29_FAB_SEP88_%2813753510323%29.jpg",
+"file": "a320.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "An Airbus-owned A320 in the air.",
+"date": "5 September 2012",
+"author": "Pedro Aragão",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Airbus_A320-214%2C_Airbus_Industrie_JP7617615.jpg",
+"file": "a320-2.jpg"
+}
+],
+"calderhall": [
+{
+"w": 960,
+"h": 723,
+"caption": "Calder Hall soon after it opened.",
+"date": "",
+"author": "UK government agencies",
+"licence": "OGL 3",
+"licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+"page": "https://commons.wikimedia.org/wiki/File:Calder_Hall_nuclear_power_station%2C_after_opening.jpg",
+"file": "calderhall.jpg"
+},
+{
+"w": 960,
+"h": 641,
+"caption": "Fuel elements being loaded into the machine that fuels a reactor.",
+"date": "",
+"author": "UK government agencies",
+"licence": "OGL 3",
+"licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+"page": "https://commons.wikimedia.org/wiki/File:Calder_Hall%2C_fuel_loading.jpg",
+"file": "calderhall-2.jpg"
+}
+],
+"shippingport": [
+{
+"w": 960,
+"h": 768,
+"caption": "The reactor vessel lifted clear of its railroad car at Shippingport.",
+"date": "10 October 1956",
+"author": "U.S. Department of Energy, Naval Reactors Program",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Shippingport_LOC_135430pu.jpg",
+"file": "shippingport.jpg"
+}
+],
+"duomo": [
+{
+"w": 960,
+"h": 643,
+"caption": "Florence Cathedral with Brunelleschi's dome.",
+"date": "9 September 2015",
+"author": "Gary Campbell-Hall",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_del_Fiore_%E2%80%93_Il_Duomo_di_Firenze.jpg",
+"file": "duomo.jpg"
+}
+],
+"aswan": [
+{
+"w": 960,
+"h": 794,
+"caption": "The Nile, the Aswan High Dam and Lake Nasser from space.",
+"date": "18 March 2001",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:BarragemAssu%C3%A3o.jpg",
+"file": "aswan.jpg"
+},
+{
+"w": 960,
+"h": 493,
+"caption": "The view along the top of the dam.",
+"date": "October 2004",
+"author": "Przemyslaw \"Blueshade\" Idzkiewicz",
+"licence": "CC BY-SA 1.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:High_Dam_Burg%2C_Aswan%2C_Egypt%2C_Oct_2004.jpg",
+"file": "aswan-2.jpg"
+}
+],
+"yerkes": [
+{
+"w": 960,
+"h": 815,
+"caption": "Yerkes Observatory from the air; the large dome holds the 40-inch telescope.",
+"date": "8 June 2006",
+"author": "Jtakemann",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Yerkesobservatoryfromair.jpg",
+"file": "yerkes.jpg"
+}
+],
+"leviathan": [
+{
+"w": 960,
+"h": 720,
+"caption": "A print of Lord Rosse's great telescope at Parsonstown, 1853.",
+"date": "1853",
+"author": "Working Men's Educational Union",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Lossy-page1-6940px-Lord_Rosse%27s_Great_Reflecting_Telescope%2C_at_Parsonstown%2C_Ireland_RMG_F8661_%28cropped%29.jpg",
+"file": "leviathan.jpg"
+},
+{
+"w": 960,
+"h": 639,
+"caption": "The telescope's walls at Birr Castle in 2007.",
+"date": "26 March 2007",
+"author": "Albert White",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Leviathan_Birr.jpg",
+"file": "leviathan-2.jpg"
+}
+],
+"alma": [
+{
+"w": 960,
+"h": 640,
+"caption": "Two of ALMA's 12-metre antennas on the Chajnantor plateau.",
+"date": "4 October 2010",
+"author": "Iztok Bončina/ESO",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:ALMA_Antennas_on_Chajnantor.jpg",
+"file": "alma.jpg"
+},
+{
+"w": 960,
+"h": 638,
+"caption": "Three ALMA antennas working together for the first time.",
+"date": "",
+"author": "ALMA (ESO/NAOJ/NRAO)",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:3-ALMA-antennas-interferometry.jpg",
+"file": "alma-2.jpg"
+}
+],
+"fast": [
+{
+"w": 960,
+"h": 660,
+"caption": "The FAST dish in its basin in Guizhou.",
+"date": "10 August 2025",
+"author": "SCJiang",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:202508_FAST_%28Five-hundred-meter_Aperture_Spherical_radio_Telescope%29.jpg",
+"file": "fast.jpg"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "FAST under construction in August 2015.",
+"date": "8 August 2015",
+"author": "罗放",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:FAST_under_construction%2C_took_from_rim..jpg",
+"file": "fast-2.jpg"
+}
+],
+"gutenbergbible": [
+{
+"w": 960,
+"h": 600,
+"caption": "A Gutenberg Bible, the Lenox copy at the New York Public Library.",
+"date": "28 May 2009",
+"author": "Kevin Eng (NYC Wanderer)",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Gutenberg_Bible%2C_Lenox_Copy%2C_New_York_Public_Library%2C_2009._Pic_01.jpg",
+"file": "gutenbergbible.jpg"
+}
+],
+"illiac4": [
+{
+"w": 960,
+"h": 770,
+"caption": "Part of ILLIAC IV, with its rows of circuit boards.",
+"date": "21 April 2005",
+"author": "Steve Jurvetson",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:ILLIAC_4_parallel_computer.jpg",
+"file": "illiac4.jpg"
+},
+{
+"w": 960,
+"h": 524,
+"caption": "The wiring of an ILLIAC IV processing unit, on display at the Computer History Museum.",
+"date": "28 June 2013",
+"author": "Shervinafshar",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:ILLIAC_IV_Processing_Unit.JPG",
+"file": "illiac4-2.jpg"
+}
+],
+"diamondsutra": [
+{
+"w": 960,
+"h": 671,
+"caption": "The frontispiece of the printed Diamond Sutra of 868.",
+"date": "868",
+"author": "Printed for Wang Jie, 868; British Library",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Jingangjing.jpg",
+"file": "diamondsutra.jpg"
+}
+],
+"ivymike": [
+{
+"w": 960,
+"h": 700,
+"caption": "The Ivy Mike device, called the Sausage, before the test.",
+"date": "1952",
+"author": "United States Department of Energy",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ivy_Mike_Sausage_device.jpg",
+"file": "ivymike.jpg"
+}
 ]
 };
