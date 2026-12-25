@@ -45787,5 +45787,1516 @@
    "page": "https://commons.wikimedia.org/wiki/File:Atabrine_and_mosquito_poster_-_%22Don%27t_be_a_jerk%22_%28MAMAS_D44-170-1%29%2C_National_Museum_of_Health_and_Medicine_%28302828613%29_%28cropped%29.jpg",
    "file": "mepacrine.jpg"
   }
+ ],
+ "sulfuric": [
+  {
+   "w": 708,
+   "h": 1000,
+   "caption": "A bottle of strong sulphuric acid. It looks just like water.",
+   "date": "2011-06-11",
+   "author": "W. Oelen",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sulphuric_acid_96_percent_extra_pure.jpg",
+   "file": "sulfuric.jpg"
+  }
+ ],
+ "assembly": [
+  {
+   "w": 628,
+   "h": 1000,
+   "caption": "A page of assembly language for the Motorola 6800 chip.",
+   "date": "1980-09-14",
+   "author": "Swtpc6800 en:User:Swtpc6800 Michael Holley",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Motorola_6800_Assembly_Language.png",
+   "file": "assembly.jpg"
+  }
+ ],
+ "cli": [
+  {
+   "w": 960,
+   "h": 613,
+   "caption": "Typed commands in an early version of Unix, running on a simulated computer.",
+   "date": "2014-02-17",
+   "author": "Huihermit",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Version_7_UNIX_SIMH_PDP11_Kernels_Shell.png",
+   "file": "cli.jpg"
+  }
+ ],
+ "handheld": [
+  {
+   "w": 960,
+   "h": 567,
+   "caption": "A Nintendo Game & Watch playing \"Ball\". This one is a copy sold from 2009.",
+   "date": "2010-04-20",
+   "author": "masatsu , user of flickr",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ball_-_Game%26Watch_-_Nintendo.jpg",
+   "file": "handheld.jpg"
+  }
+ ],
+ "uav": [
+  {
+   "w": 960,
+   "h": 631,
+   "caption": "An MQ-9 Reaper drone over Afghanistan.",
+   "date": "2008-11-29",
+   "author": "Lt. Col. Leslie Pratt",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:MQ-9_Reaper_UAV_%28cropped%29.jpg",
+   "file": "uav.jpg"
+  },
+  {
+   "w": 960,
+   "h": 704,
+   "caption": "Winston Churchill waits to see a Queen Bee radio-controlled drone take off.",
+   "date": "1941-06-06",
+   "author": "War Office official photographer, Horton (Capt)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Winston_Churchill_and_the_Secretary_of_State_for_War_waiting_to_see_the_launch_of_a_de_Havilland_Queen_Bee_radio-controlled_target_drone%2C_6_June_1941._H10307.jpg",
+   "file": "uav-2.jpg"
+  }
+ ],
+ "terminal": [
+  {
+   "w": 960,
+   "h": 922,
+   "caption": "An IBM 2260 terminal in front of an IBM 360 computer.",
+   "date": "",
+   "author": "IBM",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:IBM_2260.jpg",
+   "file": "terminal.jpg"
+  },
+  {
+   "w": 960,
+   "h": 852,
+   "caption": "A DEC VT100 terminal at the Living Computer Museum in Seattle.",
+   "date": "2019-04-30",
+   "author": "Gorthmog",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:DEC_VT100_terminal_transparent.png",
+   "file": "terminal-2.jpg"
+  }
+ ],
+ "memcard": [
+  {
+   "w": 960,
+   "h": 427,
+   "caption": "Three sizes of memory card: CompactFlash, SD and microSD.",
+   "date": "2010-08-30",
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Memory-card-comparison.jpg",
+   "file": "memcard.jpg"
+  },
+  {
+   "w": 960,
+   "h": 673,
+   "caption": "Two SD memory cards.",
+   "date": "2007-08-17",
+   "author": "Rstoplabe14 at English Wikipedia",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Toshiba_SD-M02G_and_SD-M01G_memory_cards.jpg",
+   "file": "memcard-2.jpg"
+  }
+ ],
+ "destroyer": [
+  {
+   "w": 960,
+   "h": 771,
+   "caption": "The American destroyer USS Allen M. Sumner off Hawaii.",
+   "date": "1967-08",
+   "author": "PHCM L. P. Bodine, USN",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:USS_AllenMSumner_DD692_Hawaii_1967.jpg",
+   "file": "destroyer.jpg"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The modern Australian destroyer HMAS Hobart.",
+   "date": "2022-11-06",
+   "author": "Japan Maritime Self-Defense Force",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:HMAS_Hobart_%28DDG_39%29_participating_in_the_International_Fleet_Review_2022.jpg",
+   "file": "destroyer-2.jpg"
+  }
+ ],
+ "nightfighter": [
+  {
+   "w": 960,
+   "h": 708,
+   "caption": "A B.E.2c of the Royal Flying Corps, a type used against airships at night.",
+   "date": "1916",
+   "author": "British official photographer",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Operational_B.E.2c.jpg",
+   "file": "nightfighter.jpg"
+  }
+ ],
+ "landingcraft": [
+  {
+   "w": 960,
+   "h": 623,
+   "caption": "A British X-type landing craft, made ready for the Gallipoli landings.",
+   "date": "1916",
+   "author": "UK Navy",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Britischer_X-Typ_Leichter_WK_1.jpg",
+   "file": "landingcraft.jpg"
+  }
+ ],
+ "eraser": [
+  {
+   "w": 960,
+   "h": 480,
+   "caption": "Two pink erasers.",
+   "date": "",
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Office-pink-erasers.jpg",
+   "file": "eraser.jpg"
+  },
+  {
+   "w": 960,
+   "h": 680,
+   "caption": "Two white vinyl erasers.",
+   "date": "2006-05-13",
+   "author": "M1ss1ontomars2k4 at English Wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Faber_Castell_Erasers.jpg",
+   "file": "eraser-2.jpg"
+  }
+ ],
+ "scissors": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A pair of household scissors, forged and put together by hand.",
+   "date": "2021-04-21",
+   "author": "Doggerelblogger",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Standard_household_scissors.jpg",
+   "file": "scissors.jpg"
+  },
+  {
+   "w": 960,
+   "h": 556,
+   "caption": "Old scissors in the Chinese Knife and Scissors Museum.",
+   "date": "2016-07-30",
+   "author": "三猎",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:%E6%B1%89%E4%BB%A3%E5%89%AA%E5%88%80.jpg",
+   "file": "scissors-2.jpg"
+  }
+ ],
+ "diaper": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A modern cloth nappy with a cover.",
+   "date": "2006-08-24",
+   "author": "Ossi Mauno",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Cloth_diaper.jpg",
+   "file": "diaper.jpg"
+  },
+  {
+   "w": 960,
+   "h": 830,
+   "caption": "Covers that go over a cloth nappy.",
+   "date": "2006-08-24",
+   "author": "Ossi Mauno",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Cloth_diaper3.jpg",
+   "file": "diaper-2.jpg"
+  }
+ ],
+ "bonechina": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A bone china chocolate cup made in Staffordshire between 1815 and 1820.",
+   "date": "2010-02",
+   "author": "David Jackson",
+   "licence": "CC BY-SA 2.0 uk",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/uk/",
+   "page": "https://commons.wikimedia.org/wiki/File:BLW_Bone_China_Chocolate_Cup.jpg",
+   "file": "bonechina.jpg"
+  }
+ ],
+ "pulseox": [
+  {
+   "w": 960,
+   "h": 514,
+   "caption": "A pulse oximeter worn on the wrist, with its sensor on a finger.",
+   "date": "2011-07-19",
+   "author": "UusiAjaja",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Wrist-oximeter.jpg",
+   "file": "pulseox.jpg"
+  },
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A small pulse oximeter clipped to a fingertip.",
+   "date": "2007-03-13",
+   "author": "Rcp.basheer",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Puls_oxymeter.jpg",
+   "file": "pulseox-2.jpg"
+  }
+ ],
+ "elisa": [
+  {
+   "w": 960,
+   "h": 659,
+   "caption": "An ELISA test plate. The blue wells show where the target was found.",
+   "date": "2020-04-01",
+   "author": "Ajpolino",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:ELISA_TMB.jpg",
+   "file": "elisa.jpg"
+  },
+  {
+   "w": 960,
+   "h": 739,
+   "caption": "An ELISA test plate with yellow wells.",
+   "date": "",
+   "author": "Itayba",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Elisa10.jpg",
+   "file": "elisa-2.jpg"
+  }
+ ],
+ "flowcyt": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "The sample tube and suction straw of a flow cytometer.",
+   "date": "2005-11-01",
+   "author": "Biol",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:FACS-buisje.JPG",
+   "file": "flowcyt.jpg"
+  },
+  {
+   "w": 960,
+   "h": 754,
+   "caption": "A diagram of cells being sorted: a laser checks each one, then charged drops are steered to two tubes.",
+   "date": "2011-09-01",
+   "author": "SariSabban",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Fluorescence_Assisted_Cell_Sorting_%28FACS%29_B.jpg",
+   "file": "flowcyt-2.jpg"
+  }
+ ],
+ "hydraulis": [
+  {
+   "w": 547,
+   "h": 1000,
+   "caption": "The remains of an ancient water organ, found at Dion in Greece.",
+   "date": "2007-04-18",
+   "author": "QuartierLatin1968",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Dion654a_ancient_organ.jpg",
+   "file": "hydraulis.jpg"
+  }
+ ],
+ "corkscrew": [
+  {
+   "w": 797,
+   "h": 1000,
+   "caption": "A basic corkscrew.",
+   "date": "",
+   "author": "User KMJ on de.wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Korkenzieher_01_KMJ.jpg",
+   "file": "corkscrew.jpg"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A folding corkscrew of the kind wine waiters use.",
+   "date": "2025-03-23",
+   "author": "Ivar Leidus",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Corkscrew_-_sommelier_knife.jpg",
+   "file": "corkscrew-2.jpg"
+  }
+ ],
+ "hairdryer": [
+  {
+   "w": 960,
+   "h": 899,
+   "caption": "A German AEG hair dryer from about the 1930s.",
+   "date": "2010-12-11",
+   "author": "Phrontis",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:AEG_Foen_Nr72355_03_mod03_res.jpg",
+   "file": "hairdryer.jpg"
+  },
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A Toshiba hair dryer.",
+   "date": "2010-11-09",
+   "author": "Batholith",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Hairdryer_20101109.jpg",
+   "file": "hairdryer-2.jpg"
+  }
+ ],
+ "barbie": [
+  {
+   "w": 960,
+   "h": 962,
+   "caption": "Ruth Handler of Mattel with a collection of Barbie dolls.",
+   "date": "1961-05-07",
+   "author": "Los Angeles Times, restored by Adam Cuerden",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ruth_Handler_in_1961.jpg",
+   "file": "barbie.jpg"
+  },
+  {
+   "w": 960,
+   "h": 952,
+   "caption": "Charlotte Johnson, Barbie's first clothes designer, with a 1965 doll.",
+   "date": "1964-05-13",
+   "author": "Nelson Tiffany, Los Angeles Times",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Charlotte_Johnson_with_1965_Barbie_doll.jpg",
+   "file": "barbie-2.jpg"
+  }
+ ],
+ "whisky": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Whisky ageing in barrels at the Forty Creek Distillery.",
+   "date": "2026-09-19",
+   "author": "Gogerr",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Whisky_maturation_in_barrels_at_the_Forty_Creek_Distillery_7.jpg",
+   "file": "whisky.jpg"
+  },
+  {
+   "w": 960,
+   "h": 649,
+   "caption": "Copper stills at the Glenfiddich Distillery in Dufftown, Scotland.",
+   "date": "2003-04-04",
+   "author": "Colin Smith",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Glenfiddich_Distillery_stills.jpg",
+   "file": "whisky-2.jpg"
+  }
+ ],
+ "stocking": [
+  {
+   "w": 828,
+   "h": 1000,
+   "caption": "A pair of nylon stockings.",
+   "date": "",
+   "author": "Tranquil Garden",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Nylon_stockings.jpg",
+   "file": "stocking.jpg"
+  }
+ ],
+ "bikini": [
+  {
+   "w": 960,
+   "h": 576,
+   "caption": "The atomic bomb test at Bikini Atoll that gave the swimsuit its name.",
+   "date": "1946",
+   "author": "Navy photographer",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Able_crossroads.jpg",
+   "file": "bikini.jpg"
+  }
+ ],
+ "wellington": [
+  {
+   "w": 667,
+   "h": 1000,
+   "caption": "A pair of rubber boots made by Hunter.",
+   "date": "2011-11-10",
+   "author": "Jen",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Hunter_rainboots.jpg",
+   "file": "wellington.jpg"
+  }
+ ],
+ "vacuumflaskx": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Two rubber hot water bottles and their stoppers.",
+   "date": "2005-08-22",
+   "author": "Peng",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:W%C3%A4rmflasche1.jpg",
+   "file": "vacuumflaskx.jpg"
+  },
+  {
+   "w": 960,
+   "h": 786,
+   "caption": "A Japanese hot water bottle, called a yutanpo.",
+   "date": "2017-11",
+   "author": "Nesnad",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Yutanpo-japan-nov2017.jpg",
+   "file": "vacuumflaskx-2.jpg"
+  }
+ ],
+ "centralheating": [
+  {
+   "w": 884,
+   "h": 1000,
+   "caption": "A cutaway drawing of the stove behind William Strutt's heating system.",
+   "date": "",
+   "author": "Petecarney",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sylvester_stove_cutaway.JPG",
+   "file": "centralheating.jpg"
+  }
+ ],
+ "radiator": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A modern radiator that also dries towels.",
+   "date": "2020-06-01",
+   "author": "Magnovvig",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bathroom-radiator.jpg",
+   "file": "radiator.jpg"
+  },
+  {
+   "w": 960,
+   "h": 861,
+   "caption": "A household radiator.",
+   "date": "",
+   "author": "SimonP",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Household_radiator.jpg",
+   "file": "radiator-2.jpg"
+  }
+ ],
+ "highheels": [
+  {
+   "w": 617,
+   "h": 1000,
+   "caption": "A Persian horseman's court dress with heeled shoes, from a book printed in the 1600s.",
+   "date": "",
+   "author": "Nicolas Sanson",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sanson-_Safavid_Persia_men_customs_%28Qizilbash%29-_%D8%B3%D8%A7%D9%86%D8%B3%D9%88%D9%86-_%D9%84%D8%A8%D8%A7%D8%B3_%D9%85%D8%B1%D8%AF%D8%A7%D9%86_%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C_%28%D9%82%D8%B2%D9%84%D8%A8%D8%A7%D8%B4%29_%D8%AF%D8%B1_%D8%AF%D9%88%D8%B1%D9%87%D9%94_%D8%B5%D9%81%D9%88%DB%8C.jpg",
+   "file": "highheels.jpg"
+  },
+  {
+   "w": 960,
+   "h": 520,
+   "caption": "European heeled shoes, made between 1690 and 1710.",
+   "date": "",
+   "author": "Metropolitan Museum of Art",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Shoes_MET_54.61.74a-b_CP4.jpg",
+   "file": "highheels-2.jpg"
+  }
+ ],
+ "hookeye": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Two kinds of hook and eye.",
+   "date": "2009-09",
+   "author": "Eitan Ferman",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Hook_and_eye_clasp.JPG",
+   "file": "hookeye.jpg"
+  }
+ ],
+ "toiletpaper": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A modern roll of toilet paper.",
+   "date": "2006-09-09",
+   "author": "Brandon Blinkenberg",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Toiletpapier_%28Gobran111%29.jpg",
+   "file": "toiletpaper.jpg"
+  }
+ ],
+ "popcorn": [
+  {
+   "w": 833,
+   "h": 1000,
+   "caption": "A C. Cretors popcorn wagon, from a 1917 catalogue.",
+   "date": "1917",
+   "author": "C. Cretors & Co.",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Improved_no2_Wagon.jpg",
+   "file": "popcorn.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A modern popcorn machine at work.",
+   "date": "2010-12-24",
+   "author": "RanjithSiji",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Popcorn_maker.jpg",
+   "file": "popcorn-2.jpg"
+  }
+ ],
+ "sugarbeet": [
+  {
+   "w": 960,
+   "h": 625,
+   "caption": "Inside a French beet sugar works, engraved in 1843.",
+   "date": "1843",
+   "author": "Published in French magazine L'Illustration Journal Universel , 1843",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:French_sugar_beet_mill%2C_1843.jpg",
+   "file": "sugarbeet.jpg"
+  },
+  {
+   "w": 643,
+   "h": 1000,
+   "caption": "A sugar beet plant, drawn for a French atlas of plants.",
+   "date": "",
+   "author": "Amédée Masclef Alternative names Masclef",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:276_Beta_vulgaris_L.jpg",
+   "file": "sugarbeet-2.jpg"
+  }
+ ],
+ "papercup": [
+  {
+   "w": 582,
+   "h": 1000,
+   "caption": "An early advertisement from the makers of the Dixie Cup, when it was the Health Kup.",
+   "date": "",
+   "author": "Lafayette College",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Healthkup.png",
+   "file": "papercup.jpg"
+  },
+  {
+   "w": 932,
+   "h": 1000,
+   "caption": "A modern paper cup.",
+   "date": "2015-06-24",
+   "author": "Augustus Binu : flickr",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Paper_cup_DS.jpg",
+   "file": "papercup-2.jpg"
+  }
+ ],
+ "hardhat": [
+  {
+   "w": 960,
+   "h": 704,
+   "caption": "An inspector in a modern hard hat and safety glasses.",
+   "date": "2010-04-14",
+   "author": "CEphoto, Uwe Aranas",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Cologne_Germany_Industrial-work-with-Personal-Protective-Equipment-04.jpg",
+   "file": "hardhat.jpg"
+  }
+ ],
+ "crashhelmet": [
+  {
+   "w": 960,
+   "h": 840,
+   "caption": "A motorcycle helmet from the 1960s.",
+   "date": "",
+   "author": "Priwo",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Helm-alt-01.jpg",
+   "file": "crashhelmet.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Racing helmets worn by Valentino Rossi.",
+   "date": "2006-01-16",
+   "author": "Jérôme Greco from la louviere, Belgique",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Valentino_Rossi%27s_AGV_helmets.jpg",
+   "file": "crashhelmet-2.jpg"
+  }
+ ],
+ "surfboard": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Modern surfboards at a contest in Waikiki, Hawaii.",
+   "date": "2007-11-27",
+   "author": "MercolaOverMerck",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:WaikikiSurfboards.JPG",
+   "file": "surfboard.jpg"
+  }
+ ],
+ "windsurf": [
+  {
+   "w": 792,
+   "h": 1000,
+   "caption": "The windsurfer in Jim Drake and Hoyle Schweitzer's patent, issued in January 1970.",
+   "date": "1970",
+   "author": "United States Patent and Trademark Office",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Windsurfpatent.jpg",
+   "file": "windsurf.jpg"
+  }
+ ],
+ "chess": [
+  {
+   "w": 960,
+   "h": 883,
+   "caption": "Modern chess pieces.",
+   "date": "",
+   "author": "Alan Light",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:ChessSet.jpg",
+   "file": "chess.jpg"
+  },
+  {
+   "w": 960,
+   "h": 804,
+   "caption": "Chess players in Kutaisi, Georgia.",
+   "date": "2014-05-26",
+   "author": "Marcin Konsek",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:2014_Kutaisi%2C_M%C4%99%C5%BCczyzni_graj%C4%85cy_w_szachy_%2801%29.jpg",
+   "file": "chess-2.jpg"
+  }
+ ],
+ "playingcards": [
+  {
+   "w": 960,
+   "h": 632,
+   "caption": "Playing cards made in Egypt around 1500.",
+   "date": "",
+   "author": "Countakeshi",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mamluk_kanjifah_cards.png",
+   "file": "playingcards.jpg"
+  }
+ ],
+ "snowboard": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A snowboarder in deep snow.",
+   "date": "2021-03-11",
+   "author": "Fusaki Iida",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Snowboard_pow.jpg",
+   "file": "snowboard.jpg"
+  },
+  {
+   "w": 960,
+   "h": 273,
+   "caption": "A modern snowboard with its bindings.",
+   "date": "2013-01-13",
+   "author": "Burtonbluntsnowboard",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Snowboard_with_Strap-In_Bindings_and_Stomp_Pad.png",
+   "file": "snowboard-2.jpg"
+  }
+ ],
+ "golfball": [
+  {
+   "w": 960,
+   "h": 896,
+   "caption": "Leather golf balls stuffed with feathers, the kind used before rubber.",
+   "date": "2013-04",
+   "author": "Geni",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Featherie_golf_ball.JPG",
+   "file": "golfball.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A modern golf ball beside the hole.",
+   "date": "",
+   "author": "Lotus Head",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Golfball.jpg",
+   "file": "golfball-2.jpg"
+  }
+ ],
+ "yoyo": [
+  {
+   "w": 960,
+   "h": 952,
+   "caption": "A yo-yo on a Greek cup painted about 440 BC.",
+   "date": "",
+   "author": "Bibi Saint-Pol",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Yo-yo_player_Antikensammlung_Berlin_F2549.jpg",
+   "file": "yoyo.jpg"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A modern plastic yo-yo.",
+   "date": "2018-08-01",
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Yo-Yo-Plastic-Toy-Green.jpg",
+   "file": "yoyo-2.jpg"
+  }
+ ],
+ "rollercoaster": [
+  {
+   "w": 960,
+   "h": 245,
+   "caption": "An older idea: a slide built for the Russian court at Tsarskoe Selo, drawn in 1752.",
+   "date": "1752",
+   "author": "Francesco Bartolomeo Rastrelli",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:La_Grand_Glisade_%28stitched%2C_hi-res%29.png",
+   "file": "rollercoaster.jpg"
+  }
+ ],
+ "organpipe": [
+  {
+   "w": 960,
+   "h": 683,
+   "caption": "A pipe organ in a church in Neunkirchen am Brand, Germany.",
+   "date": "",
+   "author": "Ermell",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Neunkirchen_am_Brand_Kirche_Orgel-20210411-RM-155230.jpg",
+   "file": "organpipe.jpg"
+  },
+  {
+   "w": 960,
+   "h": 938,
+   "caption": "The organ of Roskilde Cathedral in Denmark.",
+   "date": "2011-06-03",
+   "author": "Zairon",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Roskilde_Dom_Innen_Orgel_2.JPG",
+   "file": "organpipe-2.jpg"
+  }
+ ],
+ "bellm": [
+  {
+   "w": 667,
+   "h": 1000,
+   "caption": "An ancient Chinese bronze bell, in the Smithsonian.",
+   "date": "",
+   "author": "Gary Todd",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:13th-12th_Cent._BC_Shang_Bronze_Bell.jpg",
+   "file": "bellm.jpg"
+  }
+ ],
+ "musicnotation": [
+  {
+   "w": 748,
+   "h": 1000,
+   "caption": "Written music for the church in the old Byzantine style, from a Romanian hymn book of 1823.",
+   "date": "1823",
+   "author": "Scan by Adriatikus",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Stavropoleos-anastasimatar-macarie-viena-1823-p11.png",
+   "file": "musicnotation.jpg"
+  }
+ ],
+ "telegraphkey": [
+  {
+   "w": 960,
+   "h": 513,
+   "caption": "A telegraph set like the one that sent the Wright brothers' famous message home.",
+   "date": "2011-06-30",
+   "author": "Sanjay Acharya",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Wright_Telegraph_Key.jpg",
+   "file": "telegraphkey.jpg"
+  },
+  {
+   "w": 960,
+   "h": 529,
+   "caption": "A semi-automatic key of about 1913 that sends the dots by itself.",
+   "date": "2015-02-28",
+   "author": "Daderot",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Bug_telegraph_key_made_by_Weston_Hadden%2C_c._1913_-_Bennington_Museum_-_Bennington%2C_VT_-_DSC08642.JPG",
+   "file": "telegraphkey-2.jpg"
+  }
+ ],
+ "skis": [
+  {
+   "w": 960,
+   "h": 659,
+   "caption": "A ski of about 1965 cut through to show its layers of wood, metal and plastic.",
+   "date": "2023-11-06",
+   "author": "Votpuske",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Cross-cut_of_laminated_ski.jpg",
+   "file": "skis.jpg"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The Digervarden ski, a very old wooden ski found in the ice in Norway.",
+   "date": "2018-08-18",
+   "author": "Photo: Aud Hole/Oppland County Council",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Prehistoric_and_Medieval_Skis_from_Glaciers_and_Ice_Patches_in_Norway_Fig_4_Digervarden_ski_at_the_find_spot.png",
+   "file": "skis-2.jpg"
+  }
+ ],
+ "rhum": [
+  {
+   "w": 644,
+   "h": 1000,
+   "caption": "A glass of dark rum.",
+   "date": "2007-04-25",
+   "author": "Linus Bohman from Malmö, Sweden",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:A_glass_of_rum.jpg",
+   "file": "rhum.jpg"
+  }
+ ],
+ "gin_drink": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Many kinds of gin on a shop shelf in Georgia, in the United States.",
+   "date": "2010-02-10",
+   "author": "Decatur Wine & Spirits",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:DecaturGins.jpg",
+   "file": "gin_drink.jpg"
+  }
+ ],
+ "electricfan": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A modern table fan made by Hatari of Thailand.",
+   "date": "2023-10-13",
+   "author": "Peachyo",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Hatari_18_inch_fan.jpg",
+   "file": "electricfan.jpg"
+  }
+ ],
+ "cbradio": [
+  {
+   "w": 960,
+   "h": 622,
+   "caption": "A CB radio for the home, with its desk microphone.",
+   "date": "2006-12-16",
+   "author": "Junglecat at English Wikipedia",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:CB_Base_Station.jpg",
+   "file": "cbradio.jpg"
+  },
+  {
+   "w": 960,
+   "h": 957,
+   "caption": "A CB radio for a car, with its hand microphone.",
+   "date": "2008-09-10",
+   "author": "Zuzu",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Citizens_Band_CB_Cobra_18_WX_ST_II_with_microphone.jpeg",
+   "file": "cbradio-2.jpg"
+  }
+ ],
+ "answeringm": [
+  {
+   "w": 891,
+   "h": 1000,
+   "caption": "A Panasonic answering machine that used two cassettes, one for the greeting and one for messages.",
+   "date": "2007-07-09",
+   "author": "Norbert Schnitzler",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Panasonic-Anrufbeantworter.jpg",
+   "file": "answeringm.jpg"
+  },
+  {
+   "w": 808,
+   "h": 1000,
+   "caption": "A small answering machine with one tiny cassette.",
+   "date": "2010-06-25",
+   "author": "Kitsya",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Autoanswer-mikrokassete.JPG",
+   "file": "answeringm-2.jpg"
+  }
+ ],
+ "phoneboxx": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A stone telephone booth in Mesta, on the Greek island of Chios.",
+   "date": "2024-11-19",
+   "author": "Etan J. Tal",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mesta_telephone_booth.jpg",
+   "file": "phoneboxx.jpg"
+  },
+  {
+   "w": 472,
+   "h": 1000,
+   "caption": "A glass telephone booth in La Crescent, Minnesota.",
+   "date": "2012-05-26",
+   "author": "N9LXI",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:ClassicTelephoneBooth.jpg",
+   "file": "phoneboxx-2.jpg"
+  }
+ ],
+ "callerid": [
+  {
+   "w": 960,
+   "h": 669,
+   "caption": "An early box that showed the number of the person calling, made in 1971.",
+   "date": "1971",
+   "author": "Sjcramer",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Caller_ID_receiver.jpg",
+   "file": "callerid.jpg"
+  }
+ ],
+ "marker": [
+  {
+   "w": 960,
+   "h": 216,
+   "caption": "A marker pen.",
+   "date": "2008-06-10",
+   "author": "Dhscommtech",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Marker_pen.JPG",
+   "file": "marker.jpg"
+  }
+ ],
+ "envelope": [
+  {
+   "w": 960,
+   "h": 634,
+   "caption": "The back of an envelope posted and stamped in 1841.",
+   "date": "2021-11-12",
+   "author": "Kjartanisk",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Backside_of_envelope_stamped_1841.jpg",
+   "file": "envelope.jpg"
+  }
+ ],
+ "correctionfluid": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A bottle of correction fluid beside a rubber eraser, in Thailand.",
+   "date": "",
+   "author": "Love Krittaya",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Liquid_paper%2C_picture_and_eraser.jpg",
+   "file": "correctionfluid.jpg"
+  }
+ ],
+ "zebracrossing": [
+  {
+   "w": 960,
+   "h": 612,
+   "caption": "The zebra crossing on Abbey Road, London, made famous by the Beatles.",
+   "date": "2015-11-24",
+   "author": "Peter Heeling",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Abbey_Road_zebra_crossing%2C_24-11-2015.jpg",
+   "file": "zebracrossing.jpg"
+  }
+ ],
+ "canoe": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A birch-bark canoe in the Abbe Museum, Maine.",
+   "date": "2014-07-01",
+   "author": "Billy Hathorn",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Birchbark_canoe%2C_Abbe_Museum%2C_Bar_Harbor%2C_ME_IMG_2301.JPG",
+   "file": "canoe.jpg"
+  }
+ ],
+ "trimaran": [
+  {
+   "w": 960,
+   "h": 617,
+   "caption": "The racing trimaran BOR 90, sailing off San Diego.",
+   "date": "2009-02-02",
+   "author": "Limeydal",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_Oracle_BOR90.JPG",
+   "file": "trimaran.jpg"
+  }
+ ],
+ "cabledcar": [
+  {
+   "w": 667,
+   "h": 1000,
+   "caption": "A cable car on Table Mountain in South Africa.",
+   "date": "2026-04-01",
+   "author": "Fin.Seaman",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Corona_Cable_Cars%2C_Table_Mountain.jpg",
+   "file": "cabledcar.jpg"
+  }
+ ],
+ "firetruck": [
+  {
+   "w": 960,
+   "h": 692,
+   "caption": "An old fire engine, photographed in 2011.",
+   "date": "2011-09-22",
+   "author": "Tony Hisgett from Birmingham, UK",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Fire_Engine_33_%286225707251%29.jpg",
+   "file": "firetruck.jpg"
+  }
+ ],
+ "tollroad": [
+  {
+   "w": 960,
+   "h": 544,
+   "caption": "A toll gate on a road in Romania in 1877, from a newspaper drawing.",
+   "date": "1877",
+   "author": "The Graphic",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:A_toll_bar_in_Roumania%2C_1877.jpg",
+   "file": "tollroad.jpg"
+  }
+ ],
+ "chairlift": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A chairlift above the trees at Murree in Pakistan.",
+   "date": "2010-07-04",
+   "author": "Mustafa Mushtaq",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Chairlift_-_Murree.JPG",
+   "file": "chairlift.jpg"
+  }
+ ],
+ "saddle": [
+  {
+   "w": 960,
+   "h": 806,
+   "caption": "A modern copy of a Roman saddle, which had four horns to hold the rider.",
+   "date": "2007-06-23",
+   "author": "User:MatthiasKabel",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Roman_saddle_reconstruction.jpg",
+   "file": "saddle.jpg"
+  }
+ ],
+ "tandem": [
+  {
+   "w": 960,
+   "h": 642,
+   "caption": "An early Opel bicycle built for several riders.",
+   "date": "",
+   "author": "Späth Chr.",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:OpelFahrrad.JPG",
+   "file": "tandem.jpg"
+  }
+ ],
+ "camper": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A motorhome with living space inside, photographed in 2011.",
+   "date": "2011-06-08",
+   "author": "Greg Gjerdingen from Willmar, USA",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:1976_GMC_Palm_Beach_Motorhome_RV_%2827267298232%29.jpg",
+   "file": "camper.jpg"
+  }
+ ],
+ "sled": [
+  {
+   "w": 960,
+   "h": 195,
+   "caption": "A big sled of cargo pulled by a tractor at McMurdo Station in Antarctica.",
+   "date": "2007-02-07",
+   "author": "Struthious Bandersnatch",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Cargo_sled%2C_McMurdo_Station_%28cropped%29.JPEG",
+   "file": "sled.jpg"
+  }
+ ],
+ "towtruck": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "An old Chevrolet tow truck in a parade.",
+   "date": "2008-08-20",
+   "author": "dave_7 from Lethbridge, Canada",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Antique_Tow_Truck_%282782694507%29.jpg",
+   "file": "towtruck.jpg"
+  }
+ ],
+ "dumptruck": [
+  {
+   "w": 596,
+   "h": 1000,
+   "caption": "An advertisement of 1884 for a horse-drawn wagon that tipped out its load.",
+   "date": "1884",
+   "author": "R.L. Polk & Co.; Engravings signed \"Reilly-Co.Lous.[two illegible characters]\"",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Graff_%26_Hipple_wagon_dumper.jpg",
+   "file": "dumptruck.jpg"
+  }
+ ],
+ "concretemixer": [
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "A truck that mixes concrete as it drives, made by Oshkosh.",
+   "date": "2021-10-25",
+   "author": "AndrewAthias",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Silvi_concrete_mixer_truck.jpg",
+   "file": "concretemixer.jpg"
+  }
+ ],
+ "blackboard": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A blackboard Albert Einstein wrote on during a lecture in Oxford in 1931.",
+   "date": "2010-04-18",
+   "author": "decltype",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Einstein_blackboard.jpg",
+   "file": "blackboard.jpg"
+  }
+ ],
+ "whiteboard": [
+  {
+   "w": 960,
+   "h": 745,
+   "caption": "A small whiteboard with its marker pen and eraser.",
+   "date": "2019",
+   "author": "Zv0486~commonswiki",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Whiteboard_marker_and_eraser.jpg",
+   "file": "whiteboard.jpg"
+  }
+ ],
+ "carrierpigeon": [
+  {
+   "w": 705,
+   "h": 1000,
+   "caption": "A tiny film full of messages, carried into Paris by pigeon during the siege of 1870.",
+   "date": "1870",
+   "author": "Northeast Document Conservation Center, 10/2022",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:NPM-pigeon-post-microfilm-0_260305_10_36_2_001.jpg",
+   "file": "carrierpigeon.jpg"
+  }
+ ],
+ "horseshoe": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A plain iron horseshoe.",
+   "date": "",
+   "author": "Scan by Fonzy",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Horseshoe.jpg",
+   "file": "horseshoe.jpg"
+  }
+ ],
+ "iceskate": [
+  {
+   "w": 960,
+   "h": 989,
+   "caption": "Skates made of bone in the Middle Ages, in the Museum of London.",
+   "date": "2010-08-22",
+   "author": "Steven G. Johnson",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Medieval-skates-London.jpg",
+   "file": "iceskate.jpg"
+  }
+ ],
+ "arearule": [
+  {
+   "w": 775,
+   "h": 1000,
+   "caption": "Richard Whitcomb looks over a model shaped by the area rule in a NASA wind tunnel.",
+   "date": "1955-04-20",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Richard_Whitcomb_Examines_Model_-_GPN-2000-001262.jpg",
+   "file": "arearule.jpg"
+  }
+ ],
+ "barrel": [
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "Whisky barrels in a store at a castle in Sweden.",
+   "date": "2006-10-08",
+   "author": "Mackmyra Svensk Whisky AB",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mackmyra_Whisky_-_Warehouse_Whisky_barrels_at_Hackeberga_Castle.jpg",
+   "file": "barrel.jpg"
+  }
+ ],
+ "carpet": [
+  {
+   "w": 960,
+   "h": 639,
+   "caption": "A carpet being knotted on a loom.",
+   "date": "2013-08-11",
+   "author": "Zephyris",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Carpet_in_Preparation_on_a_Carpet_Loom.jpg",
+   "file": "carpet.jpg"
+  }
+ ],
+ "garbagetruck": [
+  {
+   "w": 960,
+   "h": 602,
+   "caption": "A Soviet GAZ-53M rubbish truck, photographed in 1983.",
+   "date": "1983",
+   "author": "Apetrov09703",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Soviet_garbage_truck_GaZ-53M_in_1983.jpg",
+   "file": "garbagetruck.jpg"
+  }
+ ],
+ "sedanchair": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "An English sedan chair from the late 1700s, at Eaton Hall in Cheshire.",
+   "date": "2009-09-16",
+   "author": "Nabokov",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:SedanChair2.JPG",
+   "file": "sedanchair.jpg"
+  }
+ ],
+ "bronchoscopy": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Doctors looking into the airways with a rigid bronchoscope.",
+   "date": "2010-06-11",
+   "author": "JBARRETO",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Broncoscopia_terapeutica.jpg",
+   "file": "bronchoscopy.jpg"
+  }
+ ],
+ "merrygo": [
+  {
+   "w": 960,
+   "h": 723,
+   "caption": "Bumper cars at a travelling funfair in Kerava, Finland.",
+   "date": "2007-09-08",
+   "author": "Anneli Salo",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:H2199_Bumper_Cars_-_Autorata_C.JPG",
+   "file": "merrygo.jpg"
+  }
+ ],
+ "overheadproj": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "An overhead projector in a classroom.",
+   "date": "2006-01-19",
+   "author": "mailer_diablo",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:OHP-sch.JPG",
+   "file": "overheadproj.jpg"
+  }
+ ],
+ "oar": [
+  {
+   "w": 960,
+   "h": 951,
+   "caption": "Traditional wooden oars stacked beside a river.",
+   "date": "2008-08-23",
+   "author": "Motmit",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:OarCollection01.JPG",
+   "file": "oar.jpg"
+  }
+ ],
+ "escalatorx": [
+  {
+   "w": 960,
+   "h": 635,
+   "caption": "A moving walkway at Brussels Airport.",
+   "date": "2018-06-26",
+   "author": "Trougnouf",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Moving_walkway_through_the_A-gates_of_Brussels_Airport_%28DSCF7310%29.jpg",
+   "file": "escalatorx.jpg"
+  }
+ ],
+ "caravan": [
+  {
+   "w": 960,
+   "h": 815,
+   "caption": "A 1956 touring caravan in the National Museum of Australia, much later than the first ones.",
+   "date": "2009-01-09",
+   "author": "Bidgee",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:1956_Propert_%27Trailaway%27_Touring_Caravan.jpg",
+   "file": "caravan.jpg"
+  }
+ ],
+ "trampoline": [
+  {
+   "w": 960,
+   "h": 828,
+   "caption": "A modern garden trampoline with a safety net.",
+   "date": "2011-10-19",
+   "author": "Nayand",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Trampoline_with_enclosure.jpg",
+   "file": "trampoline.jpg"
+  }
  ]
 }
