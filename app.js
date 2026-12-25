@@ -185,7 +185,7 @@ const pick=k=>{chosen=k;go({sel:k.id})};
 const home=(fly,all)=>{
  const f=fan,ev=Past.showing(),W=innerWidth-(at.sel&&!narrow()?414:0),H=innerHeight*(ev&&narrow()?.4:1),put=fly?cam.fly:cam.set;
  if(f.all){const pts=[[-96,-96],[96,96],[0,-f.R],...(narrow()?[]:[[0,f.R]]),...f.list.flatMap(k=>{const r=radii(k)[1];return[k.a,(k.a+k.b)/2,k.b].map(a=>[r*Math.cos(a),r*Math.sin(a)])})],xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]);
-  const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys),top=70,low=ev&&narrow()?16:f.all?narrow()?194:206:narrow()?130:76;
+  const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys),top=70,low=ev&&narrow()?16:f.all?narrow()?226:206:narrow()?130:76;
   const k=Math.min(1.15,(W-20)/(x1-x0),(H-top-low)/(y1-y0));return put(W/2-(x0+x1)/2*k,top+(H-top-low)/2-(y0+y1)/2*k,k)}
  if(f.wide){const xs=[-HUB,HUB,...f.list.flatMap(k=>{const r=HUB+8+k.depth*RING;return[k.a,k.b].map(a=>r*Math.cos(a))})],tall=Math.max(HUB,...f.list.map(k=>HUB+8+k.depth*RING));
   const lo=Math.min(...xs),hi=Math.max(...xs),k=Math.min(1.25,(W-60)/(hi-lo),(H-190)/(tall+HUB));put(W/2-(lo+hi)/2*k,H-100-HUB*k,k)}
@@ -272,7 +272,7 @@ const home2=(fly,all)=>{const W=innerWidth,H=innerHeight,put=fly?cam.fly:cam.set
  else{const k=all||W/H<2.08?Math.min(W/1000,H/480)*1:W/1000;const q=narrow()?k:Math.max(W/1000,H/480);put((W-1000*q)/2,(H-480*q)/2,q)}};
 
 /* ---- frame ---- */
-let wasEvent=false;
+let wasEvent=false,evBack=null,evTo=null;
 const render=()=>{
  closeMenu();
  const key=[at.view,at.view==="tree"?at.root+(at.root==="all"?[era,region,field]:steps):at.view==="places"?[era,field]:at.view==="game"?"":field,mode[at.view],narrow()].join();
@@ -288,7 +288,11 @@ const render=()=>{
   tools.innerHTML=at.view==="tree"&&!all?`<button class="pill" id="steps" aria-haspopup="menu">${icon("M8 2l6 3-6 3-6-3zM2 8l6 3 6-3M2 11l6 3 6-3")}${(n=>`${n} step${n===1?"":"s"}`)(Math.min(steps,deep(at.root,mode.tree)))}${icon("M4 6l4 4 4-4")}</button>${zoomPills}`:pickable?`<button class="pill" id="reg" aria-haspopup="menu">${region||"Everywhere"}${icon("M4 6l4 4 4-4")}</button><button class="pill" id="era" aria-haspopup="menu">${ERAS[era][0]}${icon("M4 6l4 4 4-4")}</button>${zoomPills}`:"";
   if(at.view==="tree")drawTree();else if(at.view==="places")drawMap();else{cam?.off();cam=null;view.className=at.view==="game"?"play":"";view.innerHTML=pages[at.view]();view.scrollTop=0;if(at.view==="game")Game.show(view)}
  }
- if(at.view==="tree"){const had=wasEvent;mark();if(Past.showing()&&at.root==="all"||!at.sel&&had&&!fresh)home(!fresh)}else{chosen=null;if(at.view==="places"&&!fresh)cam.redo()}
+ if(at.view==="tree"){const had=wasEvent,ev=Past.showing()&&at.root==="all";mark();
+  // an event moves the tree to show its inventions; closing it goes back to the view from before, unless the tree was moved since
+  if(fresh)evBack=evTo=null;
+  if(ev){if(!had&&!fresh)evBack=[cam.x,cam.y,cam.k];const f=cam.fly,s=cam.set,c=cam;c.fly=(...p)=>{evTo=[...p,performance.now()];f(...p)};c.set=(...p)=>{evTo=[...p,0];s(...p)};home(!fresh);c.fly=f;c.set=s}
+  else{if(!at.sel&&had&&!fresh){if(!evBack||!evTo)home(true);else if(performance.now()-evTo[3]<500||Math.abs(cam.x-evTo[0])<2&&Math.abs(cam.y-evTo[1])<2&&Math.abs(cam.k/evTo[2]-1)<.002)cam.fly(...evBack)}evBack=evTo=null}}else{chosen=null;if(at.view==="places"&&!fresh)cam.redo()}
  wasEvent=Past.showing();
  drawCard();
  document.body.classList.toggle("has-card",!!at.sel);
