@@ -85,11 +85,11 @@ body #hist-lines rect{fill:#fff;fill-opacity:.94;stroke:var(--ox);stroke-width:.
 @media(min-width:760px){body.has-card #hist{right:414px}}
 @media(max-width:1500px){body.has-card #r-axis span:first-of-type{display:none}}
 
-/* opening animation (see atlas.js): a clock hand sweeps once round and uncovers the tree; about 2.1 s, once, cut short by any touch */
-@keyframes in-wipe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}@keyframes in-head{from{left:0}}@keyframes in-pop{from{transform:scale(0);opacity:0}55%{transform:scale(1.7)}}
-#in-cover{position:fixed;z-index:1;pointer-events:none;image-rendering:auto}
-#in-hand{position:fixed;z-index:1;width:2px;margin-left:-1px;background:linear-gradient(to top,var(--ox) 70%,#8e2b2b00);box-shadow:0 0 10px #8e2b2b55;transform-origin:50% 100%;pointer-events:none;will-change:transform,opacity}
-#in-hand::after{content:"";position:absolute;left:-4px;bottom:-5px;width:10px;height:10px;border-radius:50%;background:var(--ox)}
-body.intro #r-chart,body.intro #r-axis{animation:in-wipe 1.7s cubic-bezier(.65,0,.35,1) both}body.intro #r-head{animation:in-head 1.7s cubic-bezier(.65,0,.35,1) both}
-body.intro.wait #r-chart,body.intro.wait #r-axis,body.intro.wait #r-head,body.intro.wait #hist li button{animation-play-state:paused}
+/* opening animation (see atlas.js): slices pop in at random on a canvas while the real ones wait hidden; about 1.8 s, once, cut short by any touch */
+@keyframes in-wipe{from{transform:scaleX(1)}to{transform:scaleX(0)}}@keyframes in-head{from{translate:calc(-1*var(--tw,0px)) 0}}@keyframes in-pop{from{transform:scale(0);opacity:0}55%{transform:scale(1.7)}}@keyframes in-fade{from{opacity:0}}
+.in-cv{position:fixed;z-index:1;pointer-events:none}
+body.intro #fan .w0,body.intro #fan .enter>text,body.intro #fan .stem,body.intro #fan #names{visibility:hidden}
+body.outro #fan .enter>text,body.outro #fan .stem,body.outro #fan #names{animation:in-fade .4s both}
+body.intro #r-track::after{content:"";position:absolute;z-index:1;inset:0 -4px -4px 0;background:var(--bg);transform-origin:100% 50%;pointer-events:none;animation:in-wipe 1.7s cubic-bezier(.65,0,.35,1) both;will-change:transform}body.intro #r-head{z-index:2;animation:in-head 1.7s cubic-bezier(.65,0,.35,1) both;will-change:translate}
+body.intro.wait #r-track::after,body.intro.wait #r-head,body.intro.wait #hist li button{animation-play-state:paused}
 body.intro #hist li button{animation:in-pop .4s calc(.3s + var(--d,0)*1.15s) cubic-bezier(.3,1.4,.5,1) both}

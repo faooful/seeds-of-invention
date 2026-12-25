@@ -44,29 +44,33 @@ const build=hist=>{if(document.getElementById("ruler"))return;
   if(pick===hitB)return;e.stopPropagation();e.preventDefault();re=1;pick.dispatchEvent(new MouseEvent("click",{bubbles:true,cancelable:true,clientX:e.clientX,clientY:e.clientY,detail:1}));re=0},true);
  new ResizeObserver(draw).observe(track);show()};
 const framed=()=>document.body.classList.toggle("framed",!!document.querySelector("#view.fixed"));
-// opening: once per page load, on the whole tree only. The tree stays still under a white cover; a clock hand sweeps once round from twelve,
-// gathering speed and settling, and the cover is wiped away behind it with a soft edge. The cover is a small canvas, so the tree itself is
-// never redrawn. The year line draws left to right in step, the count ticks up and event marks pop in. Any tap, key or scroll ends it at once.
-let intro=0;const SWEEP=1700,OUT=450;
+// opening: once per page load, on the whole tree only. The rings stand still and the slices pop in at random round the tree, each growing
+// a little past its size and settling back. The pops are painted on two canvases (one for slices in motion, one for those that have landed),
+// so the 1,200 real slices are not touched until the end, when they are shown in the same frame the canvases go.
+// The year line draws left to right, the count ticks up and event marks pop in. Any tap, key or scroll ends it at once.
+let intro=0;const FILL=1350,POP=400,TINT={"#9fd0f0":"#a9c4cf","#c3e27c":"#bccb98","#f3e488":"#e4cf8c","#f5b39c":"#dca68f","#cdbdea":"#c0b1cf","#9adbd2":"#a2cbbb","#f7cf9a":"#e1b882","#f0b7cb":"#d9a8b3","#c2c6cc":"#bfb9ad"};
 const open=()=>{if(intro)return;const fan=document.getElementById("fan"),cam=fan&&fan.querySelector("#cam");if(!fan||!cam||!document.getElementById("ruler"))return;intro=1;
  if(!/^#?(tree-all)?$/.test(location.hash)||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
- const m=cam.getScreenCTM(),r=fan.getBoundingClientRect(),c=cam.getBoundingClientRect();if(!m||!r.width)return;
- const cx=m.e-r.left,cy=m.f-r.top,R=Math.min(Math.max(m.e-c.left,c.right-m.e,m.f-c.top,c.bottom-m.f)+6,Math.hypot(r.width,r.height));
- const cv=document.createElement("canvas"),g=cv.getContext("2d");if(!g.createConicGradient)return;cv.id="in-cover";const Q=.5;cv.width=Math.ceil(r.width*Q);cv.height=Math.ceil(r.height*Q);cv.style.cssText=`left:${r.left}px;top:${r.top}px;width:${r.width}px;height:${r.height}px`;
- const hand=document.createElement("i");hand.id="in-hand";hand.style.cssText=`left:${m.e}px;top:${m.f-R}px;height:${R}px`;
- const count=head&&head.querySelector("em"),total=xs.length,b=document.body;let raf=0,t0=0,done=0,tick=0;
- const cover=a=>{g.clearRect(0,0,cv.width,cv.height);if(a>=1)return;const soft=Math.min(.09,a*.6),gr=g.createConicGradient(-Math.PI/2,cx*Q,cy*Q);
-  gr.addColorStop(0,"rgba(255,255,255,0)");gr.addColorStop(Math.max(0,a-soft),"rgba(255,255,255,0)");gr.addColorStop(a,"#fff");gr.addColorStop(1,"#fff");g.fillStyle=gr;g.fillRect(0,0,cv.width,cv.height)};
- const end=e=>{if(done)return;done=1;if(e&&e.type==="pointerdown"){const eat=c=>{c.stopPropagation();c.preventDefault()};addEventListener("click",eat,{capture:true,once:true});setTimeout(()=>removeEventListener("click",eat,true),700)}cancelAnimationFrame(raf);b.classList.remove("intro","wait");cv.remove();hand.remove();if(count)count.textContent=total.toLocaleString("en");for(const t of["pointerdown","keydown","wheel"])removeEventListener(t,end,true)};
- const ease=u=>u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2;
- const step=t=>{if(done)return;if(!t0)t0=t;const el=t-t0,u=Math.min(1,el/SWEEP),a=ease(u);
-  if(u<1){cover(a);hand.style.transform=`rotate(${a*360}deg)`;if(count&&!(tick++%4))count.textContent=Math.round(total*a).toLocaleString("en")}
-  else{const v=Math.min(1,(el-SWEEP)/OUT),o=1-v;if(!step.wiped){step.wiped=1;cover(1);if(count)count.textContent=total.toLocaleString("en")}
-   hand.style.transform=`rotate(${360+10*Math.sin(v*Math.PI)*o}deg) scaleY(${1-v*v})`;hand.style.opacity=o;if(v>=1)return end()}
-  raf=requestAnimationFrame(step)};
- cover(0);document.body.append(cv,hand);b.classList.add("intro","wait");for(const t of["pointerdown","keydown","wheel"])addEventListener(t,end,true);
- // the page is still settling when this starts, so hold under the cover until it is quiet, then sweep
- const start=()=>{if(done)return;b.classList.remove("wait");raf=requestAnimationFrame(step);setTimeout(end,SWEEP+OUT+400)};
+ const ws=[...fan.querySelectorAll(".w0")];if(!ws.length||!window.Path2D)return;const m=ws[0].getScreenCTM(),fr=fan.getBoundingClientRect(),cr=cam.getBoundingClientRect();if(!m||!fr.width)return;
+ const L=Math.max(fr.left,Math.floor(cr.left)-8),T=Math.max(fr.top,Math.floor(cr.top)-8),r={left:L,top:T,width:Math.min(fr.right,Math.ceil(cr.right)+8)-L,height:Math.min(fr.bottom,Math.ceil(cr.bottom)+8)-T};if(r.width<10||r.height<10)return;
+ const D=Math.min(devicePixelRatio||1,1.5),K=m.a*D,TX=(m.e-r.left)*D,TY=(m.f-r.top)*D,b=document.body;
+ const mk=id=>{const c=document.createElement("canvas");c.className="in-cv";c.width=Math.ceil(r.width*D);c.height=Math.ceil(r.height*D);c.style.cssText=`left:${r.left}px;top:${r.top}px;width:${r.width}px;height:${r.height}px`;return c};
+ const landed=mk(),live=mk(),gl=landed.getContext("2d"),gv=live.getContext("2d");
+ if(track&&head)head.style.setProperty("--tw",(parseFloat(head.style.left)||100)/100*track.clientWidth+"px");b.classList.add("intro","wait");document.body.append(landed,live);
+ let raf=0,t0=0,done=0,tick=0,items=null,next=0;const count=head&&head.querySelector("em"),total=xs.length;
+ const end=e=>{if(done)return;done=1;if(e&&e.type==="pointerdown"){const eat=c=>{c.stopPropagation();c.preventDefault()};addEventListener("click",eat,{capture:true,once:true});setTimeout(()=>removeEventListener("click",eat,true),700)}
+  cancelAnimationFrame(raf);b.classList.remove("intro","wait");b.classList.add("outro");setTimeout(()=>b.classList.remove("outro"),450);landed.remove();live.remove();if(count)count.textContent=total.toLocaleString("en");for(const t of["pointerdown","keydown","wheel"])removeEventListener(t,end,true)};
+ for(const t of["pointerdown","keydown","wheel"])addEventListener(t,end,true);
+ const back=u=>{const c=1.9,v=u-1;return 1+(c+1)*v*v*v+c*v*v}; // overshoots to about 1.12, then settles at 1
+ const step=t=>{if(done)return;if(!t0)t0=t;const el=t-t0;gv.setTransform(1,0,0,1,0,0);gv.clearRect(0,0,live.width,live.height);let busy=0;
+  for(let i=next;i<items.length;i++){const it=items[i];if(it.at>el)break;const u=it.small?1:(el-it.at)/POP;
+   if(u>=1){if(!it.ok){it.ok=1;gl.fillStyle=it.fill;gl.fill(it.p);gl.stroke(it.p)}if(i===next)next++;continue}
+   busy=1;const s=back(u);gv.setTransform(K*s,0,0,K*s,TX+K*it.x*(1-s),TY+K*it.y*(1-s));gv.fillStyle=it.fill;gv.fill(it.p)}
+  if(count&&!(tick++%4))count.textContent=Math.round(total*Math.min(1,el/(FILL+POP))).toLocaleString("en");
+  if(!busy&&next>=items.length)return end();raf=requestAnimationFrame(step)};
+ // the page is still settling when this starts, so measure the slices and hold until it is quiet, then begin
+ const start=()=>{if(done)return;items=ws.map(w=>{const d=w.getAttribute("d"),f=w.getAttribute("fill");let x=0,y=0,n=0,x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;d.replace(/([ML]|A[^ML]*?)\s*(-?[\d.]+)[ ,](-?[\d.]+)(?=\s*[MLAZ]|$)/gi,(q,c,px,py)=>{px=+px;py=+py;x+=px;y+=py;n++;if(px<x0)x0=px;if(px>x1)x1=px;if(py<y0)y0=py;if(py>y1)y1=py;return q});return{small:Math.hypot(x1-x0,y1-y0)*m.a<9,p:new Path2D(d),fill:TINT[f]||f||getComputedStyle(w).fill,x:n?x/n:0,y:n?y/n:0,at:Math.random()*FILL,ok:0}}).sort((p,q)=>p.at-q.at);
+  gl.setTransform(K,0,0,K,TX,TY);gl.strokeStyle="rgba(93,77,58,.6)";gl.lineWidth=.8;b.classList.remove("wait");raf=requestAnimationFrame(step);setTimeout(end,FILL+POP+600)};
  requestAnimationFrame(()=>requestAnimationFrame(()=>window.requestIdleCallback?requestIdleCallback(start,{timeout:700}):setTimeout(start,120)))};
 const look=()=>{framed();const hist=document.getElementById("hist");if(hist)build(hist);const fan=document.getElementById("fan");if(fan!==svgNow)gather();open()};
 new MutationObserver(look).observe(document.body,{childList:true,subtree:false});
