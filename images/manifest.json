@@ -26543,5 +26543,1542 @@
    "page": "https://commons.wikimedia.org/wiki/File:Herschel_Space_Observatory_at_ESTEC.JPG",
    "file": "herschelobs-2.jpg"
   }
+ ],
+ "atlasv": [
+  {
+   "w": 874,
+   "h": 1000,
+   "caption": "An Atlas V leaves at night with the Lucy probe.",
+   "date": "2021",
+   "author": "NASA/Bill Ingalls Bill Ingalls",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:NHQ202110160002_-_Lucy_Spacecraft_Launch.jpg",
+   "file": "atlasv.jpg"
+  },
+  {
+   "w": 960,
+   "h": 639,
+   "caption": "The X-37B space plane's first trip to orbit, on an Atlas V.",
+   "date": "2010",
+   "author": "United States Air Force/John Connell",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Atlas-V%28501%29_with_X-37B_OTV-1.jpg",
+   "file": "atlasv-2.jpg"
+  },
+  {
+   "w": 960,
+   "h": 637,
+   "caption": "An Atlas V lifts off with a military satellite.",
+   "date": "2010",
+   "author": "U.S. Air Force",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Launch_of_Atlas_V_carrying_AEHF-1_%28100814-F-1357X-001%29.jpg",
+   "file": "atlasv-3.jpg"
+  }
+ ],
+ "deltaiv": [
+  {
+   "w": 667,
+   "h": 1000,
+   "caption": "A Delta IV lifts off with a military satellite.",
+   "date": "2003",
+   "author": "U.S. Air Force/Carleton Bailie",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Delta_IV_Medium_Rocket_DSCS.jpg",
+   "file": "deltaiv.jpg"
+  }
+ ],
+ "newglenn": [
+  {
+   "w": 960,
+   "h": 722,
+   "caption": "New Glenn on its way up.",
+   "date": "2026",
+   "author": "U.S. Space Force photo by Gwendolyn Kurzen",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:New_Glenn_-_BlueBird_7_Launch_%289628277%29_%28cropped%29.jpg",
+   "file": "newglenn.jpg"
+  },
+  {
+   "w": 665,
+   "h": 1000,
+   "caption": "New Glenn leaving Cape Canaveral.",
+   "date": "2026",
+   "author": "U.S. Space Force photo by Gwendolyn Kurzen",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:New_Glenn_-_BlueBird_7_Launch_%289628276%29.jpg",
+   "file": "newglenn-2.jpg"
+  }
+ ],
+ "longmarch5": [
+  {
+   "w": 560,
+   "h": 1000,
+   "caption": "A Long March 5B leaves with the first part of the Tiangong space station.",
+   "date": "2021",
+   "author": "China News Service",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Launching_Tianhe_Core_Module.jpg",
+   "file": "longmarch5.jpg"
+  },
+  {
+   "w": 764,
+   "h": 1000,
+   "caption": "A Long March 5 being rolled out at Wenchang.",
+   "date": "2021",
+   "author": "Xiaojun Wang, China Academy of Launch Vehicle Technology",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Long_March_5_rolling_out_at_WSLS.jpg",
+   "file": "longmarch5-2.jpg"
+  }
+ ],
+ "soyuzrocket": [
+  {
+   "w": 720,
+   "h": 1000,
+   "caption": "A Soyuz rocket on its way to the space station.",
+   "date": "2026",
+   "author": "NASA Headquarters / NASA/Bill Ingalls",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Expedition_75_Launch_%28NHQ202607140006%29.jpg",
+   "file": "soyuzrocket.jpg"
+  },
+  {
+   "w": 749,
+   "h": 1000,
+   "caption": "A Soyuz rocket raised on the pad at Baikonur.",
+   "date": "2008",
+   "author": "NASA/Bill Ingalls Bill Ingalls",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Soyuz_TMA-13_erected_at_Baikonur_Cosmodrome_launch_pad.jpg",
+   "file": "soyuzrocket-2.jpg"
+  },
+  {
+   "w": 656,
+   "h": 1000,
+   "caption": "The rocket that carried the first crew to live on the space station.",
+   "date": "2000",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Soyuz_TM-31_launch.jpg",
+   "file": "soyuzrocket-3.jpg"
+  }
+ ],
+ "centaur": [
+  {
+   "w": 625,
+   "h": 1000,
+   "caption": "A Centaur stage being lifted onto its rocket.",
+   "date": "2021",
+   "author": "NASA/Randy Beaudoin Randy Beaudoin Description photographer",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Landsat-9_Centaur_1_%28cropped%29.jpg",
+   "file": "centaur.jpg"
+  },
+  {
+   "w": 960,
+   "h": 728,
+   "caption": "An early Centaur being put together.",
+   "date": "1962",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Centaur_stage_during_assembly_1962.jpg",
+   "file": "centaur-2.jpg"
+  }
+ ],
+ "srbshuttle": [
+  {
+   "w": 667,
+   "h": 1000,
+   "caption": "Two boosters, waiting for their Shuttle.",
+   "date": "2010",
+   "author": "Photo credit: NASA/Ben Cooper",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Two_Space_Shuttle_SRBs_on_the_Crawler_transporter.jpg",
+   "file": "srbshuttle.jpg"
+  },
+  {
+   "w": 960,
+   "h": 750,
+   "caption": "A trial booster being fired on its side.",
+   "date": "1978",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Static_Test_Firing_DM-2_for_Solid_Rocket_Booster_-_GPN-2000-000053.jpg",
+   "file": "srbshuttle-2.jpg"
+  },
+  {
+   "w": 960,
+   "h": 592,
+   "caption": "A used booster splashing down under its parachutes.",
+   "date": "2008",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Srb_splashdown.jpg",
+   "file": "srbshuttle-3.jpg"
+  }
+ ],
+ "j2engine": [
+  {
+   "w": 738,
+   "h": 1000,
+   "caption": "A J-2 being fired on a test stand.",
+   "date": "1975",
+   "author": "Marshall Space Flight Center/NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:J-2_test_firing.jpg",
+   "file": "j2engine.jpg"
+  }
+ ],
+ "merlinengine": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A Merlin 1D being tested.",
+   "date": "2012",
+   "author": "SpaceX",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:SpaceX_Testing_Merlin_1D_Engine_In_Texas.jpg",
+   "file": "merlinengine.jpg"
+  },
+  {
+   "w": 960,
+   "h": 935,
+   "caption": "A Merlin in the SpaceX factory.",
+   "date": "",
+   "author": "Steve Jurvetson from Menlo Park, USA",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:SpaceX_factory_Merlin_engine.jpg",
+   "file": "merlinengine-2.jpg"
+  }
+ ],
+ "be4": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A BE-4 on show, its nozzle under a blue cover.",
+   "date": "2018",
+   "author": "N2e",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Blue_Origin_BE-4_rocket_engine%2C_sn_103%2C_April_2018_--_LCH4_inlet_side_view.jpg",
+   "file": "be4.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The pipes and pumps of a BE-4.",
+   "date": "2018",
+   "author": "N2e",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Blue_Origin_BE-4_rocket_engine%2C_sn_103%2C_April_2018_--_LCH4_inlet_side_view%2C_minus_nozzle.jpg",
+   "file": "be4-2.jpg"
+  }
+ ],
+ "v2teststand": [
+  {
+   "w": 960,
+   "h": 626,
+   "caption": "The test stand seen by a British spy plane. Rockets lie on the ground.",
+   "date": "1943",
+   "author": "No. 540 Squadron RAF Flight Sergeant E. P. H. Peek in a de Havilland Mosquito PR4 [ 7 ] returned to Leuchars airfield on June 23, 1943 with Peenemünde photos showing a pair of low-loader vehicles [ 8 ] holding a pair of rockets. [ 2 ] [ 7 ] Chronology The first RAF photo on April 22, 1943 of a 1 1/2 mm \"object\" -- A-4 model 21 within Test Stand VII -- was not initially identified as a rocket. [ 2 ] After reviewing Peek's June 23 photo, Flight Lieutenant Andre' J. A. Kenny changed the designation of the 1 1/2 -mm-long-specks from 'objects' to 'torpedoes'. [ 2 ] Then more than a year after the initial rocket photos (even after Operation Hydra had bombed Peenemünde on August 17/18, 1943 based on other intelligence), a May 5, 1944 photo of Blizna by the Photographic Reconnaissance Unit (PRU) at a new base at San Severo Italy showed a rocket on a narrow-gauge railway line, [ 2 ] but the Crossbow committee put the photographs aside. [ 6 ] Finally, after the report of the Bug river wreckage , Reginald Victor Jones methodically examined the photographs of Blizna through the night of June 2/3, 1944 and found a faint white line image of the rocket on a loop of the narrow-gauge railway. [ 6 ] Kenny subsequently called back earlier Peenemünde photographs and identified several finned 'objects': on railway trucks, outside tall upright buildings, and on the traverser carriage serving the ellipse; as well as evidence of a heavy and violent explosion with blast damages to buildings at the 'launching pad'. [ 2 ]",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Peenemunde-165515.jpg",
+   "file": "v2teststand.jpg"
+  },
+  {
+   "w": 960,
+   "h": 680,
+   "caption": "The oval wall of sand, from the air.",
+   "date": "1943",
+   "author": "British Sortie N/853 [ 2 ] by Flight Lieutenant R. A. Lenton and Sergeant R. S. Haney [ 3 ] took this photograph of Peenemünde, which shows 'a thick vertical column about 40 feet high' southeast of the 'buttresses': Flight Lieutenant Andre' J. A. Kenny' s Industrial Section [ 4 ] enlarges the photos and initially fails to identify the rocket. Over a year later on August 4, 1944 , Dr. R. V. Jones obtained a private set of the June 12, 1943 Peenemünde photos from the Medmenham commander, Group Captain P. G. Stewart, the 'thick vertical columns' were measured again and confirmed as vertical rockets , and Jones identified the rocket image to Duncan Sandys . [ 4 ] [ 5 ] [ 6 ]",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Peenemunde_test_stand_VII.jpg",
+   "file": "v2teststand-2.jpg"
+  }
+ ],
+ "ibm704": [
+  {
+   "w": 960,
+   "h": 761,
+   "caption": "An IBM 704 at work for NASA's forerunner.",
+   "date": "1957",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:IBM_Electronic_Data_Processing_Machine_-_GPN-2000-001881.jpg",
+   "file": "ibm704.jpg"
+  }
+ ],
+ "ibm7090": [
+  {
+   "w": 960,
+   "h": 714,
+   "caption": "The console of an IBM 7090, from a NASA film about Project Mercury.",
+   "date": "",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:IBM_7090_console.nasa.jpg",
+   "file": "ibm7090.jpg"
+  },
+  {
+   "w": 960,
+   "h": 774,
+   "caption": "Two 7090s in a NASA computer room.",
+   "date": "1962",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:NASAComputerRoom7090.NARA.jpg",
+   "file": "ibm7090-2.jpg"
+  }
+ ],
+ "ibm305": [
+  {
+   "w": 960,
+   "h": 686,
+   "caption": "The whole RAMAC system.",
+   "date": "",
+   "author": "Norsk Teknisk Museum",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:IBM_305_RAMAC_system_%281%29.jpg",
+   "file": "ibm305.jpg"
+  },
+  {
+   "w": 960,
+   "h": 806,
+   "caption": "One disk from a RAMAC.",
+   "date": "",
+   "author": "Deep silence (Mikaël Restoux)",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:RAMAC_305_disk.JPG",
+   "file": "ibm305-2.jpg"
+  },
+  {
+   "w": 960,
+   "h": 915,
+   "caption": "The disk unit, being restored. It held about five million characters.",
+   "date": "2006",
+   "author": "vnunet.com",
+   "licence": "CC BY-SA 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:IBM_350_RAMAC.jpg",
+   "file": "ibm305-3.jpg"
+  }
+ ],
+ "s370": [
+  {
+   "w": 889,
+   "h": 1000,
+   "caption": "The control panel of a System/370.",
+   "date": "1972",
+   "author": "Yves Tessier",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ordinateurs_centraux_348-3-001-2_%28edit%29.jpg",
+   "file": "s370.jpg"
+  },
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "The panel of a Model 145.",
+   "date": "2012",
+   "author": "Oliver Obi",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:IBM_370-145.png",
+   "file": "s370-2.jpg"
+  },
+  {
+   "w": 960,
+   "h": 639,
+   "caption": "Lights on the panel of a Model 195, at a museum.",
+   "date": "2009",
+   "author": "Marcin Wichary from San Francisco, Calif.",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:CHM_Artifacts_%283300701247%29.jpg",
+   "file": "s370-3.jpg"
+  }
+ ],
+ "cdc1604": [
+  {
+   "w": 960,
+   "h": 544,
+   "caption": "A computer drawing of the CDC 1604, with a figure for size.",
+   "date": "2018",
+   "author": "FlyAkwa",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:CDC_1604_Overview.png",
+   "file": "cdc1604.jpg"
+  }
+ ],
+ "cdc7600": [
+  {
+   "w": 960,
+   "h": 721,
+   "caption": "CDC 7600s at a laboratory in California.",
+   "date": "",
+   "author": "Berkeley Lab Computing Sciences",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:1970s_CDC_7600_at_LLNL.jpg",
+   "file": "cdc7600.jpg"
+  },
+  {
+   "w": 700,
+   "h": 1000,
+   "caption": "A CDC 7600 in a museum.",
+   "date": "2010",
+   "author": "Jitze Couperus",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:CDC_7600.jc.jpg",
+   "file": "cdc7600-2.jpg"
+  }
+ ],
+ "pdp4": [
+  {
+   "w": 960,
+   "h": 766,
+   "caption": "A PDP-4 on show at the US National Archives.",
+   "date": "1964",
+   "author": "The U.S. National Archives",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Photograph_of_Exhibit_of_PDP-4_Digital_Equipment_Corporation_Machines_on_the_Stage_of_the_National_Archives_Auditorium%2C_1964_%283874706978%29.jpg",
+   "file": "pdp4.jpg"
+  }
+ ],
+ "pdp7": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A PDP-7 at a museum in Seattle.",
+   "date": "2018",
+   "author": "ComputerGeek7066",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:DEC_PDP-7.jpg",
+   "file": "pdp7.jpg"
+  }
+ ],
+ "linc": [
+  {
+   "w": 960,
+   "h": 964,
+   "caption": "Mary Allen Wilkes with the LINC she kept at home.",
+   "date": "1965",
+   "author": "Rex B. Wilkes",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mary_Allen_Wilkes_-_LINC_at_Home_-_1965.jpg",
+   "file": "linc.jpg"
+  },
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A LINC in a museum.",
+   "date": "2011",
+   "author": "Don DeBold from San Jose, CA, USA",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:LINC_Computer_%285900038265%29.jpg",
+   "file": "linc-2.jpg"
+  }
+ ],
+ "hp65": [
+  {
+   "w": 557,
+   "h": 1000,
+   "caption": "The HP-65.",
+   "date": "",
+   "author": "HP-65.jpg : Maksym Kozlenko derivative work: Pittgrilli",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:HP-65_Programmable_Calculator_%28edited_to_remove_background%2C_optimized_colours%29.jpg",
+   "file": "hp65.jpg"
+  },
+  {
+   "w": 960,
+   "h": 457,
+   "caption": "Both sides of a card for storing programs.",
+   "date": "2018",
+   "author": "Sciking",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:HP_magnetic_card.jpg",
+   "file": "hp65-2.jpg"
+  }
+ ],
+ "hp41c": [
+  {
+   "w": 577,
+   "h": 1000,
+   "caption": "The HP-41CV, a version of 1980 with more memory.",
+   "date": "2013",
+   "author": "Pittigrilli",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:HP-41CV_Calculator.jpg",
+   "file": "hp41c.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "An HP-41CV used in NASA's Shuttle simulator.",
+   "date": "2013",
+   "author": "Michael L. Umbricht / Ladd Observatory",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA_HP-41CV.jpg",
+   "file": "hp41c-2.jpg"
+  },
+  {
+   "w": 960,
+   "h": 633,
+   "caption": "Sally Ride on the Space Shuttle, with calculators floating near by.",
+   "date": "1983",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:STS007-14-629.jpg",
+   "file": "hp41c-3.jpg"
+  }
+ ],
+ "ti83": [
+  {
+   "w": 491,
+   "h": 1000,
+   "caption": "A TI-83 Plus, a later version, drawing a curve.",
+   "date": "2008",
+   "author": "Westernelectric555",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Ti83plus.jpg",
+   "file": "ti83.jpg"
+  }
+ ],
+ "vic20": [
+  {
+   "w": 960,
+   "h": 543,
+   "caption": "The VIC-20.",
+   "date": "2017",
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Commodore-VIC-20-FL.jpg",
+   "file": "vic20.jpg"
+  },
+  {
+   "w": 960,
+   "h": 322,
+   "caption": "The chip that made its picture and sound, and gave it its name.",
+   "date": "2007",
+   "author": "user:idrougge / sv:Användare:Jonas_H",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:MOS_6561_VIC.jpg",
+   "file": "vic20-2.jpg"
+  }
+ ],
+ "atari800": [
+  {
+   "w": 960,
+   "h": 627,
+   "caption": "The Atari 800.",
+   "date": "2016",
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Atari-800-Computer-FL.jpg",
+   "file": "atari800.jpg"
+  },
+  {
+   "w": 960,
+   "h": 553,
+   "caption": "The cheaper Atari 400, with flat keys.",
+   "date": "2011",
+   "author": "Evan-Amos",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Atari-400-Comp.jpg",
+   "file": "atari800-2.jpg"
+  }
+ ],
+ "electronacorn": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The Acorn Electron.",
+   "date": "2010",
+   "author": "Bilby",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Acorn_Electron_4x3.jpg",
+   "file": "electronacorn.jpg"
+  },
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "An Electron with an extra box for more sockets.",
+   "date": "2010",
+   "author": "Bilby",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Acorn_Electron_and_Plus_1.jpg",
+   "file": "electronacorn-2.jpg"
+  }
+ ],
+ "amstradcpc": [
+  {
+   "w": 960,
+   "h": 641,
+   "caption": "The CPC 464, with its own screen and tape player.",
+   "date": "2005",
+   "author": "Bill Bertram",
+   "licence": "CC BY-SA 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Amstrad_CPC464.jpg",
+   "file": "amstradcpc.jpg"
+  },
+  {
+   "w": 960,
+   "h": 676,
+   "caption": "The CPC 6128 as sold in Germany by Schneider, with a disk drive.",
+   "date": "",
+   "author": "Original uploader (of original version) was MOS6502 at de.wikipedia ( Original text: de:user:MOS6502 )",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Schneider_CPC6128_white.jpg",
+   "file": "amstradcpc-2.jpg"
+  }
+ ],
+ "msx": [
+  {
+   "w": 960,
+   "h": 526,
+   "caption": "A Sony MSX computer.",
+   "date": "2013",
+   "author": "Sony_hitbit_10p.jpg : Doppelgangland derivative work: User:Ubcule",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Sony_HitBit_HB-10P_%28White_Background%29.jpg",
+   "file": "msx.jpg"
+  },
+  {
+   "w": 960,
+   "h": 576,
+   "caption": "A Yamaha MSX with Russian and Latin letters on its keys.",
+   "date": "2005",
+   "author": "Sergei Frolov ,Soviet Calculators Collection, http://www.rk86.com/frolov",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:YAMAYAMA.JPG",
+   "file": "msx-2.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A Canon V-20, another MSX.",
+   "date": "2006",
+   "author": "Paolo Tonon from Italy",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Canon_V-20_MSX_computer.jpg",
+   "file": "msx-3.jpg"
+  }
+ ],
+ "i286": [
+  {
+   "w": 928,
+   "h": 1000,
+   "caption": "An 80286.",
+   "date": "2008",
+   "author": "Konstantin Lanzet (with permission)",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:KL_Intel_i286.jpg",
+   "file": "i286.jpg"
+  },
+  {
+   "w": 960,
+   "h": 952,
+   "caption": "The chip inside, magnified.",
+   "date": "2013",
+   "author": "Pauli Rautakorpi",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Intel_80286_die.JPG",
+   "file": "i286-2.jpg"
+  }
+ ],
+ "i386": [
+  {
+   "w": 960,
+   "h": 953,
+   "caption": "An 80386.",
+   "date": "2008",
+   "author": "Konstantin Lanzet (with permission)",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:KL_Intel_i386DX.jpg",
+   "file": "i386.jpg"
+  },
+  {
+   "w": 960,
+   "h": 893,
+   "caption": "The chip inside, magnified.",
+   "date": "2010",
+   "author": "Pdesousa359",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Intel_A80386DX-20_CPU_Die_Image.jpg",
+   "file": "i386-2.jpg"
+  },
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "The Compaq Deskpro 386, an early PC with the chip.",
+   "date": "2023",
+   "author": "Tecnoxarxa",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Compaq_Deskpro_386_16Mhz_edit.jpg",
+   "file": "i386-3.jpg"
+  }
+ ],
+ "i486": [
+  {
+   "w": 960,
+   "h": 717,
+   "caption": "The later 486DX2 with its lid off. The chip is 12 millimetres long.",
+   "date": "",
+   "author": "Die prepared by Matt Britt w:User:Matt Britt = w:User:Uberpenguin = w:User:Uberpenguin~enwiki = https://web.archive.org/web/20080605030548/http://mattb.alwayssleeping.com/ https://web.archive.org/web/20140607040627/http://www.alwayssleeping.com:80/images/486/ https://web.archive.org/web/*/http://alwayssleeping.com/images/cleanroom/* photo taken by Matt Gibbs (matt[AT]alwayssleeping{dot}com)",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:80486dx2-large.jpg",
+   "file": "i486.jpg"
+  }
+ ],
+ "pentium": [
+  {
+   "w": 960,
+   "h": 762,
+   "caption": "An early Pentium with its lid off.",
+   "date": "2010",
+   "author": "Pdesousa359",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Intel_Pentium_A80501_66_SX950.JPG",
+   "file": "pentium.jpg"
+  },
+  {
+   "w": 960,
+   "h": 885,
+   "caption": "A later Pentium chip, magnified.",
+   "date": "2013",
+   "author": "Pauli Rautakorpi",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Intel_Pentium_P54C_die.jpg",
+   "file": "pentium-2.jpg"
+  }
+ ],
+ "powerpc": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "The PowerPC 601, the first of them.",
+   "date": "2003",
+   "author": "Hiroshi Ishii",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:PowerPC_601_%28cropped%29.jpg",
+   "file": "powerpc.jpg"
+  },
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "The PowerPC chip from a Nintendo Wii.",
+   "date": "2006",
+   "author": "en:User:Robivy64",
+   "licence": "Free to use",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Broadwaycpu.JPG",
+   "file": "powerpc-2.jpg"
+  }
+ ],
+ "geforce256": [
+  {
+   "w": 960,
+   "h": 570,
+   "caption": "A graphics card with a GeForce 256 under the fan.",
+   "date": "2010",
+   "author": "Hyins",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:VisionTek_GeForce_256.jpg",
+   "file": "geforce256.jpg"
+  },
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "The chip itself.",
+   "date": "2009",
+   "author": "Konstantin Lanzet",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:KL_NVIDIA_Geforce_256.jpg",
+   "file": "geforce256-2.jpg"
+  }
+ ],
+ "defender": [
+  {
+   "w": 706,
+   "h": 1000,
+   "caption": "A restored Defender machine.",
+   "date": "2022",
+   "author": "VMzB",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Williams_Defender_Arcade_Video_Game.jpg",
+   "file": "defender.jpg"
+  },
+  {
+   "w": 685,
+   "h": 1000,
+   "caption": "Eugene Jarvis, who designed the game.",
+   "date": "2016",
+   "author": "AcidHelmNun",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Eugene_Jarvis_at_CA_Extreme_2016.jpg",
+   "file": "defender-2.jpg"
+  }
+ ],
+ "seasat": [
+  {
+   "w": 737,
+   "h": 1000,
+   "caption": "What Seasat looked like in orbit. This is a drawing.",
+   "date": "",
+   "author": "Image Credit: NASA/JPL",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Seasat.jpg",
+   "file": "seasat.jpg"
+  }
+ ],
+ "topex": [
+  {
+   "w": 833,
+   "h": 1000,
+   "caption": "What the satellite looked like in orbit. This is a drawing.",
+   "date": "",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:TOPEX%3BPoseidon.jpg",
+   "file": "topex.jpg"
+  },
+  {
+   "w": 960,
+   "h": 959,
+   "caption": "The Pacific Ocean as the satellite saw it. White and red are higher water, a sign of El Niño.",
+   "date": "1997",
+   "author": "NASA/JPL",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:1997_El_Nino_TOPEX.jpg",
+   "file": "topex-2.jpg"
+  },
+  {
+   "w": 960,
+   "h": 730,
+   "caption": "The parts of the satellite.",
+   "date": "",
+   "author": "NASA/JPL",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:TOPEX-Poseidon-drawing.png",
+   "file": "topex-3.jpg"
+  }
+ ],
+ "zelda": [
+  {
+   "w": 852,
+   "h": 1000,
+   "caption": "The first version, on a yellow disk for the Japanese console.",
+   "date": "2007",
+   "author": "Poirier273 at English Wikipedia ( Original text: Poirier273 )",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Famicom_Zelda_Disk.png",
+   "file": "zelda.jpg"
+  },
+  {
+   "w": 960,
+   "h": 533,
+   "caption": "The gold cartridge.",
+   "date": "2008",
+   "author": "Dave or Atox",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Legend_of_Zelda_-_Golden_Catridge.jpg",
+   "file": "zelda-2.jpg"
+  }
+ ],
+ "pokemonrb": [
+  {
+   "w": 753,
+   "h": 1000,
+   "caption": "Junichi Masuda, who wrote the music.",
+   "date": "2007",
+   "author": "Joi Ito",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Junichi_Masuda.jpg",
+   "file": "pokemonrb.jpg"
+  }
+ ],
+ "quake": [
+  {
+   "w": 960,
+   "h": 959,
+   "caption": "John Carmack, who helped found id Software.",
+   "date": "2006",
+   "author": "Rob Fahey",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:John_Carmack_E3_2006.jpg",
+   "file": "quake.jpg"
+  }
+ ],
+ "halflife": [
+  {
+   "w": 872,
+   "h": 1000,
+   "caption": "Gabe Newell, who helped found Valve.",
+   "date": "",
+   "author": "jon jordan",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabe_Newell_-_2002_%28cropped%29.jpg",
+   "file": "halflife.jpg"
+  }
+ ],
+ "gunfight": [
+  {
+   "w": 775,
+   "h": 1000,
+   "caption": "An advertisement for the game.",
+   "date": "1975",
+   "author": "Midway Manufacturing Co.",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:December_1975_advertisement_for_Gun_Fight_by_Midway.jpg",
+   "file": "gunfight.jpg"
+  }
+ ],
+ "arkanoid": [
+  {
+   "w": 960,
+   "h": 277,
+   "caption": "The ball and the Vaus, drawn in the manual.",
+   "date": "1986",
+   "author": "Taito America Corporation",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Arkanoid_concept_art.jpg",
+   "file": "arkanoid.jpg"
+  }
+ ],
+ "mpc": [
+  {
+   "w": 960,
+   "h": 894,
+   "caption": "The MPC60, the first one.",
+   "date": "",
+   "author": "Kimi95, from vintagesynth.com",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Akai_MPC60.jpg",
+   "file": "mpc.jpg"
+  },
+  {
+   "w": 720,
+   "h": 1000,
+   "caption": "Roger Linn, who designed it.",
+   "date": "2010",
+   "author": "Jolie O'Dell",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Roger_Linn-MusicTech_Summit_2010-CROPPED.jpg",
+   "file": "mpc-2.jpg"
+  }
+ ],
+ "tr909": [
+  {
+   "w": 960,
+   "h": 567,
+   "caption": "The TR-909.",
+   "date": "",
+   "author": "Roland_TR-808_&_909.jpg : Brandon Daniel derivative work: Clusternote",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Roland_TR-909_%28large%29.png",
+   "file": "tr909.jpg"
+  },
+  {
+   "w": 960,
+   "h": 392,
+   "caption": "The sockets at the back, for joining it to other machines.",
+   "date": "",
+   "author": "909 bd",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:RolandTR-909-rear.jpg",
+   "file": "tr909-2.jpg"
+  }
+ ],
+ "precisionbass": [
+  {
+   "w": 700,
+   "h": 1000,
+   "caption": "Leo Fender's drawing for a patent on its shape.",
+   "date": "1959",
+   "author": "Clarence Leonidas Fender",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Fender_Precision_Bass_patent_sketch.jpg",
+   "file": "precisionbass.jpg"
+  },
+  {
+   "w": 500,
+   "h": 667,
+   "caption": "A modern copy of the 1958 model.",
+   "date": "2010",
+   "author": "Infrahertzz",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:FenderPrecisionBass1958.jpg",
+   "file": "precisionbass-2.jpg"
+  }
+ ],
+ "jazzbass": [
+  {
+   "w": 627,
+   "h": 1000,
+   "caption": "Front and back of a modern Jazz Bass.",
+   "date": "2008",
+   "author": "BrianReading",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Fender_Jazz_Bass.jpg",
+   "file": "jazzbass.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The end of the neck, with its four tuning keys.",
+   "date": "2007",
+   "author": "Paul Klein",
+   "licence": "Free to use with credit",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Fender_Jazz_Bass_Headstock.jpg",
+   "file": "jazzbass-2.jpg"
+  }
+ ],
+ "instamatic": [
+  {
+   "w": 960,
+   "h": 449,
+   "caption": "An Instamatic with its film cartridge.",
+   "date": "2015",
+   "author": "Friedrich Haag",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:2015_04_08_012_Kodak_Instamatic_50.jpg",
+   "file": "instamatic.jpg"
+  },
+  {
+   "w": 960,
+   "h": 751,
+   "caption": "The Instamatic 100 of 1963, with its flash raised.",
+   "date": "",
+   "author": "User Camerafiend on en.wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Kodak_Instamatic_100.jpg",
+   "file": "instamatic-2.jpg"
+  }
+ ],
+ "kodakdcs": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "The camera and the box that stored its pictures.",
+   "date": "2009",
+   "author": "John",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Early_digital%21.jpg",
+   "file": "kodakdcs.jpg"
+  }
+ ],
+ "woolworth": [
+  {
+   "w": 377,
+   "h": 1000,
+   "caption": "The Woolworth Building.",
+   "date": "2009",
+   "author": "Carol M. Highsmith",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Woolworth_Building_in_New_York_City_LCCN2013650474.jpg",
+   "file": "woolworth.jpg"
+  },
+  {
+   "w": 666,
+   "h": 1000,
+   "caption": "The top of the tower.",
+   "date": "2024",
+   "author": "Ryan Schwark",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Woolworth_building_crown.jpg",
+   "file": "woolworth-2.jpg"
+  },
+  {
+   "w": 825,
+   "h": 1000,
+   "caption": "A carved figure in the lobby, holding a model of the building.",
+   "date": "",
+   "author": "Carol M. Highsmith",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Architectural_details%2C_the_Woolworth_Building%2C_New_York%2C_New_York_LCCN2013650497.tif",
+   "file": "woolworth-3.jpg"
+  }
+ ],
+ "tokyotower": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "Tokyo Tower among later buildings.",
+   "date": "2023",
+   "author": "Akonnchiroll",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower_2023.jpg",
+   "file": "tokyotower.jpg"
+  },
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "The foot of the tower, with a building between its legs.",
+   "date": "",
+   "author": "WhisperToMe",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:BaseofTokyoTower.JPG",
+   "file": "tokyotower-2.jpg"
+  }
+ ],
+ "skytree": [
+  {
+   "w": 653,
+   "h": 1000,
+   "caption": "Tokyo Skytree.",
+   "date": "2014",
+   "author": "Kakidai",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Skytree_2014_%E2%85%A2.jpg",
+   "file": "skytree.jpg"
+  },
+  {
+   "w": 751,
+   "h": 1000,
+   "caption": "The lower viewing deck, seen from below.",
+   "date": "2014",
+   "author": "Alexey laa",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Skytree_%281%29.JPG",
+   "file": "skytree-2.jpg"
+  }
+ ],
+ "blackpool": [
+  {
+   "w": 752,
+   "h": 1000,
+   "caption": "Blackpool Tower from the beach.",
+   "date": "2017",
+   "author": "Nathanemmison",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Blackpool_Tower_05082017_%28cropped%29.jpg",
+   "file": "blackpool.jpg"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The ballroom inside the tower's building.",
+   "date": "2012",
+   "author": "Michael D Beckwith",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Blackpool_Tower_Ballroom_revisited_%287636143384%29.jpg",
+   "file": "blackpool-2.jpg"
+  }
+ ],
+ "queenmary2": [
+  {
+   "w": 960,
+   "h": 641,
+   "caption": "Queen Mary 2 at Boston.",
+   "date": "2013",
+   "author": "Oceanhistory46",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Qm2_portboston_%28cropped%29.jpg",
+   "file": "queenmary2.jpg"
+  },
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "The main hall inside.",
+   "date": "2025",
+   "author": "CaptG32",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:QM2_Grand_Lobby_01-07-2025.jpg",
+   "file": "queenmary2-2.jpg"
+  }
+ ],
+ "fordcvn": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "USS Gerald R. Ford at sea.",
+   "date": "2022",
+   "author": "U.S. Navy photo by Mass Communication Specialist 2nd Class Jackson Adkins",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:USS_Gerald_R._Ford_%28CVN-78%29_underway_in_the_Atlantic_Ocean_on_9_October_2022_%28221009-N-TL968-1248%29.JPG",
+   "file": "fordcvn.jpg"
+  },
+  {
+   "w": 960,
+   "h": 686,
+   "caption": "A test with explosives in the sea close by, to see that the ship could stand it.",
+   "date": "2021",
+   "author": "Mass Communication Specialist 3rd Class Novalee Manzella",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:USS_Gerald_R._Ford_%28CVN_78%29_shock_ttrial_1.jpg",
+   "file": "fordcvn-2.jpg"
+  }
+ ],
+ "shinkansen0": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A 0 Series train in its last year.",
+   "date": "2008",
+   "author": "ナダテ at Japanese Wikipedia (Nadate)",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Shinkansen_Series0_R67_JNRcolor.jpg",
+   "file": "shinkansen0.jpg"
+  },
+  {
+   "w": 960,
+   "h": 591,
+   "caption": "A 0 Series train in Tokyo, three years after the line opened.",
+   "date": "1967",
+   "author": "Roger Wollstadt",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:0_series_Yurakucho_19670505.jpg",
+   "file": "shinkansen0-2.jpg"
+  }
+ ],
+ "shinkansenn700": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "An N700A, a later version, beside the water between Hamamatsu and Toyohashi.",
+   "date": "2021",
+   "author": "MaedaAkihiko",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Series-N700A-F20.jpg",
+   "file": "shinkansenn700.jpg"
+  },
+  {
+   "w": 960,
+   "h": 615,
+   "caption": "An N700A at a station.",
+   "date": "2015",
+   "author": "kh ws",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:N700-1000_G15_20151212.jpg",
+   "file": "shinkansenn700-2.jpg"
+  }
+ ],
+ "tgvatl": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A TGV Atlantique in newer colours at Nantes.",
+   "date": "2021",
+   "author": "Neimedia_",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:TGV_Atlantique_n361_en_gare_de_Nantes.jpg",
+   "file": "tgvatl.jpg"
+  }
+ ],
+ "thalys": [
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "A Thalys train in the Netherlands, on its way to Paris.",
+   "date": "2018",
+   "author": "Rob Dammers",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Hoofddorp_Thalys_TGV-PBA_4534_trein_9340_Paris-Nord_-_Flickr_-_Rob_Dammers.jpg",
+   "file": "thalys.jpg"
+  },
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "A Thalys at Amsterdam.",
+   "date": "2009",
+   "author": "Bart from Amstelveen, Holland",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Thalys_PBA_redesign.jpg",
+   "file": "thalys-2.jpg"
+  }
+ ],
+ "schmid": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A car hanging below the track, with the river Elbe behind.",
+   "date": "2006",
+   "author": "Norbert Aepli, Switzerland ( noebu )",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Dresden_Bergbahn_129.JPG",
+   "file": "schmid.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The track running down the hill.",
+   "date": "2006",
+   "author": "Rolf-Dresden",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Schwebebahn_2.jpg",
+   "file": "schmid-2.jpg"
+  }
+ ],
+ "modelx": [
+  {
+   "w": 960,
+   "h": 486,
+   "caption": "A Model X.",
+   "date": "2017",
+   "author": "Vauxford",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:2017_Tesla_Model_X_100D_Front.jpg",
+   "file": "modelx.jpg"
+  },
+  {
+   "w": 960,
+   "h": 440,
+   "caption": "A Model X from the side.",
+   "date": "2016",
+   "author": "CZmarlin — Christopher Ziemnowicz — a photo credit is required if this image is used anywhere other than Wikipedia.",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:2016_Tesla_Model_X_in_Lantana_Florida_1of2.jpg",
+   "file": "modelx-2.jpg"
+  }
+ ],
+ "twingo": [
+  {
+   "w": 960,
+   "h": 686,
+   "caption": "A later Smart, of 2016.",
+   "date": "2018",
+   "author": "Vauxford",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:2016_Smart_Fortwo_Passion_Automatic_1.0_Front.jpg",
+   "file": "twingo.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A Smart parked nose to the kerb, between ordinary cars.",
+   "date": "2006",
+   "author": "Godofgta42",
+   "licence": "CC BY-SA 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Smart_parking.JPG",
+   "file": "twingo-2.jpg"
+  }
+ ],
+ "turanor": [
+  {
+   "w": 960,
+   "h": 599,
+   "caption": "PlanetSolar at Miami, on its way round the world.",
+   "date": "2010",
+   "author": "Florence8787",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:PlanetSolar-In-Miami-Florida.jpg",
+   "file": "turanor.jpg"
+  },
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "The boat out of the water, showing its two hulls.",
+   "date": "2014",
+   "author": "Julien1978",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:T%C3%BBranor_PlanetSolar_%2802%29.jpg",
+   "file": "turanor-2.jpg"
+  }
+ ],
+ "hmsqe": [
+  {
+   "w": 960,
+   "h": 668,
+   "caption": "HMS Queen Elizabeth arriving at Gibraltar.",
+   "date": "2018",
+   "author": "Dave Jenkins - InfoGibraltar",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:HMS_Queen_Elizabeth_in_Gibraltar_-_2018_%2828386226189%29.jpg",
+   "file": "hmsqe.jpg"
+  }
+ ],
+ "dropboxx": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Dropbox on a phone.",
+   "date": "2012",
+   "author": "Ian Lamont",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Dropbox_%287463062672%29.jpg",
+   "file": "dropboxx.jpg"
+  }
+ ],
+ "snapchat": [
+  {
+   "w": 960,
+   "h": 629,
+   "caption": "A machine selling Snapchat's camera glasses.",
+   "date": "2017",
+   "author": "Justraveling.com",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Snapchat_Spectacles.jpg",
+   "file": "snapchat.jpg"
+  }
+ ],
+ "steamvalve": [
+  {
+   "w": 960,
+   "h": 357,
+   "caption": "The Steam Deck, a machine Valve made for playing games bought on Steam.",
+   "date": "2022",
+   "author": "Liam Dawe/GamingOnLinux, PNG version by VulcanSphere",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Steam_Deck_%28front%29.png",
+   "file": "steamvalve.jpg"
+  }
+ ],
+ "itunesstore": [
+  {
+   "w": 833,
+   "h": 1000,
+   "caption": "An iPod of 2005, on which songs from the shop could be played.",
+   "date": "2005",
+   "author": "Stahlkocher",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ipod_5th_Generation_white.jpg",
+   "file": "itunesstore.jpg"
+  }
+ ],
+ "lenet": [
+  {
+   "w": 870,
+   "h": 1000,
+   "caption": "Yann LeCun, who led the work.",
+   "date": "2018",
+   "author": "Jérémy Barande ( fl. 2018)",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Yann_LeCun_-_2018_%28cropped%29.jpg",
+   "file": "lenet.jpg"
+  }
+ ],
+ "dalle": [
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "Drawings the program made when asked for a baby radish in a tutu walking a dog.",
+   "date": "2021",
+   "author": "Made by DALL-E (OpenAI)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:DALL-E_radish.jpg",
+   "file": "dalle.jpg"
+  }
  ]
 }
