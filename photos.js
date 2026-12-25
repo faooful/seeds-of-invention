@@ -1023,6 +1023,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Raytheon_RadaRange_NS_Savannah_MD1.jpg",
 "file": "oven.webp"
+},
+{
+"w": 665,
+"h": 999,
+"caption": "The Tappan RL-1, the first microwave oven made for homes.",
+"date": "1955",
+"author": "Smithsonian National Museum of American History",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/ng49ca746a9-3a4c-704b-e053-15f76fa0b4fa",
+"file": "oven-si.webp"
 }
 ],
 "transistor": [
@@ -2446,6 +2457,17 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Arc_light_and_battery.jpg",
 "file": "arc.webp"
+},
+{
+"w": 991,
+"h": 1000,
+"caption": "A regulator for an arc lamp by Elihu Thomson and Edwin Houston.",
+"date": "",
+"author": "Smithsonian National Museum of American History",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/ng49ca746ab-5d3f-704b-e053-15f76fa0b4fa",
+"file": "arc-si.webp"
 }
 ],
 "balloon": [
@@ -2561,6 +2583,17 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Ruhmkorff_coil.png",
 "file": "coil.webp"
+},
+{
+"w": 640,
+"h": 471,
+"caption": "Charles Page's patent model of an induction coil.",
+"date": "About 1868",
+"author": "Smithsonian National Museum of American History",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/ng49ca746b1-fe41-704b-e053-15f76fa0b4fa",
+"file": "coil-si.webp"
 }
 ],
 "concrete": [
@@ -3312,6 +3345,17 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Clermont_replica.jpg",
 "file": "steamboat.webp"
+},
+{
+"w": 1000,
+"h": 694,
+"caption": "Steamboats on the Ohio River at Cincinnati.",
+"date": "About 1850",
+"author": "Smithsonian National Postal Museum",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/hm894652eeb-19d5-4967-841c-5aa3ddc0ac3c",
+"file": "steamboat-si.webp"
 }
 ],
 "tabulator": [
@@ -3681,6 +3725,17 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Linotype_machines%2C_Anthony_Hordern_and_Sons_department_store%2C_c._1935.jpg",
 "file": "linotype.webp"
+},
+{
+"w": 884,
+"h": 1000,
+"caption": "A Linotype machine used by the Chicago Defender newspaper.",
+"date": "1902 to 1906",
+"author": "Smithsonian National Museum of African American History and Culture",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/fd5960c01c6-281d-4576-8c5d-04ea3ac97177",
+"file": "linotype-si.webp"
 }
 ],
 "mic": [
@@ -4030,6 +4085,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Harrison%27s_Chronometer_H5.JPG",
 "file": "chrono.webp"
+},
+{
+"w": 1000,
+"h": 750,
+"caption": "A marine chronometer made by William Bond.",
+"date": "About 1812 to 1815",
+"author": "Smithsonian National Museum of American History",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/ng49ca746ab-9498-704b-e053-15f76fa0b4fa",
+"file": "chrono-si.webp"
 }
 ],
 "clang": [
@@ -4481,6 +4547,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Simple_spectroscope.jpg",
 "file": "spectro.webp"
+},
+{
+"w": 1000,
+"h": 750,
+"caption": "A spectroscope made by Jules Duboscq.",
+"date": "Early 1860s",
+"author": "Smithsonian National Museum of American History",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/ng49ca746b3-506b-704b-e053-15f76fa0b4fa",
+"file": "spectro-si.webp"
 }
 ],
 "stetho": [
@@ -4778,6 +4855,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Vintage_Concise_Model_28_Circular_Slide_Rule%2C_Made_In_Japan%2C_Circa_1960s_%2816240893439%29.jpg",
 "file": "sliderule.webp"
+},
+{
+"w": 671,
+"h": 999,
+"caption": "A Pickett N600-ES pocket slide rule with its case.",
+"date": "About 1962",
+"author": "Smithsonian National Museum of American History",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/ng49ca746a5-5178-704b-e053-15f76fa0b4fa",
+"file": "sliderule-si.webp"
 }
 ],
 "bow": [
@@ -5188,6 +5276,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Termometri_cinquantigradi_inv_85_IF_46774.jpg",
 "file": "thermometer.webp"
+},
+{
+"w": 635,
+"h": 999,
+"caption": "A design for a decorated thermometer by Felice Giani.",
+"date": "About 1820",
+"author": "Cooper Hewitt, Smithsonian Design Museum",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/kq40f728b42-8ed7-4f6b-b32f-e790050a4df7",
+"file": "thermometer-si.webp"
 }
 ],
 "barometer": [
@@ -5277,6 +5376,17 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Sextant.jpg",
 "file": "sextant.webp"
+},
+{
+"w": 1000,
+"h": 750,
+"caption": "A sextant made by E. and G. W. Blunt.",
+"date": "1856 to 1866",
+"author": "Smithsonian National Museum of American History",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/ng49ca746a8-fecc-704b-e053-15f76fa0b4fa",
+"file": "sextant-si.webp"
 }
 ],
 "rod": [
@@ -6327,6 +6437,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:1947_defibrillator.jpg",
 "file": "defib.webp"
+},
+{
+"w": 999,
+"h": 665,
+"caption": "An early defibrillator made for the surgeon Claude Beck.",
+"date": "1947",
+"author": "Smithsonian National Museum of American History",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/ng49ca746a5-819b-704b-e053-15f76fa0b4fa",
+"file": "defib-si.webp"
 }
 ],
 "transplant": [
@@ -7633,6 +7754,17 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Kitchen-Modern-Can-Opener.jpg",
 "file": "canopener.webp"
+},
+{
+"w": 1000,
+"h": 714,
+"caption": "A tin opener with a cow's head, used for bully beef in the First World War.",
+"date": "1914 to 1918",
+"author": "Smithsonian National Museum of African American History and Culture",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/fd587249bd3-780b-4b30-9de6-8c72e95899d0",
+"file": "canopener-si.webp"
 }
 ],
 "mule": [
@@ -7659,6 +7791,17 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:TM158_Strong_Calico_Loom_with_Planed_Framing_and_Catlow%27s_Patent_Dobby.png",
 "file": "powerloom.webp"
+},
+{
+"w": 999,
+"h": 664,
+"caption": "William Crompton's patent model of a power loom.",
+"date": "1837",
+"author": "Smithsonian National Museum of American History",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/ng49ca746a8-fe2c-704b-e053-15f76fa0b4fa",
+"file": "powerloom-si.webp"
 }
 ],
 "cokeiron": [
@@ -7958,6 +8101,17 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Skylab_%28SL-4%29.jpg",
 "file": "skylab.webp"
+},
+{
+"w": 800,
+"h": 1000,
+"caption": "The Skylab 4 command module, which carried the last crew to Skylab.",
+"date": "",
+"author": "Smithsonian National Air and Space Museum",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/nv9dd52692d-d258-4df5-a679-e0553f553f9a",
+"file": "skylab-si.webp"
 }
 ],
 "dragon": [
@@ -8478,6 +8632,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:SwissKeroseneLamp.jpg",
 "file": "kerosene.webp"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "Charles Spencer's patent model of a kerosene lamp.",
+"date": "1878",
+"author": "Smithsonian National Museum of American History",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/ng49ca746a0-fd80-704b-e053-15f76fa0b4fa",
+"file": "kerosene-si.webp"
 }
 ],
 "escalator": [
@@ -8556,6 +8721,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by/4.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Jarvik-7_artificial_heart_prototype.jpg",
 "file": "artheart.webp"
+},
+{
+"w": 671,
+"h": 1000,
+"caption": "The Liotta-Cooley heart, the first total artificial heart put in a person.",
+"date": "1969",
+"author": "Smithsonian National Museum of American History",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/ng49ca746a4-f67f-704b-e053-15f76fa0b4fa",
+"file": "artheart-si.webp"
 }
 ],
 "tetrapak": [
@@ -8582,6 +8758,17 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Swift_Refrigerator_Line_car%2C_1899.jpg",
 "file": "refcar.webp"
+},
+{
+"w": 999,
+"h": 665,
+"caption": "John Ayer's patent model of a refrigerator car.",
+"date": "1876",
+"author": "Smithsonian National Museum of American History",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/ng49ca746a8-f28b-704b-e053-15f76fa0b4fa",
+"file": "refcar-si.webp"
 }
 ],
 "arcwelding": [
@@ -8712,6 +8899,17 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Pioneer_10_Construction.jpg",
 "file": "pioneer10.webp"
+},
+{
+"w": 656,
+"h": 1000,
+"caption": "A full-scale mock-up of Pioneer 10 and 11.",
+"date": "",
+"author": "Smithsonian National Air and Space Museum",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/nv9f8074ba1-f275-4740-baef-f8205b8f054d",
+"file": "pioneer10-si.webp"
 }
 ],
 "kepler": [
@@ -8751,6 +8949,17 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:A_Man_on_the_Moon%2C_AS11-40-5903_%28cropped%29.jpg",
 "file": "apollo11.webp"
+},
+{
+"w": 941,
+"h": 1000,
+"caption": "Columbia, the Apollo 11 command module.",
+"date": "",
+"author": "Smithsonian National Air and Space Museum",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/nv9ce74610f-62de-46b6-904f-58abfecb555c",
+"file": "apollo11-si.webp"
 }
 ],
 "arecibo": [
@@ -8894,6 +9103,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Science_Museum_20180227_132902_%2849362732462%29.jpg",
 "file": "cray1.webp"
+},
+{
+"w": 734,
+"h": 1000,
+"caption": "Inside a Cray-1 supercomputer.",
+"date": "",
+"author": "Smithsonian National Air and Space Museum",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/nv99d58ba4d-36bc-493d-8ac5-389446eae95f",
+"file": "cray1-si.webp"
 }
 ],
 "hindenburg": [
@@ -9141,6 +9361,17 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Messerschmitt_Me_262A_at_the_National_Museum_of_the_USAF_%28cropped%29.jpg",
 "file": "me262.webp"
+},
+{
+"w": 1000,
+"h": 636,
+"caption": "A Messerschmitt Me 262 A-1a.",
+"date": "",
+"author": "Smithsonian National Air and Space Museum",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/nv9a9017a4a-0ded-435c-8c9a-3ccf6f9b5452",
+"file": "me262-si.webp"
 }
 ],
 "perseverance": [
@@ -9245,6 +9476,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Mariner_2_Engineering_Model.jpg",
 "file": "mariner2.webp"
+},
+{
+"w": 999,
+"h": 658,
+"caption": "An engineering model of Mariner 2.",
+"date": "",
+"author": "Smithsonian National Air and Space Museum",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/nv9cf9b7de0-e617-4ede-8d44-8232c2de777d",
+"file": "mariner2-si.webp"
 }
 ],
 "gemini": [
@@ -11293,6 +11535,17 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Gossamer_Albatross_II_in_flight.jpg",
 "file": "gossamer.webp"
+},
+{
+"w": 1000,
+"h": 666,
+"caption": "The Gossamer Albatross, a later pedal-powered plane by Paul MacCready.",
+"date": "1979",
+"author": "Smithsonian National Air and Space Museum",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/nv9a5ec19ab-7a46-4bb0-9505-df186df42b04",
+"file": "gossamer-si.webp"
 }
 ],
 "giffard": [
@@ -12212,6 +12465,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Lhol_wire_rope.jpg",
 "file": "wirerope.webp"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "John Roebling's patent model of a machine for wrapping wire rope.",
+"date": "1842",
+"author": "Smithsonian National Museum of American History",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/ng49ca746ad-6ff4-704b-e053-15f76fa0b4fa",
+"file": "wirerope-si.webp"
 }
 ],
 "flashlight": [
@@ -12225,6 +12489,17 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Patent_617%2C592.png",
 "file": "flashlight.webp"
+},
+{
+"w": 714,
+"h": 1000,
+"caption": "A US Army belt flashlight.",
+"date": "1917",
+"author": "Smithsonian National Museum of African American History and Culture",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/fd59dd91843-f005-4d8e-afb4-59499102936b",
+"file": "flashlight-si.webp"
 }
 ],
 "cfl": [
@@ -12238,6 +12513,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Compact-Fluorescent-Bulb.jpg",
 "file": "cfl.webp"
+},
+{
+"w": 460,
+"h": 1000,
+"caption": "An experimental compact fluorescent lamp by Donald Hollister.",
+"date": "1979",
+"author": "Smithsonian National Museum of American History",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/ng49ca746a8-8c82-704b-e053-15f76fa0b4fa",
+"file": "cfl-si.webp"
 }
 ],
 "brownie": [
@@ -12394,6 +12680,17 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Arithmometre_%28cropped%29.jpg",
 "file": "arithmometer.webp"
+},
+{
+"w": 1000,
+"h": 757,
+"caption": "An Odhner Arithmometer, a later calculating machine.",
+"date": "About 1896",
+"author": "Smithsonian National Museum of American History",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/ng49ca746a5-1cc7-704b-e053-15f76fa0b4fa",
+"file": "arithmometer-si.webp"
 }
 ],
 "harvardmark1": [
@@ -12784,6 +13081,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Plimpton_Roller_Skate_prototype-between_1863_and_1866-at_National_Museum_of_Roller_Skating-by_Bruce_McArthur.jpg",
 "file": "rollerskate.webp"
+},
+{
+"w": 1000,
+"h": 842,
+"caption": "A Plimpton roller skate with wooden wheels.",
+"date": "",
+"author": "Smithsonian National Museum of American History",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/ng49ca746a4-e30b-704b-e053-15f76fa0b4fa",
+"file": "rollerskate-si.webp"
 }
 ],
 "dox": [
@@ -13198,6 +13506,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Headphones-Sennheiser-HD555.jpg",
 "file": "headphones.webp"
+},
+{
+"w": 1000,
+"h": 667,
+"caption": "Headphones from the plane Charles and Anne Lindbergh flew.",
+"date": "1931 to 1933",
+"author": "Smithsonian National Air and Space Museum",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/nv9609bcf10-a503-4b7e-8df9-7fb841d0a7ae",
+"file": "headphones-si.webp"
 }
 ],
 "jukebox": [
@@ -13608,6 +13927,17 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:P-51-361.jpg",
 "file": "p51.webp"
+},
+{
+"w": 1000,
+"h": 714,
+"caption": "A North American P-51D Mustang.",
+"date": "1945",
+"author": "Smithsonian National Air and Space Museum",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/nv977ffb908-40ba-47f7-a478-a6ca6d1c04a4",
+"file": "p51-si.webp"
 }
 ],
 "merlin": [
@@ -13621,6 +13951,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Merlin.jpg",
 "file": "merlin.webp"
+},
+{
+"w": 1000,
+"h": 693,
+"caption": "A Rolls-Royce Merlin Mk 100 engine.",
+"date": "1944",
+"author": "Smithsonian National Air and Space Museum",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/nv955b33507-741f-4bf6-8c31-e64863cd11a2",
+"file": "merlin-si.webp"
 }
 ],
 "b17": [
@@ -13660,6 +14001,17 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Boeing_367-80_in_flight.jpg",
 "file": "dash80.webp"
+},
+{
+"w": 1000,
+"h": 671,
+"caption": "The Boeing 367-80 in the National Air and Space Museum.",
+"date": "1954",
+"author": "Smithsonian National Air and Space Museum",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/nv9648a79cf-05e2-41ff-8706-491f0109da9f",
+"file": "dash80-si.webp"
 }
 ],
 "doubleeagle": [
@@ -17237,6 +17589,17 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Rail_Road_Suspension_Bridge_Near_Niagara_Falls_v2.jpg",
 "file": "niagarabridge.webp"
+},
+{
+"w": 1000,
+"h": 734,
+"caption": "A print of the railway suspension bridge near Niagara Falls.",
+"date": "1856",
+"author": "Cooper Hewitt, Smithsonian Design Museum",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/kq48ca9d7d3-d2c3-448e-b175-f42993f86348",
+"file": "niagarabridge-si.webp"
 }
 ],
 "gwbridge": [
@@ -18790,6 +19153,17 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Steamboat_Willie_1928_Poster.png",
 "file": "steamboatwillie.webp"
+},
+{
+"w": 1000,
+"h": 750,
+"caption": "A pencil drawing of Mickey Mouse made for the film.",
+"date": "1928",
+"author": "Smithsonian National Museum of American History",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/ng49ca746aa-75fe-704b-e053-15f76fa0b4fa",
+"file": "steamboatwillie-si.webp"
 }
 ],
 "photo51": [
@@ -19611,6 +19985,17 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Chicago-ferris-wheel.jpg",
 "file": "chicagowheel.webp"
+},
+{
+"w": 1000,
+"h": 747,
+"caption": "A match case from the Chicago World's Fair showing the Ferris wheel.",
+"date": "1893",
+"author": "Cooper Hewitt, Smithsonian Design Museum",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/kq4ca8e1d55-68b2-4120-9d97-5784e3ac403b",
+"file": "chicagowheel-si.webp"
 }
 ],
 "londoneye": [
@@ -19999,6 +20384,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Arado_AR_234_B_Blitz.jpg",
 "file": "ar234.webp"
+},
+{
+"w": 1000,
+"h": 665,
+"caption": "An Arado Ar 234 B-2 jet bomber.",
+"date": "1944",
+"author": "Smithsonian National Air and Space Museum",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/nv90c1d339f-3156-4751-87cb-1304014d8f37",
+"file": "ar234-si.webp"
 }
 ],
 "xb70": [
@@ -53019,6 +53415,635 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Wea01108_-_Flickr_-_NOAA_Photo_Library.jpg",
 "file": "radiosonde.webp"
+}
+],
+"shadoof": [
+{
+"w": 960,
+"h": 715,
+"caption": "A gardener using a shadoof, painted in the tomb of Ipuy at Thebes, Egypt.",
+"date": "",
+"author": "Norman de Garis Davies",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ipuy_shaduf.jpg",
+"file": "shadoof.webp"
+}
+],
+"shockabsorber": [
+{
+"w": 960,
+"h": 720,
+"caption": "Small oil-filled shock absorbers made for model cars.",
+"date": "20 April 2013",
+"author": "Avsar Aras",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mini_Shocks.JPG",
+"file": "shockabsorber.webp"
+}
+],
+"leprieur": [
+{
+"w": 960,
+"h": 960,
+"caption": "A computer drawing of an old twin-hose aqualung, a later breathing set.",
+"date": "25 June 2013",
+"author": "Anthony Appleyard at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Aqualung_old_type.jpg",
+"file": "leprieur.webp"
+}
+],
+"screwdriver": [
+{
+"w": 960,
+"h": 344,
+"caption": "A flat-blade screwdriver.",
+"date": "14 June 2007",
+"author": "Fcb981 at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Screw_Driver_display.jpg",
+"file": "screwdriver.webp"
+}
+],
+"divingdress": [
+{
+"w": 547,
+"h": 1000,
+"caption": "A diver in standard diving dress in Ožbalt, Slovenia.",
+"date": "7 May 1958",
+"author": "Jože Gal (–2018)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Gradbi%C5%A1%C4%8De_hidroelektrarne_O%C5%BEbalt_1958%2C_potaplja%C4%8D.jpg",
+"file": "divingdress.webp"
+}
+],
+"spiritlevel": [
+{
+"w": 960,
+"h": 960,
+"caption": "A small round spirit level built into a camera tripod.",
+"date": "4 October 2020",
+"author": "Ashley Pomeroy",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Spirit_Level_5E5W0843.jpg",
+"file": "spiritlevel.webp"
+}
+],
+"springbalance": [
+{
+"w": 283,
+"h": 1000,
+"caption": "A small spring balance with a hook.",
+"date": "21 March 2006",
+"author": "Briain",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Weeghaak.JPG",
+"file": "springbalance.webp"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "A Jolly spring balance, a type described in 1864.",
+"date": "",
+"author": "Smithsonian National Museum of American History",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/ng49ca746a0-e500-704b-e053-15f76fa0b4fa",
+"file": "springbalance-si.webp"
+}
+],
+"handspindle": [
+{
+"w": 960,
+"h": 922,
+"caption": "Four modern hand spindles with wool.",
+"date": "26 September 2010",
+"author": "Pschemp",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Drop_spindles.jpg",
+"file": "handspindle.webp"
+},
+{
+"w": 1000,
+"h": 1000,
+"caption": "A hand spindle.",
+"date": "1100 to 1400",
+"author": "Cooper Hewitt, Smithsonian Design Museum",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/kq43d2d8345-aa96-40fa-93ab-8bfb5144814b",
+"file": "handspindle-si.webp"
+}
+],
+"speedbump": [
+{
+"w": 960,
+"h": 540,
+"caption": "A marked speed bump in Bloomington, Indiana.",
+"date": "1 March 2012",
+"author": "Vitaly Barsov",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:SpeedBump.JPG",
+"file": "speedbump.webp"
+}
+],
+"stringtrimmer": [
+{
+"w": 960,
+"h": 640,
+"caption": "The head of a string trimmer, showing its two cords.",
+"date": "9 July 2008",
+"author": "Hedwig Storch",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Rasentrimmer_String_trimmer_IMG_5522.JPG",
+"file": "stringtrimmer.webp"
+}
+],
+"supercritical": [
+{
+"w": 960,
+"h": 761,
+"caption": "NASA's F-8A Crusader fitted with a supercritical wing.",
+"date": "10 January 1973",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:NASA_F-8A_Crusader_Supercritical_Wing_Aircraft_-_GPN-2000-002001.jpg",
+"file": "supercritical.webp"
+}
+],
+"wheeledsuitcase": [
+{
+"w": 681,
+"h": 1000,
+"caption": "A drawing from Bernard Sadow's patent for rolling luggage.",
+"date": "",
+"author": "Bernard D Sadow",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Rolling_luggage_patent_1.png",
+"file": "wheeledsuitcase.webp"
+}
+],
+"conveyorsushi": [
+{
+"w": 960,
+"h": 1000,
+"caption": "Tuna rolls at a conveyor belt sushi restaurant in Japan.",
+"date": "22 September 2017",
+"author": "Ocdp",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Kaiten-zushi_005.jpg",
+"file": "conveyorsushi.webp"
+}
+],
+"tankcar": [
+{
+"w": 960,
+"h": 496,
+"caption": "A milk tank car at the Illinois Railway Museum.",
+"date": "16 July 2005",
+"author": "Sean Lamb",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:BFIX_520_20050716_Illinois_Railway_Museum.JPG",
+"file": "tankcar.webp"
+}
+],
+"espresso": [
+{
+"w": 960,
+"h": 984,
+"caption": "A drawing from Angelo Moriondo's first patent.",
+"date": "16 May 1884",
+"author": "Mr. Angelo Moriondo",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Espresso-machine-first-patent-angelo-moriondo.jpg",
+"file": "espresso.webp"
+}
+],
+"taximeter": [
+{
+"w": 960,
+"h": 730,
+"caption": "A taximeter showing a fare in Indonesian rupiah.",
+"date": "",
+"author": "Serenity",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Argometer_Taxi.jpg",
+"file": "taximeter.webp"
+}
+],
+"tea": [
+{
+"w": 960,
+"h": 960,
+"caption": "Longjing green tea steeping in a lidded bowl.",
+"date": "17 June 2017",
+"author": "Difference engine",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Longjing_tea_steeping_in_gaiwan.jpg",
+"file": "tea.webp"
+},
+{
+"w": 1000,
+"h": 625,
+"caption": "A teapot made in Lille, France.",
+"date": "About 1785",
+"author": "Cooper Hewitt, Smithsonian Design Museum",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/kq49b8bef52-5d48-4d83-a02c-1928f283cba6",
+"file": "tea-si.webp"
+}
+],
+"theophylline": [
+{
+"w": 600,
+"h": 1000,
+"caption": "A strip of slow-release theophylline tablets.",
+"date": "24 March 2009",
+"author": "Uploader; Vantey",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Cylmin_100mg_by_Tsuruhara.jpg",
+"file": "theophylline.webp"
+}
+],
+"tiltrotor": [
+{
+"w": 960,
+"h": 576,
+"caption": "The Transcendental Model 1-G in flight.",
+"date": "6 July 1954",
+"author": "United States Air Force",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Trascendental_Model_1-G.jpg",
+"file": "tiltrotor.webp"
+}
+],
+"torsionbar": [
+{
+"w": 960,
+"h": 599,
+"caption": "A drawing of a car's front suspension with the torsion bars in red.",
+"date": "28 September 2022",
+"author": "The RedBurn",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Alfetta_front_torsion_bar.jpg",
+"file": "torsionbar.webp"
+}
+],
+"tophat": [
+{
+"w": 960,
+"h": 640,
+"caption": "A top hat of silk plush from about 1910.",
+"date": "1 July 2017",
+"author": "Cullen328",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1910_top_hat.jpg",
+"file": "tophat.webp"
+},
+{
+"w": 1000,
+"h": 750,
+"caption": "The top hat Abraham Lincoln wore on the night he was shot.",
+"date": "Mid 1800s",
+"author": "Smithsonian National Museum of American History",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://n2t.net/ark:/65665/ng49ca746aa-76de-704b-e053-15f76fa0b4fa",
+"file": "tophat-si.webp"
+}
+],
+"transdermalpatch": [
+{
+"w": 960,
+"h": 616,
+"caption": "Two kinds of skin patch with their packets.",
+"date": "21 December 2009",
+"author": "AlisonW",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Transdermal_patches.jpg",
+"file": "transdermalpatch.webp"
+}
+],
+"trawling": [
+{
+"w": 823,
+"h": 1000,
+"caption": "Setting a trawl net off Alaska.",
+"date": "",
+"author": "David Csepp, NOAA/NMFS/AKFSC/Auke Bay Lab",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Setting_a_trawl_in_Stephens_Passage_%2C_Alaska.jpg",
+"file": "trawling.webp"
+}
+],
+"universaljoint": [
+{
+"w": 960,
+"h": 390,
+"caption": "An advertisement for Spicer universal joints for cars.",
+"date": "1 January 1916",
+"author": "Spicer Manufacturing Company",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Spicer_u-joint_advert_in_Automobile_Trade_Journal_1916.png",
+"file": "universaljoint.webp"
+}
+],
+"variometer": [
+{
+"w": 960,
+"h": 841,
+"caption": "A drawing of the inside of a vertical speed indicator.",
+"date": "",
+"author": "FAA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Faa_vertical_air_speed.JPG",
+"file": "variometer.webp"
+}
+],
+"sandpaper": [
+{
+"w": 960,
+"h": 638,
+"caption": "Sandpaper in five grades, from coarse to fine.",
+"date": "14 May 2008",
+"author": "Simon Eugster – Simon / ?! 12:43, 14 May 2008 (UTC)",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Schleifpapier_verschiedene_Sorten.jpg",
+"file": "sandpaper.webp"
+}
+],
+"nailgun": [
+{
+"w": 960,
+"h": 719,
+"caption": "A nail gun with its air hose.",
+"date": "9 September 2003",
+"author": "Jonas Bergsten",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Nail_gun_sweden_20030918.jpg",
+"file": "nailgun.webp"
+}
+],
+"firehydrant": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A red fire hydrant in Charlottesville, Virginia.",
+"date": "25 December 2006",
+"author": "Ben Schumin",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Downtown_Charlottesville_fire_hydrant.jpg",
+"file": "firehydrant.webp"
+}
+],
+"dukw": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Second World War DUKW on show in the United States.",
+"date": "6 April 2006",
+"author": "Larry Pieniazek, Lar (commons) or User:Lar (en:wp primary)",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:DUKW-353_USArmyTransportationMuseum_DSCN7534.JPG",
+"file": "dukw.webp"
+}
+],
+"flightsimulator": [
+{
+"w": 960,
+"h": 686,
+"caption": "A pilot in a US Navy flight simulator.",
+"date": "10 March 1998",
+"author": "U.S. Navy photo by Photographer's Mates Airman Chris Howell.",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:980310-N-7355H-003_Simulator_Training.jpg",
+"file": "flightsimulator.webp"
+}
+],
+"dividingengine": [
+{
+"w": 960,
+"h": 673,
+"caption": "A dividing engine at the Michigan Museum of Surveying.",
+"date": "9 November 2007",
+"author": "Jessamyn",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Dividing_Engine_Lansing_Michigan.jpg",
+"file": "dividingengine.webp"
+}
+],
+"fl282": [
+{
+"w": 751,
+"h": 1000,
+"caption": "The cockpit of a Flettner Fl 282 at the Midland Air Museum.",
+"date": "16 August 2024",
+"author": "Pickersgill-Cunliffe",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Flettner_Fl_282_cockpit_Midland_Air_Museum.jpg",
+"file": "fl282.webp"
+}
+],
+"vernierscale": [
+{
+"w": 960,
+"h": 360,
+"caption": "A vernier scale on a caliper. The red marks show where to read it.",
+"date": "",
+"author": "Ultraman (Danish Wikipedia)",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Close_up_of_vernier_scale.jpg",
+"file": "vernierscale.webp"
+}
+],
+"wallpaper": [
+{
+"w": 780,
+"h": 1000,
+"caption": "Fruit, a wallpaper pattern by William Morris.",
+"date": "21 February 2012",
+"author": "Rawpixel",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Original_William_Morris%27s_patterns%2C_digitally_enhanced_by_rawpixel_00015.jpg",
+"file": "wallpaper.webp"
+}
+],
+"waterbed": [
+{
+"w": 960,
+"h": 666,
+"caption": "A modern waterbed made in Slovenia.",
+"date": "9 May 2012",
+"author": "NikaMaremico",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Waterbed_Lectus.jpg",
+"file": "waterbed.webp"
+}
+],
+"weighingscale": [
+{
+"w": 960,
+"h": 899,
+"caption": "A balance of about 1850 for weighing tobacco, with its weights.",
+"date": "16 February 2007",
+"author": "Photographie personnelle User:Poussin jean",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Balance_%C3%A0_tabac_1850.JPG",
+"file": "weighingscale.webp"
+}
+],
+"weatherballoon": [
+{
+"w": 660,
+"h": 1000,
+"caption": "A weather balloon rising with its parachute and instruments below.",
+"date": "",
+"author": "NOAA National Severe Storms Laboratory",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Nssl0020.jpg",
+"file": "weatherballoon.webp"
+}
+],
+"weathermap": [
+{
+"w": 960,
+"h": 676,
+"caption": "A US weather chart of January 1843 by James Espy, even older than Galton's map.",
+"date": "",
+"author": "NOAA Photo Library",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Wea05013_%289627284429%29_%28cropped%29.jpg",
+"file": "weathermap.webp"
+}
+],
+"weatherradar": [
+{
+"w": 960,
+"h": 623,
+"caption": "A Doppler weather radar beside a rain shaft.",
+"date": "May 1976",
+"author": "OAR/ERL/ National Severe Storms Laboratory (NSSL)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:NSSL_Doppler_with_rainshaft_-_NOAA.jpg",
+"file": "weatherradar.webp"
+}
+],
+"waterbomber": [
+{
+"w": 960,
+"h": 678,
+"caption": "A plane dropping red fire retardant over Pine Mountain, Oregon.",
+"date": "14 May 2014",
+"author": "Bureau of Land Management Oregon and Washington",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:BLM_Firefighting_at_Pine_Mountain%2C_Oregon_%2814186496134%29.jpg",
+"file": "waterbomber.webp"
+}
+],
+"waterfilter": [
+{
+"w": 960,
+"h": 640,
+"caption": "Water filter beds at Lake Bret, Switzerland.",
+"date": "",
+"author": "Rama",
+"licence": "CC BY-SA 2.0 fr",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/",
+"page": "https://commons.wikimedia.org/wiki/File:Usine_Bret_MG_1643.jpg",
+"file": "waterfilter.webp"
+}
+],
+"wine": [
+{
+"w": 960,
+"h": 640,
+"caption": "Kvevri, clay jars used to make wine in Georgia.",
+"date": "27 September 2009",
+"author": "Levan Totosashvili",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Georgian_Kvevri.jpg",
+"file": "wine.webp"
+}
+],
+"glasswindow": [
+{
+"w": 960,
+"h": 697,
+"caption": "Glass windows on the Hôtel de Bourvallais in Paris.",
+"date": "16 September 2012",
+"author": "Moonik",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Exterior_facade_of_the_H%C3%B4tel_de_Bourvallais_003.JPG",
+"file": "glasswindow.webp"
+}
+],
+"winglet": [
+{
+"w": 960,
+"h": 719,
+"caption": "The winglet of a Boeing 747-400.",
+"date": "August 2004",
+"author": "Adrian Pingstone",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Winglet_and_nav_light_arp.jpg",
+"file": "winglet.webp"
+}
+],
+"wingsuit": [
+{
+"w": 960,
+"h": 720,
+"caption": "A wingsuit flyer over Langar Airfield, England.",
+"date": "11 March 2012",
+"author": "Wingsuiting",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Wingsuit_Flying_over_Langar_Airfield_UK.jpg",
+"file": "wingsuit.webp"
 }
 ],
 "flyingboat": [
