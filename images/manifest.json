@@ -48026,5 +48026,564 @@
    "page": "https://commons.wikimedia.org/wiki/File:Hs_293_A-1_UdvarHazy.jpg",
    "file": "hs293.jpg"
   }
+ ],
+ "inkjet": [
+  {
+   "w": 960,
+   "h": 784,
+   "caption": "Print heads and ink cartridges from inkjet printers.",
+   "date": "2005-09-22",
+   "author": "Hans-Jürgen Räth Akrisios",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Druckkopf.jpg",
+   "file": "inkjet.jpg"
+  }
+ ],
+ "flute": [
+  {
+   "w": 606,
+   "h": 1000,
+   "caption": "A bone flute from the Middle Ages, found in England.",
+   "date": "2014-06-09",
+   "author": "Museum of London, Ben Paites",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:A_medieval_bone_flute_dating_11th-13th_century._%28FindID_621082%29.jpg",
+   "file": "flute.jpg"
+  }
+ ],
+ "smokedet": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A smoke detector on a ceiling.",
+   "date": "2007-10-20",
+   "author": "Tumi-1983",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Smoke_detector.JPG",
+   "file": "smokedet.jpg"
+  }
+ ],
+ "nailpolish": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "Bottles of nail polish in a shop.",
+   "date": "2016-03-21",
+   "author": "Fl4812a",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Nail_Polish.JPG",
+   "file": "nailpolish.jpg"
+  }
+ ],
+ "glyphosate": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "Grass killed with glyphosate in an apple orchard in Italy.",
+   "date": "2009-04-19",
+   "author": "Mnolf",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Roundup-in-apple-orchard.jpg",
+   "file": "glyphosate.jpg"
+  }
+ ],
+ "fischertropsch": [
+  {
+   "w": 960,
+   "h": 685,
+   "caption": "A Krupp fuel works at Wanne-Eickel, Germany, about 1953.",
+   "date": "",
+   "author": "1857Use",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Krupp-Treibstoffwerk_Wanne-Eickel_um_1953.jpg",
+   "file": "fischertropsch.jpg"
+  }
+ ],
+ "globe": [
+  {
+   "w": 713,
+   "h": 1000,
+   "caption": "Martin Behaim's globe, the oldest that survives.",
+   "date": "2019-01-30",
+   "author": "Germanisches Nationalmuseum",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Erdglobus%2C_sogenannter_Behaim-Globus.jpg",
+   "file": "globe.jpg"
+  }
+ ],
+ "violin": [
+  {
+   "w": 736,
+   "h": 1000,
+   "caption": "A modern violin from the front and the side.",
+   "date": "2013-01-13",
+   "author": "Just plain Bill",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Violin_VL100.png",
+   "file": "violin.jpg"
+  }
+ ],
+ "gelatin": [
+  {
+   "w": 960,
+   "h": 674,
+   "caption": "A bowl of gelatin sheets for cooking.",
+   "date": "2008-04-13",
+   "author": "Danielle dk",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Gelatine.png",
+   "file": "gelatin.jpg"
+  }
+ ],
+ "safetypin": [
+  {
+   "w": 960,
+   "h": 827,
+   "caption": "Walter Hunt's patent drawing for the safety pin.",
+   "date": "1849-04-10",
+   "author": "Walter Hunt",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Patent_6281.jpg",
+   "file": "safetypin.jpg"
+  }
+ ],
+ "icecube": [
+  {
+   "w": 960,
+   "h": 656,
+   "caption": "The IceCube Laboratory at the South Pole.",
+   "date": "2023-01",
+   "author": "Christopher Michel",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:IceCube_Neutrino_Observatory_in_2023_02.jpg",
+   "file": "icecube.jpg"
+  }
+ ],
+ "condom": [
+  {
+   "w": 960,
+   "h": 768,
+   "caption": "A modern latex condom.",
+   "date": "",
+   "author": "Flegmus",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Kondom.jpg",
+   "file": "condom.jpg"
+  }
+ ],
+ "bowdrill": [
+  {
+   "w": 960,
+   "h": 597,
+   "caption": "Making fire with a bow drill.",
+   "date": "",
+   "author": "120",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Feu-archet.jpg",
+   "file": "bowdrill.jpg"
+  }
+ ],
+ "statueliberty": [
+  {
+   "w": 653,
+   "h": 1000,
+   "caption": "The Statue of Liberty on its pedestal.",
+   "date": "2024-06-02",
+   "author": "AskALotl",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Front_view_of_Statue_of_Liberty_%28cropped%29.jpg",
+   "file": "statueliberty.jpg"
+  }
+ ],
+ "ibm1130": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "An IBM 1130 computer.",
+   "date": "2009-12-12",
+   "author": "Martin Skøtt",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:IBM_1130_concole.ms.jpg",
+   "file": "ibm1130.jpg"
+  }
+ ],
+ "coathanger": [
+  {
+   "w": 711,
+   "h": 1000,
+   "caption": "A wire coat hanger and a wooden one.",
+   "date": "2004-03-01",
+   "author": "Seth Ilys",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Wire-and-Wooden-CoatHangers.JPG",
+   "file": "coathanger.jpg"
+  }
+ ],
+ "tigermoth": [
+  {
+   "w": 960,
+   "h": 644,
+   "caption": "A Tiger Moth in the air.",
+   "date": "1989-09",
+   "author": "Towpilot",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:DH_82A_Tiger_Moth_-_N81DH.jpg",
+   "file": "tigermoth.jpg"
+  }
+ ],
+ "ostwald": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The Ostwald process set up in a laboratory.",
+   "date": "2016-05-04",
+   "author": "Ichwarsnur",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ostwaldverfahren_Laboraufbau.jpeg",
+   "file": "ostwald.jpg"
+  }
+ ],
+ "pendolino": [
+  {
+   "w": 960,
+   "h": 553,
+   "caption": "An early Italian Pendolino tilting train.",
+   "date": "2009-12-09",
+   "author": "Marco M.",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:ETR450.06.jpg",
+   "file": "pendolino.jpg"
+  }
+ ],
+ "predator": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "An MQ-1 Predator on show at the Paris Air Show.",
+   "date": "2007-06-20",
+   "author": "David Monniaux",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:MQ-1_Predator_P1230014.jpg",
+   "file": "predator.jpg"
+  }
+ ],
+ "bleriot": [
+  {
+   "w": 960,
+   "h": 673,
+   "caption": "A Blériot XI built under licence in Sweden, flown by its owner Mikael Carlson.",
+   "date": "2007-09-08",
+   "author": "J.Klank",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bleriot_XI_Thulin_A_1910_a.jpg",
+   "file": "bleriot.jpg"
+  }
+ ],
+ "tunneldiode": [
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "A germanium tunnel diode held in the test fixture of a Tektronix curve tracer.",
+   "date": "2013-05-11",
+   "author": "Mcguireatneuroticadotcom",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:TunnelDiode_10mA_germanium.jpg",
+   "file": "tunneldiode.jpg"
+  }
+ ],
+ "shortempire": [
+  {
+   "w": 960,
+   "h": 668,
+   "caption": "The Short Empire flying boat Coriolanus moored on the Brisbane River.",
+   "date": "1939",
+   "author": "Contributor(s): Queensland Newspapers Pty Ltd",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:StateLibQld_1_190231_Seaplane_S.23%2C_Coriolanus%2C_moored_at_Pinkenba_on_the_Brisbane_River%2C_1939.jpg",
+   "file": "shortempire.jpg"
+  }
+ ],
+ "barograph": [
+  {
+   "w": 960,
+   "h": 725,
+   "caption": "A barograph's drum, pen arm and stack of small vacuum capsules.",
+   "date": "2005-07-27",
+   "author": "CambridgeBayWeather",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Barograph.JPG",
+   "file": "barograph.jpg"
+  }
+ ],
+ "iridium": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "An Iridium satellite built from spare parts, given to the National Air and Space Museum by Motorola.",
+   "date": "",
+   "author": "Flickr user ideonexus",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Iridium_satellite.jpg",
+   "file": "iridium.jpg"
+  }
+ ],
+ "grandcanal": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Wanning Bridge in Beijing, at the canal's northern end.",
+   "date": "2023-07-11",
+   "author": "EditQ",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Wanning_Bridge_1.jpg",
+   "file": "grandcanal.jpg"
+  }
+ ],
+ "gongm": [
+  {
+   "w": 877,
+   "h": 1000,
+   "caption": "A large gong hung above the steps of the temple Banna-ji in Ashikaga, Japan.",
+   "date": "2010-06-22",
+   "author": "John Hill",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Large_gong_at_Ashikaga_Banna-ji.jpg",
+   "file": "gongm.jpg"
+  }
+ ],
+ "magneto": [
+  {
+   "w": 960,
+   "h": 646,
+   "caption": "The wiring of a Bosch magneto, drawn for a British army driving manual.",
+   "date": "1911",
+   "author": "Army Service Corps Training manual, scanned by Andy Dingley",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Bosch_magneto_circuit_%28Army_Service_Corps_Training%2C_Mechanical_Transport%2C_1911%29.jpg",
+   "file": "magneto.jpg"
+  }
+ ],
+ "gravitydam": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Water pouring through the gates of Takato Dam in Japan.",
+   "date": "2006-08-14",
+   "author": "Qurren",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Takato_Dam.jpg",
+   "file": "gravitydam.jpg"
+  }
+ ],
+ "capsule": [
+  {
+   "w": 960,
+   "h": 725,
+   "caption": "Soft gelatine capsules beside the bottle they came in.",
+   "date": "2018-11-07",
+   "author": "Globallystoners",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Softgels.jpg",
+   "file": "capsule.jpg"
+  }
+ ],
+ "jello": [
+  {
+   "w": 960,
+   "h": 408,
+   "caption": "The original Jell-O factory in Le Roy, New York.",
+   "date": "2010-08-30",
+   "author": "Pubdog",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Original_Jell-O_Factory_Le_Roy_NY_Aug_10.jpg",
+   "file": "jello.jpg"
+  }
+ ],
+ "syntheticdiamond": [
+  {
+   "w": 960,
+   "h": 533,
+   "caption": "Diamonds as they come out of a high-pressure press.",
+   "date": "2009-04-24",
+   "author": "Materialscientist",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:HPHTdiamonds2.JPG",
+   "file": "syntheticdiamond.jpg"
+  }
+ ],
+ "trumpeti": [
+  {
+   "w": 960,
+   "h": 524,
+   "caption": "A modern B-flat trumpet with three piston valves.",
+   "date": "2022-07-25",
+   "author": "Yamaha Corporation",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_Trumpet_YTR-8335LA_crop.jpg",
+   "file": "trumpeti.jpg"
+  }
+ ],
+ "clarinet": [
+  {
+   "w": 733,
+   "h": 1000,
+   "caption": "A replica of the basset clarinet of Anton Stadler, beside a sketch of 1789.",
+   "date": "2024-03-13",
+   "author": "Gisbert K",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Stadler-Klarinette_mit_Replica.jpg",
+   "file": "clarinet.jpg"
+  }
+ ],
+ "habakkuk": [
+  {
+   "w": 960,
+   "h": 719,
+   "caption": "A block of pykrete, the mixture of ice and wood pulp the ship was to be made of, after being shot at with a rifle.",
+   "date": "2005-10-02",
+   "author": "Charles Nichols",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Block_of_pykrete.jpg",
+   "file": "habakkuk.jpg"
+  }
+ ],
+ "hydrofoil": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A Russian passenger hydrofoil riding low as it passes under a bridge.",
+   "date": "2014-06-06",
+   "author": "Mike1979 Russia",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Raketa-185_on_Khimki_Reservoir_6-jun-2014_02.jpg",
+   "file": "hydrofoil.jpg"
+  }
+ ],
+ "highlighter": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A Stabilo Boss, one of the best-known highlighters.",
+   "date": "2007-01-05",
+   "author": "Svdmolen",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Markeerstift-01_%28xndr%29.jpg",
+   "file": "highlighter.jpg"
+  }
+ ],
+ "dice": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A die marked with rings, in the Roman museum at Vidy, Switzerland.",
+   "date": "2010-08-28",
+   "author": "Rama",
+   "licence": "CC BY-SA 2.0 fr",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/",
+   "page": "https://commons.wikimedia.org/wiki/File:Roman_dice_IMG_4367.JPG",
+   "file": "dice.jpg"
+  }
+ ],
+ "catalina": [
+  {
+   "w": 960,
+   "h": 635,
+   "caption": "A PBY Catalina in flight.",
+   "date": "2022-05-29",
+   "author": "Filipe Sousa",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:RIHB_2022_PBY_Catalina.jpg",
+   "file": "catalina.jpg"
+  }
+ ],
+ "lifeboat": [
+  {
+   "w": 960,
+   "h": 687,
+   "caption": "A Severn-class lifeboat in Poole Harbour, England.",
+   "date": "2006-06",
+   "author": "Adrian Pingstone",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Lifeboat.17-31.underway.arp.jpg",
+   "file": "lifeboat.jpg"
+  }
+ ],
+ "kayak": [
+  {
+   "w": 960,
+   "h": 555,
+   "caption": "An Inuit seal hunter in a kayak at Kulusuk, Greenland.",
+   "date": "2006-07-25",
+   "author": "Ville Miettinen",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Greenland_kayak_seal_hunter_2006.jpg",
+   "file": "kayak.jpg"
+  }
+ ],
+ "rocketcar": [
+  {
+   "w": 960,
+   "h": 484,
+   "caption": "A replica of the Opel RAK.1, the rocket glider that followed the rocket car.",
+   "date": "2011-06-04",
+   "author": "Bergfalke2",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Opel-Sander_RAK1.jpg",
+   "file": "rocketcar.jpg"
+  }
+ ],
+ "ricecooker": [
+  {
+   "w": 667,
+   "h": 1000,
+   "caption": "An older way to do it: an Indonesian rice steamer on its stove.",
+   "date": "2012-03-09",
+   "author": "JAGO",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Rijstkoker.jpg",
+   "file": "ricecooker.jpg"
+  }
  ]
 }
