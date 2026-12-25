@@ -32,7 +32,7 @@ const play=()=>{if(playing)return stop();if(at>=1)at=0;let last=performance.now(
 const build=hist=>{if(document.getElementById("ruler"))return;
  hist.insertAdjacentHTML("afterbegin",`<div id="ruler"><button id="r-play"></button><div id="r-track" role="slider" tabindex="0" aria-label="Year" aria-valuemin="-10000" aria-valuemax="2030"><canvas id="r-chart"></canvas><div id="r-axis">${STOPS.filter(s=>s[2]).map((s,i)=>`<i style="left:${s[1]*100}%"></i><span${i%2||!i?' class="thin"':""} style="left:${s[1]*100}%">${s[2]}</span>`).join("")}</div><div id="r-head"><div></div></div></div></div>`);
  track=document.getElementById("r-track");head=document.getElementById("r-head");chart=document.getElementById("r-chart");icon();
- EVENTS.forEach(e=>{const b=hist.querySelector(`[data-ev="${e.id}"]`);if(b)b.style.left=(X(e.year)*100).toFixed(2)+"%"});
+ EVENTS.forEach(e=>{const b=hist.querySelector(`[data-ev="${e.id}"]`);if(b){b.style.left=(X(e.year)*100).toFixed(2)+"%";b.style.setProperty("--d",X(e.year).toFixed(3))}});
  const to=e=>{const r=track.getBoundingClientRect();stop();set((e.clientX-r.left)/r.width)};
  track.addEventListener("pointerdown",e=>{track.setPointerCapture(e.pointerId);to(e)});track.addEventListener("pointermove",e=>{if(track.hasPointerCapture(e.pointerId))to(e)});
  track.addEventListener("keydown",e=>{const d={ArrowRight:.01,ArrowLeft:-.01,PageUp:.08,PageDown:-.08}[e.key];if(e.key==="Home"){stop();set(0)}else if(e.key==="End"){stop();set(1)}else if(d){e.preventDefault();stop();set(at+d)}});
@@ -44,7 +44,15 @@ const build=hist=>{if(document.getElementById("ruler"))return;
   if(pick===hitB)return;e.stopPropagation();e.preventDefault();re=1;pick.dispatchEvent(new MouseEvent("click",{bubbles:true,cancelable:true,clientX:e.clientX,clientY:e.clientY,detail:1}));re=0},true);
  new ResizeObserver(draw).observe(track);show()};
 const framed=()=>document.body.classList.toggle("framed",!!document.querySelector("#view.fixed"));
-const look=()=>{framed();const hist=document.getElementById("hist");if(hist)build(hist);const fan=document.getElementById("fan");if(fan!==svgNow)gather()};
+// opening: once per page load, on the whole tree only. The wheel turns into place (the whole drawing is turned as one picture, so it stays light),
+// the year line draws from left to right and the event marks pop in as it passes. Any tap, key or scroll ends it at once.
+let intro=0;
+const open=()=>{if(intro)return;const fan=document.getElementById("fan"),cam=fan&&fan.querySelector("#cam");if(!fan||!cam||!document.getElementById("ruler"))return;intro=1;
+ if(!/^#?(tree-all)?$/.test(location.hash)||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+ const m=cam.getScreenCTM(),r=fan.getBoundingClientRect();if(!m)return;fan.style.transformOrigin=`${m.e-r.left}px ${m.f-r.top}px`;
+ const b=document.body,end=()=>{b.classList.remove("intro");fan.style.transformOrigin="";for(const t of["pointerdown","keydown","wheel"])removeEventListener(t,end,true)};
+ b.classList.add("intro");for(const t of["pointerdown","keydown","wheel"])addEventListener(t,end,true);setTimeout(end,1250)};
+const look=()=>{framed();const hist=document.getElementById("hist");if(hist)build(hist);const fan=document.getElementById("fan");if(fan!==svgNow)gather();open()};
 new MutationObserver(look).observe(document.body,{childList:true,subtree:false});
 const view=document.getElementById("view");if(view)new MutationObserver(look).observe(view,{childList:true,attributes:true,attributeFilter:["class"]});
 addEventListener("DOMContentLoaded",look);look();
