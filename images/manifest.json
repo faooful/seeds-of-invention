@@ -16526,5 +16526,517 @@
    "page": "https://commons.wikimedia.org/wiki/File:Transrapid05.JPG",
    "file": "transrapid-2.jpg"
   }
+ ],
+ "cromford": [
+  {
+   "w": 960,
+   "h": 768,
+   "caption": "Arkwright's mill at Cromford, photographed in 2006.",
+   "date": "29 April 2006",
+   "author": "Gregory Deryckère",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Arkright%27s_Mill_-_Cromford_29-04-06.jpg",
+   "file": "cromford.jpg"
+  },
+  {
+   "w": 960,
+   "h": 673,
+   "caption": "Arkwright's original mill at Cromford, seen from the mill yard.",
+   "date": "November 2008",
+   "author": "Alethe",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Arkwright%27s_first_mill%2C_Cromford.jpg",
+   "file": "cromford-2.jpg"
+  }
+ ],
+ "slatermill": [
+  {
+   "w": 960,
+   "h": 552,
+   "caption": "Slater Mill in Pawtucket, Rhode Island.",
+   "date": "27 January 2018",
+   "author": "Kenneth C. Zirkel",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Slater_Mill%2C_Pawtucket%2C_Rhode_Island.jpg",
+   "file": "slatermill.jpg"
+  },
+  {
+   "w": 960,
+   "h": 683,
+   "caption": "Slater Mill and the canal that powered it.",
+   "date": "13 December 2013",
+   "author": "Bestbudbrian",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Slater_and_Wilkinson_Mills_-_exterior_%26_water_power_systems.jpg",
+   "file": "slatermill-2.jpg"
+  }
+ ],
+ "riverrouge": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The Ford factory at Dearborn from the air, in 2015.",
+   "date": "16 November 2015",
+   "author": "formulanone",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ford_Dearborn_Factory_Aerial_%2845574999515%29.jpg",
+   "file": "riverrouge.jpg"
+  },
+  {
+   "w": 960,
+   "h": 649,
+   "caption": "The River Rouge plant in June 1973.",
+   "date": "June 1973",
+   "author": "Joe Clark",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:RIVER_ROUGE_PLANT_OF_THE_FORD_MOTOR_COMPANY_COVERS_1200_ACRES_OF_LAND_IN_DEARBORN_-_NARA_-_549725.jpg",
+   "file": "riverrouge-2.jpg"
+  }
+ ],
+ "parc": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Xerox PARC in 2020.",
+   "date": "4 December 2020",
+   "author": "Christopher Michel",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Xerox_PARC_02.jpg",
+   "file": "parc.jpg"
+  },
+  {
+   "w": 960,
+   "h": 581,
+   "caption": "Xerox PARC in 1977, seen from across Coyote Hill Road.",
+   "date": "1 May 1977",
+   "author": "Dicklyon",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Xerox_PARC_in_1977.jpg",
+   "file": "parc-2.jpg"
+  }
+ ],
+ "cern": [
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "CERN from the air.",
+   "date": "4 November 2012",
+   "author": "Brücke-Osteuropa",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:CERN-aerial_1.jpg",
+   "file": "cern.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The NeXT workstation Tim Berners-Lee used as the first Web server, at CERN.",
+   "date": "10 August 2005",
+   "author": "Coolcaesar",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:First_Web_Server.jpg",
+   "file": "cern-2.jpg"
+  }
+ ],
+ "bletchleypark": [
+  {
+   "w": 960,
+   "h": 565,
+   "caption": "The mansion at Bletchley Park.",
+   "date": "4 March 2017",
+   "author": "DeFacto",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bletchley_Park_Mansion.jpg",
+   "file": "bletchleypark.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The working rebuilt Bombe at Bletchley Park.",
+   "date": "10 April 2011",
+   "author": "TedColes",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:RebuiltBombeFrontView.jpg",
+   "file": "bletchleypark-2.jpg"
+  }
+ ],
+ "losalamoslab": [
+  {
+   "w": 960,
+   "h": 771,
+   "caption": "Los Alamos National Laboratory from the air in 1995, long after the war.",
+   "date": "1995",
+   "author": "Los Alamos National Laboratory",
+   "licence": "Free to use with credit",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Los_Alamos_aerial_view.jpeg",
+   "file": "losalamoslab.jpg"
+  },
+  {
+   "w": 960,
+   "h": 696,
+   "caption": "The Los Alamos Tech Area around 1945, with its buildings named.",
+   "date": "about 1945",
+   "author": "Los Alamos National Laboratory",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Los_Alamos_Tech_Area_annotated.jpg",
+   "file": "losalamoslab-2.jpg"
+  }
+ ],
+ "cavendish": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The Cavendish Laboratory's later buildings in West Cambridge.",
+   "date": "4 March 2005",
+   "author": "Radagasty",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:CavendishLab.jpg",
+   "file": "cavendish.jpg"
+  },
+  {
+   "w": 960,
+   "h": 710,
+   "caption": "Ernest Rutherford's laboratory at the Cavendish, photographed in 1926.",
+   "date": "1926",
+   "author": "Science Museum London / Science and Society Picture Library",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sir_Ernest_Rutherfords_laboratory%2C_early_20th_century._%289660575343%29.jpg",
+   "file": "cavendish-2.jpg"
+  }
+ ],
+ "cordouan": [
+  {
+   "w": 737,
+   "h": 1000,
+   "caption": "The lighthouse in the reign of Henri IV, engraved by Claude Chastillon.",
+   "date": "early 17th century",
+   "author": "Claude Chastillon",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Cordouanchastillon.jpg",
+   "file": "cordouan.jpg"
+  }
+ ],
+ "southforeland": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "South Foreland Lighthouse at St Margaret's at Cliffe.",
+   "date": "13 August 2023",
+   "author": "Tilman2007",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:South_Foreland_Lighthouse_St._Margarets_At_Cliffe_1101512_20230813_0005.jpg",
+   "file": "southforeland.jpg"
+  }
+ ],
+ "sohomanufactory": [
+  {
+   "w": 960,
+   "h": 741,
+   "caption": "The Soho Manufactory around 1800, an engraving from Stebbing Shaw's History of Staffordshire.",
+   "date": "about 1800",
+   "author": "J. Bissett",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Soho_Manufactory_ca_1800.jpg",
+   "file": "sohomanufactory.jpg"
+  }
+ ],
+ "akron": [
+  {
+   "w": 960,
+   "h": 745,
+   "caption": "USS Akron approaching the mooring mast at Sunnyvale, California.",
+   "date": "13 May 1932",
+   "author": "USN",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:ZRS-4_landing_h42156.jpg",
+   "file": "akron.jpg"
+  },
+  {
+   "w": 960,
+   "h": 734,
+   "caption": "USS Akron in flight.",
+   "date": "2 November 1931",
+   "author": "USN",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:USS_Akron_in_flight%2C_nov_1931.jpg",
+   "file": "akron-2.jpg"
+  }
+ ],
+ "goonhilly": [
+  {
+   "w": 960,
+   "h": 810,
+   "caption": "A dish at Goonhilly Satellite Earth Station.",
+   "date": "2003",
+   "author": "Alison Cassidy",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Goonhilly2.jpg",
+   "file": "goonhilly.jpg"
+  }
+ ],
+ "andover": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The Andover Earth Station site from the air in 2022, long after the horn antenna was removed.",
+   "date": "20 July 2022",
+   "author": "Av8rwiki",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Andover_Earth_Station.jpg",
+   "file": "andover.jpg"
+  }
+ ],
+ "pleumeur": [
+  {
+   "w": 960,
+   "h": 649,
+   "caption": "The radome at Pleumeur-Bodou, one of the earliest satellite ground stations.",
+   "date": "",
+   "author": "Calips",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:France_Pleumeur_Bodou_01.jpg",
+   "file": "pleumeur.jpg"
+  }
+ ],
+ "fendertele": [
+  {
+   "w": 370,
+   "h": 1000,
+   "caption": "A later reissue of the 1952 Telecaster.",
+   "date": "18 June 2010",
+   "author": "Massimo Barbieri",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Fender_Telecaster_American_Vintage_1952_transparent.png",
+   "file": "fendertele.jpg"
+  },
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "The body of a 1966 Telecaster.",
+   "date": "27 August 2009",
+   "author": "ArtBrom",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:1966_Fender_Telecaster_%28SN159266%29_body.jpg",
+   "file": "fendertele-2.jpg"
+  }
+ ],
+ "mellotron": [
+  {
+   "w": 666,
+   "h": 1000,
+   "caption": "A later Mellotron, the Mark VI, being played.",
+   "date": "20 January 2007",
+   "author": "Buzz Andersen",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mellotron.jpg",
+   "file": "mellotron.jpg"
+  },
+  {
+   "w": 960,
+   "h": 717,
+   "caption": "The tape frame of an M400 Mellotron, one strip of tape per key.",
+   "date": "6 August 2015",
+   "author": "Walter Miles",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:M400_Mellotron_Tape_Frame.jpg",
+   "file": "mellotron-2.jpg"
+  }
+ ],
+ "dx7": [
+  {
+   "w": 937,
+   "h": 1000,
+   "caption": "A Yamaha DX7, from the side and from above.",
+   "date": "5 December 2023",
+   "author": "Leo-setä, iixorbiusii and Georgfotoart; combined by Pittigrilli",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_DX7_synthesizer_-_combined_image_with_diagonal_and_top_views.jpg",
+   "file": "dx7.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The DX7's settings panel.",
+   "date": "29 April 2008",
+   "author": "Leo-setä",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_DX7_settings.jpg",
+   "file": "dx7-2.jpg"
+  }
+ ],
+ "bigben": [
+  {
+   "w": 562,
+   "h": 1000,
+   "caption": "The Elizabeth Tower, which houses the Great Clock, in 2026.",
+   "date": "17 July 2026",
+   "author": "Christian David",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster%2C_London.jpg",
+   "file": "bigben.jpg"
+  },
+  {
+   "w": 960,
+   "h": 390,
+   "caption": "Plan of the clock's mechanism, designed by Edmund Beckett Denison and made by E. J. Dent.",
+   "date": "1854",
+   "author": "Edmund Beckett Denison",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Westminster_Clock_%28Big_Ben%29_%E2%80%93_mechanism_plan%2C_c.1854_%28design_by_Edmund_Beckett_Denison%3B_made_by_E_J_Dent%29.png",
+   "file": "bigben-2.jpg"
+  }
+ ],
+ "salisburyclock": [
+  {
+   "w": 670,
+   "h": 1000,
+   "caption": "The medieval clock in Salisbury Cathedral.",
+   "date": "22 September 2012",
+   "author": "Rwendland",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Salisbury_Cathedral%2C_medieval_clock.JPG",
+   "file": "salisburyclock.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The going train of the Salisbury clock.",
+   "date": "",
+   "author": "Cdenning",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Salisbury_going_train_01.JPG",
+   "file": "salisburyclock-2.jpg"
+  }
+ ],
+ "pragueorloj": [
+  {
+   "w": 668,
+   "h": 1000,
+   "caption": "The astronomical clock on Prague's Old Town Hall.",
+   "date": "26 September 2012",
+   "author": "Steve Collis",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Astronomical_Clock_%288341899828%29.jpg",
+   "file": "pragueorloj.jpg"
+  },
+  {
+   "w": 960,
+   "h": 722,
+   "caption": "The astronomical dial.",
+   "date": "28 July 2013",
+   "author": "Godot13",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Czech-2013-Prague-Astronomical_clock_face.jpg",
+   "file": "pragueorloj-2.jpg"
+  }
+ ],
+ "nistf1": [
+  {
+   "w": 695,
+   "h": 1000,
+   "caption": "The NIST-F1 atomic clock.",
+   "date": "",
+   "author": "National Institute of Standards and Technology",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Nist-f1.jpg",
+   "file": "nistf1.jpg"
+  }
+ ],
+ "grimeton": [
+  {
+   "w": 960,
+   "h": 578,
+   "caption": "The main building of the radio station at Grimeton.",
+   "date": "12 August 2015",
+   "author": "Chrumps",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Varberg_Radio_Station.jpg",
+   "file": "grimeton.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The Alexanderson alternator at Grimeton.",
+   "date": "16 August 2006",
+   "author": "Gunther Tschuch",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexanderson_Alternator.jpg",
+   "file": "grimeton-2.jpg"
+  }
+ ],
+ "nauen": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The main building of the Nauen station, the transmitter building of 1920.",
+   "date": "15 September 2010",
+   "author": "Ricostorch",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Hauptgeb%C3%A4ude_Funkbetriebsstelle_Nauen_P1070814.jpg",
+   "file": "nauen.jpg"
+  },
+  {
+   "w": 960,
+   "h": 739,
+   "caption": "The umbrella antenna at Nauen in 1907.",
+   "date": "26 January 1907",
+   "author": "L. Ramakers",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Nauen_umbrella_antenna_1907.jpg",
+   "file": "nauen-2.jpg"
+  }
+ ],
+ "steinway": [
+  {
+   "w": 960,
+   "h": 925,
+   "caption": "A Steinway concert grand, model D-274, made at the Hamburg factory.",
+   "date": "27 January 2012",
+   "author": "Steinway & Sons",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Steinway_%26_Sons_concert_grand_piano%2C_model_D-274%2C_manufactured_at_Steinway%27s_factory_in_Hamburg%2C_Germany.png",
+   "file": "steinway.jpg"
+  }
  ]
 }

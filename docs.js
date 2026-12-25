@@ -15718,6 +15718,364 @@ window.MORE={
 "Commons"
 ]
 ],
+"cromford": [
+[
+"Wikidata record Q2566525",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2566525",
+"Wikidata"
+],
+[
+"Cromford Mill",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Cromford_Mill",
+"Commons"
+]
+],
+"slatermill": [
+[
+"Wikidata record Q7538905",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7538905",
+"Wikidata"
+],
+[
+"Slater Mill Historic Site",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Slater_Mill_Historic_Site",
+"Commons"
+]
+],
+"riverrouge": [
+[
+"Wikidata record Q302882",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q302882",
+"Wikidata"
+],
+[
+"Ford River Rouge Complex",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Ford_River_Rouge_Complex",
+"Commons"
+]
+],
+"parc": [
+[
+"Wikidata record Q750428",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q750428",
+"Wikidata"
+],
+[
+"Xerox PARC",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Xerox_PARC",
+"Commons"
+]
+],
+"cern": [
+[
+"Wikidata record Q42944",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q42944",
+"Wikidata"
+],
+[
+"CERN",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:CERN",
+"Commons"
+]
+],
+"bletchleypark": [
+[
+"Wikidata record Q155921",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q155921",
+"Wikidata"
+],
+[
+"Bletchley Park",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Bletchley_Park",
+"Commons"
+]
+],
+"losalamoslab": [
+[
+"Wikidata record Q379848",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q379848",
+"Wikidata"
+],
+[
+"Los Alamos National Laboratory",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Los_Alamos_National_Laboratory",
+"Commons"
+]
+],
+"cavendish": [
+[
+"Wikidata record Q181892",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q181892",
+"Wikidata"
+],
+[
+"Cavendish Laboratory, University of Cambridge",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Cavendish_Laboratory%2C_University_of_Cambridge",
+"Commons"
+]
+],
+"cordouan": [
+[
+"Wikidata record Q199234",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q199234",
+"Wikidata"
+],
+[
+"Cordouan lighthouse",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Cordouan_lighthouse",
+"Commons"
+]
+],
+"southforeland": [
+[
+"Wikidata record Q110194054",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q110194054",
+"Wikidata"
+],
+[
+"South Foreland Lighthouses",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:South_Foreland_Lighthouses",
+"Commons"
+]
+],
+"sohomanufactory": [
+[
+"Wikidata record Q2297915",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2297915",
+"Wikidata"
+],
+[
+"Soho Manufactory",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Soho_Manufactory",
+"Commons"
+]
+],
+"akron": [
+[
+"Wikidata record Q1456109",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1456109",
+"Wikidata"
+],
+[
+"USS Akron (ZRS-4)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:USS_Akron_%28ZRS-4%29",
+"Commons"
+]
+],
+"goonhilly": [
+[
+"Wikidata record Q1537712",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1537712",
+"Wikidata"
+],
+[
+"Goonhilly Satellite Earth Station",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Goonhilly_Satellite_Earth_Station",
+"Commons"
+]
+],
+"andover": [
+[
+"Wikidata record Q4754607",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4754607",
+"Wikidata"
+]
+],
+"pleumeur": [
+[
+"Wikidata record Q2945516",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2945516",
+"Wikidata"
+],
+[
+"Centre de télécommunication spatiale de Pleumeur-Bodou",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Centre_de_t%C3%A9l%C3%A9communication_spatiale_de_Pleumeur-Bodou",
+"Commons"
+]
+],
+"fendertele": [
+[
+"Wikidata record Q623103",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q623103",
+"Wikidata"
+],
+[
+"Fender Telecaster",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Fender_Telecaster",
+"Commons"
+]
+],
+"mellotron": [
+[
+"Wikidata record Q212483",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q212483",
+"Wikidata"
+],
+[
+"Mellotrons",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Mellotrons",
+"Commons"
+]
+],
+"dx7": [
+[
+"Wikidata record Q139300",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q139300",
+"Wikidata"
+],
+[
+"Yamaha DX7",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Yamaha_DX7",
+"Commons"
+]
+],
+"bigben": [
+[
+"Wikidata record Q41225",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q41225",
+"Wikidata"
+],
+[
+"Elizabeth Tower",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Elizabeth_Tower",
+"Commons"
+]
+],
+"salisburyclock": [
+[
+"Wikidata record Q7404840",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7404840",
+"Wikidata"
+],
+[
+"Salisbury Cathedral clock",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Salisbury_Cathedral_clock",
+"Commons"
+]
+],
+"pragueorloj": [
+[
+"Wikidata record Q729370",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q729370",
+"Wikidata"
+],
+[
+"Prague Astronomical Clock",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Prague_Astronomical_Clock",
+"Commons"
+]
+],
+"shortt": [
+[
+"Wikidata record Q7502244",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7502244",
+"Wikidata"
+],
+[
+"Shortt-clock",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Shortt-clock",
+"Commons"
+]
+],
+"nistf1": [
+[
+"Wikidata record Q1090233",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1090233",
+"Wikidata"
+],
+[
+"NIST-F1 atomic clock",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:NIST-F1_atomic_clock",
+"Commons"
+]
+],
+"grimeton": [
+[
+"Wikidata record Q920206",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q920206",
+"Wikidata"
+],
+[
+"Varberg Radio Station",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Varberg_Radio_Station",
+"Commons"
+]
+],
+"nauen": [
+[
+"Wikidata record Q1355683",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1355683",
+"Wikidata"
+],
+[
+"Nauen Transmitter Station",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Nauen_Transmitter_Station",
+"Commons"
+]
+],
+"steinway": [
+[
+"Wikidata record Q156391",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q156391",
+"Wikidata"
+],
+[
+"Steinway & Sons",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Steinway_%26_Sons",
+"Commons"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
