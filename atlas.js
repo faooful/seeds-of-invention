@@ -48,6 +48,8 @@ const framed=()=>document.body.classList.toggle("framed",!!document.querySelecto
 // a little past its size and settling back. The pops are painted on two canvases (one for slices in motion, one for those that have landed),
 // so the 1,200 real slices are not touched until the end, when they are shown in the same frame the canvases go.
 // The year line draws left to right, the count ticks up and event marks pop in. Any tap, key or scroll ends it at once.
+// the loading screen in index.html (#boot) leaves once the page has drawn; the pop-in opening takes it from there
+const unboot=()=>{const e=document.getElementById("boot");if(!e||e.classList.contains("gone"))return;e.classList.add("gone");setTimeout(()=>e.remove(),600)};addEventListener("load",()=>setTimeout(unboot,4000));
 let intro=0;const FILL=1350,POP=400,TINT={"#9fd0f0":"#a9c4cf","#c3e27c":"#bccb98","#f3e488":"#e4cf8c","#f5b39c":"#dca68f","#cdbdea":"#c0b1cf","#9adbd2":"#a2cbbb","#f7cf9a":"#e1b882","#f0b7cb":"#d9a8b3","#c2c6cc":"#bfb9ad"};
 const open=()=>{if(intro)return;const fan=document.getElementById("fan"),cam=fan&&fan.querySelector("#cam");if(!fan||!cam||!document.getElementById("ruler"))return;intro=1;
  if(!/^#?(tree-all)?$/.test(location.hash)||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
@@ -70,9 +72,9 @@ const open=()=>{if(intro)return;const fan=document.getElementById("fan"),cam=fan
   if(!busy&&next>=items.length)return end();raf=requestAnimationFrame(step)};
  // the page is still settling when this starts, so measure the slices and hold until it is quiet, then begin
  const start=()=>{if(done)return;items=ws.map(w=>{const d=w.getAttribute("d"),f=w.getAttribute("fill");let x=0,y=0,n=0,x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;d.replace(/([ML]|A[^ML]*?)\s*(-?[\d.]+)[ ,](-?[\d.]+)(?=\s*[MLAZ]|$)/gi,(q,c,px,py)=>{px=+px;py=+py;x+=px;y+=py;n++;if(px<x0)x0=px;if(px>x1)x1=px;if(py<y0)y0=py;if(py>y1)y1=py;return q});return{small:Math.hypot(x1-x0,y1-y0)*m.a<9,p:new Path2D(d),fill:TINT[f]||f||getComputedStyle(w).fill,x:n?x/n:0,y:n?y/n:0,at:Math.random()*FILL,ok:0}}).sort((p,q)=>p.at-q.at);
-  gl.setTransform(K,0,0,K,TX,TY);gl.strokeStyle="rgba(93,77,58,.6)";gl.lineWidth=.8;b.classList.remove("wait");raf=requestAnimationFrame(step);setTimeout(end,FILL+POP+600)};
+  gl.setTransform(K,0,0,K,TX,TY);gl.strokeStyle="rgba(93,77,58,.6)";gl.lineWidth=.8;b.classList.remove("wait");unboot();raf=requestAnimationFrame(step);setTimeout(end,FILL+POP+600)};
  requestAnimationFrame(()=>requestAnimationFrame(()=>window.requestIdleCallback?requestIdleCallback(start,{timeout:700}):setTimeout(start,120)))};
-const look=()=>{framed();const hist=document.getElementById("hist");if(hist)build(hist);const fan=document.getElementById("fan");if(fan!==svgNow)gather();open()};
+const look=()=>{framed();const hist=document.getElementById("hist");if(hist)build(hist);const fan=document.getElementById("fan");if(fan!==svgNow)gather();open();const v=document.getElementById("view");if(v&&v.firstChild&&!document.body.classList.contains("wait"))unboot()};
 new MutationObserver(look).observe(document.body,{childList:true,subtree:false});
 const view=document.getElementById("view");if(view)new MutationObserver(look).observe(view,{childList:true,attributes:true,attributeFilter:["class"]});
 addEventListener("DOMContentLoaded",look);look();

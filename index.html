@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Seeds of Invention</title>
-<meta name="description" content="See 3195 inventions on one tree, what each one went on to help invent, and the historical events they shaped.">
+<meta name="description" content="See 3252 inventions on one tree, what each one went on to help invent, and the historical events they shaped.">
 <meta property="og:title" content="Seeds of Invention">
-<meta property="og:description" content="See 3195 inventions on one tree, what each one went on to help invent, and the historical events they shaped.">
+<meta property="og:description" content="See 3252 inventions on one tree, what each one went on to help invent, and the historical events they shaped.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://faooful.github.io/seeds-of-invention/">
 <meta property="og:image" content="https://faooful.github.io/seeds-of-invention/share.png">
@@ -15,6 +15,20 @@
 <link rel="stylesheet" href="app.css"><link rel="stylesheet" href="peek.css">
 <link rel="stylesheet" href="past.css"><link rel="stylesheet" href="game.css">
 </head><body>
+<style id="boot-css">
+#boot{position:fixed;inset:0;z-index:50;background:#fff;display:grid;place-items:center;padding-bottom:16vh;transition:opacity .45s ease,visibility 0s .45s}
+#boot.gone{opacity:0;visibility:hidden;pointer-events:none}
+#boot svg{width:min(62vw,300px);height:auto;overflow:visible;display:block}
+#boot circle{fill:none;stroke:#b9ab97;stroke-width:.6;transform-box:fill-box;transform-origin:center;animation:boot-ring 2.8s cubic-bezier(.3,.6,.3,1) infinite both;will-change:transform,opacity}
+#boot circle:nth-of-type(2){animation-delay:.22s}#boot circle:nth-of-type(3){animation-delay:.44s}#boot circle:nth-of-type(4){animation-delay:.66s}#boot circle:nth-of-type(5){animation-delay:.88s}
+#boot .seed{fill:none;stroke:#2a2420;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;transform-box:fill-box;transform-origin:50% 100%;animation:boot-seed 2.8s cubic-bezier(.3,1.3,.5,1) infinite both;will-change:transform}
+#boot p{margin:22px 0 0;text-align:center;font:italic 400 15px/1.2 Alegreya,Georgia,serif;letter-spacing:.14em;text-transform:uppercase;font-size:11px;color:#8e2b2b;animation:boot-text 2.8s ease-in-out infinite both}
+@keyframes boot-ring{0%{transform:scale(.72);opacity:0}22%{transform:scale(1);opacity:1}70%{transform:scale(1);opacity:1}100%{transform:scale(1.03);opacity:0}}
+@keyframes boot-seed{0%{transform:scale(.55)}18%{transform:scale(1)}80%{transform:scale(1)}100%{transform:scale(.55)}}
+@keyframes boot-text{0%,100%{opacity:.45}45%{opacity:1}}
+@media(prefers-reduced-motion:reduce){#boot circle,#boot .seed,#boot p{animation:none}}
+</style>
+<div id="boot" role="status" aria-label="Loading Seeds of Invention"><div><svg viewBox="-100 -100 200 200" aria-hidden="true"><circle r="24"/><circle r="42"/><circle r="60"/><circle r="78"/><circle r="96"/><g transform="translate(-9 -10) scale(.75)"><g class="seed"><path d="M12 21V11.5"/><path d="M12 12.5C12 7.5 8.5 4.5 3.5 4.5c0 4.5 3 8 8.5 8z"/><path d="M12 15c0-4 3-6.5 8.5-6.5 0 4-3 7-8.5 6.5z"/><path d="M6.5 21h11"/></g></g></svg><p>Gathering inventions</p></div></div>
 <main id="view" tabindex="-1"></main>
 <div class="fade" aria-hidden="true"></div>
 <header>
