@@ -14894,20 +14894,6 @@ window.MORE={
 "Commons"
 ]
 ],
-"hollandsub": [
-[
-"Wikidata record Q1209110",
-"Structured data, free to reuse",
-"https://www.wikidata.org/wiki/Q1209110",
-"Wikidata"
-],
-[
-"USS Holland (SS-1)",
-"More pictures on Wikimedia Commons",
-"https://commons.wikimedia.org/wiki/Category:USS_Holland_%28SS-1%29",
-"Commons"
-]
-],
 "empirestate": [
 [
 "Wikidata record Q9188",
@@ -17034,14 +17020,6 @@ window.MORE={
 "More pictures on Wikimedia Commons",
 "https://commons.wikimedia.org/wiki/Category:HeLa_cells",
 "Commons"
-]
-],
-"louisebrown": [
-[
-"Wikidata record Q234027",
-"Structured data, free to reuse",
-"https://www.wikidata.org/wiki/Q234027",
-"Wikidata"
 ]
 ],
 "enolagay": [
@@ -24010,20 +23988,6 @@ window.MORE={
 "Wikidata"
 ]
 ],
-"regencytr1": [
-[
-"Wikidata record Q655085",
-"Structured data, free to reuse",
-"https://www.wikidata.org/wiki/Q655085",
-"Wikidata"
-],
-[
-"Regency TR-1",
-"More pictures on Wikimedia Commons",
-"https://commons.wikimedia.org/wiki/Category:Regency_TR-1",
-"Commons"
-]
-],
 "remote": [
 [
 "Wikidata record Q185091",
@@ -25701,6 +25665,478 @@ window.MORE={
 "Wikidata record Q843251",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q843251",
+"Wikidata"
+]
+],
+"database": [
+[
+"Wikidata record Q192588",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q192588",
+"Wikidata"
+]
+],
+"sql": [
+[
+"Wikidata record Q47607",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q47607",
+"Wikidata"
+]
+],
+"oracle": [
+[
+"Wikidata record Q185524",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q185524",
+"Wikidata"
+]
+],
+"mysql": [
+[
+"Wikidata record Q850",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q850",
+"Wikidata"
+]
+],
+"sqlite": [
+[
+"Wikidata record Q319417",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q319417",
+"Wikidata"
+]
+],
+"nodejs": [
+[
+"Wikidata record Q756100",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q756100",
+"Wikidata"
+]
+],
+"jquery": [
+[
+"Wikidata record Q230036",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q230036",
+"Wikidata"
+]
+],
+"geo600": [
+[
+"Wikidata record Q697906",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q697906",
+"Wikidata"
+]
+],
+"monorail": [
+[
+"Wikidata record Q187934",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q187934",
+"Wikidata"
+]
+],
+"lager": [
+[
+"Wikidata record Q253481",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q253481",
+"Wikidata"
+]
+],
+"stagecoach": [
+[
+"Wikidata record Q339249",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q339249",
+"Wikidata"
+]
+],
+"carbonfibre": [
+[
+"Wikidata record Q5860",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5860",
+"Wikidata"
+]
+],
+"sdss": [
+[
+"Wikidata record Q840332",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q840332",
+"Wikidata"
+]
+],
+"atmosrail": [
+[
+"Wikidata record Q757522",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q757522",
+"Wikidata"
+]
+],
+"thermocouple": [
+[
+"Wikidata record Q190241",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q190241",
+"Wikidata"
+]
+],
+"drebbel": [
+[
+"Wikidata record Q365463",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q365463",
+"Wikidata"
+]
+],
+"carburetor": [
+[
+"Wikidata record Q165435",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q165435",
+"Wikidata"
+]
+],
+"injection": [
+[
+"Wikidata record Q260606",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q260606",
+"Wikidata"
+]
+],
+"intellivision": [
+[
+"Wikidata record Q1061441",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1061441",
+"Wikidata"
+]
+],
+"grainelevator": [
+[
+"Wikidata record Q1520009",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1520009",
+"Wikidata"
+]
+],
+"crystalpalacetx": [
+[
+"Wikidata record Q2270193",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2270193",
+"Wikidata"
+]
+],
+"psion": [
+[
+"Wikidata record Q13424740",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13424740",
+"Wikidata"
+]
+],
+"rosettastone": [
+[
+"Wikidata record Q48584",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q48584",
+"Wikidata"
+]
+],
+"principia": [
+[
+"Wikidata record Q205921",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q205921",
+"Wikidata"
+]
+],
+"terracotta": [
+[
+"Wikidata record Q47672",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q47672",
+"Wikidata"
+]
+],
+"vegarocket": [
+[
+"Wikidata record Q262629",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q262629",
+"Wikidata"
+]
+],
+"vapcomp": [
+[
+"Wikidata record Q615475",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q615475",
+"Wikidata"
+]
+],
+"challenger": [
+[
+"Wikidata record Q54382",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q54382",
+"Wikidata"
+]
+],
+"plywood": [
+[
+"Wikidata record Q219803",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q219803",
+"Wikidata"
+]
+],
+"polystyrene": [
+[
+"Wikidata record Q146243",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q146243",
+"Wikidata"
+]
+],
+"styrofoam": [
+[
+"Wikidata record Q1194725",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1194725",
+"Wikidata"
+]
+],
+"noria": [
+[
+"Wikidata record Q756952",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q756952",
+"Wikidata"
+]
+],
+"gemini10": [
+[
+"Wikidata record Q752799",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q752799",
+"Wikidata"
+]
+],
+"sopwithpup": [
+[
+"Wikidata record Q1323937",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1323937",
+"Wikidata"
+]
+],
+"yfvaccine": [
+[
+"Wikidata record Q8051876",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q8051876",
+"Wikidata"
+]
+],
+"tevatron": [
+[
+"Wikidata record Q944533",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q944533",
+"Wikidata"
+]
+],
+"normandie2": [
+[
+"Wikidata record Q546607",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q546607",
+"Wikidata"
+]
+],
+"supercond": [
+[
+"Wikidata record Q124131",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q124131",
+"Wikidata"
+]
+],
+"cart": [
+[
+"Wikidata record Q5099363",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5099363",
+"Wikidata"
+]
+],
+"oao2": [
+[
+"Wikidata record Q15261041",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q15261041",
+"Wikidata"
+]
+],
+"higgins": [
+[
+"Wikidata record Q1803024",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1803024",
+"Wikidata"
+]
+],
+"mapreduce": [
+[
+"Wikidata record Q567759",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q567759",
+"Wikidata"
+]
+],
+"michelson": [
+[
+"Wikidata record Q733088",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q733088",
+"Wikidata"
+]
+],
+"massspec": [
+[
+"Wikidata record Q180809",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q180809",
+"Wikidata"
+]
+],
+"golf": [
+[
+"Wikidata record Q1545536",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1545536",
+"Wikidata"
+]
+],
+"isr": [
+[
+"Wikidata record Q687044",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q687044",
+"Wikidata"
+]
+],
+"kcomputer": [
+[
+"Wikidata record Q183012",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q183012",
+"Wikidata"
+]
+],
+"sdcard": [
+[
+"Wikidata record Q466977",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q466977",
+"Wikidata"
+]
+],
+"vwbus": [
+[
+"Wikidata record Q2506917",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2506917",
+"Wikidata"
+]
+],
+"discovery": [
+[
+"Wikidata record Q54384",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q54384",
+"Wikidata"
+]
+],
+"solarone": [
+[
+"Wikidata record Q3964193",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3964193",
+"Wikidata"
+]
+],
+"radiotherapy": [
+[
+"Wikidata record Q180507",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q180507",
+"Wikidata"
+]
+],
+"swiftobs": [
+[
+"Wikidata record Q837488",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q837488",
+"Wikidata"
+]
+],
+"seismo": [
+[
+"Wikidata record Q160567",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q160567",
+"Wikidata"
+]
+],
+"deepimpact": [
+[
+"Wikidata record Q208231",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q208231",
+"Wikidata"
+]
+],
+"emdft": [
+[
+"Wikidata record Q940352",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q940352",
+"Wikidata"
+]
+],
+"zoe": [
+[
+"Wikidata record Q1516380",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1516380",
+"Wikidata"
+]
+],
+"moderna": [
+[
+"Wikidata record Q87775025",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q87775025",
+"Wikidata"
+]
+],
+"ibuprofen": [
+[
+"Wikidata record Q186969",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q186969",
 "Wikidata"
 ]
 ],

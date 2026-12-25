@@ -5138,6 +5138,28 @@
    "licence_url": "https://creativecommons.org/licenses/by/2.0/",
    "page": "https://commons.wikimedia.org/wiki/File:Bushnell_Turtle_model_US_Navy_Submarine_Museum.jpg",
    "file": "submarine-2.jpg"
+  },
+  {
+   "w": 960,
+   "h": 734,
+   "caption": "USS Holland under way in 1900.",
+   "date": "1900",
+   "author": "Official U.S. Navy photograph",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:USs_Holland_SS-1_80-G-703837.jpg",
+   "file": "submarine-3.jpg"
+  },
+  {
+   "w": 960,
+   "h": 768,
+   "caption": "Holland out of the water, from Scientific American.",
+   "date": "April 1898",
+   "author": "Scientific American",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:USS_Holland_%28SS-1%29_-_Scientific_American_1898.jpg",
+   "file": "submarine-4.jpg"
   }
  ],
  "maxim": [
@@ -15512,30 +15534,6 @@
    "licence_url": "",
    "page": "https://commons.wikimedia.org/wiki/File:Bantam_jeep_flying_37mm_sm_%28cropped%29.jpg",
    "file": "jeep-2.jpg"
-  }
- ],
- "hollandsub": [
-  {
-   "w": 960,
-   "h": 734,
-   "caption": "USS Holland under way in 1900.",
-   "date": "1900",
-   "author": "Official U.S. Navy photograph",
-   "licence": "Public domain",
-   "licence_url": "",
-   "page": "https://commons.wikimedia.org/wiki/File:USs_Holland_SS-1_80-G-703837.jpg",
-   "file": "hollandsub.jpg"
-  },
-  {
-   "w": 960,
-   "h": 768,
-   "caption": "Holland out of the water, from Scientific American.",
-   "date": "April 1898",
-   "author": "Scientific American",
-   "licence": "Public domain",
-   "licence_url": "",
-   "page": "https://commons.wikimedia.org/wiki/File:USS_Holland_%28SS-1%29_-_Scientific_American_1898.jpg",
-   "file": "hollandsub-2.jpg"
   }
  ],
  "empirestate": [
@@ -31752,30 +31750,6 @@
    "file": "qanat-2.jpg"
   }
  ],
- "regencytr1": [
-  {
-   "w": 667,
-   "h": 1000,
-   "caption": "A red Regency TR-1.",
-   "date": "",
-   "author": "Cmglee",
-   "licence": "CC BY-SA 3.0",
-   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-   "page": "https://commons.wikimedia.org/wiki/File:Regency_TR-1.jpg",
-   "file": "regencytr1.jpg"
-  },
-  {
-   "w": 960,
-   "h": 818,
-   "caption": "A TR-1 opened to show its circuit board.",
-   "date": "2013",
-   "author": "Theoprakt",
-   "licence": "CC BY-SA 3.0",
-   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-   "page": "https://commons.wikimedia.org/wiki/File:Regency_TR-1_opened_front_Deutsches_Museum.jpg",
-   "file": "regencytr1-2.jpg"
-  }
- ],
  "remote": [
   {
    "w": 960,
@@ -34822,6 +34796,1043 @@
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
    "page": "https://commons.wikimedia.org/wiki/File:Baulk_road_point_with_side_step.jpg",
    "file": "gwr-2.jpg"
+  }
+ ],
+ "mysql": [
+  {
+   "w": 960,
+   "h": 826,
+   "caption": "David Axmark, left, and Michael Widenius, who began MySQL.",
+   "date": "2003",
+   "author": "Werner Popken",
+   "licence": "CC BY-SA 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Monty-Widenius-David-Axmark-MySQL-2003-05-09.jpg",
+   "file": "mysql.jpg"
+  }
+ ],
+ "nodejs": [
+  {
+   "w": 667,
+   "h": 1000,
+   "caption": "Ryan Dahl, who wrote Node.js, giving a talk.",
+   "date": "2010",
+   "author": "David Calhoun",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Dahl.jpg",
+   "file": "nodejs.jpg"
+  }
+ ],
+ "geo600": [
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "The eastern arm of GEO600.",
+   "date": "2015",
+   "author": "Oge oval",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:2015_GEO_600.jpg",
+   "file": "geo600.jpg"
+  }
+ ],
+ "monorail": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A monorail in Chongqing, China.",
+   "date": "2016",
+   "author": "Baycrest",
+   "licence": "CC BY-SA 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Chongqing_Rail_Transit_Line_3_Monorail_Train_near_Xuetangwan_Station.jpg",
+   "file": "monorail.jpg"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The Tokyo Monorail near Haneda airport.",
+   "date": "2021",
+   "author": "MaedaAkihiko",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Tokyo-Monorail-Type10000_Haneda-Airport-Line.jpg",
+   "file": "monorail-2.jpg"
+  }
+ ],
+ "lager": [
+  {
+   "w": 511,
+   "h": 1000,
+   "caption": "A glass of Pilsner Urquell, a pale lager.",
+   "date": "2010",
+   "author": "Jürgen Striewski",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Pilsener_Urquell_hohes_Glas.jpg",
+   "file": "lager.jpg"
+  },
+  {
+   "w": 669,
+   "h": 1000,
+   "caption": "A Märzen, an amber lager from Bavaria.",
+   "date": "2013",
+   "author": "Ramseyjacob",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ayinger_Maerzen_2013.JPG",
+   "file": "lager-2.jpg"
+  }
+ ],
+ "stagecoach": [
+  {
+   "w": 960,
+   "h": 760,
+   "caption": "An American Concord stagecoach of the Wells Fargo company.",
+   "date": "2010",
+   "author": "Captain-tucker",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Concord_Coach_no._251.jpg",
+   "file": "stagecoach.jpg"
+  },
+  {
+   "w": 960,
+   "h": 507,
+   "caption": "A coach at speed, painted by John Charles Maggs.",
+   "date": "1884",
+   "author": "John Charles Maggs",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:John_Charles_Maggs_-_The_Mail_Coach.jpg",
+   "file": "stagecoach-2.jpg"
+  }
+ ],
+ "carbonfibre": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Cloth woven from carbon fibre.",
+   "date": "2026",
+   "author": "Acheolg",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Woven_carbon_fiber_fabric.jpg",
+   "file": "carbonfibre.jpg"
+  },
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "A bundle of carbon fibres.",
+   "date": "2026",
+   "author": "Acheolg",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Carbon_fiber_bundle.jpg",
+   "file": "carbonfibre-2.jpg"
+  }
+ ],
+ "sdss": [
+  {
+   "w": 726,
+   "h": 1000,
+   "caption": "The survey telescope's camera.",
+   "date": "",
+   "author": "Sloan Digital Sky Survey",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:SDSS_Camera.jpg",
+   "file": "sdss.jpg"
+  },
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A spiral galaxy photographed by the survey.",
+   "date": "",
+   "author": "Sloan Digital Sky Survey",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:NGC5681_-_SDSS_DR14.jpg",
+   "file": "sdss-2.jpg"
+  }
+ ],
+ "atmosrail": [
+  {
+   "w": 960,
+   "h": 732,
+   "caption": "The Dalkey railway, in the Illustrated London News.",
+   "date": "1844",
+   "author": "Illustrated London News",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Dalkey_Atmospheric_Railway.jpeg",
+   "file": "atmosrail.jpg"
+  },
+  {
+   "w": 804,
+   "h": 1000,
+   "caption": "A drawing of the pipe that pulled the trains.",
+   "date": "1841",
+   "author": "J. W. Lowry",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Samuda_Armospheric_pipe.png",
+   "file": "atmosrail-2.jpg"
+  }
+ ],
+ "thermocouple": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A modern thermocouple.",
+   "date": "2009",
+   "author": "Harke",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Thermocouple_K_%282%29.jpg",
+   "file": "thermocouple.jpg"
+  }
+ ],
+ "drebbel": [
+  {
+   "w": 903,
+   "h": 1000,
+   "caption": "Cornelis Drebbel.",
+   "date": "1631",
+   "author": "Christoffel van Sichem I",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Drebbel_Van_Sichem_ca_1631_groot.jpg",
+   "file": "drebbel.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A modern rebuilding of Drebbel's boat.",
+   "date": "2007",
+   "author": "Colin Smith",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Drebbel_-_geograph.org.uk_-_508179.jpg",
+   "file": "drebbel-2.jpg"
+  }
+ ],
+ "carburetor": [
+  {
+   "w": 960,
+   "h": 931,
+   "caption": "A Holley carburettor seen from above.",
+   "date": "2008",
+   "author": "Scheinwerfermann",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Holley_2280.jpg",
+   "file": "carburetor.jpg"
+  },
+  {
+   "w": 960,
+   "h": 491,
+   "caption": "Two Holley carburettors with glass sides, so you can see the float.",
+   "date": "2008",
+   "author": "Scheinwerfermann",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Holley_Visiflo.jpg",
+   "file": "carburetor-2.jpg"
+  }
+ ],
+ "injection": [
+  {
+   "w": 960,
+   "h": 794,
+   "caption": "Half of a steel mould.",
+   "date": "2008",
+   "author": "Wizard191",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Injection_molding_die_side_A.JPG",
+   "file": "injection.jpg"
+  },
+  {
+   "w": 960,
+   "h": 690,
+   "caption": "A mould for making paper clips, in its machine.",
+   "date": "2005",
+   "author": "Glenn McKechnie",
+   "licence": "CC BY-SA 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:PlasticsInjectionMoulder-die.jpg",
+   "file": "injection-2.jpg"
+  }
+ ],
+ "intellivision": [
+  {
+   "w": 960,
+   "h": 509,
+   "caption": "An Intellivision.",
+   "date": "2012",
+   "author": "Evan-Amos",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Intellivision-Console-Set.png",
+   "file": "intellivision.jpg"
+  },
+  {
+   "w": 960,
+   "h": 631,
+   "caption": "An Intellivision with an early keyboard.",
+   "date": "2005",
+   "author": "Daniel McConnell (TrojanDan) from Los Angeles, USA",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Intellivision_-_trojandan_14871699_-_white_background.jpg",
+   "file": "intellivision-2.jpg"
+  }
+ ],
+ "grainelevator": [
+  {
+   "w": 960,
+   "h": 619,
+   "caption": "A grain elevator in Thunder Bay, Canada.",
+   "date": "2007",
+   "author": "Sba2",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Saskatchewan%2C_grain_elevator%2C_Kodachrome_by_Scott_Williams.jpg",
+   "file": "grainelevator.jpg"
+  },
+  {
+   "w": 960,
+   "h": 530,
+   "caption": "A grain elevator beside the railway in Montana.",
+   "date": "2026",
+   "author": "Travellers & Tinkers",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:GrainElevatorValierMT.jpg",
+   "file": "grainelevator-2.jpg"
+  }
+ ],
+ "crystalpalacetx": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "The mast at Crystal Palace.",
+   "date": "2025",
+   "author": "TigerTigerInTheNight",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Crystal_Palace_Transmitter_Mast.jpg",
+   "file": "crystalpalacetx.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The station at the foot of the mast.",
+   "date": "2025",
+   "author": "TigerTigerInTheNight",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Arqiva_transmitting_station_Crystal_Palace.jpg",
+   "file": "crystalpalacetx-2.jpg"
+  }
+ ],
+ "psion": [
+  {
+   "w": 960,
+   "h": 963,
+   "caption": "A Psion Organiser, the first model, with its cover off.",
+   "date": "",
+   "author": "The Science Museum UK",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Psion_Organiser_1.jpg",
+   "file": "psion.jpg"
+  },
+  {
+   "w": 960,
+   "h": 687,
+   "caption": "Three Psion Organisers, one closed and two with the cover open.",
+   "date": "2006",
+   "author": "Snowmanradio",
+   "licence": "CC BY-SA 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Psion_organiser_2_17o06.jpg",
+   "file": "psion-2.jpg"
+  }
+ ],
+ "rosettastone": [
+  {
+   "w": 855,
+   "h": 1000,
+   "caption": "The Rosetta Stone in the British Museum.",
+   "date": "2007",
+   "author": "Hans Hillewaert",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG",
+   "file": "rosettastone.jpg"
+  }
+ ],
+ "principia": [
+  {
+   "w": 722,
+   "h": 1000,
+   "caption": "The title page of the first edition.",
+   "date": "1687",
+   "author": "Isaac Newton",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Newton%27s_Principia_title_page.png",
+   "file": "principia.jpg"
+  },
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "Newton's own copy of the first edition.",
+   "date": "",
+   "author": "Isaac Newton",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:NewtonsPrincipia.jpg",
+   "file": "principia-2.jpg"
+  }
+ ],
+ "terracotta": [
+  {
+   "w": 960,
+   "h": 636,
+   "caption": "Rows of the terracotta soldiers near Xi'an.",
+   "date": "2012",
+   "author": "xiquinhosilva",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:51714-Terracota-Army.jpg",
+   "file": "terracotta.jpg"
+  }
+ ],
+ "vegarocket": [
+  {
+   "w": 689,
+   "h": 1000,
+   "caption": "A Vega rocket on its launch pad.",
+   "date": "2015",
+   "author": "ESA_events",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Vega_and_Sentinel-2_ready_and_waiting_on_the_launch_pad.jpg",
+   "file": "vegarocket.jpg"
+  }
+ ],
+ "challenger": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Challenger in orbit.",
+   "date": "1983-06-22",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:S83-35803_%28cropped%29.jpg",
+   "file": "challenger.jpg"
+  },
+  {
+   "w": 960,
+   "h": 768,
+   "caption": "Challenger rides a crawler to its launch pad.",
+   "date": "",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:STS-51-L_-_Space_Shuttle_Challenger_on_the_Crawler-Transporter.jpg",
+   "file": "challenger-2.jpg"
+  }
+ ],
+ "plywood": [
+  {
+   "w": 960,
+   "h": 724,
+   "caption": "Finnish spruce plywood, showing its layers.",
+   "date": "2009",
+   "author": "Bystander",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Spruce_plywood.JPG",
+   "file": "plywood.jpg"
+  },
+  {
+   "w": 960,
+   "h": 718,
+   "caption": "Plywood seen from the edge.",
+   "date": "2007",
+   "author": "Rotor DB",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Plywood.jpg",
+   "file": "plywood-2.jpg"
+  }
+ ],
+ "polystyrene": [
+  {
+   "w": 960,
+   "h": 866,
+   "caption": "Packing made of polystyrene foam.",
+   "date": "",
+   "author": "Acdx",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Expanded_polystyrene_foam_dunnage.jpg",
+   "file": "polystyrene.jpg"
+  },
+  {
+   "w": 960,
+   "h": 956,
+   "caption": "A yoghurt pot made of polystyrene.",
+   "date": "2007",
+   "author": "Hispalois",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Envase_de_yogur.jpg",
+   "file": "polystyrene-2.jpg"
+  }
+ ],
+ "styrofoam": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A sheet of Styrofoam insulation.",
+   "date": "2020",
+   "author": "Matt Engler",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Styrofoam-grey-board.jpg",
+   "file": "styrofoam.jpg"
+  }
+ ],
+ "noria": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "Norias at Hama, Syria.",
+   "date": "2005",
+   "author": "Heretiq",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Hama-3_norias.jpg",
+   "file": "noria.jpg"
+  },
+  {
+   "w": 960,
+   "h": 784,
+   "caption": "A water wheel in the park at Tomar, Portugal.",
+   "date": "2011",
+   "author": "F nando",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Nora_Hidr%C3%A1ulica_%28pormenor%29.jpg",
+   "file": "noria-2.jpg"
+  }
+ ],
+ "gemini10": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "Gemini 10 docked to its Agena target.",
+   "date": "1966-07-18",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Agena_Firing_-_GPN-2000-001355.jpg",
+   "file": "gemini10.jpg"
+  },
+  {
+   "w": 836,
+   "h": 1000,
+   "caption": "The launch of Gemini 10.",
+   "date": "1966-07-18",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Gemini_10_launch.jpg",
+   "file": "gemini10-2.jpg"
+  }
+ ],
+ "sopwithpup": [
+  {
+   "w": 960,
+   "h": 643,
+   "caption": "A Sopwith Pup flying at the Shuttleworth Collection.",
+   "date": "2013",
+   "author": "John5199",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Shuttleworth_Flying_Day_-_June_2013_%289124616838%29.jpg",
+   "file": "sopwithpup.jpg"
+  },
+  {
+   "w": 960,
+   "h": 517,
+   "caption": "The prototype Sopwith Pup.",
+   "date": "1916",
+   "author": "British official photographer",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Sopwith_Pup_side.jpg",
+   "file": "sopwithpup-2.jpg"
+  }
+ ],
+ "yfvaccine": [
+  {
+   "w": 960,
+   "h": 539,
+   "caption": "Yellow fever vaccine made in Brazil.",
+   "date": "2012",
+   "author": "Agência Brasil Fotografias",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Barros_inaugura_linha_de_produ%C3%A7%C3%A3o_da_vacina_de_febre_amarela_%2828118409009%29.jpg",
+   "file": "yfvaccine.jpg"
+  }
+ ],
+ "tevatron": [
+  {
+   "w": 960,
+   "h": 626,
+   "caption": "Fermilab from the air. The big ring is the Tevatron's.",
+   "date": "2003",
+   "author": "Fermilab, Reidar Hahn",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Fermilab.jpg",
+   "file": "tevatron.jpg"
+  }
+ ],
+ "normandie2": [
+  {
+   "w": 960,
+   "h": 549,
+   "caption": "The France laid up at Le Havre.",
+   "date": "1978",
+   "author": "Nikolay Chekanov",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:SS_France_moored_in_Le_Havre%2C_1978_%28cropped%29.jpg",
+   "file": "normandie2.jpg"
+  },
+  {
+   "w": 960,
+   "h": 633,
+   "caption": "The France in port.",
+   "date": "",
+   "author": "foundin_a_attic",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:SS_France_CGT_%281%29.jpg",
+   "file": "normandie2-2.jpg"
+  }
+ ],
+ "supercond": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A cooled superconductor floating above magnets.",
+   "date": "",
+   "author": "Henry Mühlpfordt",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Stickstoff_gek%C3%BChlter_Supraleiter_schwebt_%C3%BCber_Dauermagneten_2009-06-21.jpg",
+   "file": "supercond.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Ordinary cables, top, and the superconducting cable that carries the same current.",
+   "date": "2006",
+   "author": "Rama",
+   "licence": "CC BY-SA 2.0 fr",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/",
+   "page": "https://commons.wikimedia.org/wiki/File:CERN-cables-p1030764.jpg",
+   "file": "supercond-2.jpg"
+  }
+ ],
+ "oao2": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Technicians check the satellite before launch.",
+   "date": "1968",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Orbiting_Astronomical_Observatory_2.jpg",
+   "file": "oao2.jpg"
+  }
+ ],
+ "higgins": [
+  {
+   "w": 960,
+   "h": 675,
+   "caption": "An American landing boat off Korea.",
+   "date": "1950",
+   "author": "Naval Historical Center photo 94616",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:LCVP_off_Chinnampo.jpg",
+   "file": "higgins.jpg"
+  },
+  {
+   "w": 960,
+   "h": 524,
+   "caption": "A Higgins boat in the National WWII Museum, New Orleans.",
+   "date": "2007",
+   "author": "Infrogmation of New Orleans",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:DDayMuseumHigginsPA22-21_Sept07.jpg",
+   "file": "higgins-2.jpg"
+  }
+ ],
+ "michelson": [
+  {
+   "w": 960,
+   "h": 864,
+   "caption": "A Michelson interferometer.",
+   "date": "",
+   "author": "Falcorian",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Michelson_Interferometer.jpg",
+   "file": "michelson.jpg"
+  },
+  {
+   "w": 741,
+   "h": 1000,
+   "caption": "The pattern of rings the instrument makes.",
+   "date": "2017",
+   "author": "Warren Leywon",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Fringe_formed_by_the_Michelson_interferometer.jpg",
+   "file": "michelson-2.jpg"
+  }
+ ],
+ "massspec": [
+  {
+   "w": 960,
+   "h": 304,
+   "caption": "A replica of Francis Aston's third mass spectrometer.",
+   "date": "2009",
+   "author": "Jeff Dahl",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Early_Mass_Spectrometer_%28replica%29.jpg",
+   "file": "massspec.jpg"
+  },
+  {
+   "w": 811,
+   "h": 1000,
+   "caption": "One of Francis Aston's photographic plates. The two kinds of neon show at the lower right.",
+   "date": "",
+   "author": "Francis William Aston",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Discovery_of_neon_isotopes.JPG",
+   "file": "massspec-2.jpg"
+  }
+ ],
+ "golf": [
+  {
+   "w": 960,
+   "h": 576,
+   "caption": "An early Golf at the Volkswagen museum park in Wolfsburg.",
+   "date": "2014",
+   "author": "Kazuyanagae",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_1-2_%28cropped%29.jpg",
+   "file": "golf.jpg"
+  }
+ ],
+ "isr": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The rings lay under the tree-covered bank at the right.",
+   "date": "2005",
+   "author": "SCZenz",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:ISR_Surface.jpg",
+   "file": "isr.jpg"
+  },
+  {
+   "w": 960,
+   "h": 761,
+   "caption": "Inside the Intersecting Storage Rings.",
+   "date": "",
+   "author": "CERN",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:ISR11.jpg",
+   "file": "isr-2.jpg"
+  }
+ ],
+ "kcomputer": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The building in Kobe that housed the K computer.",
+   "date": "2012",
+   "author": "J o",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:RIKEN_AICS_20120810-001.jpg",
+   "file": "kcomputer.jpg"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The K computer.",
+   "date": "2017",
+   "author": "Toshihiro Matsui from Tsukuba and Yokohama, Japan",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:%E4%BA%AC%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF_%2832588659510%29.jpg",
+   "file": "kcomputer-2.jpg"
+  }
+ ],
+ "sdcard": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A tiny 8 gigabyte microSD card on top of 8 bytes of old magnetic-core memory.",
+   "date": "2008",
+   "author": "Daniel Sancho from Málaga, Spain",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:8_bytes_vs._8Gbytes.jpg",
+   "file": "sdcard.jpg"
+  },
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "The back of a microSD card, showing its contacts.",
+   "date": "2022",
+   "author": "Bautsch",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:MicroSDXC.64GB.P1127589.jpg",
+   "file": "sdcard-2.jpg"
+  }
+ ],
+ "vwbus": [
+  {
+   "w": 960,
+   "h": 782,
+   "caption": "A Volkswagen Type 2.",
+   "date": "2024",
+   "author": "Calreyn88",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:1961_Volkswagen_Type_2_Campervan.jpg",
+   "file": "vwbus.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A Type 2 at The Henry Ford museum.",
+   "date": "2017",
+   "author": "Alvintrusty",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Volkswagen_Type_2_at_The_Henry_Ford_-_July_2017.jpg",
+   "file": "vwbus-2.jpg"
+  }
+ ],
+ "discovery": [
+  {
+   "w": 960,
+   "h": 721,
+   "caption": "Discovery seen from the International Space Station.",
+   "date": "2011-03-07",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:STS-133_Space_Shuttle_Discovery_after_undocking_3_%28cropped%29.jpg",
+   "file": "discovery.jpg"
+  },
+  {
+   "w": 960,
+   "h": 765,
+   "caption": "Discovery is shown to the public at Palmdale, California.",
+   "date": "1983",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Discovery_rollout_ceremony.jpg",
+   "file": "discovery-2.jpg"
+  }
+ ],
+ "radiotherapy": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A modern radiotherapy machine.",
+   "date": "2017",
+   "author": "Michael Goodyear",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Varian_TruBeam.jpg",
+   "file": "radiotherapy.jpg"
+  }
+ ],
+ "swiftobs": [
+  {
+   "w": 665,
+   "h": 1000,
+   "caption": "Technicians prepare Swift before its launch.",
+   "date": "2004",
+   "author": "NASA/KSC",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Swift_pre-launch.jpg",
+   "file": "swiftobs.jpg"
+  },
+  {
+   "w": 960,
+   "h": 686,
+   "caption": "An artist's picture of Swift.",
+   "date": "",
+   "author": "NASA E/PO, Sonoma State University/Aurore Simonnet",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Swift_Observatory_spacecraft_model.png",
+   "file": "swiftobs-2.jpg"
+  }
+ ],
+ "seismo": [
+  {
+   "w": 870,
+   "h": 1000,
+   "caption": "A modern replica of the ancient Chinese earthquake detector.",
+   "date": "2004",
+   "author": "Kowloonese",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:EastHanSeismograph.JPG",
+   "file": "seismo.jpg"
+  },
+  {
+   "w": 960,
+   "h": 541,
+   "caption": "A later seismograph designed by John Milne.",
+   "date": "2012",
+   "author": "Momotarou2012",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Milne_Horizontal_Pendulum_Seismograph.jpg",
+   "file": "seismo-2.jpg"
+  }
+ ],
+ "deepimpact": [
+  {
+   "w": 665,
+   "h": 1000,
+   "caption": "Deep Impact in the clean room before launch.",
+   "date": "2004",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Deep_impact_clean_room.jpg",
+   "file": "deepimpact.jpg"
+  },
+  {
+   "w": 960,
+   "h": 742,
+   "caption": "An artist's picture of the probe after it let the impactor go.",
+   "date": "",
+   "author": "NASA/JPL",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Deep_Impact.jpg",
+   "file": "deepimpact-2.jpg"
+  }
+ ],
+ "emdft": [
+  {
+   "w": 960,
+   "h": 509,
+   "caption": "A Santa Fe FT at Winslow, Arizona.",
+   "date": "1943",
+   "author": "Jack Delano",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:ATSF_115_DL_1943.jpg",
+   "file": "emdft.jpg"
+  },
+  {
+   "w": 744,
+   "h": 1000,
+   "caption": "Washing an FT in the roundhouse.",
+   "date": "1943",
+   "author": "Jack Delano",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:ATSF_DL_in_Kansas.jpg",
+   "file": "emdft-2.jpg"
+  }
+ ],
+ "zoe": [
+  {
+   "w": 960,
+   "h": 576,
+   "caption": "A later Renault Zoe.",
+   "date": "2020",
+   "author": "© M 93",
+   "licence": "CC BY-SA 3.0 de",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+   "page": "https://commons.wikimedia.org/wiki/File:Renault_Zoe_R110_Z.E._50_Experience_%28Facelift%29_%E2%80%93_f_22112020.jpg",
+   "file": "zoe.jpg"
+  }
+ ],
+ "moderna": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Vials of the Moderna vaccine.",
+   "date": "2021",
+   "author": "Photographer: Airman 1st Class Anna Nolte Post-production: Zacharie Grossen",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Moderna_COVID-19_vaccine.jpg",
+   "file": "moderna.jpg"
+  }
+ ],
+ "ibuprofen": [
+  {
+   "w": 960,
+   "h": 267,
+   "caption": "Coated ibuprofen tablets, whole and cut.",
+   "date": "2008",
+   "author": "Ragesoss",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:200mg_ibuprofen_tablets.jpg",
+   "file": "ibuprofen.jpg"
+  }
+ ],
+ "solarone": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "One of the sun-tracking mirrors at Solar Two, the plant that followed Solar One.",
+   "date": "2003",
+   "author": "Kjkolb",
+   "licence": "CC BY-SA 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Solar_Two_Heliostat.jpg",
+   "file": "solarone.jpg"
   }
  ]
 }
