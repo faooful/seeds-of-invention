@@ -37,6 +37,11 @@ const build=hist=>{if(document.getElementById("ruler"))return;
  track.addEventListener("pointerdown",e=>{track.setPointerCapture(e.pointerId);to(e)});track.addEventListener("pointermove",e=>{if(track.hasPointerCapture(e.pointerId))to(e)});
  track.addEventListener("keydown",e=>{const d={ArrowRight:.01,ArrowLeft:-.01,PageUp:.08,PageDown:-.08}[e.key];if(e.key==="Home"){stop();set(0)}else if(e.key==="End"){stop();set(1)}else if(d){e.preventDefault();stop();set(at+d)}});
  document.getElementById("r-play").addEventListener("click",play);
+ // event marks crowd each other: a tap picks the mark nearest the finger, and tapping again steps through the ones packed beside it
+ let re=0;hist.addEventListener("click",e=>{const hitB=e.target.closest("[data-ev]");if(!hitB||re||!e.detail)return;
+  const near=[...hist.querySelectorAll("[data-ev]")].map(q=>{const r=q.getBoundingClientRect();return[q,r.left+r.width/2]}).filter(p=>Math.abs(p[1]-e.clientX)<12).sort((p,q)=>p[1]-q[1]);if(!near.length)return;
+  const cur=near.findIndex(p=>p[0].hasAttribute("aria-current")),pick=cur>=0?near[(cur+1)%near.length][0]:near.reduce((m,p)=>Math.abs(p[1]-e.clientX)<Math.abs(m[1]-e.clientX)?p:m)[0];
+  if(pick===hitB)return;e.stopPropagation();e.preventDefault();re=1;pick.dispatchEvent(new MouseEvent("click",{bubbles:true,cancelable:true,clientX:e.clientX,clientY:e.clientY,detail:1}));re=0},true);
  new ResizeObserver(draw).observe(track);show()};
 const framed=()=>document.body.classList.toggle("framed",!!document.querySelector("#view.fixed"));
 const look=()=>{framed();const hist=document.getElementById("hist");if(hist)build(hist);const fan=document.getElementById("fan");if(fan!==svgNow)gather()};
