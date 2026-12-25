@@ -57,7 +57,7 @@ const open=()=>{if(intro)return;const fan=document.getElementById("fan"),cam=fan
  const count=head&&head.querySelector("em"),total=xs.length,b=document.body;let raf=0,t0=0,done=0,tick=0;
  const cover=a=>{g.clearRect(0,0,cv.width,cv.height);if(a>=1)return;const soft=Math.min(.09,a*.6),gr=g.createConicGradient(-Math.PI/2,cx*Q,cy*Q);
   gr.addColorStop(0,"rgba(255,255,255,0)");gr.addColorStop(Math.max(0,a-soft),"rgba(255,255,255,0)");gr.addColorStop(a,"#fff");gr.addColorStop(1,"#fff");g.fillStyle=gr;g.fillRect(0,0,cv.width,cv.height)};
- const end=()=>{if(done)return;done=1;cancelAnimationFrame(raf);b.classList.remove("intro","wait");cv.remove();hand.remove();if(count)count.textContent=total.toLocaleString("en");for(const t of["pointerdown","keydown","wheel"])removeEventListener(t,end,true)};
+ const end=e=>{if(done)return;done=1;if(e&&e.type==="pointerdown"){const eat=c=>{c.stopPropagation();c.preventDefault()};addEventListener("click",eat,{capture:true,once:true});setTimeout(()=>removeEventListener("click",eat,true),700)}cancelAnimationFrame(raf);b.classList.remove("intro","wait");cv.remove();hand.remove();if(count)count.textContent=total.toLocaleString("en");for(const t of["pointerdown","keydown","wheel"])removeEventListener(t,end,true)};
  const ease=u=>u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2;
  const step=t=>{if(done)return;if(!t0)t0=t;const el=t-t0,u=Math.min(1,el/SWEEP),a=ease(u);
   if(u<1){cover(a);hand.style.transform=`rotate(${a*360}deg)`;if(count&&!(tick++%4))count.textContent=Math.round(total*a).toLocaleString("en")}
