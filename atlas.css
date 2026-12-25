@@ -83,3 +83,4 @@ body #menu i[style*="#9fd0f0"]{background:#a9c4cf!important}body #menu i[style*=
 body #menu i[style*="conic"]{background:conic-gradient(#a9c4cf 0 11%,#bccb98 0 22%,#e4cf8c 0 33%,#dca68f 0 44%,#c0b1cf 0 56%,#a2cbbb 0 67%,#e1b882 0 78%,#d9a8b3 0 89%,#bfb9ad 0)!important}
 body #hist-lines rect{fill:#fff;fill-opacity:.94;stroke:var(--ox);stroke-width:.8}body #hist-lines text{fill:var(--ink)}
 @media(min-width:760px){body.has-card #hist{right:414px}}
+@media(max-width:1500px){body.has-card #r-axis span:first-of-type{display:none}}
