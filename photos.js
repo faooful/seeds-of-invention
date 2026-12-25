@@ -30731,7 +30731,7 @@ window.PHOTOS={
 "h": 687,
 "caption": "A Ffestiniog train, photographed by John Thomas.",
 "date": "About 1875",
-"author": "Thomas, John,",
+"author": "Thomas, John",
 "licence": "Public domain",
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Little_Giant_locomotive_engine%2C_Ffestiniog_railway_NLW3363951.jpg",
@@ -40497,7 +40497,7 @@ window.PHOTOS={
 "h": 1000,
 "caption": "Charles launches the first gas balloon in Paris, on a picture card from the 1890s.",
 "date": "",
-"author": "Created/published: Paris : Romanet & Cie., imp. edit.,",
+"author": "Created/published: Paris : Romanet & Cie., imp. edit.",
 "licence": "Public domain",
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Early_flight_02562u_%283%29.jpg",
@@ -40696,6 +40696,1287 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:STBVoodoo2SLIcards.jpg",
 "file": "voodoo-2.jpg"
+}
+],
+"alexa": [
+{
+"w": 868,
+"h": 1000,
+"caption": "An Amazon Echo Studio, a later speaker that runs Alexa.",
+"date": "2023",
+"author": "TaurusEmerald",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Amazon_Echo_Studio.jpg",
+"file": "alexa.jpg"
+}
+],
+"apt": [
+{
+"w": 960,
+"h": 666,
+"caption": "The Advanced Passenger Train at Preston station on a trial run from London to Glasgow.",
+"date": "1984",
+"author": "Ben Gamble",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Advanced_Passenger_Train_at_Preston_Station.jpg",
+"file": "apt.jpg"
+}
+],
+"awacs": [
+{
+"w": 960,
+"h": 732,
+"caption": "A later radar plane, the E-3D Sentry of the Royal Air Force, over North Yorkshire.",
+"date": "March 2012",
+"author": "Royal Air Force (RAF) / Ministry of Defence (MoD)",
+"licence": "OGL v1.0",
+"licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+"page": "https://commons.wikimedia.org/wiki/File:Royal_Air_Force_%28RAF%29_E-3D_Sentry_AEW1_%28airborne_early_warning%29_aircraft%2C_registration_ZH106%2C_taking_part_in_Exercise_Taurus_Mountain_3%2C_in_the_skies_over_North_Yorkshire_in_March_2012_-_MOD_45153803_%28cropped%29.jpg",
+"file": "awacs.jpg"
+},
+{
+"w": 960,
+"h": 654,
+"caption": "A US Navy TBM-3W Avenger, one of the first planes to carry an early warning radar.",
+"date": "About 1946",
+"author": "U.S. Navy",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Grumman_TBM-3W_Avenger_in_flight%2C_circa_in_1946_%28cropped%29.jpg",
+"file": "awacs-2.jpg"
+}
+],
+"blackhawk": [
+{
+"w": 960,
+"h": 688,
+"caption": "A Black Hawk of the Wisconsin National Guard.",
+"date": "2019",
+"author": "147th Aviation Regiment",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:National-Guard-UH-60-Black-Hawk-operations-at-Fort-McCoy.jpg",
+"file": "blackhawk.jpg"
+},
+{
+"w": 960,
+"h": 644,
+"caption": "The YUH-60A prototype, in front, with its rival, the YUH-61A.",
+"date": "1970s",
+"author": "U.S. Army",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sikorsky_YUH-60A_and_Boeing_Vertol_YUH-61A_flyoff.jpg",
+"file": "blackhawk-2.jpg"
+}
+],
+"c130": [
+{
+"w": 960,
+"h": 685,
+"caption": "A C-130E Hercules over the Atlantic Ocean.",
+"date": "",
+"author": "U.S. Air Force photo by Tech. Sgt. Howard Blair",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Lockheed_C-130_Hercules.jpg",
+"file": "c130.jpg"
+},
+{
+"w": 960,
+"h": 643,
+"caption": "The flight deck of a C-130 Hercules in a Norwegian collection.",
+"date": "2018",
+"author": "Gulosten",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Lockheed_C-130_Hercules_flight_deck.jpg",
+"file": "c130-2.jpg"
+}
+],
+"carronworks": [
+{
+"w": 752,
+"h": 1000,
+"caption": "The clock tower at the entrance to the former Carron Works, near Falkirk.",
+"date": "2011",
+"author": "Kim Traynor",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Clocktower_entrance_to_the_former_Carron_Works%2C_near_Falkirk.jpg",
+"file": "carronworks.jpg"
+},
+{
+"w": 960,
+"h": 768,
+"caption": "A piece of the main cylinder of James Watt's first working steam engine, set in the wall at the Carron Works.",
+"date": "2012",
+"author": "Kim Traynor",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:James_Watt_steam_engine_relic_at_the_Carron_Works.JPG",
+"file": "carronworks-2.jpg"
+}
+],
+"curveddash": [
+{
+"w": 960,
+"h": 540,
+"caption": "A Curved Dash Oldsmobile in Detroit.",
+"date": "2025",
+"author": "Jackdude101",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ford_Piquette_Avenue_Plant_-_Oldsmobile_Curved_Dash.jpg",
+"file": "curveddash.jpg"
+},
+{
+"w": 960,
+"h": 500,
+"caption": "A drawing of the Curved Dash Oldsmobile from a German car magazine.",
+"date": "1902",
+"author": "Automobil Rundschau Neue Folge 1902 p. 505",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Oldsmobile_Curved_Dash_%281902%29.jpg",
+"file": "curveddash-2.jpg"
+}
+],
+"dotmatrix": [
+{
+"w": 960,
+"h": 542,
+"caption": "An Epson MX-80 dot matrix printer.",
+"date": "",
+"author": "Original uploader was Nakamura2828 at us.wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Epson_MX-80.jpg",
+"file": "dotmatrix.jpg"
+},
+{
+"w": 960,
+"h": 230,
+"caption": "A word made of dots by a receipt printer.",
+"date": "2018",
+"author": "Psiĥedelisto",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:%22Delivery%22%2C_printed_in_a_bold%2C_large_font_on_a_dot_matrix_printer.jpg",
+"file": "dotmatrix-2.jpg"
+}
+],
+"ebr2": [
+{
+"w": 960,
+"h": 709,
+"caption": "Experimental Breeder Reactor II in Idaho.",
+"date": "",
+"author": "Argonne National Laboratory-West",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ebr201.jpg",
+"file": "ebr2.jpg"
+},
+{
+"w": 960,
+"h": 669,
+"caption": "The domed building of Experimental Breeder Reactor II.",
+"date": "",
+"author": "Argonne National Laboratory-West",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:EBRII_1.jpg",
+"file": "ebr2-2.jpg"
+}
+],
+"epoxy": [
+{
+"w": 960,
+"h": 297,
+"caption": "A tube of glue that sets in five minutes. The two parts mix as they come out.",
+"date": "2010",
+"author": "Taktoa",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:FiveMinEpoxy.jpg",
+"file": "epoxy.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Epoxy resin dripping from a roller.",
+"date": "2026",
+"author": "Acheolg",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Aerospace_epoxy_resin.jpg",
+"file": "epoxy-2.jpg"
+}
+],
+"explorer6": [
+{
+"w": 960,
+"h": 612,
+"caption": "Explorer 6 with its solar paddles raised.",
+"date": "",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Explorer_6_paddles_up.jpg",
+"file": "explorer6.jpg"
+},
+{
+"w": 733,
+"h": 1000,
+"caption": "The first photo of Earth from a satellite in orbit. It shows a sunlit strip of the planet.",
+"date": "14 August 1959",
+"author": "NASA, Explorer VI satellite",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:First_satellite_photo_-_Explorer_VI.jpg",
+"file": "explorer6-2.jpg"
+}
+],
+"faith7": [
+{
+"w": 960,
+"h": 720,
+"caption": "Gordon Cooper inside Faith 7, seen by a television camera on board.",
+"date": "16 May 1963",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:S63-07856.jpg",
+"file": "faith7.jpg"
+},
+{
+"w": 960,
+"h": 773,
+"caption": "The launch pad at Cape Canaveral, a week before the flight.",
+"date": "7 May 1963",
+"author": "NASA",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Launch_Complex_14-MA-9.jpg",
+"file": "faith7-2.jpg"
+}
+],
+"frigidaire": [
+{
+"w": 609,
+"h": 1000,
+"caption": "A newspaper advertisement for a Frigidaire that needed no ice.",
+"date": "1922",
+"author": "Frigidaire/General Motors",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Frigidaire_iceless_fridges_1922.png",
+"file": "frigidaire.jpg"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "A modern Frigidaire refrigerator in a kitchen.",
+"date": "2019",
+"author": "Infrogmation of New Orleans",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:US_Domestic_Refrigerator_-_Frigidaire.jpg",
+"file": "frigidaire-2.jpg"
+}
+],
+"fultonnautilus": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A full-size model of the Nautilus, cut open, in Cherbourg. The sail folded down for diving.",
+"date": "2008",
+"author": "Ji-Elle",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:FultonNautilus1.JPG",
+"file": "fultonnautilus.jpg"
+}
+],
+"galvanizing": [
+{
+"w": 960,
+"h": 640,
+"caption": "A galvanised handrail. The pattern is made of zinc crystals.",
+"date": "",
+"author": "TMg",
+"licence": "CC BY-SA 3.0 de",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+"page": "https://commons.wikimedia.org/wiki/File:Feuerverzinktes_Gel%C3%A4nder.jpg",
+"file": "galvanizing.jpg"
+},
+{
+"w": 960,
+"h": 636,
+"caption": "Galvanised nails.",
+"date": "2015",
+"author": "Raysonho @ Open Grid Scheduler / Grid Engine",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:NailsCloseup.jpg",
+"file": "galvanizing-2.jpg"
+}
+],
+"gemini3": [
+{
+"w": 798,
+"h": 1000,
+"caption": "Gus Grissom and John Young, the crew of Gemini 3.",
+"date": "13 April 1964",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Astronauts_Virgil_I._Grissom_%28left%29_and_John_W._Young.jpg",
+"file": "gemini3.jpg"
+},
+{
+"w": 859,
+"h": 1000,
+"caption": "Gemini 3 lifts off.",
+"date": "23 March 1965",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Gemini_3.jpg",
+"file": "gemini3-2.jpg"
+}
+],
+"greenbank": [
+{
+"w": 960,
+"h": 646,
+"caption": "The Green Bank Telescope in West Virginia.",
+"date": "",
+"author": "NRAO/AUI",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Green_Bank_100m_diameter_Radio_Telescope.jpg",
+"file": "greenbank.jpg"
+},
+{
+"w": 960,
+"h": 960,
+"caption": "The Green Bank Telescope, whose whole dish can be steered.",
+"date": "2013",
+"author": "NRAO/AUI/NSF",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Green_Bank_Telescope_NRAO_%28cropped%29.jpg",
+"file": "greenbank-2.jpg"
+}
+],
+"grandedixence": [
+{
+"w": 960,
+"h": 640,
+"caption": "The Grande Dixence Dam and its lake.",
+"date": "2019",
+"author": "Jérémy Toma",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Barrage_de_la_Grande-Dixence.jpg",
+"file": "grandedixence.jpg"
+},
+{
+"w": 960,
+"h": 673,
+"caption": "The dam under construction, seen from the air.",
+"date": "13 October 1955",
+"author": "Werner Friedli Description Swiss photographer",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Grande_Dixence%2C_Staumauer_%28H%C3%A9r%C3%A9mence%29-LBS_H1-018840.tif",
+"file": "grandedixence-2.jpg"
+}
+],
+"ictineo": [
+{
+"w": 960,
+"h": 720,
+"caption": "A full-size copy of Ictíneo II at the harbour of Barcelona.",
+"date": "October 2003",
+"author": "Flemming Mahler Larsen",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ictineo_II.jpg",
+"file": "ictineo.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The portholes of the copy of Ictíneo II.",
+"date": "2001",
+"author": "Dalydaly",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:72987902_72f204f1ba.jpg",
+"file": "ictineo-2.jpg"
+}
+],
+"imax": [
+{
+"w": 814,
+"h": 1000,
+"caption": "An IMAX projector in the National Science and Media Museum in Bradford.",
+"date": "2025",
+"author": "geni",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Imax_projector_National_Science_and_Media_Museum.JPG",
+"file": "imax.jpg"
+}
+],
+"inertialnav": [
+{
+"w": 960,
+"h": 540,
+"caption": "A control unit from SPIRE, the early inertial navigation system built at MIT in the 1950s.",
+"date": "2017",
+"author": "Sanjay Acharya",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Project_SPIRE_Inertial_Navigation_Control.jpg",
+"file": "inertialnav.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The unit that sensed movement on Apollo spacecraft, opened up.",
+"date": "2019",
+"author": "ArnoldReinhold",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Apollo_IMU_at_Draper_Hack_the_Moon_exhibit.agr.jpg",
+"file": "inertialnav-2.jpg"
+}
+],
+"ironduke": [
+{
+"w": 960,
+"h": 639,
+"caption": "A working copy of the locomotive Iron Duke.",
+"date": "2014",
+"author": "Hugh Llewelyn from Keynsham, UK",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Iron_Duke_%2814420542493%29.jpg",
+"file": "ironduke.jpg"
+}
+],
+"jpeg": [
+{
+"w": 865,
+"h": 1000,
+"caption": "A photo of a wildcat, squeezed harder and harder from right to left.",
+"date": "2015",
+"author": "AzaToth",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Felis_silvestris_silvestris_small_gradual_decrease_of_quality_-_JPEG_compression.jpg",
+"file": "jpeg.jpg"
+}
+],
+"lgp30": [
+{
+"w": 960,
+"h": 705,
+"caption": "An LGP-30 at Manhattan College, with its typewriter on the left.",
+"date": "1965",
+"author": "Bob Fleischer",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:LGP-30_Manhattan_College.rjf.jpg",
+"file": "lgp30.jpg"
+},
+{
+"w": 960,
+"h": 639,
+"caption": "The control panel of an LGP-30.",
+"date": "2008",
+"author": "Marcin Wichary",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:LGP-30_control_panel.jpg",
+"file": "lgp30-2.jpg"
+}
+],
+"luna10": [
+{
+"w": 960,
+"h": 712,
+"caption": "A model of Luna 10 in the Air and Space Museum at Le Bourget, near Paris.",
+"date": "2009",
+"author": "Pline",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Luna_10_Musee_du_Bourget_P1010504.JPG",
+"file": "luna10.jpg"
+},
+{
+"w": 960,
+"h": 660,
+"caption": "A model of Luna 10 in the Memorial Museum of Cosmonautics in Moscow.",
+"date": "2012",
+"author": "Laika ac from USA",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Laika_ac_Memorial_Museum_of_Astronautics_%286995717351%29_%28cropped%29.jpg",
+"file": "luna10-2.jpg"
+}
+],
+"macadam": [
+{
+"w": 960,
+"h": 710,
+"caption": "A later painting of workers building the first macadam road in America.",
+"date": "",
+"author": "Carl Rakeman Alternative names Carl Rakemann",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Rakeman_%E2%80%93_First_American_Macadam_Road.jpg",
+"file": "macadam.jpg"
+}
+],
+"mars3": [
+{
+"w": 960,
+"h": 686,
+"caption": "A Soviet stamp showing the lander of Mars 3.",
+"date": "1972",
+"author": "USSR Post",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:1972_CPA_4114.jpg",
+"file": "mars3.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "A computer drawing of PrOP-M, the little rover that Mars 3 carried.",
+"date": "2019",
+"author": "Joris Wegner",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:PrOP-M.jpg",
+"file": "mars3-2.jpg"
+}
+],
+"maidenhead": [
+{
+"w": 960,
+"h": 540,
+"caption": "Maidenhead Railway Bridge over the River Thames.",
+"date": "",
+"author": "Nancy",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Maidenhead_Railway_Bridge_and_Guards_Club_Island_%28Nancy%29.JPG",
+"file": "maidenhead.jpg"
+},
+{
+"w": 960,
+"h": 717,
+"caption": "\"Rain, Steam and Speed\" by J. M. W. Turner, which shows a train on the bridge.",
+"date": "1844",
+"author": "J. M. W. Turner",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Rain_Steam_and_Speed_the_Great_Western_Railway.jpg",
+"file": "maidenhead-2.jpg"
+}
+],
+"me163": [
+{
+"w": 960,
+"h": 738,
+"caption": "A Messerschmitt Me 163B at the National Museum of the United States Air Force.",
+"date": "2001",
+"author": "USAF",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Messerschmitt_Me_163B_USAF.jpg",
+"file": "me163.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "The rocket engine of the Me 163, in a museum in Berlin.",
+"date": "2005",
+"author": "baku13",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:HWK_109-509_A.jpg",
+"file": "me163-2.jpg"
+}
+],
+"minuteman": [
+{
+"w": 740,
+"h": 1000,
+"caption": "A Minuteman I missile at its launch pad.",
+"date": "",
+"author": "US Air Force",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Minuteman_I.jpg",
+"file": "minuteman.jpg"
+},
+{
+"w": 960,
+"h": 638,
+"caption": "The D-17 guidance computer from a Minuteman I missile.",
+"date": "",
+"author": "Jnanna",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Autonetics_D-17.JPG",
+"file": "minuteman-2.jpg"
+}
+],
+"molniya": [
+{
+"w": 960,
+"h": 715,
+"caption": "A Molniya 1 satellite in a museum.",
+"date": "",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Molniya-1_satellite.jpg",
+"file": "molniya.jpg"
+},
+{
+"w": 960,
+"h": 471,
+"caption": "The path of a Molniya satellite over the ground. It spends most of its time over the far north.",
+"date": "2007",
+"author": "Hartze11",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Molniya.jpg",
+"file": "molniya-2.jpg"
+}
+],
+"mtcenis": [
+{
+"w": 960,
+"h": 720,
+"caption": "The Italian entrance to the tunnel.",
+"date": "",
+"author": "K.Weise",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Bardonecchia_%28TO%29_-_portale_sud_del_traforo_ferroviario_del_Frejus.jpg",
+"file": "mtcenis.jpg"
+}
+],
+"nernst": [
+{
+"w": 960,
+"h": 534,
+"caption": "A Nernst lamp from a museum in Mannheim.",
+"date": "",
+"author": "Landesmuseum für Technik und Arbeit, Mannheim",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Nernst-lamp2.jpg",
+"file": "nernst.jpg"
+}
+],
+"nikonf": [
+{
+"w": 960,
+"h": 636,
+"caption": "A Nikon F with an early Nikkor lens.",
+"date": "2013",
+"author": "Dnalor 01",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Nikon_F_SLR_camera_with_NIKKOR-S_Auto_1%2C4_f%3D5%2C8cm.JPG",
+"file": "nikonf.jpg"
+},
+{
+"w": 960,
+"h": 927,
+"caption": "A Nikon F changed for NASA in 1971.",
+"date": "2012",
+"author": "Morio",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1971_Nikon_Photomic_FTn_NASA_Modified_2012_CP%2B.jpg",
+"file": "nikonf-2.jpg"
+}
+],
+"nycsubway": [
+{
+"w": 960,
+"h": 640,
+"caption": "A New York subway train leaving 125th Street, where the line runs above ground.",
+"date": "2018",
+"author": "Mtattrain",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:MTA_NYC_Subway_1_train_leaving_125th_St.jpg",
+"file": "nycsubway.jpg"
+}
+],
+"orrery": [
+{
+"w": 960,
+"h": 720,
+"caption": "A small orrery.",
+"date": "2006",
+"author": "Kaptain Kobold",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Orrery_small.jpg",
+"file": "orrery.jpg"
+}
+],
+"oxyacetylene": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A US Marine Corps engineer cuts a steel pipe with a torch.",
+"date": "12 January 2006",
+"author": "Cpl. Bryson K. Jones, U.S. Marine Corps",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Cutting_torch.jpg",
+"file": "oxyacetylene.jpg"
+},
+{
+"w": 960,
+"h": 784,
+"caption": "An iron pipe that was cut with a torch.",
+"date": "2017",
+"author": "W.carter",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Torch-cut_pipe.jpg",
+"file": "oxyacetylene-2.jpg"
+}
+],
+"parisobs": [
+{
+"w": 750,
+"h": 1000,
+"caption": "The Arago dome of the Paris Observatory.",
+"date": "",
+"author": "FredA",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Obs-Paris-coupole-Arago.jpg",
+"file": "parisobs.jpg"
+},
+{
+"w": 500,
+"h": 385,
+"caption": "A map of the French coast as corrected by astronomers of the observatory.",
+"date": "1682",
+"author": "La Hire",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:La_Hire_1682.jpg",
+"file": "parisobs-2.jpg"
+}
+],
+"planetgear": [
+{
+"w": 960,
+"h": 548,
+"caption": "A planetary gear in a patent by Pol Ravigneaux.",
+"date": "1953",
+"author": "Estate of Pol Ravigneaux",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ravigneaux_transmission_patent_drawing.jpg",
+"file": "planetgear.jpg"
+},
+{
+"w": 695,
+"h": 1000,
+"caption": "Agostino Ramelli's bookwheel, a reading machine that used planetary gears.",
+"date": "1588",
+"author": "Agostino Ramelli",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Le_diverse_et_artificiose_machine_del_Capitano_Agostino_Ramelli_Figure_CLXXXVIII.jpg",
+"file": "planetgear-2.jpg"
+}
+],
+"processedcheese": [
+{
+"w": 960,
+"h": 640,
+"caption": "Slices of processed cheese.",
+"date": "2013",
+"author": "Hyeon-Jeong Suk",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Processed_cheese_1.jpg",
+"file": "processedcheese.jpg"
+},
+{
+"w": 960,
+"h": 993,
+"caption": "A wrapped single slice.",
+"date": "2018",
+"author": "Amin",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Single_wrapped_slice_of_processed_cheese.jpg",
+"file": "processedcheese-2.jpg"
+}
+],
+"r100": [
+{
+"w": 640,
+"h": 1000,
+"caption": "The R100 over the Canadian Bank of Commerce building in Toronto.",
+"date": "11 August 1930",
+"author": "Alfred Pearson",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:R100_over_Toronto.jpg",
+"file": "r100.jpg"
+},
+{
+"w": 530,
+"h": 1000,
+"caption": "The R100 comes in to its mooring mast at St. Hubert, Quebec.",
+"date": "August 1930",
+"author": "Dr. A. Edward (\"Ted\") Hill",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:R-100_Approaching_mast%2C_St._Hubert%2C_Quebec_after_flight_from_Toronto._Aug._1930.jpg",
+"file": "r100-2.jpg"
+}
+],
+"r22": [
+{
+"w": 960,
+"h": 588,
+"caption": "A Robinson R22 in flight.",
+"date": "2020",
+"author": "Jeroen Stroes Aviation Photography",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:R22_N4044D_%28cropped%29.jpg",
+"file": "r22.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "The cockpit of a Robinson R22.",
+"date": "2007",
+"author": "NJR ZA",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Robinson_R22_Cockpit-001.jpg",
+"file": "r22-2.jpg"
+}
+],
+"regencooling": [
+{
+"w": 960,
+"h": 720,
+"caption": "The double wall of a V-2 rocket engine. Fuel ran between the two layers to keep it cool.",
+"date": "2018",
+"author": "Skipweasel",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Roof_of_combustion_chamber_V2_rocket_engine_showing_the_double_wall_for_regenerative_cooling.jpg",
+"file": "regencooling.jpg"
+}
+],
+"roadrunner": [
+{
+"w": 960,
+"h": 640,
+"caption": "Roadrunner, the first computer to reach one petaflop.",
+"date": "2007",
+"author": "LeRoy N. Sanchez, Records Management/Media Services and Operations",
+"licence": "Free to use with credit",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Roadrunner_supercomputer_HiRes.jpg",
+"file": "roadrunner.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Roadrunner being tested in Poughkeepsie, New York.",
+"date": "June 2008",
+"author": "Cornell Wright",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Roadrunner_undergoing_system_test_in_Poughkeepsie_in_June_2008_Image_1.jpg",
+"file": "roadrunner-2.jpg"
+}
+],
+"royalalbertbridge": [
+{
+"w": 960,
+"h": 720,
+"caption": "The Royal Albert Bridge over the River Tamar at Saltash.",
+"date": "2009",
+"author": "Geof Sheppard",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Royal_Albert_Bridge_2009.jpg",
+"file": "royalalbertbridge.jpg"
+}
+],
+"royalwilliam": [
+{
+"w": 960,
+"h": 706,
+"caption": "The launch of the Royal William at Quebec, by James Pattison Cockburn.",
+"date": "1831",
+"author": "James Pattison Cockburn",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Le_lancement_du_Royal_William_en_1831_-_James_Pattison_Cockburn.jpg",
+"file": "royalwilliam.jpg"
+}
+],
+"severnbridge": [
+{
+"w": 960,
+"h": 443,
+"caption": "The Severn Bridge seen from the English side.",
+"date": "April 2002",
+"author": "Adrian Pingstone",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Old_severn_bridge_small.jpg",
+"file": "severnbridge.jpg"
+},
+{
+"w": 960,
+"h": 717,
+"caption": "Digging the anchorage at Beachley while the bridge was being built.",
+"date": "1963",
+"author": "Brian Gerald Gwyn Hobbs",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Construction_of_the_Severn_Bridge_in_1963_at_Beachley.jpg",
+"file": "severnbridge-2.jpg"
+}
+],
+"sodiumlamp": [
+{
+"w": 667,
+"h": 1000,
+"caption": "Sodium street lights in Sweden.",
+"date": "2022",
+"author": "W.carter",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Street_lights_along_a_road_in_Tuntorp.jpg",
+"file": "sodiumlamp.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Two cars under low-pressure sodium lamps. One is red, but the light hides its colour.",
+"date": "2013",
+"author": "Darkest tree",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Red_and_black_cars_under_low_pressure_sodium_lamps.jpg",
+"file": "sodiumlamp-2.jpg"
+}
+],
+"soho": [
+{
+"w": 960,
+"h": 678,
+"caption": "A drawing of SOHO in front of the Sun.",
+"date": "2015",
+"author": "European Space Agency",
+"licence": "CC BY-SA 3.0 igo",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+"page": "https://commons.wikimedia.org/wiki/File:SOHO_ESA350759.jpg",
+"file": "soho.jpg"
+},
+{
+"w": 707,
+"h": 1000,
+"caption": "Engineers work on SOHO before its launch.",
+"date": "",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Soho_NASA.jpg",
+"file": "soho-2.jpg"
+}
+],
+"taybridge": [
+{
+"w": 960,
+"h": 720,
+"caption": "The Tay Bridge at dusk. This is the second bridge, which replaced the one that fell.",
+"date": "2007",
+"author": "Ross2085",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Dusk_on_a_sunny_summers_day_across_Dundee%2C_Scotland%2C_July_17%2C_2007.jpg",
+"file": "taybridge.jpg"
+}
+],
+"tempelhof": [
+{
+"w": 960,
+"h": 640,
+"caption": "Tempelhof from the air, now a park.",
+"date": "2016",
+"author": "Avda",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Berlin_-_Flughafen_Tempelhof_-_2016.jpg",
+"file": "tempelhof.jpg"
+}
+],
+"turbinecar": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Chrysler Turbine Car of 1963 in a museum.",
+"date": "2007",
+"author": "Karrmann",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Chrysler_027.jpg",
+"file": "turbinecar.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The car's gas turbine, taken apart to show how it works.",
+"date": "2015",
+"author": "DRIVERofPONTIACS",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Exploded_view_of_the_A831_gas_turbine.jpg",
+"file": "turbinecar-2.jpg"
+}
+],
+"veyron": [
+{
+"w": 960,
+"h": 614,
+"caption": "A Bugatti Veyron Grand Sport in Düsseldorf.",
+"date": "2012",
+"author": "M 93",
+"licence": "CC BY-SA 3.0 de",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+"page": "https://commons.wikimedia.org/wiki/File:Bugatti_Veyron_16.4_%E2%80%93_Frontansicht_%281%29%2C_5._April_2012%2C_D%C3%BCsseldorf.jpg",
+"file": "veyron.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The 16-cylinder engine of the Veyron.",
+"date": "2005",
+"author": "Florian Lindner (User:SuperFloh)",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Volkswagen_W16.jpg",
+"file": "veyron-2.jpg"
+}
+],
+"vc10": [
+{
+"w": 916,
+"h": 1000,
+"caption": "A VC10 from behind, with its four engines in pairs at the tail.",
+"date": "June 2006",
+"author": "Adrian Pingstone",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Vickers_VC10_from_the_rear_arp.jpg",
+"file": "vc10.jpg"
+}
+],
+"val": [
+{
+"w": 960,
+"h": 636,
+"caption": "A driverless train on line 2 of the Lille Metro.",
+"date": "2014",
+"author": "Florian Fèvre",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:VAL_208_n%C2%B0141_M%C3%A9tro_2_TRANSPOLE_Porte_d%27Arras.jpg",
+"file": "val.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A station on the Lille Metro.",
+"date": "2011",
+"author": "Alexandre Chapus ( Coyote du 86",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:CHR_Oscar-Lambret_m%C3%A9tro_de_Lille_M%C3%A9tropole_2.JPG",
+"file": "val-2.jpg"
+}
+],
+"wankelcar": [
+{
+"w": 960,
+"h": 640,
+"caption": "An NSU Ro 80.",
+"date": "2009",
+"author": "Spurzem - Lothar Spurzem",
+"licence": "CC BY-SA 2.0 de",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/de/",
+"page": "https://commons.wikimedia.org/wiki/File:NSU_Ro_80_-_2009-10-11_%28Foto_Sp%29.jpg",
+"file": "wankelcar.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "An NSU Ro 80 cut open to show its insides.",
+"date": "2007",
+"author": "Claus Ableiter",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Schnittmodell_des_NSU_Ro_80.JPG",
+"file": "wankelcar-2.jpg"
+}
+],
+"whitworth": [
+{
+"w": 674,
+"h": 1000,
+"caption": "Two old and new spanners, both marked 5/8 inch. One was named after the screw and the other after the nut.",
+"date": "2012",
+"author": "Manufacturing unit 9",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:5-8_vs_5-8_003.jpg",
+"file": "whitworth.jpg"
+}
+],
+"writingball": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Hansen Writing Ball of 1878, in a museum in Dresden.",
+"date": "2016",
+"author": "Eremeev",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Schreibkugel_von_Hans_Rasmus_Johann_Malling_Hansen_01.jpg",
+"file": "writingball.jpg"
+}
+],
+"electricshaver": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Harab electric shaver in its case.",
+"date": "About 1942",
+"author": "Industriemuseum Gent",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Elektrisch_scheerapparaat_van_het_merk_Harab_-_INDUS_V09534.JPG",
+"file": "electricshaver.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "A modern Philips shaver with three round heads.",
+"date": "2016",
+"author": "moo.review",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Philips_Norelco_9700_Rotary_Electric_Shaver_%2830973817280%29.jpg",
+"file": "electricshaver-2.jpg"
+}
+],
+"uhuru": [
+{
+"w": 807,
+"h": 1000,
+"caption": "Marjorie Townsend and Bruno Rossi with Uhuru during tests before its launch.",
+"date": "1970",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:X-Ray_Explorer_Satellite.jpg",
+"file": "uhuru.jpg"
+}
+],
+"vancouver": [
+{
+"w": 960,
+"h": 640,
+"caption": "Inside a SkyTrain car on the Expo Line.",
+"date": "2019",
+"author": "Northwest",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Expo_Line_pano_1.jpg",
+"file": "vancouver.jpg"
+}
+],
+"beidou": [
+{
+"w": 960,
+"h": 540,
+"caption": "A computer drawing of a BeiDou satellite above Earth, from Chinese news.",
+"date": "2022",
+"author": "中国新闻社",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Chinese_news_rendering_of_Beidou_satellite.png",
+"file": "beidou.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "A hydrogen clock of the kind used on BeiDou satellites.",
+"date": "2023",
+"author": "Shujianyang",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Beidou_atomic_clock_at_CSTM_02.jpg",
+"file": "beidou-2.jpg"
+}
+],
+"dslr": [
+{
+"w": 960,
+"h": 770,
+"caption": "A drawing of Sony's Mavica from a press release.",
+"date": "1982",
+"author": "KAPcooney",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sony_Mavica_-_Perspective_View.jpg",
+"file": "dslr.jpg"
+},
+{
+"w": 960,
+"h": 960,
+"caption": "A Canon RC-701, an early camera that saved pictures without film.",
+"date": "2010",
+"author": "Rama",
+"licence": "CC BY-SA 2.0 fr",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/",
+"page": "https://commons.wikimedia.org/wiki/File:Canon_RC-701_img_0828.jpg",
+"file": "dslr-2.jpg"
 }
 ]
 };
