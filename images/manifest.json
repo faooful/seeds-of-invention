@@ -33767,5 +33767,1061 @@
    "page": "https://commons.wikimedia.org/wiki/File:Scratch_editor_screenshot.png",
    "file": "scratch.jpg"
   }
+ ],
+ "accutron": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Inside an Accutron watch.",
+   "date": "2007",
+   "author": "The original uploader was Rees11 at English Wikipedia .",
+   "licence": "CC BY-SA 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:AccutronMech.jpg",
+   "file": "accutron.jpg"
+  }
+ ],
+ "f4": [
+  {
+   "w": 960,
+   "h": 674,
+   "caption": "A US Navy Phantom II.",
+   "date": "1961",
+   "author": "U.S. Navy",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:F-4B_VF-74_taking_off_1961.jpg",
+   "file": "f4.jpg"
+  }
+ ],
+ "uraniborg": [
+  {
+   "w": 960,
+   "h": 700,
+   "caption": "Uraniborg, printed by Willem Blaeu in the 1660s.",
+   "date": "1660s",
+   "author": "Creator:Willem Blaeu after Tycho Brahe",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Uraniborg_main_building.jpg",
+   "file": "uraniborg.jpg"
+  }
+ ],
+ "html": [
+  {
+   "w": 725,
+   "h": 1000,
+   "caption": "Tim Berners-Lee, who wrote HTML.",
+   "date": "2009",
+   "author": "Enrique Dans from Madrid, Spain",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Tim_Berners-Lee_April_2009.jpg",
+   "file": "html.jpg"
+  }
+ ],
+ "http": [
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "Tim Berners-Lee, who began HTTP, at a talk in Brazil.",
+   "date": "2009",
+   "author": "Silvio Tanaka",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Tim_Berners-Lee_CP_2.jpg",
+   "file": "http.jpg"
+  }
+ ],
+ "java": [
+  {
+   "w": 960,
+   "h": 966,
+   "caption": "James Gosling, who designed Java.",
+   "date": "2010",
+   "author": "Peter Campbell",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:James_Gosling_2008.jpg",
+   "file": "java.jpg"
+  }
+ ],
+ "instagram": [
+  {
+   "w": 960,
+   "h": 480,
+   "caption": "One picture through sixteen of Instagram's filters.",
+   "date": "2011",
+   "author": "Jzollman Jessica Zollman",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Instagram_Filters_2011.jpg",
+   "file": "instagram.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Instagram on a phone.",
+   "date": "2016",
+   "author": "Santeri Viinamäki (both photo and screenshot)",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Instagram_app_on_smartphone.jpg",
+   "file": "instagram-2.jpg"
+  }
+ ],
+ "lasik": [
+  {
+   "w": 664,
+   "h": 1000,
+   "caption": "A US Navy eye surgeon at work.",
+   "date": "2007",
+   "author": "U.S. Navy photo by Mass Communication Specialist 1st Class Brien Aho",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:US_Navy_070501-N-5319A-007_Capt._Joseph_Pasternak%2C_an_ophthalmology_surgeon_at_National_Naval_Medical_Center_Bethesda%2C_lines_up_the_laser_on_Marine_Corps_Lt._Col._Lawrence_Ryder%27s_eye_before_beginning_LASIK_IntraLase_surgery.jpg",
+   "file": "lasik.jpg"
+  }
+ ],
+ "spaceshipone": [
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "SpaceShipOne on the day of its first flight to space.",
+   "date": "2004",
+   "author": "Don Ramey Logan",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:SpaceShipOne_Flight_15P_photo_Don_Ramey_Logan.jpg",
+   "file": "spaceshipone.jpg"
+  },
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "SpaceShipOne slung under the plane that carried it up.",
+   "date": "2004",
+   "author": "Don Ramey Logan",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:SpaceShipOne_Final_Flight_Sept_2004_photo_Don_Ramey_Logan.jpg",
+   "file": "spaceshipone-2.jpg"
+  }
+ ],
+ "spaceshiptwo": [
+  {
+   "w": 960,
+   "h": 513,
+   "caption": "SpaceShipTwo Unity on the day it was shown.",
+   "date": "2016",
+   "author": "Ronrosano",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Virgin_Galactic_SpaceShipTwo_%22Unity%22_rollout_19Feb2016%2C_FAITH_hangar%2C_Mojave%2C_California.jpg",
+   "file": "spaceshiptwo.jpg"
+  },
+  {
+   "w": 960,
+   "h": 686,
+   "caption": "SpaceShipTwo carried between the two bodies of its mother plane.",
+   "date": "2010",
+   "author": "Jeff Foust",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:White_Knight_Two_and_SpaceShipTwo_from_directly_below.jpg",
+   "file": "spaceshiptwo-2.jpg"
+  }
+ ],
+ "betamax": [
+  {
+   "w": 960,
+   "h": 830,
+   "caption": "A Betamax tape.",
+   "date": "2017",
+   "author": "dr.marioli (Wikipedia Nutzername)",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sony_betamax_cassette_L-750_SD_195min_recordingtime.png",
+   "file": "betamax.jpg"
+  },
+  {
+   "w": 960,
+   "h": 914,
+   "caption": "Three Sony Betamax recorders made for America.",
+   "date": "",
+   "author": "User Franny Wentzel on en.wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Three_betamax_vcrs.jpg",
+   "file": "betamax-2.jpg"
+  }
+ ],
+ "camcorder": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A Sony Betamovie, an early camcorder.",
+   "date": "2018",
+   "author": "David162se",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sony_Betamovie_BMC-100P_%28retouched_filtered%29.jpg",
+   "file": "camcorder.jpg"
+  },
+  {
+   "w": 960,
+   "h": 908,
+   "caption": "What came before: a camera with a separate recorder.",
+   "date": "2005",
+   "author": "Colin99",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sony_SL-F1_camera.jpg",
+   "file": "camcorder-2.jpg"
+  }
+ ],
+ "reddit": [
+  {
+   "w": 665,
+   "h": 1000,
+   "caption": "Alexis Ohanian, one of Reddit's founders.",
+   "date": "2009",
+   "author": "Djmvfb",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexis_Ohanian_Reflections-Projections_ACM_2009.JPG",
+   "file": "reddit.jpg"
+  }
+ ],
+ "fuelcell": [
+  {
+   "w": 878,
+   "h": 1000,
+   "caption": "A drawing of William Grove's fuel cell of 1839.",
+   "date": "",
+   "author": "EERE",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:1839_William_Grove_Fuel_Cell.jpg",
+   "file": "fuelcell.jpg"
+  },
+  {
+   "w": 786,
+   "h": 1000,
+   "caption": "A small modern fuel cell that runs on methanol.",
+   "date": "",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Fuel_cell_NASA_p48600ac.jpg",
+   "file": "fuelcell-2.jpg"
+  }
+ ],
+ "semmering": [
+  {
+   "w": 960,
+   "h": 534,
+   "caption": "The Kalte Rinne viaduct on the Semmering railway.",
+   "date": "2021",
+   "author": "C.Stadler/Bwag",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Breitenstein_-_Semmeringbahn%2C_Viadukt_Kalte_Rinne.JPG",
+   "file": "semmering.jpg"
+  }
+ ],
+ "aerotrain": [
+  {
+   "w": 960,
+   "h": 650,
+   "caption": "An Aérotrain put on its track for the first time.",
+   "date": "1969",
+   "author": "Phil",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:A%C3%A9rotrain_i80_250.jpg",
+   "file": "aerotrain.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The second Aérotrain prototype in a museum in Speyer.",
+   "date": "2004",
+   "author": "Stefan Kühn",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerotrain.jpg",
+   "file": "aerotrain-2.jpg"
+  }
+ ],
+ "ebolavaccine": [
+  {
+   "w": 960,
+   "h": 686,
+   "caption": "The first volunteer in an American trial of an Ebola vaccine.",
+   "date": "2014",
+   "author": "NIAID",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Study_Participant_Receives_NIAID-GSK_Candidate_Ebola_Vaccine_%283%29.jpg",
+   "file": "ebolavaccine.jpg"
+  },
+  {
+   "w": 960,
+   "h": 442,
+   "caption": "The Ebola virus under an electron microscope, with colour added.",
+   "date": "",
+   "author": "CDC/Cynthia Goldsmith",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Ebola_virus_virion.jpg",
+   "file": "ebolavaccine-2.jpg"
+  }
+ ],
+ "juno106": [
+  {
+   "w": 960,
+   "h": 307,
+   "caption": "A Roland Juno-106.",
+   "date": "2006",
+   "author": "Iainf 06:01, 18 June 2006 (UTC)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Roland-Juno-106.jpg",
+   "file": "juno106.jpg"
+  }
+ ],
+ "carborundum": [
+  {
+   "w": 960,
+   "h": 816,
+   "caption": "A single crystal of silicon carbide.",
+   "date": "2007",
+   "author": "David Monniaux",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:SiC_p1390066.jpg",
+   "file": "carborundum.jpg"
+  },
+  {
+   "w": 960,
+   "h": 639,
+   "caption": "Silicon carbide glowing in a repeat of an early experiment.",
+   "date": "2009",
+   "author": "Biolippi",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:SiC_LED_historic.jpg",
+   "file": "carborundum-2.jpg"
+  }
+ ],
+ "cryoem": [
+  {
+   "w": 667,
+   "h": 1000,
+   "caption": "A cryo-electron microscope at the University of Leeds.",
+   "date": "2018",
+   "author": "Hiramano92",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Titan_Krios_University_of_Leeds.jpg",
+   "file": "cryoem.jpg"
+  },
+  {
+   "w": 664,
+   "h": 1000,
+   "caption": "Jacques Dubochet, who shared the Nobel Prize for the method.",
+   "date": "2000",
+   "author": "Willy Blanchard, EMF, Université de Lausanne",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Jacques_Dubochet-2000-07-03_008.jpg",
+   "file": "cryoem-2.jpg"
+  }
+ ],
+ "autoclave": [
+  {
+   "w": 730,
+   "h": 1000,
+   "caption": "A drawing of a modern autoclave cut open.",
+   "date": "2013",
+   "author": "Priorclave North America",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Rectangular-medical-autoclave-cutaway.jpg",
+   "file": "autoclave.jpg"
+  }
+ ],
+ "beetle": [
+  {
+   "w": 960,
+   "h": 739,
+   "caption": "The Berlin–Rome car of 1939, a racing version of the Beetle.",
+   "date": "1981",
+   "author": "Lothar Spurzem at de.wikipedia",
+   "licence": "CC BY-SA 2.0 de",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/de/",
+   "page": "https://commons.wikimedia.org/wiki/File:VW_Berlin-Rom%2CBj.1939vorn.jpg",
+   "file": "beetle.jpg"
+  },
+  {
+   "w": 960,
+   "h": 663,
+   "caption": "Beetle bodies being lowered onto their wheels at the factory.",
+   "date": "",
+   "author": "Roger Wollstadt",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Wolfsburg_-_Volkswagen_Assembly_Line.jpg",
+   "file": "beetle-2.jpg"
+  }
+ ],
+ "bubblewrap": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Bubble Wrap.",
+   "date": "",
+   "author": "User Consequencefree on en.wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bubble_Wrap.jpg",
+   "file": "bubblewrap.jpg"
+  }
+ ],
+ "canalmidi": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The bridge that carries the canal over the river Orb.",
+   "date": "2014",
+   "author": "Tournasol7",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Pont-canal_de_l%27Orb004.JPG",
+   "file": "canalmidi.jpg"
+  }
+ ],
+ "diamant": [
+  {
+   "w": 769,
+   "h": 1000,
+   "caption": "A Diamant A rocket.",
+   "date": "",
+   "author": "San Diego Air & Space Museum",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Diamant_A.jpg",
+   "file": "diamant.jpg"
+  },
+  {
+   "w": 960,
+   "h": 669,
+   "caption": "A Diamant in the air museum near Paris.",
+   "date": "2009",
+   "author": "Pline",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Fusee_Dimant_A_musee_du_Bourget_P1010586.JPG",
+   "file": "diamant-2.jpg"
+  }
+ ],
+ "delta2": [
+  {
+   "w": 689,
+   "h": 1000,
+   "caption": "A Delta II launching the Dawn probe.",
+   "date": "2007",
+   "author": "NASA/Regina Mitchell-Ryall & Jerry Cannon",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Delta_II_Dawn_liftoff_1.jpg",
+   "file": "delta2.jpg"
+  },
+  {
+   "w": 665,
+   "h": 1000,
+   "caption": "A Delta II waiting for its nine boosters.",
+   "date": "2007",
+   "author": "NASA/Jim Grossmann",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Delta_II_7925H_first_stage_on_launch_pad_17B_without_any_boosters.jpg",
+   "file": "delta2-2.jpg"
+  }
+ ],
+ "divingbell": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A modern open diving bell.",
+   "date": "",
+   "author": "Davidhv22",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Campana_h%C3%BAmeda.JPG",
+   "file": "divingbell.jpg"
+  }
+ ],
+ "aol": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "AOL discs sent out in Canada.",
+   "date": "",
+   "author": "Jeran Renz",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:AOL_promotional_CDs_in_Canada.jpg",
+   "file": "aol.jpg"
+  }
+ ],
+ "limelight": [
+  {
+   "w": 960,
+   "h": 961,
+   "caption": "A limelight from the 1800s, from a theatre in Bruges.",
+   "date": "2022",
+   "author": "Beireke1",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Limelight_%2819e_eeuw%29.jpg",
+   "file": "limelight.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A homemade limelight.",
+   "date": "2010",
+   "author": "Chemicalinterest",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Homemade_Limelight.JPG",
+   "file": "limelight-2.jpg"
+  }
+ ],
+ "m68000": [
+  {
+   "w": 960,
+   "h": 315,
+   "caption": "An early Motorola 68000.",
+   "date": "2004",
+   "author": "en:User:ArnoldReinhold",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:XC68000.agr.jpg",
+   "file": "m68000.jpg"
+  },
+  {
+   "w": 960,
+   "h": 849,
+   "caption": "The 68000 chip up close.",
+   "date": "2014",
+   "author": "Pauli Rautakorpi",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Motorola_68000_die.JPG",
+   "file": "m68000-2.jpg"
+  }
+ ],
+ "plongeur": [
+  {
+   "w": 960,
+   "h": 624,
+   "caption": "A plan of Plongeur.",
+   "date": "",
+   "author": "PHGCOM",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Le_Plongeur_plan.jpg",
+   "file": "plongeur.jpg"
+  }
+ ],
+ "iconoscope": [
+  {
+   "w": 884,
+   "h": 1000,
+   "caption": "Vladimir Zworykin holding an iconoscope.",
+   "date": "1950",
+   "author": "Hugo Gernsback",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Zworykin_and_iconoscope.jpg",
+   "file": "iconoscope.jpg"
+  },
+  {
+   "w": 960,
+   "h": 465,
+   "caption": "Two iconoscope tubes.",
+   "date": "1945",
+   "author": "Edward M. Noll",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Iconoscopes.jpg",
+   "file": "iconoscope-2.jpg"
+  }
+ ],
+ "hdmi": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "An HDMI plug.",
+   "date": "2011",
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:HDMI-Connector.jpg",
+   "file": "hdmi.jpg"
+  }
+ ],
+ "stardust": [
+  {
+   "w": 960,
+   "h": 639,
+   "caption": "Stardust meeting its comet, as an artist drew it.",
+   "date": "1997",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Stardust_-_Concepcao_artistica.jpg",
+   "file": "stardust.jpg"
+  },
+  {
+   "w": 960,
+   "h": 871,
+   "caption": "The aerogel tray that caught the comet dust.",
+   "date": "",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Stardust_Dust_Collector_with_aerogel.jpg",
+   "file": "stardust-2.jpg"
+  }
+ ],
+ "photomultiplier": [
+  {
+   "w": 394,
+   "h": 1000,
+   "caption": "A photomultiplier tube.",
+   "date": "2005",
+   "author": "Poil",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Pmside.jpg",
+   "file": "photomultiplier.jpg"
+  },
+  {
+   "w": 960,
+   "h": 873,
+   "caption": "The metal plates inside a photomultiplier.",
+   "date": "2005",
+   "author": "Poil",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Dynodes.jpg",
+   "file": "photomultiplier-2.jpg"
+  }
+ ],
+ "kingkong": [
+  {
+   "w": 960,
+   "h": 799,
+   "caption": "A model dinosaur used in the film, with its skin gone.",
+   "date": "2007",
+   "author": "DaBler",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:King_Kong_%281933%29%2C_Brontosaur.jpeg",
+   "file": "kingkong.jpg"
+  }
+ ],
+ "starwars": [
+  {
+   "w": 708,
+   "h": 1000,
+   "caption": "George Lucas, who made Star Wars.",
+   "date": "1986",
+   "author": "AP Wirephoto",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:George_Lucas_1986_%28cropped%29.jpg",
+   "file": "starwars.jpg"
+  }
+ ],
+ "rotarydial": [
+  {
+   "w": 860,
+   "h": 1000,
+   "caption": "A North American telephone dial.",
+   "date": "2008",
+   "author": "R Sull / Dhscommtech at English Wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Rotarydial.JPG",
+   "file": "rotarydial.jpg"
+  },
+  {
+   "w": 960,
+   "h": 763,
+   "caption": "An Ericsson dial telephone of 1931.",
+   "date": "2007",
+   "author": "Holger Ellgaard",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ericsson_bakelittelefon_1931.jpg",
+   "file": "rotarydial-2.jpg"
+  }
+ ],
+ "rhodes": [
+  {
+   "w": 928,
+   "h": 1000,
+   "caption": "A Rhodes stage piano.",
+   "date": "2013",
+   "author": "Docrobbie",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Rhodes_MkI_Stage_88_1970.jpg",
+   "file": "rhodes.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The hammers and metal rods inside a Rhodes.",
+   "date": "",
+   "author": "CasinoKat",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Fender_Rhodes_%28Inside%29.jpg",
+   "file": "rhodes-2.jpg"
+  }
+ ],
+ "slr": [
+  {
+   "w": 960,
+   "h": 783,
+   "caption": "A Contax S.",
+   "date": "2010",
+   "author": "Patrizio Venturi",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:ContaxS_a.jpg",
+   "file": "slr.jpg"
+  },
+  {
+   "w": 960,
+   "h": 710,
+   "caption": "A reflex camera cut open.",
+   "date": "2015",
+   "author": "Martin Vorel",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Nikon_SLR_Camera_cutaway.jpg",
+   "file": "slr-2.jpg"
+  }
+ ],
+ "subaru": [
+  {
+   "w": 960,
+   "h": 711,
+   "caption": "The Subaru Telescope on Mauna Kea.",
+   "date": "2007",
+   "author": "Denys (fr)",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:MaunaKea_Subaru.jpg",
+   "file": "subaru.jpg"
+  },
+  {
+   "w": 960,
+   "h": 694,
+   "caption": "Subaru, on the left, with its neighbours on Mauna Kea.",
+   "date": "",
+   "author": "Sasquatch",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Keck_Subaru_and_Infrared_obervatories.JPG",
+   "file": "subaru-2.jpg"
+  }
+ ],
+ "skerryvore": [
+  {
+   "w": 960,
+   "h": 709,
+   "caption": "Skerryvore lighthouse.",
+   "date": "2000",
+   "author": "Jim Anderson, Chairman, West Lothian SAC",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Skerryvore_01.jpg",
+   "file": "skerryvore.jpg"
+  }
+ ],
+ "mercator": [
+  {
+   "w": 960,
+   "h": 635,
+   "caption": "Mercator's world map of 1569.",
+   "date": "1569",
+   "author": "Gerardus Mercator",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Mercator_1569_composite.jpg",
+   "file": "mercator.jpg"
+  },
+  {
+   "w": 960,
+   "h": 912,
+   "caption": "The South Atlantic on Mercator's globe of 1541.",
+   "date": "1541",
+   "author": "Gerhard Mercator",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Mercator_Globe_1541_SA.jpg",
+   "file": "mercator-2.jpg"
+  }
+ ],
+ "rogallo": [
+  {
+   "w": 960,
+   "h": 758,
+   "caption": "NASA's Paresev, a test craft with a Rogallo wing.",
+   "date": "1964",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Paresev_1-B_in_Tow_Flight_-_GPN-2000-000212.jpg",
+   "file": "rogallo.jpg"
+  },
+  {
+   "w": 959,
+   "h": 1000,
+   "caption": "A Rogallo wing being tried with a Gemini capsule.",
+   "date": "1964",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Gemini_paraglider.JPG",
+   "file": "rogallo-2.jpg"
+  }
+ ],
+ "hangglider": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A hang glider over Pennsylvania.",
+   "date": "2006",
+   "author": "Audrey from USA",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Hang_gliding_hyner.jpg",
+   "file": "hangglider.jpg"
+  },
+  {
+   "w": 960,
+   "h": 918,
+   "caption": "A pilot under a hang glider.",
+   "date": "2006",
+   "author": "David Corby",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Hanggliding03042006.JPG",
+   "file": "hangglider-2.jpg"
+  }
+ ],
+ "centipede": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A Centipede machine.",
+   "date": "2014",
+   "author": "joho345",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Centipede_Arcade_Automat.jpg",
+   "file": "centipede.jpg"
+  }
+ ],
+ "missilecommand": [
+  {
+   "w": 562,
+   "h": 1000,
+   "caption": "A Missile Command machine in a museum in Finland.",
+   "date": "2015",
+   "author": "Hotdamnslap",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Missile_Command.jpg",
+   "file": "missilecommand.jpg"
+  }
+ ],
+ "oscilloscope": [
+  {
+   "w": 960,
+   "h": 507,
+   "caption": "A Tektronix 465 oscilloscope.",
+   "date": "2007",
+   "author": "Elborgo",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Tektronix_465_Oscilloscope.jpg",
+   "file": "oscilloscope.jpg"
+  },
+  {
+   "w": 960,
+   "h": 691,
+   "caption": "The picture tube from a Soviet oscilloscope.",
+   "date": "2017",
+   "author": "Sergei Frolov, Soviet Digital Electronics Museum, www.leningrad.su/museum/ , derivative work Lämpel",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Oscilloscopic_tube_retusche.jpg",
+   "file": "oscilloscope-2.jpg"
+  }
+ ],
+ "icebreaker": [
+  {
+   "w": 960,
+   "h": 559,
+   "caption": "The nuclear icebreaker Lenin on a Soviet stamp and envelope.",
+   "date": "1978",
+   "author": "Post of the Soviet Union",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:IceBreakerLenin.jpg",
+   "file": "icebreaker.jpg"
+  }
+ ],
+ "camel": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A new Sopwith Camel being built, before its cloth went on.",
+   "date": "2013",
+   "author": "Alan Wilson Description British photographer Aviation enthusiast from Weston, Spalding, Lincs, UK",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Replica_Sopwith_Camel_%28G-BZSC%29_%2812243203404%29.jpg",
+   "file": "camel.jpg"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A Sopwith Camel in a museum.",
+   "date": "2017",
+   "author": "Sanjay Acharya",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:1917_Sopwith_F.1_Camel.jpg",
+   "file": "camel-2.jpg"
+  }
+ ],
+ "geodesic": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The American dome at the 1967 world fair, in Montréal.",
+   "date": "",
+   "author": "Eberhard von Nellenburg",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mtl._Biosphere_in_Sept._2004.jpg",
+   "file": "geodesic.jpg"
+  }
+ ],
+ "gnome": [
+  {
+   "w": 960,
+   "h": 939,
+   "caption": "A Gnome Omega engine.",
+   "date": "2022",
+   "author": "Nimbus227",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Gnome_Omega_Newark_Air_Museum.jpg",
+   "file": "gnome.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A Gnome Omega in a Blackburn plane that still flies.",
+   "date": "2009",
+   "author": "Nimbus227",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Gnome_Omega_OW.jpg",
+   "file": "gnome-2.jpg"
+  }
+ ],
+ "potterswheel": [
+  {
+   "w": 794,
+   "h": 1000,
+   "caption": "A potter working a wheel with a foot pedal.",
+   "date": "1902",
+   "author": "H. S. Poley",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Potter1902.jpg",
+   "file": "potterswheel.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A kick wheel at a pottery market in Germany.",
+   "date": "2005",
+   "author": "Oliver Kurmis",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:T%C3%B6pferscheibe.jpg",
+   "file": "potterswheel-2.jpg"
+  }
+ ],
+ "lego": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Lego bricks.",
+   "date": "2025",
+   "author": "Christian Ursilva from København, Danmark",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Lego_by_Christian_Ursilva_%282025%29.jpg",
+   "file": "lego.jpg"
+  },
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "Kiddicraft blocks, which came before Lego's.",
+   "date": "2006",
+   "author": "Chas Saunter",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bri-Plax_Interlocking_Building_Cubes_-_Hilary_Fisher_Page_1939.jpg",
+   "file": "lego-2.jpg"
+  }
+ ],
+ "gwr": [
+  {
+   "w": 960,
+   "h": 601,
+   "caption": "Brunel's train shed at Bristol, drawn by John Cooke Bourne.",
+   "date": "1840s",
+   "author": "John Cooke Bourne",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Bristol_Temple_Meads_railway_station_train-shed_engraving.jpg",
+   "file": "gwr.jpg"
+  },
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "Track that carries both Brunel's wide trains and ordinary ones, at Didcot.",
+   "date": "2009",
+   "author": "Geof Sheppard",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Baulk_road_point_with_side_step.jpg",
+   "file": "gwr-2.jpg"
+  }
  ]
 }
