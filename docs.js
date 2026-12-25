@@ -16076,6 +16076,572 @@ window.MORE={
 "Commons"
 ]
 ],
+"lick": [
+[
+"Wikidata record Q461613",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q461613",
+"Wikidata"
+],
+[
+"Lick Observatory",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Lick_Observatory",
+"Commons"
+]
+],
+"pulkovo": [
+[
+"Wikidata record Q845924",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q845924",
+"Wikidata"
+],
+[
+"Pulkovo Observatory",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Pulkovo_Observatory",
+"Commons"
+]
+],
+"hooker": [
+[
+"Wikidata record Q466863",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q466863",
+"Wikidata"
+],
+[
+"Mount Wilson Observatory",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Mount_Wilson_Observatory",
+"Commons"
+]
+],
+"herschel40": [
+[
+"Wikidata record Q3661135",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3661135",
+"Wikidata"
+],
+[
+"40-foot telescope",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:40-foot_telescope",
+"Commons"
+]
+],
+"parkes": [
+[
+"Wikidata record Q148044",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q148044",
+"Wikidata"
+],
+[
+"Parkes Observatory",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Parkes_Observatory",
+"Commons"
+]
+],
+"effelsberg": [
+[
+"Wikidata record Q705139",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q705139",
+"Wikidata"
+],
+[
+"Radiotelescope Effelsberg",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Radiotelescope_Effelsberg",
+"Commons"
+]
+],
+"gtc": [
+[
+"Wikidata record Q59973",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q59973",
+"Wikidata"
+],
+[
+"Gran Telescopio Canarias",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Gran_Telescopio_Canarias",
+"Commons"
+]
+],
+"maragheh": [
+[
+"Wikidata record Q2461462",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2461462",
+"Wikidata"
+],
+[
+"Maragheh Observatory",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Maragheh_Observatory",
+"Commons"
+]
+],
+"ulughbeg": [
+[
+"Wikidata record Q608580",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q608580",
+"Wikidata"
+],
+[
+"Ulugh Beg Observatory",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Ulugh_Beg_Observatory",
+"Commons"
+]
+],
+"jantarmantar": [
+[
+"Wikidata record Q508634",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q508634",
+"Wikidata"
+],
+[
+"Jantar Mantar (Jaipur)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Jantar_Mantar_%28Jaipur%29",
+"Commons"
+]
+],
+"royalinstitution": [
+[
+"Wikidata record Q2171086",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2171086",
+"Wikidata"
+],
+[
+"Royal Institution",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Royal_Institution",
+"Commons"
+]
+],
+"radlab": [
+[
+"Wikidata record Q4354699",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4354699",
+"Wikidata"
+],
+[
+"MIT Radiation Laboratory",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:MIT_Radiation_Laboratory",
+"Commons"
+]
+],
+"jpl": [
+[
+"Wikidata record Q189325",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q189325",
+"Wikidata"
+],
+[
+"Jet Propulsion Laboratory",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Jet_Propulsion_Laboratory",
+"Commons"
+]
+],
+"skunkworks": [
+[
+"Wikidata record Q11083177",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11083177",
+"Wikidata"
+],
+[
+"Skunk Works",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Skunk_Works",
+"Commons"
+]
+],
+"peenemunde": [
+[
+"Wikidata record Q897509",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q897509",
+"Wikidata"
+]
+],
+"slac": [
+[
+"Wikidata record Q915217",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q915217",
+"Wikidata"
+],
+[
+"SLAC National Accelerator Laboratory",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:SLAC_National_Accelerator_Laboratory",
+"Commons"
+]
+],
+"sps": [
+[
+"Wikidata record Q547784",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q547784",
+"Wikidata"
+],
+[
+"Super Proton Synchrotron",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Super_Proton_Synchrotron",
+"Commons"
+]
+],
+"lep": [
+[
+"Wikidata record Q659029",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q659029",
+"Wikidata"
+],
+[
+"Large Electron–Positron Collider",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Large_Electron%E2%80%93Positron_Collider",
+"Commons"
+]
+],
+"gargamelle": [
+[
+"Wikidata record Q675005",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q675005",
+"Wikidata"
+],
+[
+"Gargamelle Bubble Chamber",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Gargamelle_Bubble_Chamber",
+"Commons"
+]
+],
+"bevatron": [
+[
+"Wikidata record Q851574",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q851574",
+"Wikidata"
+],
+[
+"Bevatron",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Bevatron",
+"Commons"
+]
+],
+"brookhaven": [
+[
+"Wikidata record Q585777",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q585777",
+"Wikidata"
+],
+[
+"Brookhaven National Laboratory",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Brookhaven_National_Laboratory",
+"Commons"
+]
+],
+"cosmotron": [
+[
+"Wikidata record Q304428",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q304428",
+"Wikidata"
+],
+[
+"Cosmotron",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Cosmotron",
+"Commons"
+]
+],
+"pulsar": [
+[
+"Wikidata record Q7259615",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7259615",
+"Wikidata"
+],
+[
+"Pulsar (watch)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Pulsar_%28watch%29",
+"Commons"
+]
+],
+"swatch": [
+[
+"Wikidata record Q573422",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q573422",
+"Wikidata"
+],
+[
+"Swatch",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Swatch",
+"Commons"
+]
+],
+"casiof91w": [
+[
+"Wikidata record Q602536",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q602536",
+"Wikidata"
+],
+[
+"Casio F-91W",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Casio_F-91W",
+"Commons"
+]
+],
+"z4": [
+[
+"Wikidata record Q230825",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q230825",
+"Wikidata"
+],
+[
+"Zuse Z4",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Zuse_Z4",
+"Commons"
+]
+],
+"tx0": [
+[
+"Wikidata record Q521408",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q521408",
+"Wikidata"
+]
+],
+"ibm650": [
+[
+"Wikidata record Q628643",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q628643",
+"Wikidata"
+],
+[
+"IBM 650",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:IBM_650",
+"Commons"
+]
+],
+"pilotace": [
+[
+"Wikidata record Q937690",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q937690",
+"Wikidata"
+],
+[
+"Pilot ACE",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Pilot_ACE",
+"Commons"
+]
+],
+"csirac": [
+[
+"Wikidata record Q2590905",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2590905",
+"Wikidata"
+]
+],
+"connectionmachine": [
+[
+"Wikidata record Q1126252",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1126252",
+"Wikidata"
+]
+],
+"lunarrover": [
+[
+"Wikidata record Q275816",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q275816",
+"Wikidata"
+],
+[
+"Lunar Roving Vehicles",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Lunar_Roving_Vehicles",
+"Commons"
+]
+],
+"columbia": [
+[
+"Wikidata record Q54383",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q54383",
+"Wikidata"
+],
+[
+"Space Shuttle Columbia",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Space_Shuttle_Columbia",
+"Commons"
+]
+],
+"viewfromwindow": [
+[
+"Wikidata record Q616159",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q616159",
+"Wikidata"
+],
+[
+"Point de vue du Gras",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Point_de_vue_du_Gras",
+"Commons"
+]
+],
+"daguerreboulevard": [
+[
+"Wikidata record Q848570",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q848570",
+"Wikidata"
+],
+[
+"Boulevard du Temple by Louis Daguerre",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Boulevard_du_Temple_by_Louis_Daguerre",
+"Commons"
+]
+],
+"jazzsinger": [
+[
+"Wikidata record Q465087",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q465087",
+"Wikidata"
+],
+[
+"The Jazz Singer (1927 film)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:The_Jazz_Singer_%281927_film%29",
+"Commons"
+]
+],
+"steamboatwillie": [
+[
+"Wikidata record Q816038",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q816038",
+"Wikidata"
+],
+[
+"Steamboat Willie",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Steamboat_Willie",
+"Commons"
+]
+],
+"photo51": [
+[
+"Wikidata record Q901530",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q901530",
+"Wikidata"
+],
+[
+"Photo 51",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Photo_51",
+"Commons"
+]
+],
+"earthrise": [
+[
+"Wikidata record Q843864",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q843864",
+"Wikidata"
+],
+[
+"Earthrise",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Earthrise",
+"Commons"
+]
+],
+"palebluedot": [
+[
+"Wikidata record Q474472",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q474472",
+"Wikidata"
+],
+[
+"Pale Blue Dot",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Pale_Blue_Dot",
+"Commons"
+]
+],
+"pasteurinst": [
+[
+"Wikidata record Q391083",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q391083",
+"Wikidata"
+]
+],
+"harpersferry": [
+[
+"Wikidata record Q1586032",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1586032",
+"Wikidata"
+]
+],
+"trainarrival": [
+[
+"Wikidata record Q761952",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q761952",
+"Wikidata"
+],
+[
+"L'Arrivée d'un train en gare de La Ciotat",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:L%27Arriv%C3%A9e_d%27un_train_en_gare_de_La_Ciotat",
+"Commons"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

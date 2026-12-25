@@ -17038,5 +17038,802 @@
    "page": "https://commons.wikimedia.org/wiki/File:Steinway_%26_Sons_concert_grand_piano%2C_model_D-274%2C_manufactured_at_Steinway%27s_factory_in_Hamburg%2C_Germany.png",
    "file": "steinway.jpg"
   }
+ ],
+ "lick": [
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "The great refracting telescope at Lick Observatory.",
+   "date": "6 November 2007",
+   "author": "myyorgda",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Lick_Observatory_Refractor.jpg",
+   "file": "lick.jpg"
+  }
+ ],
+ "pulkovo": [
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "Pulkovo Observatory in 1839, a lithograph.",
+   "date": "1839",
+   "author": "Б. Ловернь",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Pulkovo_1839.jpg",
+   "file": "pulkovo.jpg"
+  },
+  {
+   "w": 960,
+   "h": 427,
+   "caption": "The later 26-inch refractor at Pulkovo.",
+   "date": "8 July 2008",
+   "author": "Vladimir Ivanov",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Pulkovo_refractor.jpg",
+   "file": "pulkovo-2.jpg"
+  }
+ ],
+ "hooker": [
+  {
+   "w": 613,
+   "h": 1000,
+   "caption": "The 100-inch Hooker Telescope at Mount Wilson.",
+   "date": "31 October 2005",
+   "author": "Ken Spencer",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:100_inch_Hooker_Telescope_900_px.jpg",
+   "file": "hooker.jpg"
+  }
+ ],
+ "herschel40": [
+  {
+   "w": 667,
+   "h": 1000,
+   "caption": "The surviving section of the 40-foot telescope's tube.",
+   "date": "11 July 2009",
+   "author": "Mike Peel",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Remaining_section_of_the_40ft_telescope.jpg",
+   "file": "herschel40.jpg"
+  }
+ ],
+ "parkes": [
+  {
+   "w": 925,
+   "h": 1000,
+   "caption": "The Parkes Radio Telescope, seen from the visitors' area.",
+   "date": "27 February 2009",
+   "author": "Diceman Stephen West",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Parkes_Radio_Telescope_09.jpg",
+   "file": "parkes.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Celebrations at Parkes for the 40th anniversary of the Moon landing.",
+   "date": "19 July 2009",
+   "author": "Gronk Oz",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Parkes_Dish_Astronaut_2009_07_19.jpg",
+   "file": "parkes-2.jpg"
+  }
+ ],
+ "effelsberg": [
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "The Effelsberg 100-metre Radio Telescope.",
+   "date": "25 April 2021",
+   "author": "Raimond Spekking",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Radioteleskop_Effelsberg-0197.jpg",
+   "file": "effelsberg.jpg"
+  }
+ ],
+ "gtc": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The Gran Telescopio Canarias on La Palma.",
+   "date": "",
+   "author": "Pachango",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Grantelescopio.jpg",
+   "file": "gtc.jpg"
+  }
+ ],
+ "maragheh": [
+  {
+   "w": 960,
+   "h": 528,
+   "caption": "The protective dome over the observatory site at Maragheh today.",
+   "date": "11 September 2022",
+   "author": "Rəcəb Yaxşı",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mara%C4%9Fa_r%C9%99s%C9%99dxanas%C4%B1_%281%29.jpg",
+   "file": "maragheh.jpg"
+  }
+ ],
+ "ulughbeg": [
+  {
+   "w": 960,
+   "h": 293,
+   "caption": "The observatory site in Samarkand today.",
+   "date": "8 September 2025",
+   "author": "Petar Milošević",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B1%D1%81%D0%B5%D1%80%D0%B2%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D1%8F_%D0%A3%D0%BB%D1%83%D0%B3%D0%B1%D0%B5%D0%BA%D0%B0%2C_%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%BA%D0%B0%D0%BD%D0%B4_%28Ulugh_Beg_Observatory%2C_Samarkand%29.jpg",
+   "file": "ulughbeg.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A model of the observatory, in a museum in Uzbekistan.",
+   "date": "18 April 2025",
+   "author": "Victoria",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:A_model_of_Ulug_Beg_obsrvatory_in_the_Uzbek_National_Muzeum.jpg",
+   "file": "ulughbeg-2.jpg"
+  }
+ ],
+ "jantarmantar": [
+  {
+   "w": 960,
+   "h": 604,
+   "caption": "Jantar Mantar seen from its observation platform.",
+   "date": "26 December 2002",
+   "author": "Knowledge Seeker",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Jantar_Mantar_at_Jaipur.jpg",
+   "file": "jantarmantar.jpg"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The Brihat Samrat Yantra, the world's largest sundial.",
+   "date": "10 December 2012",
+   "author": "Arian Zwegers",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Jaipur%2C_Jantar_Mantar%2C_Brihat_Samrat_Yantra_%289713595658%29.jpg",
+   "file": "jantarmantar-2.jpg"
+  }
+ ],
+ "royalinstitution": [
+  {
+   "w": 960,
+   "h": 636,
+   "caption": "The Royal Institution, painted by Thomas Hosmer Shepherd around 1838.",
+   "date": "about 1838",
+   "author": "Thomas Hosmer Shepherd",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Royal_Institution_Shepherd_TH.jpg",
+   "file": "royalinstitution.jpg"
+  },
+  {
+   "w": 960,
+   "h": 542,
+   "caption": "A Friday evening lecture at the Royal Institution, painted by Henry Jamyn Brooks in 1904.",
+   "date": "1904",
+   "author": "Henry Jamyn Brooks",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Henry_Jamyn_Brooks_-_A_Friday_Evening_Discourse_at_the_Royal_Institution%3B_Sir_James_Dewar_on_Liquid_Hydrogen%2C_1904.jpg",
+   "file": "royalinstitution-2.jpg"
+  }
+ ],
+ "radlab": [
+  {
+   "w": 960,
+   "h": 734,
+   "caption": "A technician at work in the Radiation Laboratory, July 1945.",
+   "date": "July 1945",
+   "author": "MIT Radiation Laboratory",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:MIT_Radiation_Laboratory_magnetron_tests_RL-35-193.jpg",
+   "file": "radlab.jpg"
+  }
+ ],
+ "jpl": [
+  {
+   "w": 960,
+   "h": 751,
+   "caption": "The Jet Propulsion Laboratory around 1961.",
+   "date": "about 1961",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Site_du_JPL_en_Californie.jpg",
+   "file": "jpl.jpg"
+  },
+  {
+   "w": 960,
+   "h": 618,
+   "caption": "Theodore von Kármán sketching on an aeroplane wing for the team working on jet-assisted take-off.",
+   "date": "about 1940",
+   "author": "NASA JPL",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Von_Karman_and_JATO_Team_-_GPN-2000-001652_%28cropped%29.jpg",
+   "file": "jpl-2.jpg"
+  }
+ ],
+ "skunkworks": [
+  {
+   "w": 960,
+   "h": 762,
+   "caption": "SR-71 aircraft being built at the Skunk Works.",
+   "date": "1965",
+   "author": "CIA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:SR71_factoryfloor_SkunkWorks.jpg",
+   "file": "skunkworks.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The entrance of the later Skunk Works in Palmdale, California.",
+   "date": "25 June 2004",
+   "author": "Alan Radecki",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:F117-palmdale-040625-01.jpg",
+   "file": "skunkworks-2.jpg"
+  }
+ ],
+ "peenemunde": [
+  {
+   "w": 960,
+   "h": 680,
+   "caption": "A Royal Air Force reconnaissance photograph of the test stands at Peenemünde.",
+   "date": "12 June 1943",
+   "author": "Flight Lieutenant R. A. Lenton, Royal Air Force",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Peenemunde_test_stand_VII.jpg",
+   "file": "peenemunde.jpg"
+  },
+  {
+   "w": 960,
+   "h": 536,
+   "caption": "A museum model of a V-2 launch pad at Peenemünde.",
+   "date": "23 February 2011",
+   "author": "Tungsten",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:PenemundeMiniatureDM.jpg",
+   "file": "peenemunde-2.jpg"
+  }
+ ],
+ "slac": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "The accelerator from the air, a long straight line across the landscape.",
+   "date": "1 September 2015",
+   "author": "Dicklyon",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:SLAC_aerial.jpg",
+   "file": "slac.jpg"
+  },
+  {
+   "w": 960,
+   "h": 634,
+   "caption": "Inside the tunnel of the linear accelerator.",
+   "date": "",
+   "author": "Brad Plummer",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:SLAC_tunnel_2.jpg",
+   "file": "slac-2.jpg"
+  }
+ ],
+ "sps": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A beamline fed by the Super Proton Synchrotron.",
+   "date": "19 August 2010",
+   "author": "Gillis",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Beamfeedingams.JPG",
+   "file": "sps.jpg"
+  }
+ ],
+ "lep": [
+  {
+   "w": 960,
+   "h": 434,
+   "caption": "A section of LEP's beam tube.",
+   "date": "September 2016",
+   "author": "Geni",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:LEP_Particle_beam_tube.JPG",
+   "file": "lep.jpg"
+  },
+  {
+   "w": 960,
+   "h": 858,
+   "caption": "One of LEP's 128 radio-frequency cavities, on display.",
+   "date": "30 June 2018",
+   "author": "Rama",
+   "licence": "CC BY-SA 3.0 fr",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/fr/",
+   "page": "https://commons.wikimedia.org/wiki/File:Radio_frequency_cavity-IMG_5781-white_%28cropped%29.jpg",
+   "file": "lep-2.jpg"
+  }
+ ],
+ "gargamelle": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "Gargamelle in the West Hall at CERN.",
+   "date": "1 February 1977",
+   "author": "CERN",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:View_of_Gargamelle_in_the_West_Hall.jpg",
+   "file": "gargamelle.jpg"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The Gargamelle chamber, now on display outdoors.",
+   "date": "",
+   "author": "Wiso",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Gargamelle.jpg",
+   "file": "gargamelle-2.jpg"
+  }
+ ],
+ "bevatron": [
+  {
+   "w": 960,
+   "h": 741,
+   "caption": "Ernest Lawrence, William Brobeck, Harold Fidler and Donald Cooksey with a model of the Bevatron.",
+   "date": "22 November 1950",
+   "author": "Lawrence Berkeley National Laboratory",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Dr._Donald_Cooksey%2C_Dr._Harold_Fidler%2C_Professor_Ernest_Orlando_Lawrence%2C_William_Brobeck%2C_and_Professor_Robert_Thornton_overlooking_model_of_Bevatron.jpg",
+   "file": "bevatron.jpg"
+  }
+ ],
+ "brookhaven": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Brookhaven from the air, with the domed High Flux Beam Reactor.",
+   "date": "",
+   "author": "ENERGY.GOV",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:High_Flux_Beam_Reactor_-_Brookhaven_%287494424838%29.jpg",
+   "file": "brookhaven.jpg"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A later light source at Brookhaven, the NSLS-II.",
+   "date": "22 July 2012",
+   "author": "Mcginley1",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:National_Synchrotron_Light_Source_II.jpg",
+   "file": "brookhaven-2.jpg"
+  }
+ ],
+ "cosmotron": [
+  {
+   "w": 960,
+   "h": 667,
+   "caption": "The Cosmotron, seen from its main control console.",
+   "date": "",
+   "author": "ENERGY.GOV",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:HD.6B.438_%2811969997484%29.jpg",
+   "file": "cosmotron.jpg"
+  },
+  {
+   "w": 960,
+   "h": 487,
+   "caption": "A line drawing of the Cosmotron.",
+   "date": "",
+   "author": "Pearson Scott Foresman",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Cosmotron_%28PSF%29.png",
+   "file": "cosmotron-2.jpg"
+  }
+ ],
+ "pulsar": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A Pulsar P4, a later model from about 1975.",
+   "date": "about 1975",
+   "author": "Jonathan Mauer",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Pulsar_P4_Time_Computer_3215-2_LED_display_watch_circa_1975.png",
+   "file": "pulsar.jpg"
+  },
+  {
+   "w": 960,
+   "h": 810,
+   "caption": "A Pulsar Touch/Command watch from about 1976.",
+   "date": "about 1976",
+   "author": "Alison Cassidy",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:PulsarLED.jpg",
+   "file": "pulsar-2.jpg"
+  }
+ ],
+ "swatch": [
+  {
+   "w": 666,
+   "h": 1000,
+   "caption": "A later model, the Swatch Autoquarz of 1998.",
+   "date": "1998",
+   "author": "Dnalor 01",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Swatch_Swiss_Autoquarz%2C_1998.jpg",
+   "file": "swatch.jpg"
+  }
+ ],
+ "casiof91w": [
+  {
+   "w": 678,
+   "h": 1000,
+   "caption": "A Casio F-91W.",
+   "date": "20 September 2013",
+   "author": "Ashley Pomeroy",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Casio_F-91W_5051.jpg",
+   "file": "casiof91w.jpg"
+  },
+  {
+   "w": 960,
+   "h": 884,
+   "caption": "The watch's display spelling out its maker's name.",
+   "date": "16 January 2010",
+   "author": "04jtb",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Casio_F-91_Module_593_Displaying_CASIo.jpg",
+   "file": "casiof91w-2.jpg"
+  }
+ ],
+ "z4": [
+  {
+   "w": 960,
+   "h": 733,
+   "caption": "The Zuse Z4 in the Deutsches Museum, Munich.",
+   "date": "",
+   "author": "Clemens Pfeiffer",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Zuse-Z4-Totale_deutsches-museum_b.jpg",
+   "file": "z4.jpg"
+  }
+ ],
+ "tx0": [
+  {
+   "w": 960,
+   "h": 565,
+   "caption": "The surface-barrier transistors used in the TX-0.",
+   "date": "5 May 2013",
+   "author": "Historianbuff",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:MIT_TX-0_computer_Philco_surface-barrier_transistors.JPG",
+   "file": "tx0.jpg"
+  }
+ ],
+ "ibm650": [
+  {
+   "w": 960,
+   "h": 613,
+   "caption": "Part of \"EMMA\", the first IBM 650 in Norway.",
+   "date": "14 December 2008",
+   "author": "Mahlum",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:IBM_650_EMMA.jpg",
+   "file": "ibm650.jpg"
+  },
+  {
+   "w": 960,
+   "h": 796,
+   "caption": "An IBM 650 at Texas A&M University, opened up.",
+   "date": "probably 1950s",
+   "author": "Cushing Memorial Library and Archives, Texas A&M",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:IBM_650_with_front_open.jpg",
+   "file": "ibm650-2.jpg"
+  }
+ ],
+ "pilotace": [
+  {
+   "w": 727,
+   "h": 1000,
+   "caption": "Punched cards for the Pilot ACE.",
+   "date": "",
+   "author": "Science Museum London / Science and Society Picture Library",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Punch_cards_in_tray_for_Pilot_ACE_computer_built_at_the_National_Physical_Laboratory_c._1950_%289672239226%29.jpg",
+   "file": "pilotace.jpg"
+  }
+ ],
+ "csirac": [
+  {
+   "w": 960,
+   "h": 405,
+   "caption": "CSIRAC on display in Melbourne.",
+   "date": "12 August 2008",
+   "author": "jjron",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:CSIRAC-Pano%2C-Melb.-Museum%2C-12.8.2008.jpg",
+   "file": "csirac.jpg"
+  }
+ ],
+ "lunarrover": [
+  {
+   "w": 960,
+   "h": 635,
+   "caption": "The rover on the Moon during Apollo 15.",
+   "date": "1 August 1971",
+   "author": "NASA/Dave Scott",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Apollo15LunarRover.jpg",
+   "file": "lunarrover.jpg"
+  },
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A close view of the rover on Apollo 17.",
+   "date": "12 December 1972",
+   "author": "NASA/Eugene A. Cernan",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:AS17-137-20979.jpg",
+   "file": "lunarrover-2.jpg"
+  }
+ ],
+ "columbia": [
+  {
+   "w": 960,
+   "h": 576,
+   "caption": "Columbia landing at the Kennedy Space Center.",
+   "date": "18 March 1994",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Space_Shuttle_Columbia_lands_following_STS-62_on_18_March_1994._%28cropped%29.jpg",
+   "file": "columbia.jpg"
+  },
+  {
+   "w": 800,
+   "h": 1000,
+   "caption": "Columbia arriving in the Orbiter Processing Facility.",
+   "date": "",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:566175main_columbia-opf.jpg",
+   "file": "columbia-2.jpg"
+  }
+ ],
+ "viewfromwindow": [
+  {
+   "w": 960,
+   "h": 807,
+   "caption": "The original pewter plate.",
+   "date": "1827",
+   "author": "Nicéphore Niépce",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Untitled_%28point_de_vue%29%2C_Ni%C3%A9pce_1827_%E2%80%94_HRC_2020_%28cropped%29.jpg",
+   "file": "viewfromwindow.jpg"
+  },
+  {
+   "w": 960,
+   "h": 667,
+   "caption": "The enhanced version of the image.",
+   "date": "1827",
+   "author": "Joseph Nicéphore Niépce",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:View_from_the_Window_at_Le_Gras%2C_Joseph_Nic%C3%A9phore_Ni%C3%A9pce.jpg",
+   "file": "viewfromwindow-2.jpg"
+  }
+ ],
+ "daguerreboulevard": [
+  {
+   "w": 960,
+   "h": 690,
+   "caption": "The Boulevard du Temple, by Louis Daguerre.",
+   "date": "1838",
+   "author": "Louis Daguerre",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Boulevard_du_Temple_by_Daguerre.jpg",
+   "file": "daguerreboulevard.jpg"
+  },
+  {
+   "w": 738,
+   "h": 1000,
+   "caption": "Detail: the man who stood still long enough to be recorded.",
+   "date": "1838",
+   "author": "Louis Daguerre",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Daguerre_2.jpg",
+   "file": "daguerreboulevard-2.jpg"
+  }
+ ],
+ "steamboatwillie": [
+  {
+   "w": 685,
+   "h": 1000,
+   "caption": "The original poster.",
+   "date": "18 November 1928",
+   "author": "Walt Disney",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Steamboat_Willie_1928_Poster.png",
+   "file": "steamboatwillie.jpg"
+  }
+ ],
+ "photo51": [
+  {
+   "w": 960,
+   "h": 408,
+   "caption": "A drawing explaining how Photo 51 recorded the double helix; it is not the photograph itself.",
+   "date": "27 April 2023",
+   "author": "Emily Willoughby",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:60251254_photo-51-print-qp867-a4_2.jpg",
+   "file": "photo51.jpg"
+  }
+ ],
+ "earthrise": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "Earthrise, by William Anders.",
+   "date": "24 December 1968",
+   "author": "NASA/Bill Anders",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg",
+   "file": "earthrise.jpg"
+  }
+ ],
+ "palebluedot": [
+  {
+   "w": 738,
+   "h": 1000,
+   "caption": "The Pale Blue Dot: Earth is the speck in the band of light on the right.",
+   "date": "14 February 1990",
+   "author": "NASA/JPL, Voyager 1",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Pale_Blue_Dot.png",
+   "file": "palebluedot.jpg"
+  },
+  {
+   "w": 960,
+   "h": 704,
+   "caption": "Where Voyager 1 and the planets were on the day.",
+   "date": "20 February 2018",
+   "author": "Joe Haythornthwaite and Tom Ruen",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Voyager_1_-_14_February_1990.png",
+   "file": "palebluedot-2.jpg"
+  }
+ ],
+ "pasteurinst": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The Pasteur Institute in Paris.",
+   "date": "20 August 2006",
+   "author": "Luca Borghi",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Institut_Pasteur%2C_Paris_1.jpg",
+   "file": "pasteurinst.jpg"
+  },
+  {
+   "w": 960,
+   "h": 610,
+   "caption": "The teaching room at the institute, on a postcard from about 1920.",
+   "date": "about 1920",
+   "author": "Lévy et Neurdein réunis",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Postcard_-_Institut_Pasteur_-_Salle_des_Cours_2000_001_085_g158bh40z.tiff",
+   "file": "pasteurinst-2.jpg"
+  }
+ ],
+ "harpersferry": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Armoury machines on display at Harpers Ferry National Historical Park.",
+   "date": "30 July 2011",
+   "author": "Billy Hathorn",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Armory_at_Harpers_Ferry%2C_WV_IMG_4683.JPG",
+   "file": "harpersferry.jpg"
+  },
+  {
+   "w": 960,
+   "h": 688,
+   "caption": "The burning of the arsenal at Harpers Ferry on 18 April 1861, drawn by D. H. Strother.",
+   "date": "1861",
+   "author": "David Hunter Strother",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:The_burning_of_the_United_States_arsenal_at_Harper%27s_Ferry%2C_10_P.M._April_18%2C_1861%2C_sketched_by_D._H._Strother.jpg",
+   "file": "harpersferry-2.jpg"
+  }
+ ],
+ "trainarrival": [
+  {
+   "w": 960,
+   "h": 632,
+   "caption": "A frame from the film.",
+   "date": "",
+   "author": "Auguste and Louis Lumière",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:L%27Arriv%C3%A9e_d%27un_train_en_gare_de_La_Ciotat.jpg",
+   "file": "trainarrival.jpg"
+  },
+  {
+   "w": 723,
+   "h": 1000,
+   "caption": "Henri Brispot's poster for the Lumière Cinématographe.",
+   "date": "1895",
+   "author": "Henri Brispot",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Cinematograph_Lumiere_advertisement_1895.jpg",
+   "file": "trainarrival-2.jpg"
+  }
  ]
 }
