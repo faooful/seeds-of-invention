@@ -23154,5 +23154,1677 @@ window.PHOTOS={
 "page": "https://commons.wikimedia.org/wiki/File:New_Shepard_booster_at_Oshkosh_Airventure_2017_03_%2836103651636%29.jpg",
 "file": "newshepard.jpg"
 }
+],
+"score": [
+{
+"w": 738,
+"h": 1000,
+"caption": "The Atlas rocket being made ready to launch SCORE.",
+"date": "1958",
+"author": "U.S. Air Force",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Atlas-B_with_Score_payload.jpg",
+"file": "score.jpg"
+},
+{
+"w": 810,
+"h": 1000,
+"caption": "SCORE's rocket on the pad on launch day.",
+"date": "18 December 1958",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Score_atlas_rocket.jpg",
+"file": "score-2.jpg"
+}
+],
+"apollo12": [
+{
+"w": 960,
+"h": 841,
+"caption": "Pete Conrad beside Surveyor 3 on the Moon, with the lunar module behind.",
+"date": "20 November 1969",
+"author": "NASA, Alan L. Bean",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Surveyor_3-Apollo_12.jpg",
+"file": "apollo12.jpg"
+},
+{
+"w": 960,
+"h": 643,
+"caption": "Pete Conrad and Alan Bean in training.",
+"date": "22 October 1969",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Astronauts_Pete_Conrad_%28on_left%29_and_Alan_Bean_are_shown_in_the_Apollo_Lunar_Module_Mission_Simulator.jpg",
+"file": "apollo12-2.jpg"
+}
+],
+"apollo15": [
+{
+"w": 960,
+"h": 960,
+"caption": "James Irwin salutes beside the lunar module and the rover.",
+"date": "2 August 1971",
+"author": "NASA Johnson Space Center Restored by Bammesk",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:AS15-88-11866_-_Apollo_15_flag%2C_rover%2C_LM%2C_Irwin_-_restoration1.jpg",
+"file": "apollo15.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "James Irwin and the first lunar rover.",
+"date": "31 July 1971",
+"author": "NASA/David Scott",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Apollo_15_Lunar_Rover_and_Irwin.jpg",
+"file": "apollo15-2.jpg"
+}
+],
+"apollo17": [
+{
+"w": 960,
+"h": 913,
+"caption": "Gene Cernan on the Moon, photographed by Harrison Schmitt.",
+"date": "13 December 1972",
+"author": "Harrison Schmitt / Apollo 17",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Eugene_Cernan_at_the_LM%2C_Apollo_17%2C_AS17-134-20378.jpg",
+"file": "apollo17.jpg"
+},
+{
+"w": 669,
+"h": 1000,
+"caption": "Gene Cernan learning about rocks in Sudbury, Canada.",
+"date": "May 1972",
+"author": "National Aeronautics and Space Administration",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Apollo_17_-_Gene_Cernan_training_in_Sudbury.jpg",
+"file": "apollo17-2.jpg"
+}
+],
+"gemini4": [
+{
+"w": 960,
+"h": 964,
+"caption": "Ed White floating outside, photographed by James McDivitt.",
+"date": "3 June 1965",
+"author": "James McDivitt",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ed_White_First_American_Spacewalker_-_GPN-2000-001180.jpg",
+"file": "gemini4.jpg"
+},
+{
+"w": 781,
+"h": 1000,
+"caption": "The launch of Gemini 4.",
+"date": "3 June 1965",
+"author": "NASA/KSC",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:GT-4_Launch_-_GPN-2000-001015.jpg",
+"file": "gemini4-2.jpg"
+}
+],
+"voskhod1": [
+{
+"w": 960,
+"h": 540,
+"caption": "The Voskhod 1 capsule on show at the Science Museum, London.",
+"date": "March 2016",
+"author": "Andrew Gray",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Voskhod_1_capsule_on_display%2C_2016.jpg",
+"file": "voskhod1.jpg"
+}
+],
+"vostok6": [
+{
+"w": 960,
+"h": 540,
+"caption": "The Vostok 6 capsule on show at the Science Museum, London.",
+"date": "March 2016",
+"author": "Andrew Gray",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Vostok_6_capsule_on_display%2C_2016.jpg",
+"file": "vostok6.jpg"
+},
+{
+"w": 960,
+"h": 969,
+"caption": "Valentina Tereshkova, who flew in Vostok 6.",
+"date": "1969",
+"author": "Alexander Mokletsov / Александр Моклецов",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:RIAN_archive_612748_Valentina_Tereshkova.jpg",
+"file": "vostok6-2.jpg"
+}
+],
+"soyuz11": [
+{
+"w": 960,
+"h": 683,
+"caption": "A Soviet stamp in memory of the crew.",
+"date": "20 October 1971",
+"author": "USSR Post",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1971_CPA_4060_stamp_%28Cosmonauts_Georgy_Dobrovolsky%2C_Vladislav_Volkov_and_Viktor_Patsayev%29.png",
+"file": "soyuz11.jpg"
+}
+],
+"starliner": [
+{
+"w": 960,
+"h": 663,
+"caption": "Starliner nearing the space station on its second test flight.",
+"date": "20 May 2022",
+"author": "NASA, Johnson Space Center",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Boeing%27s_Starliner_crew_ship_approaches_the_space_station_%28iss067e066735%29_%28cropped%29.jpg",
+"file": "starliner.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "Two halves of a Starliner being joined.",
+"date": "19 June 2018",
+"author": "NASA Kennedy from United States",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:KSC-20180619-PH_BOE01_0004_%2841276984680%29.jpg",
+"file": "starliner-2.jpg"
+}
+],
+"x37": [
+{
+"w": 463,
+"h": 1000,
+"caption": "An X-37B after its sixth mission.",
+"date": "12 November 2022",
+"author": "U.S. Space Force/Staff Sgt. Adam Shanks",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:X-37B_concludes_mission_%28221111-F-XX000-0004%29.jpg",
+"file": "x37.jpg"
+},
+{
+"w": 960,
+"h": 621,
+"caption": "An X-37B on the runway after its fourth mission.",
+"date": "7 May 2017",
+"author": "U.S. Air Force",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:X-37B_OTV4_landed_at_Kennedy_Space_Center_%28170507-O-FH989-001%29.jpg",
+"file": "x37-2.jpg"
+}
+],
+"atv": [
+{
+"w": 960,
+"h": 723,
+"caption": "The second ATV, Johannes Kepler, near the space station.",
+"date": "24 February 2011",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:View_of_ATV-2_-_cropped_and_rotated.jpg",
+"file": "atv.jpg"
+},
+{
+"w": 960,
+"h": 637,
+"caption": "Astronauts inside the first ATV with an original Jules Verne manuscript.",
+"date": "7 July 2008",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Crew_in_ATV_with_Jules_Verne_manuscript.jpg",
+"file": "atv-2.jpg"
+}
+],
+"htv": [
+{
+"w": 960,
+"h": 644,
+"caption": "The first HTV arriving at the space station.",
+"date": "17 September 2009",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Iss020e0413802_-_cropped.jpg",
+"file": "htv.jpg"
+},
+{
+"w": 664,
+"h": 1000,
+"caption": "The launch of the second HTV.",
+"date": "22 January 2011",
+"author": "Naritama (NARITA Masahiro)",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:H-IIB_F2_launching_HTV2.jpg",
+"file": "htv-2.jpg"
+}
+],
+"progress": [
+{
+"w": 960,
+"h": 640,
+"caption": "Progress 72 arriving at the space station.",
+"date": "4 April 2019",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Progress_spacecraft.jpg",
+"file": "progress.jpg"
+},
+{
+"w": 720,
+"h": 1000,
+"caption": "A Progress being launched from Baikonur.",
+"date": "21 June 2011",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Progress_M-11M_spacecraft_launches_2_cropped.jpg",
+"file": "progress-2.jpg"
+}
+],
+"quest": [
+{
+"w": 960,
+"h": 863,
+"caption": "The airlock on the side of the space station.",
+"date": "17 July 2009",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Quest_airlock_exterior_-_STS-127.jpg",
+"file": "quest.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "Christina Koch climbing out of the airlock.",
+"date": "29 March 2019",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:ISS-59_EVA-2_%28a%29_Christina_Koch_exits_the_Quest_airlock.jpg",
+"file": "quest-2.jpg"
+}
+],
+"cupola": [
+{
+"w": 960,
+"h": 640,
+"caption": "The Cupola from outside, with its shutters open.",
+"date": "12 August 2021",
+"author": "NASA Johnson Space Center",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Iss065e241659.jpg",
+"file": "cupola.jpg"
+},
+{
+"w": 960,
+"h": 638,
+"caption": "Tracy Caldwell Dyson looking at the Earth from the Cupola.",
+"date": "September 2010",
+"author": "NASA/Tracy Caldwell Dyson",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Tracy_Caldwell_Dyson_in_Cupola_ISS.jpg",
+"file": "cupola-2.jpg"
+}
+],
+"zarya": [
+{
+"w": 903,
+"h": 1000,
+"caption": "Zarya alone in orbit, seen from the Shuttle.",
+"date": "6 December 1998",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Zarya_from_STS-88.jpg",
+"file": "zarya.jpg"
+},
+{
+"w": 656,
+"h": 1000,
+"caption": "The launch of Zarya.",
+"date": "20 November 1998",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Proton-K-Zarya.jpg",
+"file": "zarya-2.jpg"
+}
+],
+"canadarm2": [
+{
+"w": 960,
+"h": 633,
+"caption": "Steve Robinson riding on the end of the arm.",
+"date": "3 August 2005",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:STS-114_Steve_Robinson_on_Canadarm2.jpg",
+"file": "canadarm2.jpg"
+},
+{
+"w": 960,
+"h": 638,
+"caption": "The arm holding Dextre, its robot helper.",
+"date": "3 February 2011",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:ISS-26_Canadarm2_and_Dextre_with_Flex_Hose_Rotary_Coupler.jpg",
+"file": "canadarm2-2.jpg"
+}
+],
+"titan2": [
+{
+"w": 800,
+"h": 1000,
+"caption": "A Titan II missile being launched in California.",
+"date": "1975",
+"author": "U.S. Air Force",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Titan_II_launch.jpg",
+"file": "titan2.jpg"
+},
+{
+"w": 776,
+"h": 1000,
+"caption": "A Titan II launching Gemini 11.",
+"date": "12 September 1966",
+"author": "NASA/KSC",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Gemini-Titan_11_Launch_-_GPN-2000-001020.jpg",
+"file": "titan2-2.jpg"
+}
+],
+"jupiterirbm": [
+{
+"w": 960,
+"h": 687,
+"caption": "A Jupiter missile with its ground equipment.",
+"date": "",
+"author": "U.S. government",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Jupiter_emplacement.jpg",
+"file": "jupiterirbm.jpg"
+},
+{
+"w": 786,
+"h": 1000,
+"caption": "The monkey Baker after returning from space.",
+"date": "28 May 1959",
+"author": "Army Ballistic Missile Agency",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Able_baker_01.jpg",
+"file": "jupiterirbm-2.jpg"
+}
+],
+"saturn1": [
+{
+"w": 320,
+"h": 1000,
+"caption": "The first launch of Saturn I.",
+"date": "27 October 1961",
+"author": "NASA Marshall Space Flight Center (NASA-MSFC)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:SA-1_launch.jpg",
+"file": "saturn1.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "A NASA drawing of the first stage.",
+"date": "1964",
+"author": "NASA/MSFC",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:S-I_rocket_stage_%289801761%29.jpg",
+"file": "saturn1-2.jpg"
+}
+],
+"saturn1b": [
+{
+"w": 800,
+"h": 1000,
+"caption": "The Saturn IB for Apollo–Soyuz on its launch pad.",
+"date": "2 July 1975",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:ASTP_Saturn_IB.jpg",
+"file": "saturn1b.jpg"
+},
+{
+"w": 960,
+"h": 730,
+"caption": "A NASA drawing of the first stage.",
+"date": "About 1968",
+"author": "NASA/MSFC",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Saturn_IB_1st_stage.jpg",
+"file": "saturn1b-2.jpg"
+}
+],
+"falcon1": [
+{
+"w": 960,
+"h": 720,
+"caption": "The fourth launch, the first to reach orbit.",
+"date": "September 2008",
+"author": "SpaceX",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Falcon_1_Flight_4_liftoff.jpg",
+"file": "falcon1.jpg"
+},
+{
+"w": 960,
+"h": 691,
+"caption": "A Falcon 1 lying in its factory.",
+"date": "",
+"author": "SpaceX",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:SpaceX_falcon_in_warehouse.jpg",
+"file": "falcon1-2.jpg"
+}
+],
+"raptor": [
+{
+"w": 562,
+"h": 1000,
+"caption": "A Raptor at SpaceX in Hawthorne, California.",
+"date": "21 May 2020",
+"author": "Brandon De Young",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:SpaceX_sea-level_Raptor_at_Hawthorne_-_2.jpg",
+"file": "raptor.jpg"
+},
+{
+"w": 960,
+"h": 714,
+"caption": "The older Merlin engine, left, and a Raptor.",
+"date": "21 May 2020",
+"author": "Brandon De Young",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:SpaceX_Merlin_and_sea-level_Raptor_at_Hawthorne.jpg",
+"file": "raptor-2.jpg"
+}
+],
+"rs25": [
+{
+"w": 800,
+"h": 1000,
+"caption": "An engine being fired on a test stand.",
+"date": "",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Shuttle_Main_Engine_Test_Firing.jpg",
+"file": "rs25.jpg"
+},
+{
+"w": 669,
+"h": 1000,
+"caption": "The engines of the Shuttle Columbia after a flight.",
+"date": "July 1999",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:SSME1.jpg",
+"file": "rs25-2.jpg"
+}
+],
+"rl10": [
+{
+"w": 749,
+"h": 1000,
+"caption": "An RL10 on show.",
+"date": "2016",
+"author": "Les Chatfield",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:RL-10_rocket_engine_%2830432256313%29.jpg",
+"file": "rl10.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A NASA chart of the engine.",
+"date": "About 1960",
+"author": "NASA/Marshall Space Flight Center",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:RL-10_rocket_engine.jpg",
+"file": "rl10-2.jpg"
+}
+],
+"vab": [
+{
+"w": 960,
+"h": 640,
+"caption": "The Space Launch System leaving the building.",
+"date": "17 March 2022",
+"author": "NASA/Kim Shiflett",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:VAB_and_SLS.jpg",
+"file": "vab.jpg"
+},
+{
+"w": 960,
+"h": 732,
+"caption": "The building under construction, with the launch control centre beside it.",
+"date": "5 January 1965",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:VABConstruction.jpg",
+"file": "vab-2.jpg"
+}
+],
+"baikonur": [
+{
+"w": 656,
+"h": 1000,
+"caption": "A Soyuz rocket leaving Baikonur.",
+"date": "18 October 2003",
+"author": "NASA/Bill Ingalls",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Soyuz_TMA-3_launch.jpg",
+"file": "baikonur.jpg"
+},
+{
+"w": 960,
+"h": 639,
+"caption": "Gagarin's Start at sunset.",
+"date": "October 2008",
+"author": "NASA/Bill Ingalls",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Baikonur_Cosmodrome_Soyuz_launch_pad.jpg",
+"file": "baikonur-2.jpg"
+}
+],
+"lc39a": [
+{
+"w": 789,
+"h": 1000,
+"caption": "The first Saturn V on the pad, the day before its launch.",
+"date": "8 November 1967",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Apollo_4_on_the_night_before_launch%2C_Kennedy_Space_Center%2C_Florida%2C_1967.jpg",
+"file": "lc39a.jpg"
+},
+{
+"w": 960,
+"h": 636,
+"caption": "The pad seen from a distance.",
+"date": "18 January 2026",
+"author": "Olga Ernst",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Launch_Complex_39A%2C_Kennedy_Space_Center.jpg",
+"file": "lc39a-2.jpg"
+}
+],
+"hp42": [
+{
+"w": 960,
+"h": 423,
+"caption": "An H.P.42 of Imperial Airways at Samakh, by the Sea of Galilee.",
+"date": "October 1931",
+"author": "American Colony (Jerusalem), Photo Department",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Handley_Page_HP42_%28cropped%29.jpg",
+"file": "hp42.jpg"
+},
+{
+"w": 960,
+"h": 579,
+"caption": "An H.P.42 on the ground, from an American airman's album.",
+"date": "",
+"author": "SDASM Archives",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:AL79-058_Handley_Page_H.P.42_G-AAXF_LeBourget_May32_%2814304630091%29.jpg",
+"file": "hp42-2.jpg"
+}
+],
+"typhoonhawker": [
+{
+"w": 960,
+"h": 685,
+"caption": "A Royal Air Force pilot with his Typhoon.",
+"date": "About 1943",
+"author": "Royal Air Force",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Hawker_Typhoon.jpg",
+"file": "typhoonhawker.jpg"
+},
+{
+"w": 960,
+"h": 508,
+"caption": "The first Typhoon, before its first flight.",
+"date": "1940",
+"author": "Hawker -Siddeley Aircraft, British Air Ministry",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Typhoon_prototype1.jpg",
+"file": "typhoonhawker-2.jpg"
+}
+],
+"tempest": [
+{
+"w": 960,
+"h": 700,
+"caption": "A Tempest on a test flight from Langley.",
+"date": "25 November 1944",
+"author": "Royal Air Force",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Hawker_Tempest_V_in_flight_Nov_1944.jpg",
+"file": "tempest.jpg"
+},
+{
+"w": 960,
+"h": 714,
+"caption": "A painting by Thomas Monnington of Tempests chasing a flying bomb.",
+"date": "1944",
+"author": "Thomas Monnington",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Tempests_Attacking_Flying-bombs_%281944%29_%28Art_IWM_ART_LD_4588%29.jpg",
+"file": "tempest-2.jpg"
+}
+],
+"vampire": [
+{
+"w": 960,
+"h": 686,
+"caption": "A later two-seat Vampire, in New Zealand colours.",
+"date": "17 January 2015",
+"author": "Pseudopanax",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:De_Havilland_DH115_Vampire_banking_with_the_sun_reflecting_off_its_silver_wings_%28cropped%29.jpg",
+"file": "vampire.jpg"
+},
+{
+"w": 960,
+"h": 638,
+"caption": "The first Vampire made in the factory.",
+"date": "1945",
+"author": "Michael Christie, Ministry of Aircraft Production official photographer",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:First_RAF_Vampire_F1_at_Boscombe_Down_1945.jpg",
+"file": "vampire-2.jpg"
+}
+],
+"p80": [
+{
+"w": 960,
+"h": 702,
+"caption": "A P-80 in flight.",
+"date": "About 1946",
+"author": "USAF",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:P80-1_300_%28cropped%29.jpg",
+"file": "p80.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The first P-80, nicknamed Lulu-Belle.",
+"date": "1940s",
+"author": "USAF",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Lulu-Belle_af.jpg",
+"file": "p80-2.jpg"
+}
+],
+"canberra": [
+{
+"w": 960,
+"h": 622,
+"caption": "A Canberra painted to look like the first one.",
+"date": "3 August 2005",
+"author": "SAC A K Benson",
+"licence": "OGL v1.0",
+"licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+"page": "https://commons.wikimedia.org/wiki/File:Canberra_T_4_MOD_45144929_%28cropped%29.jpg",
+"file": "canberra.jpg"
+},
+{
+"w": 960,
+"h": 540,
+"caption": "An early Canberra in flight.",
+"date": "",
+"author": "JohnnyOneSpeed",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:CanberraVX165.JPG",
+"file": "canberra-2.jpg"
+}
+],
+"b47": [
+{
+"w": 960,
+"h": 755,
+"caption": "A B-47 taking off with the help of small rockets.",
+"date": "15 April 1954",
+"author": "US Air Force",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Boeing_B-47B_rocket-assisted_take_off_on_April_15%2C_1954_061024-F-1234S-011.jpg",
+"file": "b47.jpg"
+},
+{
+"w": 960,
+"h": 619,
+"caption": "The first B-47, before its first flight.",
+"date": "1 December 1947",
+"author": "U.S. Air Force",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:XB47_on_runway.jpg",
+"file": "b47-2.jpg"
+}
+],
+"b1": [
+{
+"w": 960,
+"h": 756,
+"caption": "A B-1B with its wings swept back.",
+"date": "10 May 2019",
+"author": "USAF",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:B-1B_air_refueling.jpg",
+"file": "b1.jpg"
+},
+{
+"w": 960,
+"h": 528,
+"caption": "A B-1A, the first version.",
+"date": "",
+"author": "U.S. Air Force",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Rockwell_B-1A_1.jpg",
+"file": "b1-2.jpg"
+}
+],
+"x3": [
+{
+"w": 960,
+"h": 537,
+"caption": "The X-3 on the dry lake at Edwards Air Force Base.",
+"date": "1954",
+"author": "NACA/NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Douglas_X-3_NASA_E-1546.jpg",
+"file": "x3.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The X-3 in the National Museum of the United States Air Force.",
+"date": "9 July 2005",
+"author": "J Clear",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:X-3_NMUSAF.jpg",
+"file": "x3-2.jpg"
+}
+],
+"f104": [
+{
+"w": 960,
+"h": 632,
+"caption": "Two F-104s in flight.",
+"date": "About 1960",
+"author": "USAF",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Lockheed_F-104A-15-LO_060928-F-1234S-008.jpg",
+"file": "f104.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "A Starfighter flown by the Dutch air force.",
+"date": "14 June 2013",
+"author": "Alan Wilson",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Lockheed_F-104G_Starfighter_D-8114_%289179542542%29.jpg",
+"file": "f104-2.jpg"
+}
+],
+"c5": [
+{
+"w": 960,
+"h": 634,
+"caption": "A C-5 in flight.",
+"date": "",
+"author": "U.S. Air Force photo by Brett Snow",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:USAF_C-5_Galaxy_in_flight.jpg",
+"file": "c5.jpg"
+},
+{
+"w": 714,
+"h": 1000,
+"caption": "Army digging machines inside a C-5.",
+"date": "",
+"author": "U.S. Air Force photo/Airman 1st Class Timothy Taylor",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Excavators_in_a_C5.jpg",
+"file": "c5-2.jpg"
+}
+],
+"superguppy": [
+{
+"w": 960,
+"h": 632,
+"caption": "The Apollo 11 command module being loaded into a Super Guppy.",
+"date": "14 August 1969",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Apollo_11_CM_loading_into_Super_Guppy_aircraft_%28S69-41985%29.jpg",
+"file": "superguppy.jpg"
+},
+{
+"w": 960,
+"h": 576,
+"caption": "NASA's Super Guppy landing at Edwards Air Force Base.",
+"date": "11 June 2000",
+"author": "NASA/Tom Tschida",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Super_Guppy_N941_NASA_landing_%28crop%29.jpg",
+"file": "superguppy-2.jpg"
+}
+],
+"beluga": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Beluga leaving Toulouse, France.",
+"date": "23 October 2012",
+"author": "Laurent Errera",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:DSC_3913-F-GSTD_%2810386768453%29.jpg",
+"file": "beluga.jpg"
+},
+{
+"w": 960,
+"h": 638,
+"caption": "A Beluga unloading the Columbus space laboratory in Florida.",
+"date": "May 2006",
+"author": "Jim Grossmann / NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Airbus_Beluga_-_unloading_Columbus_at_KSC.jpg",
+"file": "beluga-2.jpg"
+}
+],
+"dreamlifter": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Dreamlifter in flight.",
+"date": "9 April 2015",
+"author": "Eric Salard",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Boeing%2C_N780BA%2C_B747-409%28LCF%29_Dreamlifter_-_PAE_%2819833251496%29.jpg",
+"file": "dreamlifter.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The first Dreamlifter, still unpainted.",
+"date": "28 August 2006",
+"author": "Chang-Song Wang",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Boeing_747-400LCF.jpg",
+"file": "dreamlifter-2.jpg"
+}
+],
+"stratolaunch": [
+{
+"w": 960,
+"h": 640,
+"caption": "Stratolaunch in flight.",
+"date": "12 January 2023",
+"author": "Eva Folsom",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:230113-_Stratolaunch_Talon_Photo_Chase-091.jpg",
+"file": "stratolaunch.jpg"
+}
+],
+"fa223": [
+{
+"w": 960,
+"h": 720,
+"caption": "A model of the Fa 223 in the helicopter museum in Bückeburg, Germany.",
+"date": "18 May 2012",
+"author": "Matthias Stäblein",
+"licence": "CC BY-SA 3.0 de",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+"page": "https://commons.wikimedia.org/wiki/File:Fa_223_im_Hubschraubermuseum_B%C3%BCckeburg.jpg",
+"file": "fa223.jpg"
+}
+],
+"macbookair": [
+{
+"w": 667,
+"h": 1000,
+"caption": "Steve Jobs holding the first MacBook Air.",
+"date": "January 2008",
+"author": "Matthew Yohe",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:SteveJobsMacbookAir.JPG",
+"file": "macbookair.jpg"
+},
+{
+"w": 960,
+"h": 499,
+"caption": "A MacBook Air from 2012.",
+"date": "",
+"author": "Kris Mendoza",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:MacBook_Air_Mid_2012.png",
+"file": "macbookair-2.jpg"
+}
+],
+"airpods": [
+{
+"w": 960,
+"h": 610,
+"caption": "The first AirPods, on the day they were announced.",
+"date": "7 September 2016",
+"author": "Maurizio Pesce from Milan, Italia",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:AirPods_%28cropped%29.jpg",
+"file": "airpods.jpg"
+},
+{
+"w": 960,
+"h": 636,
+"caption": "Second-generation AirPods in their case.",
+"date": "2 July 2024",
+"author": "Gameplay010unused",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Second_generation_AirPods.jpg",
+"file": "airpods-2.jpg"
+}
+],
+"googleglass": [
+{
+"w": 960,
+"h": 720,
+"caption": "The small prism that shows the picture.",
+"date": "5 June 2014",
+"author": "Dan Leveille ( danlev on Wikimedia)",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Google_Glass_photo.JPG",
+"file": "googleglass.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "Loïc Le Meur wearing Google Glass.",
+"date": "1 May 2013",
+"author": "Loïc Le Meur",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:A_Google_Glass_wearer.jpg",
+"file": "googleglass-2.jpg"
+}
+],
+"steamdeck": [
+{
+"w": 960,
+"h": 357,
+"caption": "The front of a Steam Deck.",
+"date": "February 2022",
+"author": "Liam Dawe/GamingOnLinux, PNG version by VulcanSphere",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Steam_Deck_%28front%29.png",
+"file": "steamdeck.jpg"
+}
+],
+"b58": [
+{
+"w": 960,
+"h": 767,
+"caption": "A B-58 in flight.",
+"date": "",
+"author": "U.S. Air Force",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:B-58_Hustler.jpg",
+"file": "b58.jpg"
+}
+],
+"xbox360": [
+{
+"w": 669,
+"h": 1000,
+"caption": "One of the first Xbox 360s, with its controller.",
+"date": "",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Xbox-360-Pro-wController.jpg",
+"file": "xbox360.jpg"
+},
+{
+"w": 797,
+"h": 1000,
+"caption": "The Xbox 360 E, a later design.",
+"date": "",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Microsoft-Xbox-360-E-wController.jpg",
+"file": "xbox360-2.jpg"
+}
+],
+"ps3": [
+{
+"w": 960,
+"h": 621,
+"caption": "The first PlayStation 3, seen from the back.",
+"date": "",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sony-PlayStation-3-CECHA01-Console-BR.jpg",
+"file": "ps3.jpg"
+},
+{
+"w": 960,
+"h": 743,
+"caption": "Early PlayStation 3s at the E3 games show, before the launch.",
+"date": "12 May 2006",
+"author": "Ville Miettinen",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:PS3s_and_controllers_at_E3_2006.jpg",
+"file": "ps3-2.jpg"
+}
+],
+"psp": [
+{
+"w": 960,
+"h": 545,
+"caption": "The first PlayStation Portable.",
+"date": "",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Psp-1000.jpg",
+"file": "psp.jpg"
+},
+{
+"w": 960,
+"h": 530,
+"caption": "A silver PSP-3000, a later version.",
+"date": "",
+"author": "Evan-Amos",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:PSP-3000-Silver.jpg",
+"file": "psp-2.jpg"
+}
+],
+"lynx": [
+{
+"w": 960,
+"h": 569,
+"caption": "The first Atari Lynx.",
+"date": "",
+"author": "Evan-Amos",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Atari-Lynx-I-Handheld.jpg",
+"file": "lynx.jpg"
+}
+],
+"colecovision": [
+{
+"w": 960,
+"h": 438,
+"caption": "A ColecoVision with its controller.",
+"date": "",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:ColecoVision-wController-L.jpg",
+"file": "colecovision.jpg"
+},
+{
+"w": 960,
+"h": 674,
+"caption": "A ColecoVision with the add-on that played Atari games.",
+"date": "",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:ColecoVision-ExpMod1-Attached.jpg",
+"file": "colecovision-2.jpg"
+}
+],
+"vectrex": [
+{
+"w": 800,
+"h": 1000,
+"caption": "A Vectrex with its controller.",
+"date": "",
+"author": "Evan-Amos",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Vectrex-Console-Set.jpg",
+"file": "vectrex.jpg"
+},
+{
+"w": 960,
+"h": 512,
+"caption": "A game cartridge and the coloured sheet that went over the screen.",
+"date": "",
+"author": "Evan-Amos",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Vectrex-Overlay.jpg",
+"file": "vectrex-2.jpg"
+}
+],
+"lightgun": [
+{
+"w": 960,
+"h": 462,
+"caption": "A grey NES Zapper.",
+"date": "",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Nintendo-Entertainment-System-NES-Zapper-Gray-L.jpg",
+"file": "lightgun.jpg"
+},
+{
+"w": 960,
+"h": 557,
+"caption": "The earlier Japanese light gun for the Famicom.",
+"date": "",
+"author": "Bro3256",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Family-Computer-Kousenjuu-Series-Gun-L.jpg",
+"file": "lightgun-2.jpg"
+}
+],
+"eyetoy": [
+{
+"w": 960,
+"h": 829,
+"caption": "The first EyeToy.",
+"date": "",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:PS2-Eyetoy.jpg",
+"file": "eyetoy.jpg"
+}
+],
+"asteroids": [
+{
+"w": 750,
+"h": 1000,
+"caption": "An Asteroids arcade machine.",
+"date": "",
+"author": "Coentor",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Del_Tilt_al_Byte_-_8.jpeg",
+"file": "asteroids.jpg"
+}
+],
+"breakout": [
+{
+"w": 814,
+"h": 1000,
+"caption": "Steve Wozniak, who built the first version of Breakout.",
+"date": "2005",
+"author": "Al Luckow",
+"licence": "Free to use",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Steve_Wozniak.jpg",
+"file": "breakout.jpg"
+}
+],
+"adventure": [
+{
+"w": 960,
+"h": 720,
+"caption": "The game running on an old terminal.",
+"date": "2 June 2014",
+"author": "Autopilot",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Colossal_Cave_Adventure_on_VT100_terminal.jpg",
+"file": "adventure.jpg"
+},
+{
+"w": 960,
+"h": 975,
+"caption": "Will Crowther.",
+"date": "2012",
+"author": "Nancyscrowther",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Will_Crowther_Fall_2012.jpg",
+"file": "adventure-2.jpg"
+}
+],
+"zork": [
+{
+"w": 667,
+"h": 1000,
+"caption": "The start of Zork on a Kaypro computer.",
+"date": "6 May 2012",
+"author": "Marcin Wichary",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Zork_photo.jpg",
+"file": "zork.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "Dave Lebling, one of Zork's authors.",
+"date": "26 March 2010",
+"author": "Ben Collins-Sussman",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Dave_Lebling.jpg",
+"file": "zork-2.jpg"
+}
+],
+"mazewar": [
+{
+"w": 960,
+"h": 720,
+"caption": "The game running on an Imlac, the computer it began on.",
+"date": "2004",
+"author": "Bruce Damer",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Maze_war.jpg",
+"file": "mazewar.jpg"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "A Xerox Alto, which ran a later version of the game.",
+"date": "",
+"author": "Joho345",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Xerox_Alto_mit_Rechner.JPG",
+"file": "mazewar-2.jpg"
+}
+],
+"pdp6": [
+{
+"w": 960,
+"h": 772,
+"caption": "Gordon Bell and Alan Kotok with a PDP-6.",
+"date": "About 1964",
+"author": "Computer History Museum",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Dec_pdp-6.lg.jpg",
+"file": "pdp6.jpg"
+}
+],
+"pdp10": [
+{
+"w": 960,
+"h": 673,
+"caption": "The processor of a PDP-10.",
+"date": "",
+"author": "Gah4",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:DEC_PDP-10_%28from_ca._1970_named_decsystem-10%29_mainframe_computer_system%2C_1970s_%28edited%2C_white_background%29.jpg",
+"file": "pdp10.jpg"
+},
+{
+"w": 960,
+"h": 643,
+"caption": "A later PDP-10, in rows of blue cabinets.",
+"date": "April 2007",
+"author": "Michael L. Umbricht / Retro-Computing Society of Rhode Island",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:PDP-10_1090.jpg",
+"file": "pdp10-2.jpg"
+}
+],
+"nova": [
+{
+"w": 960,
+"h": 446,
+"caption": "The front panel of a Nova 1200.",
+"date": "",
+"author": "ArnoldReinhold",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Nova1200.agr.jpg",
+"file": "nova.jpg"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "A Nova system in a museum.",
+"date": "7 January 2011",
+"author": "Jeff Keyzer from Austin, TX, USA",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Data_General_NOVA_System.jpg",
+"file": "nova-2.jpg"
+}
+],
+"programma": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Programma 101.",
+"date": "",
+"author": "Alessandro Nassiri, Museo Nazionale della Scienza e della Tecnologia Leonardo da Vinci",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Olivetti_Programma_101_-_Museo_scienza_e_tecnologia_Milano.jpg",
+"file": "programma.jpg"
+}
+],
+"hp9100": [
+{
+"w": 960,
+"h": 960,
+"caption": "An HP 9100A at the Musée Bolo in Lausanne, Switzerland.",
+"date": "",
+"author": "Rama & Musée Bolo",
+"licence": "CC BY-SA 2.0 fr",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/",
+"page": "https://commons.wikimedia.org/wiki/File:HP9100A-IMG_0393.jpg",
+"file": "hp9100.jpg"
+},
+{
+"w": 960,
+"h": 593,
+"caption": "Tom Osborne's prototype, in the National Museum of American History.",
+"date": "27 March 2015",
+"author": "Daderot",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Electronic_calculator_prototype%2C_made_by_Thomas_E._Osborne_for_Hewlett-Packard%2C_1964%2C_view_2_-_National_Museum_of_American_History_-_DSC00028.jpg",
+"file": "hp9100-2.jpg"
+}
+],
+"anita": [
+{
+"w": 960,
+"h": 854,
+"caption": "An ANITA Mark VIII.",
+"date": "2007",
+"author": "MaltaGC at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:AnitaMk8-01.jpg",
+"file": "anita.jpg"
+},
+{
+"w": 960,
+"h": 913,
+"caption": "The prototype of 1958, with its covers off.",
+"date": "2007",
+"author": "MaltaGC",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:AnitaPrototype1.jpg",
+"file": "anita-2.jpg"
+}
+],
+"elea": [
+{
+"w": 960,
+"h": 639,
+"caption": "The control desk of an Elea 9003.",
+"date": "18 July 2007",
+"author": "régine debatty user of flickr (we-make-money-not-art)",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Olivetti_Elea_9003.jpg",
+"file": "elea.jpg"
+},
+{
+"w": 960,
+"h": 718,
+"caption": "Parts of an Elea on show in Milan.",
+"date": "7 October 2022",
+"author": "VectorVoyager",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Olivetti_Elea_Triennale_di_Milano.jpg",
+"file": "elea-2.jpg"
+}
+],
+"bendixg15": [
+{
+"w": 960,
+"h": 624,
+"caption": "A G-15 in a sales brochure.",
+"date": "About 1956",
+"author": "Bendix Computer Division",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Bendix_G15.jpg",
+"file": "bendixg15.jpg"
+},
+{
+"w": 842,
+"h": 1000,
+"caption": "A G-15 with its panels open.",
+"date": "5 December 2025",
+"author": "Bubba73",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bendix_G-15_computer_with_open_panels.jpg",
+"file": "bendixg15-2.jpg"
+}
+],
+"ibmnorc": [
+{
+"w": 960,
+"h": 755,
+"caption": "NORC at work for the US Navy.",
+"date": "1961",
+"author": "U. S. Naval Weapons Laboratory",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:IBM_NORC.jpg",
+"file": "ibmnorc.jpg"
+}
+],
+"ias": [
+{
+"w": 960,
+"h": 640,
+"caption": "The IAS machine, now in the Smithsonian.",
+"date": "1995",
+"author": "Smithsonian Institution",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:IAS_machine_at_Smithsonian.jpg",
+"file": "ias.jpg"
+}
+],
+"johnniac": [
+{
+"w": 960,
+"h": 720,
+"caption": "The JOHNNIAC, on show in a museum.",
+"date": "2005",
+"author": "Indolences",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:JOHNNIAC.JPG",
+"file": "johnniac.jpg"
+}
+],
+"maniac": [
+{
+"w": 800,
+"h": 1000,
+"caption": "Nicholas Metropolis, standing, and Jim Richardson, MANIAC's chief engineer.",
+"date": "1953",
+"author": "Los Alamos National Laboratory",
+"licence": "Free to use with credit",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:MANIAC_Metropolis_and_Richardson.jpg",
+"file": "maniac.jpg"
+},
+{
+"w": 960,
+"h": 853,
+"caption": "Paul Stein and Nicholas Metropolis playing a small chess against the MANIAC.",
+"date": "",
+"author": "Los Alamos National Laboratory",
+"licence": "Free to use with credit",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Paul_Stein_and_Nicholas_Metropolis_play_%E2%80%9CLos_Alamos%E2%80%9D_chess_against_the_MANIAC.jpg",
+"file": "maniac-2.jpg"
+}
+],
+"swac": [
+{
+"w": 960,
+"h": 762,
+"caption": "The SWAC and its control desk.",
+"date": "",
+"author": "National Institute of Standards and Technology",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:SWAC_001.jpg",
+"file": "swac.jpg"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "A memory tube from the SWAC.",
+"date": "2 January 2010",
+"author": "Daderot",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Museum_of_Science%2C_Boston%2C_MA_-_IMG_3160.JPG",
+"file": "swac-2.jpg"
+}
+],
+"seac": [
+{
+"w": 787,
+"h": 1000,
+"caption": "SEAC, with the typewriter used to feed it.",
+"date": "1950",
+"author": "National Institute of Standards and Technology",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:SEACComputer_020.jpg",
+"file": "seac.jpg"
+},
+{
+"w": 960,
+"h": 960,
+"caption": "Ralph Slutz, sitting, and Samuel Alexander, who created SEAC.",
+"date": "1950",
+"author": "Peter Alibaba",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Samuel-alexander-and-ralph-slutz-seac-input-output-resized-descrip.jpg",
+"file": "seac-2.jpg"
+}
+],
+"ordvac": [
+{
+"w": 960,
+"h": 772,
+"caption": "ORDVAC in its cabinets.",
+"date": "",
+"author": "U.S. Army",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ordvac.jpg",
+"file": "ordvac.jpg"
+}
 ]
 };
