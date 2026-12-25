@@ -37353,5 +37353,1698 @@ window.PHOTOS={
 "page": "https://commons.wikimedia.org/wiki/File:Abandoned_steam_shovel_in_Zamora%2C_CA.jpg",
 "file": "steamshovel-2.jpg"
 }
+],
+"dewitt": [
+{
+"w": 960,
+"h": 641,
+"caption": "The full-size copy of the train in the Henry Ford Museum.",
+"date": "2015",
+"author": "Dsdugan",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:15_23_1092_ford_museum.jpg",
+"file": "dewitt.jpg"
+}
+],
+"pyrex": [
+{
+"w": 960,
+"h": 960,
+"caption": "A Pyrex measuring cup from after 1940.",
+"date": "",
+"author": "Pyrex",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Pyrex_1-quart_liquid_measuring_cup_-_DPLA_-_b07e5efc0a37cf693d74b366a3065c72.jpg",
+"file": "pyrex.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "A modern Pyrex measuring cup.",
+"date": "2017",
+"author": "othree",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pyrex_%2833207525465%29.jpg",
+"file": "pyrex-2.jpg"
+}
+],
+"goldfoil": [
+{
+"w": 751,
+"h": 1000,
+"caption": "Ernest Marsden, who was a student when the tests began.",
+"date": "1921",
+"author": "S P Andrew Ltd.",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ernest_Marsden_1921.jpg",
+"file": "goldfoil.jpg"
+},
+{
+"w": 960,
+"h": 325,
+"caption": "Geiger's drawing of the tube used in the first tests, 1908.",
+"date": "1908",
+"author": "Hans Geiger",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Geiger1908.jpg",
+"file": "goldfoil-2.jpg"
+}
+],
+"hotbulb": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Hornsby-Akroyd engine of 1905, driving a flour mill at a steam fair.",
+"date": "2008",
+"author": "BulldozerD11",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hornsby_Akroyd_lamp_oil_engine_no.10171_of_1905_at_GDSF_08.jpg",
+"file": "hotbulb.jpg"
+},
+{
+"w": 960,
+"h": 960,
+"caption": "Heating the bulb of a Lanz Bulldog tractor with a flame to get it started.",
+"date": "2011",
+"author": "High Contrast",
+"licence": "CC BY 3.0 de",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/de/",
+"page": "https://commons.wikimedia.org/wiki/File:Lanz_Bulldog_gets_started.JPG",
+"file": "hotbulb-2.jpg"
+}
+],
+"trabant": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Trabant 601 in a museum in Mulhouse, France.",
+"date": "2006",
+"author": "ignis",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Trabant_601_Mulhouse_FRA_001.JPG",
+"file": "trabant.jpg"
+},
+{
+"w": 960,
+"h": 580,
+"caption": "A Trabant P50 built in 1959.",
+"date": "1979",
+"author": "Pc_fish",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Trabant_P50.jpg",
+"file": "trabant-2.jpg"
+}
+],
+"voyagedanslalune": [
+{
+"w": 960,
+"h": 986,
+"caption": "The rocket lands in the Moon's eye.",
+"date": "1902",
+"author": "Georges Méliès",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Le_Voyage_dans_la_lune.jpg",
+"file": "voyagedanslalune.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Building the rocket, from the only hand-coloured print that survives.",
+"date": "1902",
+"author": "Georges Méliès",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Trip_to_the_Moon_Workshop.png",
+"file": "voyagedanslalune-2.jpg"
+}
+],
+"imagedissector": [
+{
+"w": 960,
+"h": 556,
+"caption": "One of Farnsworth's early image dissector tubes.",
+"date": "1931",
+"author": "Philo T. Farnsworth",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Farnsworth_image_dissector_tube.jpg",
+"file": "imagedissector.jpg"
+}
+],
+"galileonav": [
+{
+"w": 667,
+"h": 1000,
+"caption": "The first launch of Galileo satellites, from French Guiana.",
+"date": "21 October 2011",
+"author": "DLR German Aerospace Center",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Galileo_launch_on_Soyuz%2C_21_Oct_2011_%286266227357%29.jpg",
+"file": "galileonav.jpg"
+},
+{
+"w": 960,
+"h": 540,
+"caption": "The control centre for the satellites, near Munich.",
+"date": "2010",
+"author": "German Aerospace Center DLR",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Galileo_Control_Centre_at_the_DLR_Oberpfaffenhofen_site.jpg",
+"file": "galileonav-2.jpg"
+}
+],
+"springfieldarmory": [
+{
+"w": 960,
+"h": 784,
+"caption": "The main arsenal, now a museum.",
+"date": "",
+"author": "Kenneth C. Zirkel",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Springfield_Armory_National_Historic_Site.jpg",
+"file": "springfieldarmory.jpg"
+},
+{
+"w": 583,
+"h": 1000,
+"caption": "The \"Organ of Muskets\", a rack that held finished guns.",
+"date": "",
+"author": "Jim Langone, National Park Service",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Organ_of_Muskets%2C_Springfield_Armory_Museum.jpg",
+"file": "springfieldarmory-2.jpg"
+}
+],
+"snowmobile": [
+{
+"w": 960,
+"h": 647,
+"caption": "A snowmobile tour in Yellowstone National Park.",
+"date": "",
+"author": "(NPS Photo), uploaded by en:User:Great Scott .",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:SnowmobilesYellowstone.jpg",
+"file": "snowmobile.jpg"
+}
+],
+"emv": [
+{
+"w": 960,
+"h": 878,
+"caption": "The gold contacts on the front of a bank card.",
+"date": "2018",
+"author": "Bautsch",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Kontaktfeld.Kreditkarte.EMV-Standard.jpg",
+"file": "emv.jpg"
+},
+{
+"w": 769,
+"h": 1000,
+"caption": "A card in a payment machine.",
+"date": "2026",
+"author": "VulcanSphere",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Castles_Technology_payment_terminal_with_BCA_Debit_Mastercard_%282026-04-19%29.jpg",
+"file": "emv-2.jpg"
+}
+],
+"chainsaw": [
+{
+"w": 960,
+"h": 540,
+"caption": "Bernhard Heine's bone saw, a hand-cranked chain saw for surgeons.",
+"date": "2007",
+"author": "Sabine Salfer",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Bernhard_Heine%27s_Osteotome.jpg",
+"file": "chainsaw.jpg"
+},
+{
+"w": 762,
+"h": 1000,
+"caption": "A modern chainsaw at work.",
+"date": "2009",
+"author": "kallerna",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Chainsaw.JPG",
+"file": "chainsaw-2.jpg"
+}
+],
+"eaf": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Stassano arc furnace of 1910, in a museum in Milan.",
+"date": "2013",
+"author": "Alessandro Nassiri for Museo nazionale scienza e tecnologia L. da Vinci",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Forno_Stassano_-_Museo_scienza_e_tecnologia_Milano.jpg",
+"file": "eaf.jpg"
+},
+{
+"w": 960,
+"h": 686,
+"caption": "How an arc furnace melts scrap metal.",
+"date": "2011",
+"author": "Uddeholms AB",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Melt_Down_uddeholm.jpg",
+"file": "eaf-2.jpg"
+}
+],
+"eeg": [
+{
+"w": 960,
+"h": 549,
+"caption": "A computer-based EEG machine from Russia.",
+"date": "2007",
+"author": "Юрий Петрович Маслобоев / Yury Petrovich Masloboev",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Electroencephalograph_Neurovisor-BMM_40_%28close_view%29.jpg",
+"file": "eeg.jpg"
+},
+{
+"w": 960,
+"h": 419,
+"caption": "A brain recording of a resting person. The regular ripples are alpha waves.",
+"date": "2015",
+"author": "Andrii Cherninskyi",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Human_EEG_with_prominent_alpha-rhythm.png",
+"file": "eeg-2.jpg"
+}
+],
+"halothane": [
+{
+"w": 567,
+"h": 1000,
+"caption": "A vaporiser that held halothane for operations.",
+"date": "2015",
+"author": "The chemistds",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Halothane_container.jpg",
+"file": "halothane.jpg"
+},
+{
+"w": 492,
+"h": 1000,
+"caption": "A box of Fluothane, ICI's name for halothane.",
+"date": "2015",
+"author": "The chemistds",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fluothane_packaging_01.jpg",
+"file": "halothane-2.jpg"
+}
+],
+"goodyearblimp": [
+{
+"w": 960,
+"h": 694,
+"caption": "The Goodyear blimp Spirit of Innovation.",
+"date": "2007",
+"author": "w:en:Hughs ( talk | contribs )",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Goodyear_Blimp_-_Spirit_of_Innovation.jpg",
+"file": "goodyearblimp.jpg"
+},
+{
+"w": 960,
+"h": 480,
+"caption": "A Goodyear blimp over the Indianapolis 500 race.",
+"date": "1981",
+"author": "Doctorindy",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:GoodyearBlimp1981.JPG",
+"file": "goodyearblimp-2.jpg"
+}
+],
+"polavision": [
+{
+"w": 960,
+"h": 859,
+"caption": "The Polavision camera.",
+"date": "2012",
+"author": "Leif Skandsen",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Polavisjon_%288208396727%29.jpg",
+"file": "polavision.jpg"
+},
+{
+"w": 960,
+"h": 606,
+"caption": "The Polavision viewer, with a film cassette.",
+"date": "",
+"author": "Polaroid Corporation (costruttore)",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Visore_di_pellicole_Polavision_-_Museo_scienza_tecnologia_Milano_13106_01.jpg",
+"file": "polavision-2.jpg"
+}
+],
+"pwr": [
+{
+"w": 960,
+"h": 639,
+"caption": "The Vogtle nuclear power plant in the United States.",
+"date": "",
+"author": "NRC",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Vogtle_NPP.jpg",
+"file": "pwr.jpg"
+},
+{
+"w": 960,
+"h": 309,
+"caption": "A fuel element for the nuclear ship NS Savannah.",
+"date": "1961",
+"author": "PD-USGov",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Nuclear_fuel_element.jpg",
+"file": "pwr-2.jpg"
+}
+],
+"packet_alt": [
+{
+"w": 483,
+"h": 1000,
+"caption": "The first machine that passed packets round the ARPANET.",
+"date": "2010",
+"author": "Steve Jurvetson from Menlo Park, USA",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:ARPANET_first_router_2.jpg",
+"file": "packet_alt.jpg"
+},
+{
+"w": 960,
+"h": 643,
+"caption": "Its front panel.",
+"date": "2011",
+"author": "FastLizard4",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Interface_Message_Processor_Front_Panel.jpg",
+"file": "packet_alt-2.jpg"
+}
+],
+"monoclonal": [
+{
+"w": 960,
+"h": 640,
+"caption": "Two scientists look over test results in a cancer lab.",
+"date": "",
+"author": "Linda Bartlett (Photographer)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Monoclonal_antibodies3.jpg",
+"file": "monoclonal.jpg"
+}
+],
+"razor": [
+{
+"w": 960,
+"h": 925,
+"caption": "King Gillette's patent drawing.",
+"date": "1904",
+"author": "K. C. Gillette",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:US_Patent_775134.PNG",
+"file": "razor.jpg"
+},
+{
+"w": 960,
+"h": 889,
+"caption": "A Gem safety razor in its box.",
+"date": "2016",
+"author": "Joe Haupt from USA",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Vintage_Gem_Micromatic_Safety_Razor_By_The_American_Safety_Razor_Corporation%2C_Single-Edge_Blade%2C_Twist-To-Open_%28TTO%29%2C_Made_In_USA_%2828725926833%29.jpg",
+"file": "razor-2.jpg"
+}
+],
+"doubleglazing": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A cut through a window frame, with the two panes.",
+"date": "2009",
+"author": "Kozuch",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:EURO_68_wooden_window_profile_with_insulated_glazing_02.JPG",
+"file": "doubleglazing.jpg"
+}
+],
+"pencil": [
+{
+"w": 960,
+"h": 376,
+"caption": "A pencil perhaps made by the writer Henry David Thoreau.",
+"date": "2014",
+"author": "Daderot",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Pencil%2C_perhaps_made_by_Henry_David_Thoreau_-_Concord_Museum_-_Concord%2C_MA_-_DSC05641.JPG",
+"file": "pencil.jpg"
+},
+{
+"w": 960,
+"h": 431,
+"caption": "The patent drawing for a pencil with a rubber on the end.",
+"date": "1858",
+"author": "Hymen L. Lipman",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:LipmanPencilEraserPatent.jpg",
+"file": "pencil-2.jpg"
+}
+],
+"freezedry": [
+{
+"w": 960,
+"h": 641,
+"caption": "Freeze-dried strawberries, a food that has flown in space.",
+"date": "2010",
+"author": "Cette image a été créée par Savant-fou Elle est donc sous licence libre . Si jamais vous avez besoin d'autres clichés sur ce thème, contactez-moi ! Merci de créditer: Image de Savant-fou ( http://fr.wikipedia.org/wiki/Utilisateur:Savant-fou - //commons.wikimedia.org/wiki/File:Astronaut_Strawberries_2.jpg) . If you need other pictures about this subject, please feel free to contact me . Please credit : Picture of Savant-fou ( http://fr.wikipedia.org/wiki/Utilisateur:Savant-fou - //commons.wikimedia.org/wiki/File:Astronaut_Strawberries_2.jpg).",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Astronaut_Strawberries_2.jpg",
+"file": "freezedry.jpg"
+},
+{
+"w": 884,
+"h": 1000,
+"caption": "A small freeze dryer for a laboratory.",
+"date": "2007",
+"author": "Millrock at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Benchtop_freeze_dryer.JPG",
+"file": "freezedry-2.jpg"
+}
+],
+"angioplasty": [
+{
+"w": 960,
+"h": 720,
+"caption": "How the balloon reaches a blocked heart artery and squashes the blockage.",
+"date": "2016",
+"author": "BruceBlaus",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Balloon-Tipped_Catheter.png",
+"file": "angioplasty.jpg"
+},
+{
+"w": 651,
+"h": 1000,
+"caption": "A drawing of a balloon catheter.",
+"date": "2004",
+"author": "Schock; Robert B.",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Balloon-catherter.png",
+"file": "angioplasty-2.jpg"
+}
+],
+"stent": [
+{
+"w": 960,
+"h": 703,
+"caption": "A Taxus stent on its balloon.",
+"date": "2004",
+"author": "Food and Drug Administration",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Taxus_stent_FDA.jpg",
+"file": "stent.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "How a stent holds a heart artery open.",
+"date": "2014",
+"author": "BruceBlaus . When using this image in external sources it can be cited as: Blausen.com staff. \" Medical gallery of Blausen Medical 2014 \". WikiJournal of Medicine 1 (2). DOI : 10.15347/wjm/2014.010 . ISSN 2002-4436 .",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Blausen_0034_Angioplasty_Stent_01.png",
+"file": "stent-2.jpg"
+}
+],
+"aerosol": [
+{
+"w": 686,
+"h": 1000,
+"caption": "The bug spray can invented at the US Department of Agriculture.",
+"date": "",
+"author": "USDA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Aerosol_1943.jpg",
+"file": "aerosol.jpg"
+},
+{
+"w": 960,
+"h": 876,
+"caption": "A can of pressurised gas for blowing dust away.",
+"date": "2007",
+"author": "Although",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Canned-air.jpg",
+"file": "aerosol-2.jpg"
+}
+],
+"inhaler": [
+{
+"w": 960,
+"h": 316,
+"caption": "The puff from an inhaler.",
+"date": "2012",
+"author": "Wikip2011",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Metered-dose_Inhaler.JPG",
+"file": "inhaler.jpg"
+},
+{
+"w": 960,
+"h": 512,
+"caption": "The parts of inhalers: plastic holders and metal canisters.",
+"date": "2014",
+"author": "Chad mayoh",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:MDI_components.jpg",
+"file": "inhaler-2.jpg"
+}
+],
+"typhoon": [
+{
+"w": 960,
+"h": 633,
+"caption": "A Royal Air Force Typhoon at an air show.",
+"date": "2016",
+"author": "SAC Tim Laurence",
+"licence": "OGL v1.0",
+"licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+"page": "https://commons.wikimedia.org/wiki/File:Royal_Air_Force_Eurofighter_Typhoon_FGR4_MOD_45160576.jpg",
+"file": "typhoon.jpg"
+}
+],
+"toaster": [
+{
+"w": 960,
+"h": 715,
+"caption": "The glowing wires inside a toaster.",
+"date": "2008",
+"author": "Nick carson at en.wikipedia",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Toaster_Filaments.JPG",
+"file": "toaster.jpg"
+}
+],
+"chewinggum": [
+{
+"w": 960,
+"h": 720,
+"caption": "A stick of chewing gum.",
+"date": "2007",
+"author": "Lusheeta",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Chewing_gum_stick.jpg",
+"file": "chewinggum.jpg"
+}
+],
+"forklift": [
+{
+"w": 960,
+"h": 565,
+"caption": "The plate on a forklift that says how much it can lift, and how high.",
+"date": "2007",
+"author": "Caristo 2",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Plaque-de-charge-Chariot.jpg",
+"file": "forklift.jpg"
+}
+],
+"milling": [
+{
+"w": 960,
+"h": 974,
+"caption": "A milling machine cutting with several cutters at once.",
+"date": "1919",
+"author": "Brown & Sharpe Mfg. Co.",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Practical_Treatise_on_Milling_and_Milling_Machines_p138.png",
+"file": "milling.jpg"
+},
+{
+"w": 598,
+"h": 1000,
+"caption": "A modern upright milling machine.",
+"date": "2013",
+"author": "BUEngineer",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sharp_3_Axis_Vertical_Mill_Full_View.jpg",
+"file": "milling-2.jpg"
+}
+],
+"rickenbacker360": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A twelve-string Rickenbacker 360 made in 1991.",
+"date": "2006",
+"author": "banjo d",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Rickenbacker_360-12_WB_12_String_%281991%29_body.jpg",
+"file": "rickenbacker360.jpg"
+}
+],
+"mammography": [
+{
+"w": 960,
+"h": 960,
+"caption": "How a mammogram is taken.",
+"date": "2014",
+"author": "BruceBlaus . When using this image in external sources it can be cited as: Blausen.com staff. \" Medical gallery of Blausen Medical 2014 \". WikiJournal of Medicine 1 (2). DOI : 10.15347/wjm/2014.010 . ISSN 2002-4436 .",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Blausen_0628_Mammogram.png",
+"file": "mammography.jpg"
+}
+],
+"hiawatha": [
+{
+"w": 960,
+"h": 603,
+"caption": "The streamlined Hiawatha on a postcard from about 1935.",
+"date": "",
+"author": "Milwaukee Road",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Hiawatha_Milwaukee_Road_Postkarte_1935.jpg",
+"file": "hiawatha.jpg"
+},
+{
+"w": 960,
+"h": 603,
+"caption": "A Hiawatha train stopped near Milwaukee.",
+"date": "",
+"author": "Audio-Visual designs, Earlton, NY/photo: Russ Porter",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Hiawatha_streamlined_steam_locomotive_1951.JPG",
+"file": "hiawatha-2.jpg"
+}
+],
+"victorialine": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Victoria line train.",
+"date": "2016",
+"author": "Alex Nevin-Tylee (AL6NT)",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:11001_-_Pimlico.jpg",
+"file": "victorialine.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "A 1967 train, the type the line opened with.",
+"date": "2011",
+"author": "Antje",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1967_Tube_Stock_at_Holborn.jpg",
+"file": "victorialine-2.jpg"
+}
+],
+"wonderbread": [
+{
+"w": 960,
+"h": 480,
+"caption": "A loaf of Wonder Bread.",
+"date": "2005",
+"author": "User:Siqbal",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Wonder_Bread.jpg",
+"file": "wonderbread.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "An old Wonder Bread factory in Buffalo, New York.",
+"date": "2020",
+"author": "Andre Carrotflower",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Former_Wonder_Bread_Factory%2C_Fougeron_Street_%40_NYCRR_Belt_Line%2C_Buffalo%2C_New_York_-_20200522.jpg",
+"file": "wonderbread-2.jpg"
+}
+],
+"gyroscope": [
+{
+"w": 675,
+"h": 1000,
+"caption": "The gyroscope Léon Foucault designed, built in 1852.",
+"date": "2008",
+"author": "Stéphane Magnenat",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Foucault%27s_gyroscope.jpg",
+"file": "gyroscope.jpg"
+},
+{
+"w": 960,
+"h": 697,
+"caption": "A machine for testing rocket gyroscopes, from 1929.",
+"date": "",
+"author": "National Air and Space Museum",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:NASM-A19800429000_CU01.jpg",
+"file": "gyroscope-2.jpg"
+}
+],
+"punchtape": [
+{
+"w": 960,
+"h": 640,
+"caption": "Rolls of paper tape with five and eight rows of holes.",
+"date": "2010",
+"author": "TedColes",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:PaperTapes-5and8Hole.jpg",
+"file": "punchtape.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A Creed machine for reading paper tape.",
+"date": "2019",
+"author": "TedColes",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Creed_model_6S-2_paper_tape_reader.jpg",
+"file": "punchtape-2.jpg"
+}
+],
+"joystick": [
+{
+"w": 815,
+"h": 1000,
+"caption": "A hand controller made for steering a spacecraft in the 1960s.",
+"date": "2010",
+"author": "Steve Jurvetson",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Prototype_Gemini_Hand_Controller.jpg",
+"file": "joystick.jpg"
+},
+{
+"w": 955,
+"h": 1000,
+"caption": "The black control stick in a glider's cockpit.",
+"date": "",
+"author": "Jmcc150",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Glidercockpit.JPG",
+"file": "joystick-2.jpg"
+}
+],
+"pcb": [
+{
+"w": 960,
+"h": 874,
+"caption": "A circuit board with its tracks drawn by hand.",
+"date": "2016",
+"author": "Tpdwkouaa",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hand_Etched_PCB.png",
+"file": "pcb.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The circuit board from a DVD player.",
+"date": "2016",
+"author": "Raimond Spekking",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:SEG_DVD_430_-_Printed_circuit_board-4276.jpg",
+"file": "pcb-2.jpg"
+}
+],
+"monocoque": [
+{
+"w": 960,
+"h": 643,
+"caption": "A Deperdussin Monocoque in a museum near Paris.",
+"date": "2010",
+"author": "Duch.seb",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Deperdussin_Monocoque_%28MAE%29.JPG",
+"file": "monocoque.jpg"
+}
+],
+"supersoaker": [
+{
+"w": 446,
+"h": 1000,
+"caption": "A Super Soaker CPS 2000, a later model.",
+"date": "",
+"author": "Rayhe",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cps2000front.jpg",
+"file": "supersoaker.jpg"
+}
+],
+"sweptwing": [
+{
+"w": 800,
+"h": 1000,
+"caption": "Adolf Busemann, who first set out why swept wings help.",
+"date": "",
+"author": "NASA Langley Research Center / NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Adolf_Busemann_at_Langley.jpg",
+"file": "sweptwing.jpg"
+},
+{
+"w": 960,
+"h": 566,
+"caption": "A straight-winged FJ-1 Fury beside a swept-wing FJ-2.",
+"date": "1952",
+"author": "USN",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:FJ-1_FJ-2_NAN5-52.jpg",
+"file": "sweptwing-2.jpg"
+}
+],
+"deltawing": [
+{
+"w": 960,
+"h": 696,
+"caption": "Two Avro Vulcans with four small Avro 707s, all with delta wings.",
+"date": "1953",
+"author": "RuthAS",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Avro_Vulcan_VX770_VX777_FAR_13.09.53_edited-2.jpg",
+"file": "deltawing.jpg"
+},
+{
+"w": 960,
+"h": 639,
+"caption": "A Mirage 2000 fighter with delta wings.",
+"date": "2004",
+"author": "Tim Felce (Airwolfhound)",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mirage_2000_-_RIAT_2004_%282377770449%29.jpg",
+"file": "deltawing-2.jpg"
+}
+],
+"flyingwing": [
+{
+"w": 960,
+"h": 557,
+"caption": "Northrop's N-1M flying wing in a museum.",
+"date": "2004",
+"author": "Demilio",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Northrop_N-1M_Udvar-Hazy.jpg",
+"file": "flyingwing.jpg"
+},
+{
+"w": 761,
+"h": 1000,
+"caption": "A Northrop YB-35 flying wing.",
+"date": "1947",
+"author": "U.S. Air Force",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:XB-35.jpg",
+"file": "flyingwing-2.jpg"
+}
+],
+"swingwing": [
+{
+"w": 960,
+"h": 960,
+"caption": "Three F-111s with their wings swept by different amounts.",
+"date": "2010",
+"author": "Jason B from Australia",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Three_F-111s_with_different_wing_configurations.jpg",
+"file": "swingwing.jpg"
+},
+{
+"w": 960,
+"h": 639,
+"caption": "The wing of an F-111, showing where it folds back.",
+"date": "2016",
+"author": "Dsdugan",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:16_19_173_F111.jpg",
+"file": "swingwing-2.jpg"
+}
+],
+"bubblecanopy": [
+{
+"w": 960,
+"h": 505,
+"caption": "The Miles M.20, one of the first planes with a one-piece sliding canopy.",
+"date": "",
+"author": "UK Government",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Miles_M.20.jpg",
+"file": "bubblecanopy.jpg"
+},
+{
+"w": 960,
+"h": 686,
+"caption": "The clear canopy of an F-16.",
+"date": "2013",
+"author": "US Air Force from USA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ready_for_flight_%2811421552824%29.jpg",
+"file": "bubblecanopy-2.jpg"
+}
+],
+"aircatapult": [
+{
+"w": 960,
+"h": 632,
+"caption": "A crew member guides a Tomcat on an aircraft carrier.",
+"date": "1986",
+"author": "PH1 William Shayka, USN",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:USS_Saratoga_%28CVA-60%29%2C_F-14_on_catapult.jpg",
+"file": "aircatapult.jpg"
+},
+{
+"w": 960,
+"h": 639,
+"caption": "A steam catapult about to launch an X-47B drone from land.",
+"date": "2012",
+"author": "U.S. Navy/Northrop Grumman/Kelly Schindler",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:X-47B_catapult_launch_at_NAS_Patuxent_River_%28121129-N-JQ696-083%29.jpg",
+"file": "aircatapult-2.jpg"
+}
+],
+"barrageballoon": [
+{
+"w": 960,
+"h": 754,
+"caption": "Barrage balloons at a US Marine Corps base in South Carolina.",
+"date": "1942",
+"author": "Alfred T. Palmer",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Barrage_balloons%2C_Parris_Island%2C_S.C._LCCN2017878616_%28restored%29.jpg",
+"file": "barrageballoon.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A truck with a winch for barrage balloons.",
+"date": "2009",
+"author": "Mariegriffiths",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fordson_Sussex_Royal_Air_Force_barrage_balloon_winch%2C_right_rear_3-4_view%2C_Imperial_War_Museum_Duxford.jpg",
+"file": "barrageballoon-2.jpg"
+}
+],
+"depthcharge": [
+{
+"w": 960,
+"h": 708,
+"caption": "Sailors on HMS Dianthus load a depth charge.",
+"date": "1942",
+"author": "Royal Navy official photographer Harold William John Tomlin",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Mk_VII_depth_charge.jpg",
+"file": "depthcharge.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Depth charges on the stern of the USS Cassin Young.",
+"date": "2011",
+"author": "Ktr101",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:USS_Cassin_Young_depth_charges.jpg",
+"file": "depthcharge-2.jpg"
+}
+],
+"bimetal": [
+{
+"w": 960,
+"h": 916,
+"caption": "John Harrison's memorial in Westminster Abbey.",
+"date": "2006",
+"author": "Peter R Hastings",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:John_Harrison_memorial_02.jpg",
+"file": "bimetal.jpg"
+},
+{
+"w": 960,
+"h": 960,
+"caption": "The inside of a thermostat. The coil marked 2 is a bimetallic strip.",
+"date": "2009",
+"author": "WPThermostat.jpg : The original uploader was Leonard G. at English Wikipedia . derivative work: Raeky",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:WPThermostat_new.jpg",
+"file": "bimetal-2.jpg"
+}
+],
+"linearmotor": [
+{
+"w": 960,
+"h": 720,
+"caption": "A linear motor under a Tokyo underground train.",
+"date": "2007",
+"author": "Lover of Romance take a photograph. ( User:Lover of Romance~commonswiki )",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Linear_Motor_of_Toei_%C5%8Cedo_Line.jpg",
+"file": "linearmotor.jpg"
+},
+{
+"w": 960,
+"h": 623,
+"caption": "The Birmingham airport maglev shuttle, which ran from 1984 to 1995.",
+"date": "",
+"author": "MaltaGC",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Birmingham_International_Maglev.jpg",
+"file": "linearmotor-2.jpg"
+}
+],
+"dishantenna": [
+{
+"w": 960,
+"h": 865,
+"caption": "A satellite dish at Raisting, Germany.",
+"date": "2008",
+"author": "Richard Bartz , Munich aka Makro Freak",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Erdfunkstelle_Raisting_2.jpg",
+"file": "dishantenna.jpg"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "The dish of an old AN/MPS-16 radar.",
+"date": "2005",
+"author": "Benutzer:Averse",
+"licence": "CC BY-SA 2.0 de",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/de/",
+"page": "https://commons.wikimedia.org/wiki/File:Mps-16-1.jpg",
+"file": "dishantenna-2.jpg"
+}
+],
+"coax": [
+{
+"w": 960,
+"h": 638,
+"caption": "The layers inside a coaxial cable.",
+"date": "2014",
+"author": "User:Ronibd0",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:RG-6_coaxial_cable.png",
+"file": "coax.jpg"
+}
+],
+"bayerfilter": [
+{
+"w": 640,
+"h": 1000,
+"caption": "Bryce Bayer's patent.",
+"date": "20 July 1976",
+"author": "Bryce E. Bayer",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:US03971065_Bayer_Front.png",
+"file": "bayerfilter.jpg"
+},
+{
+"w": 300,
+"h": 1000,
+"caption": "How a camera with a Bayer filter sees a garden, step by step.",
+"date": "2018",
+"author": "Cmglee",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Colorful_spring_garden_Bayer_%2B_RGB.png",
+"file": "bayerfilter-2.jpg"
+}
+],
+"iff": [
+{
+"w": 960,
+"h": 631,
+"caption": "The first American system for telling friend from foe by radio.",
+"date": "1937",
+"author": "Naval Research Laboratory, edited by User:Dammit to remove text.",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Model_XAE_IFF.jpg",
+"file": "iff.jpg"
+}
+],
+"timesharing": [
+{
+"w": 960,
+"h": 648,
+"caption": "A computer user at a shared Unix terminal at the University of Wisconsin.",
+"date": "1978",
+"author": "Dave Winer",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Unix_Timesharing_UW-Madison_1978.jpeg",
+"file": "timesharing.jpg"
+}
+],
+"virtualmem": [
+{
+"w": 960,
+"h": 638,
+"caption": "The Atlas computer at Manchester University.",
+"date": "1963",
+"author": "Iain MacCallum",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:University_of_Manchester_Atlas%2C_January_1963.JPG",
+"file": "virtualmem.jpg"
+}
+],
+"polycarbonate": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A polycarbonate water bottle.",
+"date": "2009",
+"author": "Donmike10",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Polycarbonate_water_bottle.JPG",
+"file": "polycarbonate.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A greenhouse with polycarbonate walls.",
+"date": "2009",
+"author": "Myself",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Polycarbonate_Greenhouse-00.jpg",
+"file": "polycarbonate-2.jpg"
+}
+],
+"afterburner": [
+{
+"w": 960,
+"h": 686,
+"caption": "A Hornet takes off with its afterburners glowing.",
+"date": "2007",
+"author": "United States Navy, Mass Communications Specialist 2nd Class Michael D. Cole",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:FA18_on_afterburner.jpg",
+"file": "afterburner.jpg"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "A jet engine cut open, with the four rings of its afterburner at the centre.",
+"date": "2012",
+"author": "Olivier Cleynen",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Rear_view_of_afterburner_in_sectioned_Rolls-Royce_Turbom%C3%A9ca_Adour_turbofan.jpg",
+"file": "afterburner-2.jpg"
+}
+],
+"superchargerg": [
+{
+"w": 960,
+"h": 720,
+"caption": "The supercharger of a Bristol Centaurus aircraft engine.",
+"date": "2010",
+"author": "Andy Dingley",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bristol_Centaurus_centrifugal_supercharger.jpg",
+"file": "superchargerg.jpg"
+},
+{
+"w": 960,
+"h": 665,
+"caption": "A \"Blower\" Bentley of 1929. Blower is another word for a supercharger.",
+"date": "2005",
+"author": "Sfoskett",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1929_Bentley_front_34_right.jpg",
+"file": "superchargerg-2.jpg"
+}
+],
+"aerialrefuel": [
+{
+"w": 960,
+"h": 657,
+"caption": "A KC-135 tanker refuels an F-16.",
+"date": "2018",
+"author": "U.S. Air Force",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:KC-135_refuels_an_F-16_Fighting_Falcon.jpg",
+"file": "aerialrefuel.jpg"
+}
+],
+"powersteering": [
+{
+"w": 960,
+"h": 782,
+"caption": "A drawing of a hydraulic power steering system.",
+"date": "1970",
+"author": "Tkmined",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:MB-5_Power_Steering.jpg",
+"file": "powersteering.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A steering column with an electric motor to help the driver.",
+"date": "2018",
+"author": "Samf4u",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:EPAS_power_steering_column.jpg",
+"file": "powersteering-2.jpg"
+}
+],
+"pitottube": [
+{
+"w": 960,
+"h": 753,
+"caption": "A Pitot tube from an F/A-18 fighter.",
+"date": "2008",
+"author": "Muraer",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:FA18pitot.png",
+"file": "pitottube.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Pitot tubes on the nose of a Boeing 777, marked with arrows.",
+"date": "2006",
+"author": "Cassiopeia sweet",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:B777-381_JA8752_nose_Pitot_tube_ja.jpg",
+"file": "pitottube-2.jpg"
+}
+],
+"instrumentlanding": [
+{
+"w": 960,
+"h": 720,
+"caption": "The aerials at Hanover Airport that keep a plane in line with the runway.",
+"date": "",
+"author": "User Herr-K on de.wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:EDDV-ILS_27R_Localizer.jpg",
+"file": "instrumentlanding.jpg"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The mast at Hanover Airport that shows a plane how steeply to come down.",
+"date": "",
+"author": "User Herr-K on de.wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:EDDV-ILS_09R_Glideslope.jpg",
+"file": "instrumentlanding-2.jpg"
+}
+],
+"rtg": [
+{
+"w": 707,
+"h": 1000,
+"caption": "A model of the nuclear battery used on the Voyager probes.",
+"date": "1978",
+"author": "NASA/JPL",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Voyager_Program_-_RTG_upclose.png",
+"file": "rtg.jpg"
+}
+],
+"droguechute": [
+{
+"w": 960,
+"h": 768,
+"caption": "Space Shuttle Discovery slows down with a parachute.",
+"date": "24 October 2000",
+"author": "NASA Armstrong Flight Research Center / NASA/Jim Ross",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:STS-92_-_Landing_at_Edwards_Air_Force_Base_%28EC00-0311-3%29.jpg",
+"file": "droguechute.jpg"
+},
+{
+"w": 960,
+"h": 686,
+"caption": "A B-52 landing with its parachute out.",
+"date": "2009",
+"author": "Kevin Jackson. Transferred to Commons by User:EH101",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:B52_landing_with_drogue_chute.jpg",
+"file": "droguechute-2.jpg"
+}
+],
+"airlock": [
+{
+"w": 960,
+"h": 679,
+"caption": "An airlock at a building site in Toronto.",
+"date": "1927",
+"author": "Toronto History from Toronto, Canada",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sewers%2C_air_lock%2C_contract_18%2C_W._R._Worthington_Construction_Company_%2829010810411%29_%28cropped%29.jpg",
+"file": "airlock.jpg"
+},
+{
+"w": 874,
+"h": 1000,
+"caption": "The airlock for throwing out rubbish on the Skylab space station.",
+"date": "1972",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:The_Orbital_Workshop_Trash_Disposal_Airlock.jpg",
+"file": "airlock-2.jpg"
+}
+],
+"bios": [
+{
+"w": 960,
+"h": 851,
+"caption": "A pair of BIOS chips from a late 1980s computer.",
+"date": "2018",
+"author": "Jud McCranie",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pair_of_BIOS_chips.jpg",
+"file": "bios.jpg"
+},
+{
+"w": 960,
+"h": 600,
+"caption": "The settings screen of the Award BIOS.",
+"date": "1999",
+"author": "Award Software International Inc., recreated by User:Kephir",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Award_BIOS_setup_utility.png",
+"file": "bios-2.jpg"
+}
+],
+"sram": [
+{
+"w": 960,
+"h": 578,
+"caption": "A static RAM chip from a copy of the Nintendo console.",
+"date": "2010",
+"author": "Satyamfifa",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Hyundai_RAM_HY6116AP-10.jpg",
+"file": "sram.jpg"
+}
+],
+"dspchip": [
+{
+"w": 960,
+"h": 785,
+"caption": "A signal processing chip from an Akai sampler.",
+"date": "2023",
+"author": "Ashley Pomeroy",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Digital_Signal_Processor_9997.jpg",
+"file": "dspchip.jpg"
+}
+],
+"gatearray": [
+{
+"w": 960,
+"h": 694,
+"caption": "The gate array chip from a Sinclair ZX81.",
+"date": "2011",
+"author": "Russian Rocket",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:ZX81_ULA.jpg",
+"file": "gatearray.jpg"
+}
+],
+"sevenseg": [
+{
+"w": 667,
+"h": 1000,
+"caption": "One of the first seven-segment displays, lit by glowing wires.",
+"date": "",
+"author": "D-Kuru",
+"licence": "CC BY-SA 2.0 at",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/at/",
+"page": "https://commons.wikimedia.org/wiki/File:Incandescent_light_seven-segment_display_prPNr%C2%B017.jpg",
+"file": "sevenseg.jpg"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "Seven-segment digits on a Sharp calculator.",
+"date": "2009",
+"author": "Spring days",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:SHARP_ELSIMATE_EL-W221.jpg",
+"file": "sevenseg-2.jpg"
+}
+],
+"vfdisplay": [
+{
+"w": 960,
+"h": 745,
+"caption": "The glowing display of a video recorder.",
+"date": "",
+"author": "Atlant",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Vacuum_fluorescent_2.jpg",
+"file": "vfdisplay.jpg"
+},
+{
+"w": 660,
+"h": 1000,
+"caption": "A single glowing tube from Russia.",
+"date": "2011",
+"author": "Индикатор_ИВ-4.JPG : Gavryuha derivative work: Teslaton",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%BD%D0%B4%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80_%D0%98%D0%92-4_cropped.JPG",
+"file": "vfdisplay-2.jpg"
+}
+],
+"bolometer": [
+{
+"w": 960,
+"h": 770,
+"caption": "A bolometer for measuring the glow left over from the Big Bang.",
+"date": "",
+"author": "NASA/JPL-Caltech",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:JPL_Spiderweb_Bolometer.jpg",
+"file": "bolometer.jpg"
+}
+],
+"grating": [
+{
+"w": 960,
+"h": 720,
+"caption": "A diffraction grating picks out the green in a room's lighting.",
+"date": "",
+"author": "Zaereth",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Difraction_grating_reflecting_green_light.JPG",
+"file": "grating.jpg"
+},
+{
+"w": 778,
+"h": 1000,
+"caption": "A light bulb seen through a diffraction grating.",
+"date": "2005",
+"author": "© Robert D. Anderson",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:An_incandescent_light-bulb_viewed_through_a_transmissive_diffraction_grating.jpg",
+"file": "grating-2.jpg"
+}
+],
+"bogie": [
+{
+"w": 960,
+"h": 845,
+"caption": "A drawing of the Experiment of 1832, the first locomotive with a bogie.",
+"date": "",
+"author": "Jervis, John B. (John Bloomfield), 1795-1885",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Jervis%27_Bogie_Locomotive.jpg",
+"file": "bogie.jpg"
+},
+{
+"w": 960,
+"h": 604,
+"caption": "A bogie on a Czech railway wagon.",
+"date": "2007",
+"author": "Ketamin at German Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Seitenkipper-Ua4201-Drehgestell.jpg",
+"file": "bogie-2.jpg"
+}
+],
+"pantographrail": [
+{
+"w": 960,
+"h": 638,
+"caption": "The pantograph on a mountain railway locomotive in Switzerland.",
+"date": "2007",
+"author": "Audrius Meskauskas ( Audriusa )",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Schynige_Platte_diamond_pantograph.jpg",
+"file": "pantographrail.jpg"
+}
+],
+"headup": [
+{
+"w": 960,
+"h": 720,
+"caption": "The view through a head-up display in a C-130J cockpit.",
+"date": "2005",
+"author": "Telstar Logistics",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:C-130J_Co_Pilot%27s_Head-up_display.jpg",
+"file": "headup.jpg"
+}
+],
+"turbopump": [
+{
+"w": 960,
+"h": 355,
+"caption": "A turbopump built for the M-1 rocket engine.",
+"date": "2008",
+"author": "Selevercin at English Wikipedia",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:M-1_rocket_turbopump.JPG",
+"file": "turbopump.jpg"
+},
+{
+"w": 795,
+"h": 1000,
+"caption": "The Saturn V's F-1 engine turbopump, cut open to show the parts.",
+"date": "1974",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:F1_turbopump.png",
+"file": "turbopump-2.jpg"
+}
 ]
 };
