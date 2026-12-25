@@ -17044,6 +17044,520 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"enolagay": [
+[
+"Wikidata record Q204424",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q204424",
+"Wikidata"
+],
+[
+"Enola Gay",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Enola_Gay",
+"Commons"
+]
+],
+"fnrs2": [
+[
+"Wikidata record Q1478995",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1478995",
+"Wikidata"
+],
+[
+"FNRS II-III",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:FNRS_II-III",
+"Commons"
+]
+],
+"bathysphere": [
+[
+"Wikidata record Q119938397",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q119938397",
+"Wikidata"
+],
+[
+"Bathysphere",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Bathysphere",
+"Commons"
+]
+],
+"trieste": [
+[
+"Wikidata record Q850157",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q850157",
+"Wikidata"
+],
+[
+"Trieste (submarine, 1953)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Trieste_%28submarine%2C_1953%29",
+"Commons"
+]
+],
+"series500": [
+[
+"Wikidata record Q930406",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q930406",
+"Wikidata"
+],
+[
+"Shinkansen 500",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Shinkansen_500",
+"Commons"
+]
+],
+"e5shinkansen": [
+[
+"Wikidata record Q957322",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q957322",
+"Wikidata"
+],
+[
+"Shinkansen E5",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Shinkansen_E5",
+"Commons"
+]
+],
+"fairlie": [
+[
+"Wikidata record Q1011643",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1011643",
+"Wikidata"
+],
+[
+"Fairlie locomotives",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Fairlie_locomotives",
+"Commons"
+]
+],
+"climaxloco": [
+[
+"Wikidata record Q5133647",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5133647",
+"Wikidata"
+],
+[
+"Climax locomotives",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Climax_locomotives",
+"Commons"
+]
+],
+"chicagowheel": [
+[
+"Wikidata record Q301527",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q301527",
+"Wikidata"
+],
+[
+"Ferris Wheel (1893)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Ferris_Wheel_%281893%29",
+"Commons"
+]
+],
+"londoneye": [
+[
+"Wikidata record Q160659",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q160659",
+"Wikidata"
+],
+[
+"London Eye",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:London_Eye",
+"Commons"
+]
+],
+"bluebirdk7": [
+[
+"Wikidata record Q4930252",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4930252",
+"Wikidata"
+],
+[
+"Bluebird K7",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Bluebird_K7",
+"Commons"
+]
+],
+"bluebirdcn7": [
+[
+"Wikidata record Q885628",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q885628",
+"Wikidata"
+],
+[
+"Bluebird-Proteus CN7",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Bluebird-Proteus_CN7",
+"Commons"
+]
+],
+"thrust2": [
+[
+"Wikidata record Q736058",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q736058",
+"Wikidata"
+],
+[
+"Thrust2",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Thrust2",
+"Commons"
+]
+],
+"detroitelectric": [
+[
+"Wikidata record Q138457315",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q138457315",
+"Wikidata"
+]
+],
+"miura": [
+[
+"Wikidata record Q850536",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q850536",
+"Wikidata"
+],
+[
+"Lamborghini Miura",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Lamborghini_Miura",
+"Commons"
+]
+],
+"countach": [
+[
+"Wikidata record Q863812",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q863812",
+"Wikidata"
+],
+[
+"Lamborghini Countach",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Lamborghini_Countach",
+"Commons"
+]
+],
+"delorean": [
+[
+"Wikidata record Q370524",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q370524",
+"Wikidata"
+],
+[
+"DeLorean DMC-12",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:DeLorean_DMC-12",
+"Commons"
+]
+],
+"sinclairc5": [
+[
+"Wikidata record Q1429206",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1429206",
+"Wikidata"
+],
+[
+"Sinclair C5",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Sinclair_C5",
+"Commons"
+]
+],
+"cybertruck": [
+[
+"Wikidata record Q66311587",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q66311587",
+"Wikidata"
+],
+[
+"Tesla Cybertruck",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Tesla_Cybertruck",
+"Commons"
+]
+],
+"boltev": [
+[
+"Wikidata record Q19580435",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q19580435",
+"Wikidata"
+],
+[
+"Chevrolet Bolt",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Chevrolet_Bolt",
+"Commons"
+]
+],
+"chevyvolt": [
+[
+"Wikidata record Q927395",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q927395",
+"Wikidata"
+],
+[
+"Chevrolet Volt",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Chevrolet_Volt",
+"Commons"
+]
+],
+"te20": [
+[
+"Wikidata record Q4590711",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4590711",
+"Wikidata"
+],
+[
+"Ferguson TE20",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Ferguson_TE20",
+"Commons"
+]
+],
+"fordson": [
+[
+"Wikidata record Q2003307",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2003307",
+"Wikidata"
+],
+[
+"Fordson",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Fordson",
+"Commons"
+]
+],
+"bertha": [
+[
+"Wikidata record Q16974131",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q16974131",
+"Wikidata"
+]
+],
+"crawler": [
+[
+"Wikidata record Q94712",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q94712",
+"Wikidata"
+],
+[
+"Crawler-transporters",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Crawler-transporters",
+"Commons"
+]
+],
+"cierva": [
+[
+"Wikidata record Q5119710",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5119710",
+"Wikidata"
+]
+],
+"ho229": [
+[
+"Wikidata record Q734709",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q734709",
+"Wikidata"
+],
+[
+"Horten H.IX",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Horten_H.IX",
+"Commons"
+]
+],
+"ar234": [
+[
+"Wikidata record Q157335",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q157335",
+"Wikidata"
+],
+[
+"Arado Ar 234",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Arado_Ar_234",
+"Commons"
+]
+],
+"yb49": [
+[
+"Wikidata record Q1194075",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1194075",
+"Wikidata"
+],
+[
+"Northrop YB-49",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Northrop_YB-49",
+"Commons"
+]
+],
+"xb70": [
+[
+"Wikidata record Q729056",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q729056",
+"Wikidata"
+],
+[
+"North American XB-70",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:North_American_XB-70",
+"Commons"
+]
+],
+"gossamercondor": [
+[
+"Wikidata record Q1417056",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1417056",
+"Wikidata"
+],
+[
+"Gossamer Condor",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Gossamer_Condor",
+"Commons"
+]
+],
+"apollosoyuz": [
+[
+"Wikidata record Q208759",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q208759",
+"Wikidata"
+],
+[
+"Apollo–Soyuz Test Project",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Apollo%E2%80%93Soyuz_Test_Project",
+"Commons"
+]
+],
+"sts61": [
+[
+"Wikidata record Q113808",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q113808",
+"Wikidata"
+],
+[
+"STS-61",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:STS-61",
+"Commons"
+]
+],
+"gemini8": [
+[
+"Wikidata record Q617651",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q617651",
+"Wikidata"
+],
+[
+"Gemini 8",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Gemini_8",
+"Commons"
+]
+],
+"freedom7": [
+[
+"Wikidata record Q623903",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q623903",
+"Wikidata"
+],
+[
+"Mercury-Redstone 3",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Mercury-Redstone_3",
+"Commons"
+]
+],
+"u2": [
+[
+"Wikidata record Q189064",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q189064",
+"Wikidata"
+],
+[
+"Lockheed U-2",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Lockheed_U-2",
+"Commons"
+]
+],
+"selandia": [
+[
+"Wikidata record Q285930",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q285930",
+"Wikidata"
+],
+[
+"Selandia (ship, 1912)",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Selandia_%28ship%2C_1912%29",
+"Commons"
+]
+],
+"gokstad": [
+[
+"Wikidata record Q640851",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q640851",
+"Wikidata"
+],
+[
+"Gokstad ship",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Gokstad_ship",
+"Commons"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
