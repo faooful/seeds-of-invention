@@ -53014,6 +53014,422 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"longjump": [
+[
+"Wikidata record Q170737",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q170737",
+"Wikidata"
+]
+],
+"hammerthrow": [
+[
+"Wikidata record Q184865",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q184865",
+"Wikidata"
+]
+],
+"bodybuild": [
+[
+"Wikidata record Q124100",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q124100",
+"Wikidata"
+]
+],
+"yogaq": [
+[
+"Wikidata record Q9350",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q9350",
+"Wikidata"
+]
+],
+"meditation": [
+[
+"Wikidata record Q108458",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q108458",
+"Wikidata"
+]
+],
+"djq": [
+[
+"Wikidata record Q130857",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q130857",
+"Wikidata"
+]
+],
+"engagementr": [
+[
+"Wikidata record Q7929",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7929",
+"Wikidata"
+]
+],
+"valentineq": [
+[
+"Wikidata record Q37587",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q37587",
+"Wikidata"
+]
+],
+"snowman": [
+[
+"Wikidata record Q483985",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q483985",
+"Wikidata"
+]
+],
+"mothersday": [
+[
+"Wikidata record Q47502",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q47502",
+"Wikidata"
+]
+],
+"spaq": [
+[
+"Wikidata record Q1341387",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1341387",
+"Wikidata"
+]
+],
+"piercing": [
+[
+"Wikidata record Q157943",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q157943",
+"Wikidata"
+]
+],
+"coronation": [
+[
+"Wikidata record Q209715",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q209715",
+"Wikidata"
+]
+],
+"visaq": [
+[
+"Wikidata record Q170404",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q170404",
+"Wikidata"
+]
+],
+"cremation": [
+[
+"Wikidata record Q207315",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q207315",
+"Wikidata"
+]
+],
+"creditunion": [
+[
+"Wikidata record Q745877",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q745877",
+"Wikidata"
+]
+],
+"willq": [
+[
+"Wikidata record Q155656",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q155656",
+"Wikidata"
+]
+],
+"gardeningq": [
+[
+"Wikidata record Q124946",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q124946",
+"Wikidata"
+]
+],
+"arboretum": [
+[
+"Wikidata record Q272231",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q272231",
+"Wikidata"
+]
+],
+"safaripark": [
+[
+"Wikidata record Q642682",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q642682",
+"Wikidata"
+]
+],
+"hikingq": [
+[
+"Wikidata record Q12014035",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12014035",
+"Wikidata"
+]
+],
+"mountaineer": [
+[
+"Wikidata record Q36908",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q36908",
+"Wikidata"
+]
+],
+"callcentre": [
+[
+"Wikidata record Q476796",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q476796",
+"Wikidata"
+]
+],
+"airraid": [
+[
+"Wikidata record Q389959",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q389959",
+"Wikidata"
+]
+],
+"blackout": [
+[
+"Wikidata record Q1770547",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1770547",
+"Wikidata"
+]
+],
+"gavel": [
+[
+"Wikidata record Q2625659",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2625659",
+"Wikidata"
+]
+],
+"habeas": [
+[
+"Wikidata record Q220596",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q220596",
+"Wikidata"
+]
+],
+"strikeq": [
+[
+"Wikidata record Q49776",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q49776",
+"Wikidata"
+]
+],
+"essay": [
+[
+"Wikidata record Q35760",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q35760",
+"Wikidata"
+]
+],
+"audiobookq": [
+[
+"Wikidata record Q106833",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q106833",
+"Wikidata"
+]
+],
+"libraryc": [
+[
+"Wikidata record Q2367654",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2367654",
+"Wikidata"
+]
+],
+"placebo": [
+[
+"Wikidata record Q269829",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q269829",
+"Wikidata"
+]
+],
+"doubleblind": [
+[
+"Wikidata record Q608510",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q608510",
+"Wikidata"
+]
+],
+"dissection": [
+[
+"Wikidata record Q116646",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q116646",
+"Wikidata"
+]
+],
+"autopsy": [
+[
+"Wikidata record Q41482",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q41482",
+"Wikidata"
+]
+],
+"epidemiol": [
+[
+"Wikidata record Q133805",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q133805",
+"Wikidata"
+]
+],
+"prescription": [
+[
+"Wikidata record Q3355478",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3355478",
+"Wikidata"
+]
+],
+"lozenge": [
+[
+"Wikidata record Q1788872",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1788872",
+"Wikidata"
+]
+],
+"vegetarian": [
+[
+"Wikidata record Q83364",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q83364",
+"Wikidata"
+]
+],
+"schoollunch": [
+[
+"Wikidata record Q1195832",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1195832",
+"Wikidata"
+]
+],
+"buffetq": [
+[
+"Wikidata record Q847462",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q847462",
+"Wikidata"
+]
+],
+"smorg": [
+[
+"Wikidata record Q1070156",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1070156",
+"Wikidata"
+]
+],
+"brunch": [
+[
+"Wikidata record Q734263",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q734263",
+"Wikidata"
+]
+],
+"afternoontea": [
+[
+"Wikidata record Q245009",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q245009",
+"Wikidata"
+]
+],
+"breakfast": [
+[
+"Wikidata record Q40853306",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q40853306",
+"Wikidata"
+]
+],
+"michelin": [
+[
+"Wikidata record Q214844",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q214844",
+"Wikidata"
+]
+],
+"milkbar": [
+[
+"Wikidata record Q1750272",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1750272",
+"Wikidata"
+]
+],
+"sodafount": [
+[
+"Wikidata record Q1419253",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1419253",
+"Wikidata"
+]
+],
+"latteart": [
+[
+"Wikidata record Q1030069",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1030069",
+"Wikidata"
+]
+],
+"winetasting": [
+[
+"Wikidata record Q2166448",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2166448",
+"Wikidata"
+]
+],
+"growler": [
+[
+"Wikidata record Q25222579",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q25222579",
+"Wikidata"
+]
+],
+"speakeasy": [
+[
+"Wikidata record Q616100",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q616100",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

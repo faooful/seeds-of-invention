@@ -91270,6 +91270,604 @@
    "file": "showjump.webp"
   }
  ],
+ "longjump": [
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "Stone weights that ancient Greek jumpers held in their hands.",
+   "date": "",
+   "author": "Portum",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Halteres_from_ancient_Greece.JPG",
+   "file": "longjump.webp"
+  }
+ ],
+ "bodybuild": [
+  {
+   "w": 706,
+   "h": 1000,
+   "caption": "Eugen Sandow, known as the father of modern bodybuilding.",
+   "date": "",
+   "author": "Benjamin J. Falk",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Falk%2C_Benjamin_J._%281853-1925%29_-_Eugen_Sandow_%281867-1925%29.jpg",
+   "file": "bodybuild.webp"
+  }
+ ],
+ "yogaq": [
+  {
+   "w": 960,
+   "h": 948,
+   "caption": "A statue of the god Shiva in a yoga pose in Bangalore, India.",
+   "date": "2006",
+   "author": "Kalyan Kumar",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Shiva_Bangalore.jpg",
+   "file": "yogaq.webp"
+  }
+ ],
+ "meditation": [
+  {
+   "w": 693,
+   "h": 1000,
+   "caption": "The monk Bodhidharma meditates, in a print by Yoshitoshi of 1887.",
+   "date": "1887",
+   "author": "Yoshitoshi",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:BodhidharmaYoshitoshi1887.jpg",
+   "file": "meditation.webp"
+  }
+ ],
+ "djq": [
+  {
+   "w": 960,
+   "h": 538,
+   "caption": "A disc jockey's desk in a club in Munich.",
+   "date": "2014",
+   "author": "Arnold Jaeger Werner",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Three_CDJs_and_two_SL-1210_at_Bob_Beaman_Nightclub_Munich.jpg",
+   "file": "djq.webp"
+  }
+ ],
+ "engagementr": [
+  {
+   "w": 960,
+   "h": 786,
+   "caption": "Two engagement rings, worn on the left hand.",
+   "date": "2024",
+   "author": "Cucumberously",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Two_engagement_rings_1.jpg",
+   "file": "engagementr.webp"
+  }
+ ],
+ "valentineq": [
+  {
+   "w": 624,
+   "h": 1000,
+   "caption": "An old Valentine's card, from about 1909.",
+   "date": "1909",
+   "author": "Chordboard",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Antique_Valentine_1909_01.jpg",
+   "file": "valentineq.webp"
+  }
+ ],
+ "snowman": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A snowman looks over the fields at Allendale in England.",
+   "date": "2008",
+   "author": "Mike Quinn",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Self_portrait_in_snow_-_geograph.org.uk_-_648877.jpg",
+   "file": "snowman.webp"
+  }
+ ],
+ "mothersday": [
+  {
+   "w": 960,
+   "h": 858,
+   "caption": "The church in Grafton, West Virginia, where the first service was held.",
+   "date": "2015",
+   "author": "Carol M. Highsmith",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Andrews_Methodist_Episcopal_Church%2C_the_International_Mother%27s_Day_Shrine._Grafton%2C_West_Virginia_LCCN2015631665.tif",
+   "file": "mothersday.webp"
+  }
+ ],
+ "spaq": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The town of Spa in Belgium, which gave its name to all the others.",
+   "date": "2018",
+   "author": "Alf van Beem",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Parc%2C_Rue_Royale_pic1.jpg",
+   "file": "spaq.webp"
+  }
+ ],
+ "piercing": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A Karen woman in Thailand with large rings in her ears.",
+   "date": "2007",
+   "author": "Steve Evans from India and USA",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Thai_Earplug_5.jpg",
+   "file": "piercing.webp"
+  }
+ ],
+ "coronation": [
+  {
+   "w": 960,
+   "h": 604,
+   "caption": "The coronation of Napoleon in 1804, painted by Jacques-Louis David.",
+   "date": "1807",
+   "author": "Jacques-Louis David",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Coronation_of_Napoleon_%281805-1807%29.jpg",
+   "file": "coronation.webp"
+  }
+ ],
+ "visaq": [
+  {
+   "w": 960,
+   "h": 735,
+   "caption": "A transit visa issued by the Japanese diplomat Chiune Sugihara.",
+   "date": "1940",
+   "author": "Chiune Sugihara",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Transit_visa.jpg",
+   "file": "visaq.webp"
+  }
+ ],
+ "cremation": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The electric furnaces at a crematorium in Vienna.",
+   "date": "2017",
+   "author": "Georg Lippitsch",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Feuerhalle_Simmering_Ofen.jpg",
+   "file": "cremation.webp"
+  }
+ ],
+ "creditunion": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A branch of a credit union in Raleigh, North Carolina.",
+   "date": "2011",
+   "author": "Haelliott",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:CoastalFederalCreditUnion-CreedmoorBranch.jpg",
+   "file": "creditunion.webp"
+  }
+ ],
+ "willq": [
+  {
+   "w": 960,
+   "h": 666,
+   "caption": "The will of Alfred Nobel, signed in November 1895.",
+   "date": "1895",
+   "author": "Prolineserver",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Alfred_Nobels_will-November_25th%2C_1895.jpg",
+   "file": "willq.webp"
+  }
+ ],
+ "gardeningq": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Sheffield Park Garden in Sussex, England.",
+   "date": "2009",
+   "author": "Geoff Cooper",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sheffield_Park_Gardens%2C_Fletching%2C_Sussex_-_geograph.org.uk_-_1582535.jpg",
+   "file": "gardeningq.webp"
+  }
+ ],
+ "arboretum": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A fountain in the arboretum at Trsteno, Croatia.",
+   "date": "2008",
+   "author": "Ivica Vlahović",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Neptunova_fontana_Trsteno.jpg",
+   "file": "arboretum.webp"
+  }
+ ],
+ "safaripark": [
+  {
+   "w": 960,
+   "h": 560,
+   "caption": "Giraffes and a car at a safari park in England.",
+   "date": "2006",
+   "author": "Robek",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Giraffes_at_west_midlands_safari_park.jpg",
+   "file": "safaripark.webp"
+  }
+ ],
+ "hikingq": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A hiker in the Alps.",
+   "date": "2020",
+   "author": "Toni Farina",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Escursionismo_sulle_Alpi.jpg",
+   "file": "hikingq.webp"
+  }
+ ],
+ "mountaineer": [
+  {
+   "w": 679,
+   "h": 1000,
+   "caption": "Old climbing tools in a museum in Mount Shasta, California.",
+   "date": "2013",
+   "author": "Daderot",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Climbing_tools_-_Mount_Shasta_Sisson_Museum_-_DSC02839.JPG",
+   "file": "mountaineer.webp"
+  }
+ ],
+ "callcentre": [
+  {
+   "w": 960,
+   "h": 648,
+   "caption": "A police call centre in England in 1970.",
+   "date": "1970",
+   "author": "West Midlands Police",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Police_contact_centre_1970.jpg",
+   "file": "callcentre.webp"
+  }
+ ],
+ "airraid": [
+  {
+   "w": 960,
+   "h": 647,
+   "caption": "A deep shelter under London, at Belsize Park.",
+   "date": "2004",
+   "author": "C. Ford",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Belsize_Park_deep_level_shelter_1.jpg",
+   "file": "airraid.webp"
+  }
+ ],
+ "blackout": [
+  {
+   "w": 753,
+   "h": 1000,
+   "caption": "An American blackout poster from the Second World War.",
+   "date": "1941 to 1943",
+   "author": "WPA Art Program",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:WPA_Blackout_poster.jpg",
+   "file": "blackout.webp"
+  }
+ ],
+ "gavel": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A gavel from a court in Minnesota.",
+   "date": "2008",
+   "author": "Jonathunder",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:CourtGavel.JPG",
+   "file": "gavel.webp"
+  }
+ ],
+ "habeas": [
+  {
+   "w": 723,
+   "h": 1000,
+   "caption": "A copy of Magna Carta made in 1733. It guaranteed the right to a lawful trial.",
+   "date": "1733",
+   "author": "John Pine, publisher",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Magna_Carta_-_John_Pine_engraving_1733.jpg",
+   "file": "habeas.webp"
+  }
+ ],
+ "strikeq": [
+  {
+   "w": 960,
+   "h": 433,
+   "caption": "The papyrus that tells of the strike by the tomb builders in ancient Egypt.",
+   "date": "about 1150 BC",
+   "author": "Museo Egizio, Turin",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Il_cosiddetto_%27Papiro_dello_sciopero%27_scritto_da_Amunnakht_Recto.tif",
+   "file": "strikeq.webp"
+  }
+ ],
+ "essay": [
+  {
+   "w": 769,
+   "h": 1000,
+   "caption": "The title page of Montaigne's Essays, in the edition of 1588.",
+   "date": "1588",
+   "author": "Michel de Montaigne († 1592)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Essais_Titelblatt_%281588%29.png",
+   "file": "essay.webp"
+  }
+ ],
+ "audiobookq": [
+  {
+   "w": 960,
+   "h": 636,
+   "caption": "A shelf of audiobooks in a public library.",
+   "date": "2015",
+   "author": "Raysonho @ Open Grid Scheduler / Grid Engine",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:AudiobookLibrary2.jpg",
+   "file": "audiobookq.webp"
+  }
+ ],
+ "placebo": [
+  {
+   "w": 960,
+   "h": 724,
+   "caption": "Placebo pills made for research and for doctors' use.",
+   "date": "",
+   "author": "National Institutes of Health",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Cebocap.jpg",
+   "file": "placebo.webp"
+  }
+ ],
+ "dissection": [
+  {
+   "w": 960,
+   "h": 844,
+   "caption": "Tools for dissection: scalpels, tweezers and scissors.",
+   "date": "2006",
+   "author": "Retama",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Dissection_tools.jpg",
+   "file": "dissection.webp"
+  }
+ ],
+ "autopsy": [
+  {
+   "w": 960,
+   "h": 723,
+   "caption": "The Anatomy Lesson of Dr. Nicolaes Tulp, painted by Rembrandt in 1632.",
+   "date": "1632",
+   "author": "Rembrandt",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg",
+   "file": "autopsy.webp"
+  }
+ ],
+ "prescription": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "The prescription sign, printed on a pack of pills.",
+   "date": "2018",
+   "author": "Psiĥedelisto",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Printed_%E2%84%9E.jpg",
+   "file": "prescription.webp"
+  }
+ ],
+ "lozenge": [
+  {
+   "w": 960,
+   "h": 512,
+   "caption": "A box of throat sweets from the early 1900s.",
+   "date": "early 1900s",
+   "author": "Infrogmation of New Orleans",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Frog_In_Your_Throat_Box_1.jpg",
+   "file": "lozenge.webp"
+  }
+ ],
+ "vegetarian": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A burger made with courgette, cheese and peas in place of meat.",
+   "date": "2008",
+   "author": "miikkahoo",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Veggie_burger_miikkahoo_flickr_creative_commons.jpg",
+   "file": "vegetarian.webp"
+  }
+ ],
+ "schoollunch": [
+  {
+   "w": 960,
+   "h": 686,
+   "caption": "A Japanese school lunch of the 1970s, made again for a display.",
+   "date": "2017",
+   "author": "Project Kei",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Japanese_school_lunch_in_the_Showa_period.jpg",
+   "file": "schoollunch.webp"
+  }
+ ],
+ "buffetq": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "Cold food laid out at an art school in Vienna.",
+   "date": "2006",
+   "author": "The original uploader was KF at English Wikipedia .",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Help_yourself.JPG",
+   "file": "buffetq.webp"
+  }
+ ],
+ "smorg": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A Swedish Christmas table with herring, meatballs, eggs and cheese.",
+   "date": "2012",
+   "author": "Anders Porter",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sm%C3%B6rg%C3%A5sbord_foods.jpg",
+   "file": "smorg.webp"
+  }
+ ],
+ "brunch": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A brunch of eggs, toast and orange juice at home.",
+   "date": "2011",
+   "author": "dana robinson from los angeles, ca, usa",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Brunch_orange_juice_toasts_with_eggs.jpg",
+   "file": "brunch.webp"
+  }
+ ],
+ "afternoontea": [
+  {
+   "w": 960,
+   "h": 892,
+   "caption": "Afternoon tea on a stand with three levels, in Edinburgh.",
+   "date": "2021",
+   "author": "Melissa Highton",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Afternoon_Tea_Edinburgh.jpg",
+   "file": "afternoontea.webp"
+  }
+ ],
+ "breakfast": [
+  {
+   "w": 960,
+   "h": 963,
+   "caption": "A full English breakfast in a pub at Lyme Regis.",
+   "date": "2009",
+   "author": "Joadl",
+   "licence": "CC BY-SA 3.0 at",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/",
+   "page": "https://commons.wikimedia.org/wiki/File:Full_English_breakfast_%28cropped%29.jpg",
+   "file": "breakfast.webp"
+  }
+ ],
+ "michelin": [
+  {
+   "w": 665,
+   "h": 1000,
+   "caption": "The first Michelin Guide, of 1900.",
+   "date": "1900",
+   "author": "Michelin",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Guidem_michelin_1900.jpg",
+   "file": "michelin.webp"
+  }
+ ],
+ "milkbar": [
+  {
+   "w": 960,
+   "h": 688,
+   "caption": "A milk bar at Central Station in Sydney in 1946.",
+   "date": "1946",
+   "author": "State Archives of New South Wales",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Central_Station_milk_bar%2C_1946_%284009463159%29.jpg",
+   "file": "milkbar.webp"
+  }
+ ],
+ "sodafount": [
+  {
+   "w": 793,
+   "h": 1000,
+   "caption": "A soda jerk pours an ice cream soda in 1936.",
+   "date": "1936",
+   "author": "Alan Fisher, World Telegram",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Soda_jerk_NYWTS.jpg",
+   "file": "sodafount.webp"
+  }
+ ],
+ "latteart": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A leaf pattern on a cappuccino.",
+   "date": "2022",
+   "author": "Maxstein5",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Latte_art_%22Rosetta%22.jpg",
+   "file": "latteart.webp"
+  }
+ ],
+ "winetasting": [
+  {
+   "w": 774,
+   "h": 1000,
+   "caption": "A monk tests the wine, painted by Antonio Casanova y Estorach.",
+   "date": "about 1886",
+   "author": "Antonio Salvador Casanova y Estorach",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Monk_Testing_Wine_-_Antonio_Casanova_y_Estorach.jpg",
+   "file": "winetasting.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,
