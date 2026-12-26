@@ -106347,6 +106347,500 @@ window.PHOTOS={
 "file": "meltblown.webp"
 }
 ],
+"constantan": [
+{
+"w": 960,
+"h": 720,
+"caption": "A reel of constantan wire.",
+"date": "2012",
+"author": "Besserwisser16",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Konstantandraht.jpg",
+"file": "constantan.webp"
+}
+],
+"manganin": [
+{
+"w": 960,
+"h": 720,
+"caption": "A resistor made of manganin in 1900, now in the museum at Bushy House.",
+"date": "2016",
+"author": "Jonathan Cardy",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1900_Reichenstalt_Pattern_Resistor.jpg",
+"file": "manganin.webp"
+}
+],
+"woodsmetal": [
+{
+"w": 960,
+"h": 720,
+"caption": "Wood's metal in a glass tube.",
+"date": "",
+"author": "GOKLuLe",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Wood%27s_alloy_2.JPG",
+"file": "woodsmetal.webp"
+}
+],
+"galinstan": [
+{
+"w": 960,
+"h": 800,
+"caption": "A tiny drop of galinstan from a broken thermometer.",
+"date": "2006",
+"author": "Splarka at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Galinstan_on_glass.jpg",
+"file": "galinstan.webp"
+}
+],
+"muntz": [
+{
+"w": 960,
+"h": 640,
+"caption": "The stern of the Cutty Sark, covered in Muntz metal.",
+"date": "",
+"author": "Cmglee",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cutty_Sark_stern.jpg",
+"file": "muntz.webp"
+}
+],
+"zircaloy": [
+{
+"w": 960,
+"h": 919,
+"caption": "A medal made of zirconium from the laboratory in Albany, Oregon.",
+"date": "2019",
+"author": "Miguel Calvo",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Zirconio_medalla.jpg",
+"file": "zircaloy.webp"
+}
+],
+"gillsans": [
+{
+"w": 960,
+"h": 550,
+"caption": "Some of the letters that make Gill Sans easy to recognise.",
+"date": "2016",
+"author": "Blythwood",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Gill_Sans_exemplar_2.png",
+"file": "gillsans.webp"
+}
+],
+"baskervillet": [
+{
+"w": 759,
+"h": 1000,
+"caption": "The title page of Baskerville's book of Virgil's poems.",
+"date": "1757",
+"author": "John Baskerville",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Publii_Virgilii_Maronis_Bucolica%2C_Georgica%2C_et_%C3%86neis_by_John_Baskerville_1757.jpg",
+"file": "baskervillet.webp"
+}
+],
+"bodonit": [
+{
+"w": 960,
+"h": 723,
+"caption": "Two pages of Bodoni's book of letter samples.",
+"date": "1818",
+"author": "Giambattista Bodoni",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Manuale-Tipografico1.jpg",
+"file": "bodonit.webp"
+}
+],
+"arialt": [
+{
+"w": 960,
+"h": 530,
+"caption": "Arial compared with Helvetica and an older Monotype design.",
+"date": "2018",
+"author": "Blythwood",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Arial_215_comparison.png",
+"file": "arialt.webp"
+}
+],
+"courierfont": [
+{
+"w": 888,
+"h": 1000,
+"caption": "A sample of Courier.",
+"date": "2023",
+"author": "Esinconis",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Courier_Std.png",
+"file": "courierfont.webp"
+}
+],
+"universfont": [
+{
+"w": 847,
+"h": 1000,
+"caption": "A sample of Univers.",
+"date": "2015",
+"author": "Blythwood",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Univers_sample_2015.png",
+"file": "universfont.webp"
+}
+],
+"fruticer": [
+{
+"w": 960,
+"h": 540,
+"caption": "A small bottle of insulin with its label in Frutiger.",
+"date": "2014",
+"author": "John Campbell",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Actrapid_vial.jpg",
+"file": "fruticer.webp"
+}
+],
+"akzidenz": [
+{
+"w": 960,
+"h": 735,
+"caption": "An old advertisement for the Berthold type foundry.",
+"date": "",
+"author": "Berthold Type Foundry/Almänna Svenska Boktryckareföreningens Meddelanden",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Berthold_Sweden_advertisement.jpg",
+"file": "akzidenz.webp"
+}
+],
+"franklingothic": [
+{
+"w": 846,
+"h": 1000,
+"caption": "A sample of a newer version of Franklin Gothic.",
+"date": "2023",
+"author": "Esinconis",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:ITC_Franklin_Gothic.png",
+"file": "franklingothic.webp"
+}
+],
+"fluidcoupling": [
+{
+"w": 751,
+"h": 1000,
+"caption": "An industrial fluid coupling.",
+"date": "2009",
+"author": "S.J. de Waard",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Fluid_coupling_make_Transfluid_Industrial_Transmission_model_KPTO.JPG",
+"file": "fluidcoupling.webp"
+}
+],
+"harmonicdrive": [
+{
+"w": 960,
+"h": 953,
+"caption": "The three parts of a strain wave gear.",
+"date": "2018",
+"author": "Pieceofmetalwork",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Harmonic_Drive_AG_strain_wave_gear_set.jpg",
+"file": "harmonicdrive.webp"
+}
+],
+"ballscrew": [
+{
+"w": 960,
+"h": 581,
+"caption": "Two ball screws, with the balls and their track shown below.",
+"date": "2006",
+"author": "No machine-readable author provided. Graibeard assumed (based on copyright claims).",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:BallScrews-with-detail-insets.jpg",
+"file": "ballscrew.webp"
+}
+],
+"blindrivet": [
+{
+"w": 960,
+"h": 651,
+"caption": "Rivet nuts, one of them seen from below.",
+"date": "2014",
+"author": "PeterScha",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Blindnietmutter.jpg",
+"file": "blindrivet.webp"
+}
+],
+"tyvek": [
+{
+"w": 960,
+"h": 756,
+"caption": "A building in Atlanta wrapped in Tyvek.",
+"date": "",
+"author": "Scott Ehardt",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Tyvek_house_wrap.jpg",
+"file": "tyvek.webp"
+}
+],
+"cubiczirconia": [
+{
+"w": 960,
+"h": 796,
+"caption": "A cut cubic zirconia.",
+"date": "2004",
+"author": "Gregory Phillips",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:CZ_brilliant.jpg",
+"file": "cubiczirconia.webp"
+}
+],
+"hyperboloid": [
+{
+"w": 960,
+"h": 830,
+"caption": "Shukhov's water tower at the fair in Nizhny Novgorod.",
+"date": "1896",
+"author": "Andrei Osipovich Karelin",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:First_Shukhov_Tower_Nizhny_Novgorod_1896.jpg",
+"file": "hyperboloid.webp"
+}
+],
+"tensegrity": [
+{
+"w": 960,
+"h": 742,
+"caption": "An early tensegrity robot made by NASA.",
+"date": "2014",
+"author": "Sunspiral",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:NASA_SUPERball_Tensegrity_Lander_Prototype.jpg",
+"file": "tensegrity.webp"
+}
+],
+"tartrazine": [
+{
+"w": 700,
+"h": 1000,
+"caption": "A bottle of tartrazine dye from the late 1800s.",
+"date": "2021",
+"author": "7Nene",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tartrazine_-_Museo_di_Chimica_Unige.jpg",
+"file": "tartrazine.webp"
+}
+],
+"cupro": [
+{
+"w": 960,
+"h": 640,
+"caption": "Cupro cloth for lining a jacket.",
+"date": "2020",
+"author": "Enby",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Brown_cupra_lining_fabric.jpg",
+"file": "cupro.webp"
+}
+],
+"airsupported": [
+{
+"w": 960,
+"h": 374,
+"caption": "An air-supported dome over a sports hall.",
+"date": "",
+"author": "P199",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Air-supported_dome.jpg",
+"file": "airsupported.webp"
+}
+],
+"transporterbridge": [
+{
+"w": 960,
+"h": 586,
+"caption": "The transporter bridge in Middlesbrough, England.",
+"date": "2007",
+"author": "Jon Oakley from Eaglescliffe, England",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Middlesbrough_Transporter_Bridge%2C_stockton_side.jpg",
+"file": "transporterbridge.webp"
+}
+],
+"slurrywall": [
+{
+"w": 575,
+"h": 1000,
+"caption": "A machine that digs the trench for a slurry wall, in Rotterdam.",
+"date": "2005",
+"author": "GK Bloemsma",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:SlurrywallEquipment.jpg",
+"file": "slurrywall.webp"
+}
+],
+"soilnail": [
+{
+"w": 960,
+"h": 720,
+"caption": "Putting in soil nails for the end of a highway bridge.",
+"date": "2023",
+"author": "AppalachianCentrist",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Soil_nail_installation_for_a_highway_abutment.jpg",
+"file": "soilnail.webp"
+}
+],
+"tetrapodc": [
+{
+"w": 960,
+"h": 640,
+"caption": "Tetrapods on Graciosa, an island in the Azores.",
+"date": "2019",
+"author": "Unukorno",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tetrapods_Graciosa_Island_02.jpg",
+"file": "tetrapodc.webp"
+}
+],
+"xbloc": [
+{
+"w": 960,
+"h": 720,
+"caption": "Large Xblocs on a test site. Each one is 8 cubic metres.",
+"date": "2009",
+"author": "Rallidae",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Large_Xbloc_on_trial_placement_area.JPG",
+"file": "xbloc.webp"
+}
+],
+"hastelloy": [
+{
+"w": 960,
+"h": 720,
+"caption": "Three valves made of Hastelloy.",
+"date": "2009",
+"author": "Heather Smith",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Swing_Check_valves.JPG",
+"file": "hastelloy.webp"
+}
+],
+"mumetal": [
+{
+"w": 944,
+"h": 1000,
+"caption": "A box with five layers of mu-metal that keeps magnetic fields out.",
+"date": "2007",
+"author": "Zureks",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mumetal_box_by_Zureks.jpg",
+"file": "mumetal.webp"
+}
+],
+"hadfield": [
+{
+"w": 960,
+"h": 684,
+"caption": "A helmet of the US Marine Corps from the First World War, made of manganese steel.",
+"date": "",
+"author": "Joshua R. Murray",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:M1917helmet.jpg",
+"file": "hadfield.webp"
+}
+],
+"zamak": [
+{
+"w": 960,
+"h": 812,
+"caption": "Bars of Zamak, ready to melt.",
+"date": "2006",
+"author": "Dombier J. (Photographie personnelle)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Zamak.jpg",
+"file": "zamak.webp"
+}
+],
+"yttriag": [
+{
+"w": 960,
+"h": 518,
+"caption": "A cut YAG crystal, 8 millimetres wide.",
+"date": "2021",
+"author": "James St. John",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Yttrium-aluminum_garnet_%28synthetic_gemstone%29_1.jpg",
+"file": "yttriag.webp"
+}
+],
+"romancement": [
+{
+"w": 960,
+"h": 720,
+"caption": "The figures above the south door of Lichfield Cathedral are made of Roman cement.",
+"date": "2009",
+"author": "Trevor Rickard",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:The_South_Door_of_Lichfield_Cathedral_-_geograph.org.uk_-_1640308.jpg",
+"file": "romancement.webp"
+}
+],
+"coadestone": [
+{
+"w": 960,
+"h": 836,
+"caption": "The South Bank Lion in London, made of Coade stone.",
+"date": "2011",
+"author": "Leonora Enking from West Sussex, England",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:South_Bank_Lion_%285809599144%29_%28cropped%29.jpg",
+"file": "coadestone.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
