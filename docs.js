@@ -63280,6 +63280,268 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"lucas": [
+[
+"Wikidata record Q110269867",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q110269867",
+"Wikidata"
+]
+],
+"electrocautery": [
+[
+"Wikidata record Q1563560",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1563560",
+"Wikidata"
+]
+],
+"glulam": [
+[
+"Wikidata record Q643449",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q643449",
+"Wikidata"
+]
+],
+"clt": [
+[
+"Wikidata record Q911043",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q911043",
+"Wikidata"
+]
+],
+"masonite": [
+[
+"Wikidata record Q1808397",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1808397",
+"Wikidata"
+]
+],
+"dropceiling": [
+[
+"Wikidata record Q687155",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q687155",
+"Wikidata"
+]
+],
+"skidsteer": [
+[
+"Wikidata record Q1470547",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1470547",
+"Wikidata"
+]
+],
+"safetycurtain": [
+[
+"Wikidata record Q1313540",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1313540",
+"Wikidata"
+]
+],
+"centrifugalcast": [
+[
+"Wikidata record Q1531066",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1531066",
+"Wikidata"
+]
+],
+"metalinjection": [
+[
+"Wikidata record Q1367385",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1367385",
+"Wikidata"
+]
+],
+"jellybabies": [
+[
+"Wikidata record Q6176886",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6176886",
+"Wikidata"
+]
+],
+"winegums": [
+[
+"Wikidata record Q1028754",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1028754",
+"Wikidata"
+]
+],
+"flake": [
+[
+"Wikidata record Q4352160",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4352160",
+"Wikidata"
+]
+],
+"bodycam": [
+[
+"Wikidata record Q17020273",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q17020273",
+"Wikidata"
+]
+],
+"jaffacakes": [
+[
+"Wikidata record Q29330",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q29330",
+"Wikidata"
+]
+],
+"cracker": [
+[
+"Wikidata record Q5183359",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5183359",
+"Wikidata"
+]
+],
+"triscuit": [
+[
+"Wikidata record Q7843969",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7843969",
+"Wikidata"
+]
+],
+"goldfish": [
+[
+"Wikidata record Q5580153",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5580153",
+"Wikidata"
+]
+],
+"reddiwip": [
+[
+"Wikidata record Q7305606",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7305606",
+"Wikidata"
+]
+],
+"crisco": [
+[
+"Wikidata record Q1140151",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1140151",
+"Wikidata"
+]
+],
+"liquorice": [
+[
+"Wikidata record Q2545009",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2545009",
+"Wikidata"
+]
+],
+"branston": [
+[
+"Wikidata record Q898848",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q898848",
+"Wikidata"
+]
+],
+"dijon": [
+[
+"Wikidata record Q204226",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q204226",
+"Wikidata"
+]
+],
+"miraclewhip": [
+[
+"Wikidata record Q3315811",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3315811",
+"Wikidata"
+]
+],
+"yakult": [
+[
+"Wikidata record Q936040",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q936040",
+"Wikidata"
+]
+],
+"gerber": [
+[
+"Wikidata record Q523452",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q523452",
+"Wikidata"
+]
+],
+"tofurky": [
+[
+"Wikidata record Q7813014",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7813014",
+"Wikidata"
+]
+],
+"wonderbra": [
+[
+"Push-up bra",
+"Earlier patents, including Marie Tucek's. Wikipedia",
+"https://en.wikipedia.org/wiki/Push-up_bra",
+"Wikipedia"
+],
+[
+"Wikidata record Q937381",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q937381",
+"Wikidata"
+]
+],
+"chocorange": [
+[
+"Wikidata record Q7704013",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7704013",
+"Wikidata"
+]
+],
+"coffeemate": [
+[
+"Wikidata record Q1154989",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1154989",
+"Wikidata"
+]
+],
+"a1sauce": [
+[
+"Wikidata record Q279668",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q279668",
+"Wikidata"
+]
+],
+"veggieburger": [
+[
+"Wikidata record Q1884503",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1884503",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

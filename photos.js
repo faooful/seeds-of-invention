@@ -104956,6 +104956,370 @@ window.PHOTOS={
 "file": "condomf.webp"
 }
 ],
+"glulam": [
+{
+"w": 960,
+"h": 640,
+"caption": "A glulam bridge over the Montmorency River in Quebec.",
+"date": "2012",
+"author": "Cephas",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Wood_bridge_Montmorency.jpg",
+"file": "glulam.webp"
+}
+],
+"clt": [
+{
+"w": 750,
+"h": 1000,
+"caption": "The Ascent tower in Milwaukee, built with mass timber.",
+"date": "2022",
+"author": "SidewalkMD",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Yankee_Hill_next_to_completed_Ascent_MKE.jpg",
+"file": "clt.webp"
+}
+],
+"masonite": [
+{
+"w": 960,
+"h": 637,
+"caption": "A sheet of Masonite, 3.4 millimetres thick.",
+"date": "2008",
+"author": "Holger.Ellgaard",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Masonit_framsida.jpg",
+"file": "masonite.webp"
+}
+],
+"dropceiling": [
+{
+"w": 960,
+"h": 620,
+"caption": "Wires show through a gap in a dropped ceiling.",
+"date": "2007",
+"author": "Bungle",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Dropped_concealed_2.JPG",
+"file": "dropceiling.webp"
+}
+],
+"skidsteer": [
+{
+"w": 960,
+"h": 592,
+"caption": "A Bobcat skid-steer loader.",
+"date": "2014",
+"author": "Bob Adams from George, South Africa",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bobcat_S650_skid_steer_loader_%2815084521732%29.jpg",
+"file": "skidsteer.webp"
+}
+],
+"safetycurtain": [
+{
+"w": 960,
+"h": 720,
+"caption": "The safety curtain at St Martin's Theatre, London.",
+"date": "2023",
+"author": "Ji-Elle",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:London-St_Martin%27s_Theatre-Safety_curtain.jpg",
+"file": "safetycurtain.webp"
+}
+],
+"centrifugalcast": [
+{
+"w": 960,
+"h": 720,
+"caption": "Concrete pipes made by centrifugal casting.",
+"date": "2016",
+"author": "Anna Frodesiak",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Centrifugal_casting_of_concrete_pipes_-_08.jpg",
+"file": "centrifugalcast.webp"
+}
+],
+"metalinjection": [
+{
+"w": 960,
+"h": 718,
+"caption": "Small car parts made by metal injection moulding.",
+"date": "2011",
+"author": "INDO-MIM PVT. LTD.",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:INDO-MIM_Automotive_Sector_.jpg",
+"file": "metalinjection.webp"
+}
+],
+"jellybabies": [
+{
+"w": 960,
+"h": 720,
+"caption": "A pile of jelly babies.",
+"date": "2008",
+"author": "Sam Greenhalgh",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Group_of_Jelly_Babies.jpg",
+"file": "jellybabies.webp"
+}
+],
+"winegums": [
+{
+"w": 960,
+"h": 514,
+"caption": "Maynards wine gums.",
+"date": "2011",
+"author": "Evan-Amos",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Maynards-Wine-Gums.jpg",
+"file": "winegums.webp"
+}
+],
+"flake": [
+{
+"w": 960,
+"h": 694,
+"caption": "A Flake in a soft ice cream cone, known as a 99.",
+"date": "2010",
+"author": "distillated",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:99_ice_cream.jpg",
+"file": "flake.webp"
+}
+],
+"bodycam": [
+{
+"w": 799,
+"h": 1000,
+"caption": "An Axon body camera, a later model.",
+"date": "2017",
+"author": "Sanderflight",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Axon_body_on.jpg",
+"file": "bodycam.webp"
+}
+],
+"jaffacakes": [
+{
+"w": 960,
+"h": 434,
+"caption": "A Jaffa Cake cut in half.",
+"date": "2007",
+"author": "Asim18",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Jaffa_cake.png",
+"file": "jaffacakes.webp"
+}
+],
+"cracker": [
+{
+"w": 960,
+"h": 720,
+"caption": "Cream crackers made in Indonesia.",
+"date": "2010",
+"author": "Midori",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cream_Crackers_Khong_Guan.JPG",
+"file": "cracker.webp"
+}
+],
+"triscuit": [
+{
+"w": 960,
+"h": 720,
+"caption": "A single Triscuit.",
+"date": "2020",
+"author": "Famartin",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2020-07-01_18_53_28_An_individual_Original_Triscuit_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg",
+"file": "triscuit.webp"
+}
+],
+"goldfish": [
+{
+"w": 960,
+"h": 718,
+"caption": "Cheddar Goldfish crackers.",
+"date": "2006",
+"author": "AlphaLux",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Goldfish_crackers.jpg",
+"file": "goldfish.webp"
+}
+],
+"liquorice": [
+{
+"w": 960,
+"h": 673,
+"caption": "A bowl of liquorice allsorts.",
+"date": "2017",
+"author": "David Edgar",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Liquorice_Allsorts_in_a_glass_bowl.jpg",
+"file": "liquorice.webp"
+}
+],
+"branston": [
+{
+"w": 853,
+"h": 1000,
+"caption": "A spoonful of Branston Pickle.",
+"date": "2013",
+"author": "LearningLark",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Branston_Pickle_close-up.jpg",
+"file": "branston.webp"
+}
+],
+"dijon": [
+{
+"w": 960,
+"h": 720,
+"caption": "Dijon mustard on a spoon.",
+"date": "2005",
+"author": "Rainer Zenz .",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Dijon_mustard_on_a_spoon_-_20051218.jpg",
+"file": "dijon.webp"
+}
+],
+"miraclewhip": [
+{
+"w": 960,
+"h": 720,
+"caption": "A sample of Miracle Whip.",
+"date": "2020",
+"author": "Famartin",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2020-02-23_20_13_19_A_sample_of_Miracle_Whip_in_the_Parkway_Village_section_of_Ewing_Township%2C_Mercer_County%2C_New_Jersey.jpg",
+"file": "miraclewhip.webp"
+}
+],
+"yakult": [
+{
+"w": 700,
+"h": 1000,
+"caption": "A single bottle of Yakult.",
+"date": "2018",
+"author": "Amin",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Yakult_drink.jpg",
+"file": "yakult.webp"
+}
+],
+"gerber": [
+{
+"w": 960,
+"h": 855,
+"caption": "An old glass jar of Gerber strained peas.",
+"date": "2007",
+"author": "Andrew Filer",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Gerber_Strained_Peas.jpg",
+"file": "gerber.webp"
+}
+],
+"tofurky": [
+{
+"w": 960,
+"h": 720,
+"caption": "A sliced Tofurky roast.",
+"date": "2009",
+"author": "Aine",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tofurky.jpg",
+"file": "tofurky.webp"
+}
+],
+"wonderbra": [
+{
+"w": 732,
+"h": 1000,
+"caption": "Strap and label of an early Wonderbra, before the push-up kind.",
+"date": "2006",
+"author": "Mattnad at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Details_1950_WonderBra.jpg",
+"file": "wonderbra.webp"
+}
+],
+"chocorange": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Terry's Chocolate Orange, opened.",
+"date": "2024",
+"author": "Brett Jordan",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Terry%27s_Chocolate_Orange_%2853645325169%29.jpg",
+"file": "chocorange.webp"
+}
+],
+"coffeemate": [
+{
+"w": 960,
+"h": 720,
+"caption": "A small pot of non-dairy creamer from Japan.",
+"date": "2012",
+"author": "Lombroso",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Coffee_fresh_%282012.08.04%29.jpg",
+"file": "coffeemate.webp"
+}
+],
+"a1sauce": [
+{
+"w": 587,
+"h": 1000,
+"caption": "An advertisement for A.1. Sauce.",
+"date": "1906",
+"author": "G.F. Heublein & Co.",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:A1_ad_1906.jpg",
+"file": "a1sauce.webp"
+}
+],
+"veggieburger": [
+{
+"w": 960,
+"h": 720,
+"caption": "A McVeggie burger in Pune, India.",
+"date": "2013",
+"author": "Kaldari",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:McVeggie_in_India_1.jpg",
+"file": "veggieburger.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
