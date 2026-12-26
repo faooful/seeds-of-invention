@@ -70603,6 +70603,582 @@ window.PHOTOS={
 "file": "fudge-3.webp"
 }
 ],
+"tongs": [
+{
+"w": 960,
+"h": 672,
+"caption": "Modern spring tongs for a barbecue.",
+"date": "2007",
+"author": "Sac86738 at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Grilling-tongs.png",
+"file": "tongs.webp"
+}
+],
+"planer": [
+{
+"w": 853,
+"h": 1000,
+"caption": "A metal planer driven by an electric motor, pictured in 1905.",
+"date": "1905",
+"author": "Andy Dingley (scanner)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Planing_machine_with_electric_motor_drive_%28Rankin_Kennedy%2C_Modern_Engines%2C_Vol_VI%29.jpg",
+"file": "planer.webp"
+}
+],
+"shaper": [
+{
+"w": 960,
+"h": 871,
+"caption": "The moving head of a shaper, which holds the cutting blade.",
+"date": "2005",
+"author": "Glenn McKechnie",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:ShaperSlideClapperBox.jpg",
+"file": "shaper.webp"
+},
+{
+"w": 960,
+"h": 827,
+"caption": "How a shaper's crank makes the return stroke faster than the cut.",
+"date": "2005",
+"author": "Duk",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Shaper.png",
+"file": "shaper-2.webp"
+}
+],
+"turretlathe": [
+{
+"w": 936,
+"h": 1000,
+"caption": "A flat turret lathe by James Hartness, 1910.",
+"date": "1910",
+"author": "James Hartness",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:HartnessTurretLathe.jpg",
+"file": "turretlathe.webp"
+},
+{
+"w": 960,
+"h": 697,
+"caption": "A turret lathe from about 1920, close up.",
+"date": "",
+"author": "Historic American Engineering Record",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:DETAIL_OF_CIRCA_1920_CINCINNATI_AMES_MFG._CO._TURRET_LATHE_SET_UP_AS_FOR_PRODUCTION_WORK._-_Kregel_Windmill_Company_Factory%2C_1416_Central_Avenue%2C_Nebraska_City%2C_Otoe_County%2C_NE_HAER_NEB%2C66-NEBCI%2C6-25.tif",
+"file": "turretlathe-2.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A very large upright turret lathe, now run by a computer.",
+"date": "2007",
+"author": "Chicagoanimation",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:88Niles.JPG",
+"file": "turretlathe-3.webp"
+}
+],
+"rotomold": [
+{
+"w": 960,
+"h": 640,
+"caption": "A rotational moulding machine with four arms.",
+"date": "2010",
+"author": "Stéphan Courtois",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Carousel_CRM3200.JPG",
+"file": "rotomold.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A plastic tank coming out of its mould.",
+"date": "1998",
+"author": "Stéphan Courtois",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Unloading_Tank.JPG",
+"file": "rotomold-2.webp"
+}
+],
+"anodizing": [
+{
+"w": 960,
+"h": 720,
+"caption": "Clips coloured by anodising.",
+"date": "2005",
+"author": "User:Polyparadigm",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Cheap_carabiners.JPG",
+"file": "anodizing.webp"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "Blank keys in anodised aluminium.",
+"date": "2013",
+"author": "Schumi4ever",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Colored_aluminium_key_blanks.jpg",
+"file": "anodizing-2.webp"
+}
+],
+"blowmold": [
+{
+"w": 960,
+"h": 485,
+"caption": "How blow moulding works: a soft tube of plastic is closed in a mould and filled with air.",
+"date": "2009",
+"author": "LaurensvanLieshout",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Blow_molding.png",
+"file": "blowmold.webp"
+}
+],
+"tigweld": [
+{
+"w": 960,
+"h": 638,
+"caption": "A US Navy technician TIG welding in Sicily.",
+"date": "2009",
+"author": "U.S. Navy photo by Mass Communication Specialist 2nd Class Jason T. Poplin",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:US_Navy_090715-N-5821P-002_Aviation_Support_Equipment_Technician_Airman_Anthony_Hammond_performs_tungsten_inert_gas_welding_during_a_training_evolution.jpg",
+"file": "tigweld.webp"
+},
+{
+"w": 960,
+"h": 700,
+"caption": "A TIG welding torch taken apart, with its tungsten rod.",
+"date": "2005",
+"author": "TTLightningRod at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:TIG_torch_breakdown.JPG",
+"file": "tigweld-2.webp"
+}
+],
+"powdercoat": [
+{
+"w": 960,
+"h": 720,
+"caption": "Powder-coated bicycle frames.",
+"date": "2012",
+"author": "802bikeguy",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Powder_Coated_Bicycle_Parts.jpg",
+"file": "powdercoat.webp"
+},
+{
+"w": 960,
+"h": 932,
+"caption": "Aluminium parts being sprayed with powder.",
+"date": "2009",
+"author": "Euro Quality Coatings",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Powder_Coating_Aluminium_Extrusions.jpg",
+"file": "powdercoat-2.webp"
+},
+{
+"w": 960,
+"h": 684,
+"caption": "Two spray guns for powder.",
+"date": "2009",
+"author": "Hardcoreraveman",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Pistolenvergleich.jpg",
+"file": "powdercoat-3.webp"
+}
+],
+"migweld": [
+{
+"w": 800,
+"h": 1000,
+"caption": "MIG welding, with sparks.",
+"date": "2021",
+"author": "Weldscientist",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:RK_WL_GMAW.jpg",
+"file": "migweld.webp"
+},
+{
+"w": 960,
+"h": 743,
+"caption": "A MIG welder at work on stainless steel.",
+"date": "2010",
+"author": "Mgschuler",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:GMAW_application.jpg",
+"file": "migweld-2.webp"
+}
+],
+"pultrusion": [
+{
+"w": 960,
+"h": 347,
+"caption": "A curved, springy shape made by pultrusion.",
+"date": "2014",
+"author": "Thomastechnik",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Flexible_pultruded_profile.png",
+"file": "pultrusion.webp"
+}
+],
+"chickennugget": [
+{
+"w": 960,
+"h": 684,
+"caption": "Chicken nuggets, one cut in half.",
+"date": "2013",
+"author": "James Palinsad",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Chicken_Nuggets.jpg",
+"file": "chickennugget.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Dinosaur-shaped nuggets.",
+"date": "2021",
+"author": "Klaus-Dieter Keller",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Dinosaur_Chicken_Nuggets.jpg",
+"file": "chickennugget-2.webp"
+},
+{
+"w": 960,
+"h": 419,
+"caption": "McDonald's Chicken McNuggets.",
+"date": "2011",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:McDonalds-Chicken-McNuggets.jpg",
+"file": "chickennugget-3.webp"
+}
+],
+"frictionweld": [
+{
+"w": 960,
+"h": 531,
+"caption": "An early friction welding machine with two spindles.",
+"date": "",
+"author": "Xyz00030280",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Historical_photo_of_double_spindle_machine..jpg",
+"file": "frictionweld.webp"
+},
+{
+"w": 960,
+"h": 601,
+"caption": "How it works: one part spins and is pushed against the other.",
+"date": "2020",
+"author": "Xyz00030280",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Rotary_friction_welding.jpg",
+"file": "frictionweld-2.webp"
+},
+{
+"w": 960,
+"h": 645,
+"caption": "Friction stir welding: a spinning tool moves along the join.",
+"date": "2013",
+"author": "Anandwiki",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Anand-FSW-Figure1-B.jpg",
+"file": "frictionweld-3.webp"
+}
+],
+"pewter": [
+{
+"w": 269,
+"h": 1000,
+"caption": "The handle of a pewter fork with Norwegian scenes.",
+"date": "2011",
+"author": "Goldenrowley",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fork-Viking-Pewter-detail.jpg",
+"file": "pewter.webp"
+},
+{
+"w": 960,
+"h": 629,
+"caption": "A pewter plate.",
+"date": "",
+"author": "National Park Service",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Pewterplate_exb.jpg",
+"file": "pewter-2.webp"
+}
+],
+"enamelware": [
+{
+"w": 960,
+"h": 572,
+"caption": "A Roman bronze pan with enamel, from the 100s AD, found in Staffordshire, England.",
+"date": "100s",
+"author": "Portable Antiquities Scheme from London, England",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Staffordshire_Moorlands_Pan_%281284837406%29.jpg",
+"file": "enamelware.webp"
+},
+{
+"w": 960,
+"h": 493,
+"caption": "A gold and enamel icon from Byzantium, 1000s or 1100s.",
+"date": "1100s",
+"author": "Kosivagy",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Byzantine_cloisonn%C3%A9_enamel%2C_XI_-_XII_cent._Enamel%2C_gold.jpg",
+"file": "enamelware-2.webp"
+},
+{
+"w": 960,
+"h": 711,
+"caption": "Enamelled pots and pans from the Dutch DRU factory.",
+"date": "2008",
+"author": "Ziko van Dijk",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2008-08-17_grijs_gewolkt.JPG",
+"file": "enamelware-3.webp"
+}
+],
+"castiron": [
+{
+"w": 960,
+"h": 692,
+"caption": "A cast-iron frying pan.",
+"date": "2014",
+"author": "Anonimski",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:A_small_cast_iron_pan.jpg",
+"file": "castiron.webp"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "English cast-iron firedogs dated 1576.",
+"date": "1576",
+"author": "Valerie McGlinchey",
+"licence": "CC BY-SA 2.0 uk",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/uk/",
+"page": "https://commons.wikimedia.org/wiki/File:BLW_Pair_of_firedogs.jpg",
+"file": "castiron-2.webp"
+},
+{
+"w": 960,
+"h": 661,
+"caption": "The Iron Lion of Cangzhou in China.",
+"date": "2007",
+"author": "Rolfmueller",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Iron_Lion_of_Cangzhou_2007.jpg",
+"file": "castiron-3.webp"
+}
+],
+"wootz": [
+{
+"w": 664,
+"h": 1000,
+"caption": "The blade of an Indian sword from the 1600s or 1700s, with the pattern of wootz steel.",
+"date": "2019",
+"author": "Mr McIntyre",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Wootz_Steel_Detail.jpg",
+"file": "wootz.webp"
+}
+],
+"leadedglass": [
+{
+"w": 960,
+"h": 720,
+"caption": "A cut crystal glass.",
+"date": "",
+"author": "Paolo Neo",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Crystal_glass.jpg",
+"file": "leadedglass.webp"
+}
+],
+"rockwool": [
+{
+"w": 960,
+"h": 642,
+"caption": "A handful of mineral wool.",
+"date": "2010",
+"author": "Achim Hering",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Rockwool_4lbs_per_ft3_fibrex5.jpg",
+"file": "rockwool.webp"
+},
+{
+"w": 960,
+"h": 700,
+"caption": "A corridor in Ontario before and after its insulation was covered up.",
+"date": "2007",
+"author": "Achim Hering",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Hallway_insulation.jpg",
+"file": "rockwool-2.webp"
+}
+],
+"temperedglass": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A smashed phone box in London. Its toughened glass broke into small lumps.",
+"date": "",
+"author": "Edward",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Broken_phone_box.jpg",
+"file": "temperedglass.webp"
+},
+{
+"w": 702,
+"h": 1000,
+"caption": "Car windows seen through a special filter, which shows the stress locked in the glass.",
+"date": "2015",
+"author": "Etan J. Tal",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:CarWindowPolarization.jpg",
+"file": "temperedglass-2.webp"
+}
+],
+"glassblock": [
+{
+"w": 960,
+"h": 640,
+"caption": "The Maison Hermès in Tokyo, a shop with walls of glass block.",
+"date": "2019",
+"author": "Basile Morin",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_the_illuminated_facade_of_Maison_Herm%C3%A8s_made_of_glass_blocks%2C_Ginza%2C_Tokyo%2C_Japan.jpg",
+"file": "glassblock.webp"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "A curved wall of glass block.",
+"date": "2014",
+"author": "victorgrigas",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Glass_block_wall.jpg",
+"file": "glassblock-2.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The glass block floor of the Michigan State Capitol, seen from above.",
+"date": "2006",
+"author": "Dave Parker",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Michigan_State_Capitol_Glass_Bock_Floor.jpg",
+"file": "glassblock-3.webp"
+}
+],
+"breadclip": [
+{
+"w": 960,
+"h": 721,
+"caption": "A bread clip with a date and a price.",
+"date": "",
+"author": "User:Danielgamage",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:White_bread_clip_on_cloth-_2013-07-03_21-35.JPG",
+"file": "breadclip.webp"
+},
+{
+"w": 960,
+"h": 661,
+"caption": "A collection of bread clips.",
+"date": "2004",
+"author": "The original uploader was DopefishJustin at English Wikipedia .",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bread_clips.jpg",
+"file": "breadclip-2.webp"
+}
+],
+"ferrofluid": [
+{
+"w": 800,
+"h": 1000,
+"caption": "Steve Papell with his ferrofluid at NASA in 1963.",
+"date": "1963",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Steve_Papell_NASA_ferrofluid_developer_in_1963.JPG",
+"file": "ferrofluid.webp"
+},
+{
+"w": 699,
+"h": 1000,
+"caption": "R. E. Rosensweig, who improved ferrofluid, in his laboratory.",
+"date": "",
+"author": "North1Star",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:R._E._Rosensweig_with_ferrofluid_in_his_lab_%281965%29.jpg",
+"file": "ferrofluid-2.webp"
+}
+],
+"samariumcobalt": [
+{
+"w": 960,
+"h": 841,
+"caption": "Headphones from the 1980s with samarium-cobalt magnets.",
+"date": "2014",
+"author": "Colin99",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ross_Headphones.jpg",
+"file": "samariumcobalt.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,

@@ -43264,6 +43264,198 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"tongs": [
+[
+"Wikidata record Q3276479",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3276479",
+"Wikidata"
+]
+],
+"planer": [
+[
+"Wikidata record Q929470",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q929470",
+"Wikidata"
+]
+],
+"shaper": [
+[
+"Wikidata record Q2097438",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2097438",
+"Wikidata"
+]
+],
+"turretlathe": [
+[
+"Wikidata record Q3775400",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3775400",
+"Wikidata"
+]
+],
+"rotomold": [
+[
+"Wikidata record Q685905",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q685905",
+"Wikidata"
+]
+],
+"anodizing": [
+[
+"Wikidata record Q567502",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q567502",
+"Wikidata"
+]
+],
+"blowmold": [
+[
+"Wikidata record Q881884",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q881884",
+"Wikidata"
+]
+],
+"tigweld": [
+[
+"Wikidata record Q1627310",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1627310",
+"Wikidata"
+]
+],
+"powdercoat": [
+[
+"Wikidata record Q445063",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q445063",
+"Wikidata"
+]
+],
+"migweld": [
+[
+"Wikidata record Q1765723",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1765723",
+"Wikidata"
+]
+],
+"pultrusion": [
+[
+"Wikidata record Q2140481",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2140481",
+"Wikidata"
+]
+],
+"chickennugget": [
+[
+"Wikidata record Q1072190",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1072190",
+"Wikidata"
+]
+],
+"frictionweld": [
+[
+"Wikidata record Q588936",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q588936",
+"Wikidata"
+]
+],
+"pewter": [
+[
+"Wikidata record Q852372",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q852372",
+"Wikidata"
+]
+],
+"enamelware": [
+[
+"Wikidata record Q213371",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q213371",
+"Wikidata"
+]
+],
+"castiron": [
+[
+"Wikidata record Q483269",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q483269",
+"Wikidata"
+]
+],
+"wootz": [
+[
+"Wikidata record Q2144683",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2144683",
+"Wikidata"
+]
+],
+"leadedglass": [
+[
+"Wikidata record Q392551",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q392551",
+"Wikidata"
+]
+],
+"rockwool": [
+[
+"Wikidata record Q611617",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q611617",
+"Wikidata"
+]
+],
+"temperedglass": [
+[
+"Wikidata record Q1142019",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1142019",
+"Wikidata"
+]
+],
+"glassblock": [
+[
+"Wikidata record Q1529373",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1529373",
+"Wikidata"
+]
+],
+"breadclip": [
+[
+"Wikidata record Q3018341",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3018341",
+"Wikidata"
+]
+],
+"ferrofluid": [
+[
+"Wikidata record Q727023",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q727023",
+"Wikidata"
+]
+],
+"samariumcobalt": [
+[
+"Wikidata record Q905246",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q905246",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
