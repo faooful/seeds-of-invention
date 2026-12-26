@@ -103354,6 +103354,383 @@
    "file": "signalgen.webp"
   }
  ],
+ "bncconn": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A BNC connector on a radio cable.",
+   "date": "2013",
+   "author": "Swift.Hg",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:BNC_connector_50_ohm_male.jpg",
+   "file": "bncconn.webp"
+  }
+ ],
+ "nconn": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "An N connector cut open to show the plug and socket joined.",
+   "date": "2019",
+   "author": "TubeTimeUS",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Cross_section_of_an_N_connector_mated_pair.jpg",
+   "file": "nconn.webp"
+  }
+ ],
+ "rcaconn": [
+  {
+   "w": 960,
+   "h": 624,
+   "caption": "RCA plugs. Yellow is for the picture, red and white for sound.",
+   "date": "2010",
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Composite-cables.jpg",
+   "file": "rcaconn.webp"
+  }
+ ],
+ "xlrconn": [
+  {
+   "w": 960,
+   "h": 564,
+   "caption": "Two XLR plugs, a socket end and a pin end.",
+   "date": "2005",
+   "author": "No machine-readable author provided. Mxp assumed (based on copyright claims).",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Xlr-connectors.jpg",
+   "file": "xlrconn.webp"
+  }
+ ],
+ "dinconn": [
+  {
+   "w": 960,
+   "h": 516,
+   "caption": "A five-pin DIN plug from a computer keyboard.",
+   "date": "2020",
+   "author": "MarcoTangerino",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Cherry-Schneider-MF2-5-Pin-DIN-Connector.jpg",
+   "file": "dinconn.webp"
+  }
+ ],
+ "dsub": [
+  {
+   "w": 960,
+   "h": 706,
+   "caption": "A 9-pin D-subminiature plug.",
+   "date": "2005",
+   "author": "User Mike1024",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:9_pin_d-sub_connector_male_closeup.jpg",
+   "file": "dsub.webp"
+  }
+ ],
+ "parallelport": [
+  {
+   "w": 960,
+   "h": 746,
+   "caption": "A 36-pin printer plug of the kind Centronics made.",
+   "date": "2008",
+   "author": "Duncan Lithgow",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:IEEE_1284_36pin_plughead.jpg",
+   "file": "parallelport.webp"
+  }
+ ],
+ "crocodileclip": [
+  {
+   "w": 960,
+   "h": 512,
+   "caption": "A crocodile clip made by Mueller Electric.",
+   "date": "2015",
+   "author": "Lambtron",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Crocodile_Clip.jpg",
+   "file": "crocodileclip.webp"
+  }
+ ],
+ "timerchip": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A Signetics NE555 chip.",
+   "date": "2005",
+   "author": "de:User:Stefan506",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Signetics_NE555N.JPG",
+   "file": "timerchip.webp"
+  }
+ ],
+ "logicprobe": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A logic probe, with its power lead.",
+   "date": "2017",
+   "author": "Plusea",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Elenco_Logic_probe_LP-560.jpg",
+   "file": "logicprobe.webp"
+  }
+ ],
+ "switchmode": [
+  {
+   "w": 960,
+   "h": 943,
+   "caption": "Inside a desktop computer's switched-mode power supply.",
+   "date": "2009",
+   "author": "ATX_power_supply_interior.jpg : Alan Liefting derivative work: Silverxxx",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:ATX_power_supply_interior-1000px_transparent.png",
+   "file": "switchmode.webp"
+  }
+ ],
+ "twistonwire": [
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "Twist-on connectors. The colour shows the size.",
+   "date": "2014",
+   "author": "Junkyardsparkle",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Array_of_twist-on_wire_connectors_aka_wire_nuts_in_different_sizes.jpg",
+   "file": "twistonwire.webp"
+  }
+ ],
+ "pointingstick": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Four kinds of rubber cap for IBM's TrackPoint.",
+   "date": "2015",
+   "author": "Raymangold22",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Thinkpad_trackpoint_caps.JPG",
+   "file": "pointingstick.webp"
+  }
+ ],
+ "dinkytoys": [
+  {
+   "w": 960,
+   "h": 595,
+   "caption": "A 1930s Dinky Toy of the record car Speed of the Wind.",
+   "date": "2008",
+   "author": "Andy Dingley",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Speed_of_the_Wind_Dinky_toy_23E.jpg",
+   "file": "dinkytoys.webp"
+  }
+ ],
+ "legoduplo": [
+  {
+   "w": 960,
+   "h": 768,
+   "caption": "Two Duplo bricks and one ordinary Lego brick.",
+   "date": "2025",
+   "author": "Christian Ursilva from København, Danmark",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Lego_%26_Lego_Duplo_by_Christian_Ursilva.jpg",
+   "file": "legoduplo.webp"
+  }
+ ],
+ "buildingblocks": [
+  {
+   "w": 960,
+   "h": 643,
+   "caption": "Baby at Play, by Thomas Eakins. The child is stacking blocks.",
+   "date": "1876",
+   "author": "Thomas Eakins",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Eakins_-_Baby_at_Play.jpg",
+   "file": "buildingblocks.webp"
+  }
+ ],
+ "tiddlywinks": [
+  {
+   "w": 960,
+   "h": 950,
+   "caption": "The box of an American Tiddledy Winks set.",
+   "date": "1897",
+   "author": "Miami U. Libraries - Digital Collections",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:TiddledyWinksCover_%2813382731004%29.jpg",
+   "file": "tiddlywinks.webp"
+  }
+ ],
+ "cardshuffler": [
+  {
+   "w": 960,
+   "h": 715,
+   "caption": "A card shuffling machine for the home.",
+   "date": "2009",
+   "author": "thekirbster",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Card_Shuffler.jpg",
+   "file": "cardshuffler.webp"
+  }
+ ],
+ "ballpit": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A ball pit on a ferry.",
+   "date": "2012",
+   "author": "Esquilo",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bollhav.jpg",
+   "file": "ballpit.webp"
+  }
+ ],
+ "interfmic": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A single-celled pond alga seen in interference contrast.",
+   "date": "2007",
+   "author": "ja:User:NEON / User:NEON_ja",
+   "licence": "CC BY-SA 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Micrasterias_radiata.jpg",
+   "file": "interfmic.webp"
+  }
+ ],
+ "schlieren": [
+  {
+   "w": 960,
+   "h": 535,
+   "caption": "Shock waves around a T-38 jet flying faster than sound.",
+   "date": "2015",
+   "author": "NASA & US Air Force: J.T. Heineck / Ed Schairer / Maj. Jonathan Orso / Maj. Jeremy Vanderhal",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Shockwave_pattern_around_a_T-38C_observed_with_Background-Oriented_Schlieren_photography_%281%29.jpg",
+   "file": "schlieren.webp"
+  }
+ ],
+ "maksutov": [
+  {
+   "w": 937,
+   "h": 1000,
+   "caption": "A small Maksutov telescope with its lens in front.",
+   "date": "2006",
+   "author": "Halfblue",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Maksutov_150mm.jpg",
+   "file": "maksutov.webp"
+  }
+ ],
+ "dobsonian": [
+  {
+   "w": 740,
+   "h": 1000,
+   "caption": "A home-made Dobsonian telescope at the Stellafane star party in Vermont.",
+   "date": "August 1983",
+   "author": "Halfblue",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Red_dobsonian.jpg",
+   "file": "dobsonian.webp"
+  }
+ ],
+ "heliostat": [
+  {
+   "w": 670,
+   "h": 1000,
+   "caption": "A brass heliostat by the Viennese maker Johann Michael Ekling.",
+   "date": "2013",
+   "author": "Julius Eugen",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ekling_Heliostat.JPG",
+   "file": "heliostat.webp"
+  }
+ ],
+ "progressive": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Looking at a page through a progressive lens.",
+   "date": "2010",
+   "author": "HHahn",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:20100105_MultifocalGlass.jpg",
+   "file": "progressive.webp"
+  }
+ ],
+ "photochromic": [
+  {
+   "w": 960,
+   "h": 715,
+   "caption": "A photochromic lens in a pair of glasses.",
+   "date": "",
+   "author": "User:Vista Lowcost",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:PhotochromicLens.jpg",
+   "file": "photochromic.webp"
+  }
+ ],
+ "rimless": [
+  {
+   "w": 796,
+   "h": 1000,
+   "caption": "Theodore Roosevelt in rimless pince-nez.",
+   "date": "1915",
+   "author": "Pach Brothers (photography studio)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:T_Roosevelt.jpg",
+   "file": "rimless.webp"
+  }
+ ],
+ "geomag": [
+  {
+   "w": 960,
+   "h": 913,
+   "caption": "A twenty-sided shape made of Geomag.",
+   "date": "2014",
+   "author": "Maproom",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mathieu_12_icosahedron.jpg",
+   "file": "geomag.webp"
+  }
+ ],
+ "sillystring": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Blue and pink Silly String.",
+   "date": "2007",
+   "author": "Hector Rodriguez",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Silly_string_close-up.jpg",
+   "file": "sillystring.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,

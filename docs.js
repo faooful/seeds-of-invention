@@ -62084,6 +62084,278 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"bncconn": [
+[
+"Wikidata record Q906097",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q906097",
+"Wikidata"
+]
+],
+"nconn": [
+[
+"Wikidata record Q16302931",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q16302931",
+"Wikidata"
+]
+],
+"rcaconn": [
+[
+"Wikidata record Q399653",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q399653",
+"Wikidata"
+]
+],
+"xlrconn": [
+[
+"Wikidata record Q828468",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q828468",
+"Wikidata"
+]
+],
+"dinconn": [
+[
+"Wikidata record Q1133767",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1133767",
+"Wikidata"
+]
+],
+"dsub": [
+[
+"Wikidata record Q1045191",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1045191",
+"Wikidata"
+]
+],
+"parallelport": [
+[
+"Wikidata record Q763131",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q763131",
+"Wikidata"
+]
+],
+"crocodileclip": [
+[
+"Wikidata record Q1789761",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1789761",
+"Wikidata"
+]
+],
+"timerchip": [
+[
+"Wikidata record Q383672",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q383672",
+"Wikidata"
+]
+],
+"logicprobe": [
+[
+"Wikidata record Q638224",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q638224",
+"Wikidata"
+]
+],
+"switchmode": [
+[
+"Wikidata record Q587008",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q587008",
+"Wikidata"
+]
+],
+"twistonwire": [
+[
+"Wikidata record Q2557793",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2557793",
+"Wikidata"
+]
+],
+"pointingstick": [
+[
+"Wikidata record Q20141",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q20141",
+"Wikidata"
+]
+],
+"dinkytoys": [
+[
+"Wikidata record Q1226566",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1226566",
+"Wikidata"
+]
+],
+"corgitoys": [
+[
+"Wikidata record Q1132697",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1132697",
+"Wikidata"
+]
+],
+"legoduplo": [
+[
+"Wikidata record Q2038426",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2038426",
+"Wikidata"
+]
+],
+"buildingblocks": [
+[
+"Wikidata record Q811433",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q811433",
+"Wikidata"
+]
+],
+"tiddlywinks": [
+[
+"Wikidata record Q11701320",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11701320",
+"Wikidata"
+]
+],
+"cardshuffler": [
+[
+"Wikidata record Q3332858",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3332858",
+"Wikidata"
+]
+],
+"ballpit": [
+[
+"Wikidata record Q1317729",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1317729",
+"Wikidata"
+]
+],
+"interfmic": [
+[
+"Wikidata record Q899173",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q899173",
+"Wikidata"
+]
+],
+"schlieren": [
+[
+"Wikidata record Q521426",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q521426",
+"Wikidata"
+]
+],
+"maksutov": [
+[
+"Wikidata record Q1886563",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1886563",
+"Wikidata"
+]
+],
+"dobsonian": [
+[
+"Wikidata record Q1430326",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1430326",
+"Wikidata"
+]
+],
+"heliostat": [
+[
+"Wikidata record Q1347279",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1347279",
+"Wikidata"
+]
+],
+"spectrohelio": [
+[
+"Wikidata record Q1930110",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1930110",
+"Wikidata"
+]
+],
+"echelle": [
+[
+"Wikidata record Q910407",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q910407",
+"Wikidata"
+]
+],
+"trifocal": [
+[
+"Wikidata record Q7841511",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7841511",
+"Wikidata"
+]
+],
+"progressive": [
+[
+"Wikidata record Q1530657",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1530657",
+"Wikidata"
+]
+],
+"photochromic": [
+[
+"Wikidata record Q2737181",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2737181",
+"Wikidata"
+]
+],
+"rimless": [
+[
+"Wikidata record Q7334477",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7334477",
+"Wikidata"
+]
+],
+"geomag": [
+[
+"Wikidata record Q3101220",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3101220",
+"Wikidata"
+]
+],
+"modelkit": [
+[
+"Wikidata record Q1085918",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1085918",
+"Wikidata"
+]
+],
+"sillystring": [
+[
+"Wikidata record Q660975",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q660975",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
