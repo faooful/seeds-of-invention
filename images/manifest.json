@@ -102067,6 +102067,383 @@
    "file": "fifthwheel.webp"
   }
  ],
+ "nasalcann": [
+  {
+   "w": 723,
+   "h": 1000,
+   "caption": "A nasal cannula in use.",
+   "date": "2014",
+   "author": "James Heilman, MD",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Nasalprongs.JPG",
+   "file": "nasalcann.webp"
+  }
+ ],
+ "jetinj": [
+  {
+   "w": 960,
+   "h": 669,
+   "caption": "A Med-E-Jet vaccination gun from 1980.",
+   "date": "2009",
+   "author": "Geni",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Jet_injector_gun.jpg",
+   "file": "jetinj.webp"
+  }
+ ],
+ "dobby": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A loom with a chain of pegs that sets the pattern, at Queen Street Mill in Burnley, England.",
+   "date": "2014",
+   "author": "Clem Rutter, Rochester, Kent",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Queen_Street_Mill_Pegs_and_lags_Northrop_Towelling_Loom_8608.JPG",
+   "file": "dobby.webp"
+  }
+ ],
+ "rapierloom": [
+  {
+   "w": 693,
+   "h": 1000,
+   "caption": "A Rüti rapier loom in the silk museum in Macclesfield, England.",
+   "date": "2019",
+   "author": "Geni",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ruti_rapier_loom.JPG",
+   "file": "rapierloom.webp"
+  }
+ ],
+ "airjetloom": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "An air-jet loom built in 1988, in the city museum of Nordhorn, Germany.",
+   "date": "2006",
+   "author": "User:Ryj",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Air_jet_loom_in_City_Museum_of_Nordhorn%2C_Germany.jpg",
+   "file": "airjetloom.webp"
+  }
+ ],
+ "openendspinning": [
+  {
+   "w": 960,
+   "h": 647,
+   "caption": "A worker at a spinning machine in East Germany.",
+   "date": "1987",
+   "author": "Wolfgang Thieme",
+   "licence": "CC BY-SA 3.0 de",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1987-1009-003%2C_Sekund%C3%A4rrohstoff-Spinnerei_Werdau.jpg",
+   "file": "openendspinning.webp"
+  }
+ ],
+ "schiffli": [
+  {
+   "w": 960,
+   "h": 841,
+   "caption": "A schiffli embroidery machine from the early 1900s.",
+   "date": "2018",
+   "author": "Chris Riedener",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Fully_automated_schiffli_embroidery_machine_by_Saurer.jpg",
+   "file": "schiffli.webp"
+  }
+ ],
+ "embroiderymachine": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A machine stitching a small design held in a hoop.",
+   "date": "2007",
+   "author": "http://commons.wikimedia.org/wiki/User:Ryj",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Stickmaschine.jpg",
+   "file": "embroiderymachine.webp"
+  }
+ ],
+ "overlock": [
+  {
+   "w": 722,
+   "h": 1000,
+   "caption": "A Singer overlock machine for home use.",
+   "date": "2006",
+   "author": "Jeremy Mikesell",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Singer_14U344B_overlock_sewing_machine.JPG",
+   "file": "overlock.webp"
+  }
+ ],
+ "rotarycutter": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A rotary cutter with its mat and ruler.",
+   "date": "2014",
+   "author": "CWalley",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Rotary_Mat%2C_Ruler_and_Cutters.JPG",
+   "file": "rotarycutter.webp"
+  }
+ ],
+ "sewingpattern": [
+  {
+   "w": 960,
+   "h": 741,
+   "caption": "Paper patterns for three styles of trousers.",
+   "date": "2022",
+   "author": "Schutz67",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Drei.Hosenschnittmuster.jpg",
+   "file": "sewingpattern.webp"
+  }
+ ],
+ "fullingmill": [
+  {
+   "w": 761,
+   "h": 1000,
+   "caption": "A fulling mill in a book by Georg Andreas Böckler.",
+   "date": "1661",
+   "author": "Georg Andreas Böckler",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Fulling_mill_bockler.jpg",
+   "file": "fullingmill.webp"
+  }
+ ],
+ "rollerprinting": [
+  {
+   "w": 960,
+   "h": 779,
+   "caption": "A page of indigo cloth samples from the American Printing Company.",
+   "date": "About 1910",
+   "author": "American Printing Company",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Apc-cloth-indigo-bw.jpg",
+   "file": "rollerprinting.webp"
+  }
+ ],
+ "dentalamalgam": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "An amalgam filling in a molar.",
+   "date": "2009",
+   "author": "Kauzio",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Filling.jpg",
+   "file": "dentalamalgam.webp"
+  }
+ ],
+ "leaverslace": [
+  {
+   "w": 960,
+   "h": 656,
+   "caption": "A Leavers lace machine, from a book on the history of lace.",
+   "date": "1904",
+   "author": "Samuel L. Goldenberg",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Lace_Its_Origin_and_History_Leavers%27s_Lace_Machine.png",
+   "file": "leaverslace.webp"
+  }
+ ],
+ "mobilesculpture": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Doppler, a mobile by Julie Frith.",
+   "date": "2006",
+   "author": "Julie Frith made the file, Julie Frith did the art and photo",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Mobile_titled_%22Doppler%22_by_Julie_Frith.jpg",
+   "file": "mobilesculpture.webp"
+  }
+ ],
+ "whammybar": [
+  {
+   "w": 960,
+   "h": 667,
+   "caption": "A Kauffman Vib-Rola on a Rickenbacker guitar from 1935.",
+   "date": "2009",
+   "author": "Atlantaspike",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Vib-Rola_front.jpg",
+   "file": "whammybar.webp"
+  }
+ ],
+ "flanging": [
+  {
+   "w": 751,
+   "h": 1000,
+   "caption": "A pedal that makes the flanging effect.",
+   "date": "2012",
+   "author": "Kirkwood123",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Matao_Flanger_pedal_01.jpg",
+   "file": "flanging.webp"
+  }
+ ],
+ "talkbox": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Brian Bell of Weezer using a talk box, with its tube fixed to the microphone.",
+   "date": "2022",
+   "author": "Sven Mandel",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Weezer_-_2022154163929_2022-06-03_Rock_am_Ring_-_Sven_-_1D_X_MK_II_-_1281_-_B70I5835.jpg",
+   "file": "talkbox.webp"
+  }
+ ],
+ "trautonium": [
+  {
+   "w": 960,
+   "h": 610,
+   "caption": "A Trautonium made by Telefunken in the 1930s, in a Berlin museum.",
+   "date": "2009",
+   "author": "Museumsinsulaner",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Volkstrautonium_MIM.jpg",
+   "file": "trautonium.webp"
+  }
+ ],
+ "autoharp": [
+  {
+   "w": 457,
+   "h": 1000,
+   "caption": "A modern autoharp with three rows of chord buttons.",
+   "date": "2011",
+   "author": "Alexandre Zindel",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Autoharp_today.jpg",
+   "file": "autoharp.webp"
+  }
+ ],
+ "hangdrum": [
+  {
+   "w": 960,
+   "h": 680,
+   "caption": "Three views of a Hang from 2010.",
+   "date": "2010",
+   "author": "Michael Paschko ( Ixkeys )",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Panart-freies-integrales-hang.jpg",
+   "file": "hangdrum.webp"
+  }
+ ],
+ "cajon": [
+  {
+   "w": 667,
+   "h": 1000,
+   "caption": "Heidi Joubert playing a cajón in the street.",
+   "date": "2011",
+   "author": "Dave Catchpole",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Cajon_musician.jpg",
+   "file": "cajon.webp"
+  }
+ ],
+ "slideguitar": [
+  {
+   "w": 960,
+   "h": 534,
+   "caption": "Slides for playing guitar, two of them old medicine bottles.",
+   "date": "2006",
+   "author": "king nate / Flickr user: johnny from space 1 ( https://www.flickr.com/photos/zummo/ )",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Coricidinslides.jpg",
+   "file": "slideguitar.webp"
+  }
+ ],
+ "frogfastener": [
+  {
+   "w": 787,
+   "h": 1000,
+   "caption": "A nobleman in a Hungarian hussar's jacket closed with frogs, painted by Miklós Barabás.",
+   "date": "1833",
+   "author": "Miklós Barabás",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Barab%C3%A1s_Portrait_a_Nobleman_wearing_Hussar_Dress_1833.jpg",
+   "file": "frogfastener.webp"
+  }
+ ],
+ "dufflecoat": [
+  {
+   "w": 691,
+   "h": 1000,
+   "caption": "A Royal Navy officer in a duffel coat, using a sextant.",
+   "date": "1942",
+   "author": "Royal Navy official photographer",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Royal_Navy_officer_using_a_sextant_aboard_a_destroyer_on_convoy_protection_duties%2C_1942._TR92.jpg",
+   "file": "dufflecoat.webp"
+  }
+ ],
+ "screenprinting": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Pulling a squeegee across a screen to print a design.",
+   "date": "2025",
+   "author": "Ahmad Ali Karim",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Screen_printing_demonstration_at_TEDxUTM.jpg",
+   "file": "screenprinting.webp"
+  }
+ ],
+ "dentalcrown": [
+  {
+   "w": 960,
+   "h": 582,
+   "caption": "A gold crown on a molar.",
+   "date": "2008",
+   "author": "No machine-readable author provided. Cd kaz~commonswiki assumed (based on copyright claims).",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Crown_dentistry_gold_03_lateral.jpg",
+   "file": "dentalcrown.webp"
+  }
+ ],
+ "troika": [
+  {
+   "w": 960,
+   "h": 664,
+   "caption": "A troika pulling a covered sledge, drawn by Aleksander Orłowski.",
+   "date": "1819",
+   "author": "Aleksander Orłowski",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Orlowski_podrozny.jpg",
+   "file": "troika.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,

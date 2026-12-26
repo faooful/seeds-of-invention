@@ -61164,6 +61164,246 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"nasalcann": [
+[
+"Wikidata record Q3435476",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3435476",
+"Wikidata"
+]
+],
+"jetinj": [
+[
+"Wikidata record Q446001",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q446001",
+"Wikidata"
+]
+],
+"dobby": [
+[
+"Wikidata record Q5286552",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5286552",
+"Wikidata"
+]
+],
+"rapierloom": [
+[
+"Wikidata record Q7294267",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7294267",
+"Wikidata"
+]
+],
+"airjetloom": [
+[
+"Wikidata record Q28455806",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q28455806",
+"Wikidata"
+]
+],
+"openendspinning": [
+[
+"Wikidata record Q3504595",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3504595",
+"Wikidata"
+]
+],
+"schiffli": [
+[
+"Wikidata record Q2235048",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2235048",
+"Wikidata"
+]
+],
+"embroiderymachine": [
+[
+"Wikidata record Q55641688",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q55641688",
+"Wikidata"
+]
+],
+"overlock": [
+[
+"Wikidata record Q1928290",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1928290",
+"Wikidata"
+]
+],
+"rotarycutter": [
+[
+"Wikidata record Q7370265",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7370265",
+"Wikidata"
+]
+],
+"sewingpattern": [
+[
+"Wikidata record Q738168",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q738168",
+"Wikidata"
+]
+],
+"fullingmill": [
+[
+"Wikidata record Q1585730",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1585730",
+"Wikidata"
+]
+],
+"rollerprinting": [
+[
+"Wikidata record Q7361061",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7361061",
+"Wikidata"
+]
+],
+"dentalamalgam": [
+[
+"Wikidata record Q898259",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q898259",
+"Wikidata"
+]
+],
+"leaverslace": [
+[
+"Wikidata record Q28454457",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q28454457",
+"Wikidata"
+]
+],
+"wrinklefree": [
+[
+"Wikidata record Q7169288",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7169288",
+"Wikidata"
+]
+],
+"mobilesculpture": [
+[
+"Wikidata record Q784445",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q784445",
+"Wikidata"
+]
+],
+"whammybar": [
+[
+"Wikidata record Q154398",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q154398",
+"Wikidata"
+]
+],
+"flanging": [
+[
+"Wikidata record Q1323480",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1323480",
+"Wikidata"
+]
+],
+"talkbox": [
+[
+"Wikidata record Q1778683",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1778683",
+"Wikidata"
+]
+],
+"trautonium": [
+[
+"Wikidata record Q639717",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q639717",
+"Wikidata"
+]
+],
+"autoharp": [
+[
+"Wikidata record Q370915",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q370915",
+"Wikidata"
+]
+],
+"hangdrum": [
+[
+"Wikidata record Q835877",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q835877",
+"Wikidata"
+]
+],
+"cajon": [
+[
+"Wikidata record Q748455",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q748455",
+"Wikidata"
+]
+],
+"slideguitar": [
+[
+"Wikidata record Q428152",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q428152",
+"Wikidata"
+]
+],
+"frogfastener": [
+[
+"Wikidata record Q2923720",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2923720",
+"Wikidata"
+]
+],
+"dufflecoat": [
+[
+"Wikidata record Q118673",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q118673",
+"Wikidata"
+]
+],
+"screenprinting": [
+[
+"Wikidata record Q187791",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q187791",
+"Wikidata"
+]
+],
+"dentalcrown": [
+[
+"Wikidata record Q143720",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q143720",
+"Wikidata"
+]
+],
+"troika": [
+[
+"Wikidata record Q916073",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q916073",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
