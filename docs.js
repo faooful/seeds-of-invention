@@ -68364,6 +68364,1086 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"guardrailr": [
+[
+"Wikidata record Q3095365",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3095365",
+"Wikidata"
+]
+],
+"rampmeter": [
+[
+"Wikidata record Q228229",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q228229",
+"Wikidata"
+]
+],
+"spui": [
+[
+"Wikidata record Q5350656",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5350656",
+"Wikidata"
+]
+],
+"scramblec": [
+[
+"Wikidata record Q1208212",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1208212",
+"Wikidata"
+]
+],
+"ulock": [
+[
+"Wikidata record Q6439720",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6439720",
+"Wikidata"
+]
+],
+"freewheel2": [
+[
+"Wikidata record Q3866746",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3866746",
+"Wikidata"
+]
+],
+"suspensionf": [
+[
+"Wikidata record Q4903805",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4903805",
+"Wikidata"
+]
+],
+"elecshift": [
+[
+"Wikidata record Q5358362",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5358362",
+"Wikidata"
+]
+],
+"trikke": [
+[
+"Wikidata record Q2074099",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2074099",
+"Wikidata"
+]
+],
+"trailerbike": [
+[
+"Wikidata record Q3815527",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3815527",
+"Wikidata"
+]
+],
+"pedelec2": [
+[
+"Wikidata record Q2066172",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2066172",
+"Wikidata"
+]
+],
+"dynohub": [
+[
+"Wikidata record Q1363068",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1363068",
+"Wikidata"
+]
+],
+"cablebarrier": [
+[
+"Wikidata record Q2520860",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2520860",
+"Wikidata"
+]
+],
+"runawayramp": [
+[
+"Wikidata record Q268756",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q268756",
+"Wikidata"
+]
+],
+"standuprc": [
+[
+"Wikidata record Q492410",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q492410",
+"Wikidata"
+]
+],
+"flyingrc": [
+[
+"Wikidata record Q833676",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q833676",
+"Wikidata"
+]
+],
+"suspendedrc": [
+[
+"Wikidata record Q739425",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q739425",
+"Wikidata"
+]
+],
+"bobsledrc": [
+[
+"Wikidata record Q2516297",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2516297",
+"Wikidata"
+]
+],
+"wildmouse": [
+[
+"Wikidata record Q1414671",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1414671",
+"Wikidata"
+]
+],
+"gravitron": [
+[
+"Wikidata record Q3115783",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3115783",
+"Wikidata"
+]
+],
+"bumperboat": [
+[
+"Wikidata record Q4997331",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4997331",
+"Wikidata"
+]
+],
+"rotaryparl": [
+[
+"Wikidata record Q939688",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q939688",
+"Wikidata"
+]
+],
+"hallmirrors": [
+[
+"Wikidata record Q1813308",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1813308",
+"Wikidata"
+]
+],
+"walkingtr": [
+[
+"Wikidata record Q12006577",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12006577",
+"Wikidata"
+]
+],
+"rops": [
+[
+"Wikidata record Q333139",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q333139",
+"Wikidata"
+]
+],
+"hydroton": [
+[
+"Wikidata record Q886974",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q886974",
+"Wikidata"
+]
+],
+"aeropon": [
+[
+"Wikidata record Q381640",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q381640",
+"Wikidata"
+]
+],
+"nft": [
+[
+"Wikidata record Q3346520",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3346520",
+"Wikidata"
+]
+],
+"verticalf": [
+[
+"Wikidata record Q1070535",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1070535",
+"Wikidata"
+]
+],
+"plasticmulch": [
+[
+"Wikidata record Q908942",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q908942",
+"Wikidata"
+]
+],
+"gristroller": [
+[
+"Wikidata record Q1035303",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1035303",
+"Wikidata"
+]
+],
+"embossinglabel": [
+[
+"Wikidata record Q2721980",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2721980",
+"Wikidata"
+]
+],
+"spacepen": [
+[
+"Wikidata record Q284204",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q284204",
+"Wikidata"
+]
+],
+"pantograph2": [
+[
+"Wikidata record Q722757",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q722757",
+"Wikidata"
+]
+],
+"pinwheelc": [
+[
+"Wikidata record Q1429194",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1429194",
+"Wikidata"
+]
+],
+"adderlister": [
+[
+"Wikidata record Q3547325",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3547325",
+"Wikidata"
+]
+],
+"interwhiteb": [
+[
+"Wikidata record Q723563",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q723563",
+"Wikidata"
+]
+],
+"edgenotch": [
+[
+"Wikidata record Q5337636",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5337636",
+"Wikidata"
+]
+],
+"visibleindex": [
+[
+"Wikidata record Q1729077",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1729077",
+"Wikidata"
+]
+],
+"chainprinter": [
+[
+"Wikidata record Q5968578",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5968578",
+"Wikidata"
+]
+],
+"thermalp": [
+[
+"Wikidata record Q2166429",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2166429",
+"Wikidata"
+]
+],
+"solidink": [
+[
+"Wikidata record Q1059915",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1059915",
+"Wikidata"
+]
+],
+"cranberryglass": [
+[
+"Wikidata record Q1536010",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1536010",
+"Wikidata"
+]
+],
+"carnivalglass": [
+[
+"Wikidata record Q5044103",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5044103",
+"Wikidata"
+]
+],
+"champleve": [
+[
+"Wikidata record Q2481648",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2481648",
+"Wikidata"
+]
+],
+"jetboil": [
+[
+"Wikidata record Q18153603",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q18153603",
+"Wikidata"
+]
+],
+"stackint": [
+[
+"Wikidata record Q5253909",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5253909",
+"Wikidata"
+]
+],
+"anpr": [
+[
+"Wikidata record Q518031",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q518031",
+"Wikidata"
+]
+],
+"plotterp": [
+[
+"Wikidata record Q193255",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q193255",
+"Wikidata"
+]
+],
+"omnimover": [
+[
+"Wikidata record Q3352086",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3352086",
+"Wikidata"
+]
+],
+"coloredpencil": [
+[
+"Wikidata record Q1783255",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1783255",
+"Wikidata"
+]
+],
+"tiledrain": [
+[
+"Wikidata record Q56875480",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q56875480",
+"Wikidata"
+]
+],
+"docucam": [
+[
+"Wikidata record Q675893",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q675893",
+"Wikidata"
+]
+],
+"invertedrc": [
+[
+"Wikidata record Q7465804",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7465804",
+"Wikidata"
+]
+],
+"elliptigo": [
+[
+"Wikidata record Q16943846",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q16943846",
+"Wikidata"
+]
+],
+"daisywheel": [
+[
+"Wikidata record Q1196607",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1196607",
+"Wikidata"
+]
+],
+"aeron2": [
+[
+"Wikidata record Q4384901",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4384901",
+"Wikidata"
+]
+],
+"twister": [
+[
+"Wikidata record Q611991",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q611991",
+"Wikidata"
+]
+],
+"djmixer": [
+[
+"Wikidata record Q1153925",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1153925",
+"Wikidata"
+]
+],
+"azulejo2": [
+[
+"Wikidata record Q3179385",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3179385",
+"Wikidata"
+]
+],
+"delfttile": [
+[
+"Wikidata record Q1184151",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1184151",
+"Wikidata"
+]
+],
+"lustreware": [
+[
+"Wikidata record Q618614",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q618614",
+"Wikidata"
+]
+],
+"stoneware2": [
+[
+"Wikidata record Q830894",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q830894",
+"Wikidata"
+]
+],
+"celadon2": [
+[
+"Wikidata record Q1054559",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1054559",
+"Wikidata"
+]
+],
+"terrasig": [
+[
+"Wikidata record Q367622",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q367622",
+"Wikidata"
+]
+],
+"anagama2": [
+[
+"Wikidata record Q483929",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q483929",
+"Wikidata"
+]
+],
+"tinglaze": [
+[
+"Wikidata record Q7807719",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7807719",
+"Wikidata"
+]
+],
+"majolica": [
+[
+"Wikidata record Q622753",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q622753",
+"Wikidata"
+]
+],
+"saltglaze2": [
+[
+"Wikidata record Q2159609",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2159609",
+"Wikidata"
+]
+],
+"raku2": [
+[
+"Wikidata record Q648899",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q648899",
+"Wikidata"
+]
+],
+"bottlekiln": [
+[
+"Wikidata record Q4949067",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4949067",
+"Wikidata"
+]
+],
+"cutglass": [
+[
+"Wikidata record Q97105645",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q97105645",
+"Wikidata"
+]
+],
+"pressedglass": [
+[
+"Wikidata record Q7241657",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7241657",
+"Wikidata"
+]
+],
+"burmese": [
+[
+"Wikidata record Q4999447",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4999447",
+"Wikidata"
+]
+],
+"drawnglass": [
+[
+"Wikidata record Q9351741",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q9351741",
+"Wikidata"
+]
+],
+"aventurine": [
+[
+"Wikidata record Q1116835",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1116835",
+"Wikidata"
+]
+],
+"britanniam": [
+[
+"Wikidata record Q902249",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q902249",
+"Wikidata"
+]
+],
+"electrotyping2": [
+[
+"Wikidata record Q6456484",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6456484",
+"Wikidata"
+]
+],
+"pinchbeck2": [
+[
+"Wikidata record Q1153163",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1153163",
+"Wikidata"
+]
+],
+"selfcleang": [
+[
+"Wikidata record Q2723196",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2723196",
+"Wikidata"
+]
+],
+"sheffieldplate": [
+[
+"Wikidata record Q16934227",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q16934227",
+"Wikidata"
+]
+],
+"cloisonne2": [
+[
+"Wikidata record Q1102226",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1102226",
+"Wikidata"
+]
+],
+"guilloche": [
+[
+"Wikidata record Q651211",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q651211",
+"Wikidata"
+]
+],
+"lacquerware": [
+[
+"Wikidata record Q368972",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q368972",
+"Wikidata"
+]
+],
+"frenchpolish": [
+[
+"Wikidata record Q1040889",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1040889",
+"Wikidata"
+]
+],
+"scagliola2": [
+[
+"Wikidata record Q1415022",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1415022",
+"Wikidata"
+]
+],
+"staffx": [
+[
+"Wikidata record Q3496332",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3496332",
+"Wikidata"
+]
+],
+"lincrusta": [
+[
+"Wikidata record Q1747762",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1747762",
+"Wikidata"
+]
+],
+"ridingmower": [
+[
+"Wikidata record Q25056621",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q25056621",
+"Wikidata"
+]
+],
+"rotarymower": [
+[
+"Wikidata record Q1787635",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1787635",
+"Wikidata"
+]
+],
+"roboticmower": [
+[
+"Wikidata record Q2131895",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2131895",
+"Wikidata"
+]
+],
+"sprinklerimp": [
+[
+"Wikidata record Q1660465",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1660465",
+"Wikidata"
+]
+],
+"ikat2": [
+[
+"Wikidata record Q140101",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q140101",
+"Wikidata"
+]
+],
+"firefinder": [
+[
+"Wikidata record Q7105788",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7105788",
+"Wikidata"
+]
+],
+"pulaski2": [
+[
+"Wikidata record Q7259192",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7259192",
+"Wikidata"
+]
+],
+"halligan2": [
+[
+"Wikidata record Q1543519",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1543519",
+"Wikidata"
+]
+],
+"peavey": [
+[
+"Wikidata record Q2558914",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2558914",
+"Wikidata"
+]
+],
+"crosscutsaw": [
+[
+"Wikidata record Q291319",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q291319",
+"Wikidata"
+]
+],
+"portablesaw": [
+[
+"Wikidata record Q7231372",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7231372",
+"Wikidata"
+]
+],
+"escapechute": [
+[
+"Wikidata record Q1447158",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1447158",
+"Wikidata"
+]
+],
+"greenroof2": [
+[
+"Wikidata record Q48741",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q48741",
+"Wikidata"
+]
+],
+"snowgoggles2": [
+[
+"Wikidata record Q72751",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q72751",
+"Wikidata"
+]
+],
+"firepiston2": [
+[
+"Wikidata record Q1409634",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1409634",
+"Wikidata"
+]
+],
+"ferrorod": [
+[
+"Wikidata record Q759260",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q759260",
+"Wikidata"
+]
+],
+"harvesterf": [
+[
+"Wikidata record Q1575003",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1575003",
+"Wikidata"
+]
+],
+"firehelmet": [
+[
+"Wikidata record Q13627046",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13627046",
+"Wikidata"
+]
+],
+"spacecho": [
+[
+"Wikidata record Q7360394",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7360394",
+"Wikidata"
+]
+],
+"spidercam": [
+[
+"Wikidata record Q2800991",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2800991",
+"Wikidata"
+]
+],
+"chapmanstick": [
+[
+"Wikidata record Q754518",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q754518",
+"Wikidata"
+]
+],
+"directbox": [
+[
+"Wikidata record Q1153621",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1153621",
+"Wikidata"
+]
+],
+"drumhead": [
+[
+"Wikidata record Q2116731",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2116731",
+"Wikidata"
+]
+],
+"la2a": [
+[
+"Wikidata record Q6456915",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6456915",
+"Wikidata"
+]
+],
+"urei1176": [
+[
+"Wikidata record Q4547602",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4547602",
+"Wikidata"
+]
+],
+"fairchild670": [
+[
+"Wikidata record Q108131516",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q108131516",
+"Wikidata"
+]
+],
+"otamatone": [
+[
+"Wikidata record Q7108425",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7108425",
+"Wikidata"
+]
+],
+"p90": [
+[
+"Wikidata record Q1969233",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1969233",
+"Wikidata"
+]
+],
+"magnadoodle": [
+[
+"Wikidata record Q148486",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q148486",
+"Wikidata"
+]
+],
+"wiffle": [
+[
+"Wikidata record Q142918",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q142918",
+"Wikidata"
+]
+],
+"warhammer": [
+[
+"Wikidata record Q928197",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q928197",
+"Wikidata"
+]
+],
+"steamer": [
+[
+"Wikidata record Q3267901",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3267901",
+"Wikidata"
+]
+],
+"needlelace": [
+[
+"Wikidata record Q6150593",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6150593",
+"Wikidata"
+]
+],
+"ottoman": [
+[
+"Wikidata record Q3545350",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3545350",
+"Wikidata"
+]
+],
+"fourposter": [
+[
+"Wikidata record Q3256522",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3256522",
+"Wikidata"
+]
+],
+"creamware": [
+[
+"Wikidata record Q1831541",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1831541",
+"Wikidata"
+]
+],
+"crownglass": [
+[
+"Wikidata record Q1018244",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1018244",
+"Wikidata"
+]
+],
+"favrile": [
+[
+"Wikidata record Q5438686",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5438686",
+"Wikidata"
+]
+],
+"depressionglass": [
+[
+"Wikidata record Q5260909",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5260909",
+"Wikidata"
+]
+],
+"dragonkiln": [
+[
+"Wikidata record Q11679341",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11679341",
+"Wikidata"
+]
+],
+"ironstonech": [
+[
+"Wikidata record Q6073269",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6073269",
+"Wikidata"
+]
+],
+"millefiori": [
+[
+"Wikidata record Q748940",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q748940",
+"Wikidata"
+]
+],
+"longwall": [
+[
+"Wikidata record Q381176",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q381176",
+"Wikidata"
+]
+],
+"wiredglass": [
+[
+"Wikidata record Q3346867",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3346867",
+"Wikidata"
+]
+],
+"opalineglass": [
+[
+"Wikidata record Q1707999",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1707999",
+"Wikidata"
+]
+],
+"ormolu": [
+[
+"Wikidata record Q10748318",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q10748318",
+"Wikidata"
+]
+],
+"lowironglass": [
+[
+"Wikidata record Q25098867",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q25098867",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
