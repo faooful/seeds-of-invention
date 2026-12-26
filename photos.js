@@ -80868,6 +80868,489 @@ window.PHOTOS={
 "file": "lampshade.webp"
 }
 ],
+"bubblegum": [
+{
+"w": 960,
+"h": 720,
+"caption": "Blowing a bubble with pink bubble gum.",
+"date": "2010",
+"author": "Jim McCluskey from Everett, Washington, United States",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Blowing_bubble_gum.jpg",
+"file": "bubblegum.webp"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "Coloured gum balls at a Haribo factory in France.",
+"date": "",
+"author": "Martial BACQUET",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bubble_gum_at_the_Haribo_factory.jpg",
+"file": "bubblegum-2.webp"
+}
+],
+"teaspoon": [
+{
+"w": 960,
+"h": 902,
+"caption": "From left to right: serving spoon, tablespoon, dessert spoon and teaspoon.",
+"date": "2012",
+"author": "Traumrune",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Loeffel_03.JPG",
+"file": "teaspoon.webp"
+}
+],
+"airbed": [
+{
+"w": 751,
+"h": 1000,
+"caption": "An air bed set up in a flat.",
+"date": "2025",
+"author": "Jack145945",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Air_mattress_modern.jpg",
+"file": "airbed.webp"
+}
+],
+"icebox": [
+{
+"w": 960,
+"h": 483,
+"caption": "Three wooden iceboxes. A block of ice went in the top or side.",
+"date": "2006",
+"author": "en:User:Magi Media",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Iceboxes.jpg",
+"file": "icebox.webp"
+}
+],
+"cigar": [
+{
+"w": 960,
+"h": 631,
+"caption": "Making cigars on an old machine in Tampa, Florida.",
+"date": "2023",
+"author": "Peter K Burian",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cigar_making_with_a_hand_operated_1930s_machine.jpg",
+"file": "cigar.webp"
+}
+],
+"cigaretteq": [
+{
+"w": 960,
+"h": 636,
+"caption": "A cigarette with a filter.",
+"date": "2015",
+"author": "Augustus Binu : flickr",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cigarette_DS.jpg",
+"file": "cigaretteq.webp"
+}
+],
+"pipeq": [
+{
+"w": 960,
+"h": 960,
+"caption": "A Peterson pipe made of briar wood, the kind that took over from clay.",
+"date": "2023",
+"author": "Danielhalton",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Peterson_System_Standard_Pipe.jpg",
+"file": "pipeq.webp"
+}
+],
+"schoolbus": [
+{
+"w": 960,
+"h": 700,
+"caption": "A horse-drawn school wagon in the American countryside.",
+"date": "1910s",
+"author": "Library of Congress",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Country_District_School_Wagon.jpg",
+"file": "schoolbus.webp"
+},
+{
+"w": 960,
+"h": 665,
+"caption": "A Dodge school bus from the 1940s, in a museum in Washington, D.C.",
+"date": "1940s",
+"author": "Fletcher6",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Antique_Dodge_Schoolbus.JPG",
+"file": "schoolbus-2.webp"
+}
+],
+"articulatedbus": [
+{
+"w": 960,
+"h": 626,
+"caption": "A Golden Eagle bendy bus built in 1958 in West Germany.",
+"date": "1958",
+"author": "AC Transit from Oakland, CA, USA",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1958_Super_Golden_Eagle_articulated_bus.jpg",
+"file": "articulatedbus.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The joint in the middle of a bendy bus in San Francisco.",
+"date": "2008",
+"author": "Goodshoped35110s",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:ArticulationJointOnAMuniNewFlyerBus.jpg",
+"file": "articulatedbus-2.webp"
+}
+],
+"cowbell": [
+{
+"w": 960,
+"h": 613,
+"caption": "Bells for cows, sheep and cats at a market in Athens.",
+"date": "2008",
+"author": "Badseed",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Animal_bells.jpg",
+"file": "cowbell.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Brass cowbells from southern India.",
+"date": "",
+"author": "Thamizhpparithi Maari",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:A_aesthetic_copper_Cow_bell1.JPG",
+"file": "cowbell-2.webp"
+}
+],
+"oboeq": [
+{
+"w": 960,
+"h": 647,
+"caption": "A modern oboe with its spare upper part.",
+"date": "2021",
+"author": "Fratelli Patricola",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Oboe_Patricola_Artista_PT1.jpg",
+"file": "oboeq.webp"
+},
+{
+"w": 167,
+"h": 1000,
+"caption": "A French bass oboe from about 1800.",
+"date": "1800",
+"author": "Metropolitan Museum of Art",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bass_Oboe_in_F_MET_MUS1450A1.jpg",
+"file": "oboeq-2.webp"
+}
+],
+"englishh": [
+{
+"w": 662,
+"h": 1000,
+"caption": "A cor anglais from the 1860s. The bulb is at the bottom.",
+"date": "1860s",
+"author": "Metropolitan Museum of Art",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:English_Horn_ca._1860%E2%80%9370.jpg",
+"file": "englishh.webp"
+}
+],
+"turban": [
+{
+"w": 855,
+"h": 1000,
+"caption": "Sultan Suleiman the Magnificent in a huge turban, painted in the 1530s.",
+"date": "1530s",
+"author": "Circle of Titian",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:EmperorSuleiman.jpg",
+"file": "turban.webp"
+},
+{
+"w": 960,
+"h": 960,
+"caption": "A Sikh man in a red turban.",
+"date": "2017",
+"author": "Maninder55415",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sikh_singh_picture.jpg",
+"file": "turban-2.webp"
+}
+],
+"toga": [
+{
+"w": 562,
+"h": 1000,
+"caption": "A Roman in a toga carrying the busts of two ancestors.",
+"date": "",
+"author": "Carlo Dell'Orto",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Togato_Barberini.jpg",
+"file": "toga.webp"
+},
+{
+"w": 528,
+"h": 1000,
+"caption": "A statue of the emperor Tiberius in a toga.",
+"date": "2005",
+"author": "Marie-Lan Nguyen",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Tiberius_Capri_Louvre_Ma1248.jpg",
+"file": "toga-2.webp"
+}
+],
+"beret": [
+{
+"w": 946,
+"h": 1000,
+"caption": "A French velvet beret from 1884.",
+"date": "1884",
+"author": "Metropolitan Museum of Art",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Beret_MET_53.4.1_CP1.jpg",
+"file": "beret.webp"
+},
+{
+"w": 742,
+"h": 1000,
+"caption": "A fashion model in a beret in Sydney, 1935.",
+"date": "1935",
+"author": "Sam Hood",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Fashion_Model_in_Hat_%2831553515671%29.jpg",
+"file": "beret-2.webp"
+}
+],
+"bowtie": [
+{
+"w": 960,
+"h": 599,
+"caption": "A silk bow tie with pointed ends.",
+"date": "2017",
+"author": "Wualex",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bowtie_Diamond.jpg",
+"file": "bowtie.webp"
+}
+],
+"cufflink": [
+{
+"w": 960,
+"h": 640,
+"caption": "A dish of silk knot cufflinks in many colours.",
+"date": "",
+"author": "Tamorlan",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Gemelos-Camisa-Nudos.jpg",
+"file": "cufflink.webp"
+}
+],
+"baseballcap": [
+{
+"w": 960,
+"h": 804,
+"caption": "A New York Yankees cap.",
+"date": "2006",
+"author": "Ulrich Waack",
+"licence": "CC BY-SA 2.0 de",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/de/",
+"page": "https://commons.wikimedia.org/wiki/File:Basecap_New_York_Yankees.jpg",
+"file": "baseballcap.webp"
+},
+{
+"w": 614,
+"h": 1000,
+"caption": "The baseball player Harry Wright in an early cap, 1863.",
+"date": "1863",
+"author": "Jordan & Co.",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:1863_Harry_Wright.png",
+"file": "baseballcap-2.webp"
+}
+],
+"toothpick": [
+{
+"w": 667,
+"h": 1000,
+"caption": "Wooden toothpicks.",
+"date": "2015",
+"author": "Superbass",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Holzzahnstocher.jpg",
+"file": "toothpick.webp"
+}
+],
+"veil": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A small Greek bronze of a dancer wrapped in a veil, more than 2,100 years old.",
+"date": "2008",
+"author": "Claire H.",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bronze_Statuette_of_a_Veiled_and_Masked_Dancer_1.jpg",
+"file": "veil.webp"
+}
+],
+"flyingcar": [
+{
+"w": 960,
+"h": 583,
+"caption": "A later flying car, the Aerocar III, in a museum in Seattle.",
+"date": "2005",
+"author": "JimCollaborator",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Taylor-Aerocar-III.jpg",
+"file": "flyingcar.webp"
+}
+],
+"railwaysleeper": [
+{
+"w": 960,
+"h": 720,
+"caption": "Wooden and concrete sleepers side by side in the Netherlands.",
+"date": "2007",
+"author": "LooiNL",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Railroad_tieswoodconcrete.jpg",
+"file": "railwaysleeper.webp"
+},
+{
+"w": 960,
+"h": 719,
+"caption": "A stone block that once held up a rail in Scotland.",
+"date": "2013",
+"author": "Rosser1954",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Stone_railway_sleeper_block.JPG",
+"file": "railwaysleeper-2.webp"
+}
+],
+"brakevan": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Great Western Railway brake van at Didcot.",
+"date": "2009",
+"author": "Geof Sheppard",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:GWR_wagon_AA15_TOAD_68684.jpg",
+"file": "brakevan.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A Southern Railway brake van on the Bluebell Railway.",
+"date": "2009",
+"author": "Bluebellnutter",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:SR_Queen_Mary_56290.JPG",
+"file": "brakevan-2.webp"
+}
+],
+"quadbike": [
+{
+"w": 960,
+"h": 753,
+"caption": "A Yamaha three-wheeler, much like the first Honda.",
+"date": "2020",
+"author": "Cubcadetlover",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Blue_Yamaha_Tri-Moto_.jpg",
+"file": "quadbike.webp"
+}
+],
+"airboat": [
+{
+"w": 960,
+"h": 558,
+"caption": "Alexander Graham Bell's team testing a propeller on a boat.",
+"date": "1907",
+"author": "Alexander Graham Bell and Cyrus Adler",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ugly_Duckling.jpg",
+"file": "airboat.webp"
+}
+],
+"narrowboat": [
+{
+"w": 960,
+"h": 381,
+"caption": "A narrowboat moored near Tardebigge, England.",
+"date": "",
+"author": "Norman Rogers",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Narrowboats-at-tardebigge.jpg",
+"file": "narrowboat.webp"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "Painted decoration on a narrowboat.",
+"date": "2003",
+"author": "Laurence White",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Narrowboat_decoration.jpg",
+"file": "narrowboat-2.webp"
+}
+],
+"monstertruck": [
+{
+"w": 960,
+"h": 638,
+"caption": "The US Air Force monster truck Afterburner at a show.",
+"date": "2008",
+"author": "U.S. Air Force",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:USAF_Afterburner_Monster_Jam.jpg",
+"file": "monstertruck.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,

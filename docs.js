@@ -46560,6 +46560,222 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"bubblegum": [
+[
+"Wikidata record Q1318753",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1318753",
+"Wikidata"
+]
+],
+"teaspoon": [
+[
+"Wikidata record Q216425",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q216425",
+"Wikidata"
+]
+],
+"airbed": [
+[
+"Wikidata record Q180681",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q180681",
+"Wikidata"
+]
+],
+"icebox": [
+[
+"Wikidata record Q3667020",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3667020",
+"Wikidata"
+]
+],
+"cigar": [
+[
+"Wikidata record Q1576",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1576",
+"Wikidata"
+]
+],
+"cigaretteq": [
+[
+"Wikidata record Q1578",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1578",
+"Wikidata"
+]
+],
+"pipeq": [
+[
+"Wikidata record Q104526",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q104526",
+"Wikidata"
+]
+],
+"schoolbus": [
+[
+"Wikidata record Q58678",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q58678",
+"Wikidata"
+]
+],
+"articulatedbus": [
+[
+"Wikidata record Q654749",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q654749",
+"Wikidata"
+]
+],
+"cowbell": [
+[
+"Wikidata record Q1236988",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1236988",
+"Wikidata"
+]
+],
+"oboeq": [
+[
+"Wikidata record Q8377",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q8377",
+"Wikidata"
+]
+],
+"englishh": [
+[
+"Wikidata record Q185041",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q185041",
+"Wikidata"
+]
+],
+"turban": [
+[
+"Wikidata record Q2460567",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2460567",
+"Wikidata"
+]
+],
+"toga": [
+[
+"Wikidata record Q183171",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q183171",
+"Wikidata"
+]
+],
+"beret": [
+[
+"Wikidata record Q211718",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q211718",
+"Wikidata"
+]
+],
+"bowtie": [
+[
+"Wikidata record Q14125",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q14125",
+"Wikidata"
+]
+],
+"cufflink": [
+[
+"Wikidata record Q617567",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q617567",
+"Wikidata"
+]
+],
+"baseballcap": [
+[
+"Wikidata record Q639686",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q639686",
+"Wikidata"
+]
+],
+"toothpick": [
+[
+"Wikidata record Q41331",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q41331",
+"Wikidata"
+]
+],
+"veil": [
+[
+"Wikidata record Q6497446",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6497446",
+"Wikidata"
+]
+],
+"flyingcar": [
+[
+"Wikidata record Q1423125",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1423125",
+"Wikidata"
+]
+],
+"railwaysleeper": [
+[
+"Wikidata record Q220229",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q220229",
+"Wikidata"
+]
+],
+"brakevan": [
+[
+"Wikidata record Q3250739",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3250739",
+"Wikidata"
+]
+],
+"quadbike": [
+[
+"Wikidata record Q210988",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q210988",
+"Wikidata"
+]
+],
+"monstertruck": [
+[
+"Wikidata record Q874599",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q874599",
+"Wikidata"
+]
+],
+"airboat": [
+[
+"Wikidata record Q1337450",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1337450",
+"Wikidata"
+]
+],
+"narrowboat": [
+[
+"Wikidata record Q649870",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q649870",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
