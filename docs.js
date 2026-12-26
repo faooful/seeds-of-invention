@@ -63748,6 +63748,270 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"ranitidine": [
+[
+"Wikidata record Q423037",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q423037",
+"Wikidata"
+]
+],
+"lisinopril": [
+[
+"Wikidata record Q412208",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q412208",
+"Wikidata"
+]
+],
+"simvastatin": [
+[
+"Wikidata record Q670131",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q670131",
+"Wikidata"
+]
+],
+"clopidogrel": [
+[
+"Wikidata record Q410237",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q410237",
+"Wikidata"
+]
+],
+"dexamethasone": [
+[
+"Wikidata record Q422252",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q422252",
+"Wikidata"
+]
+],
+"diphenhydramine": [
+[
+"Wikidata record Q413486",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q413486",
+"Wikidata"
+]
+],
+"cetirizine": [
+[
+"Wikidata record Q423075",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q423075",
+"Wikidata"
+]
+],
+"celecoxib": [
+[
+"Wikidata record Q408801",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q408801",
+"Wikidata"
+]
+],
+"thiopental": [
+[
+"Wikidata record Q410179",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q410179",
+"Wikidata"
+]
+],
+"isoflurane": [
+[
+"Wikidata record Q413918",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q413918",
+"Wikidata"
+]
+],
+"midazolam": [
+[
+"Wikidata record Q423071",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q423071",
+"Wikidata"
+]
+],
+"sertraline": [
+[
+"Wikidata record Q407617",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q407617",
+"Wikidata"
+]
+],
+"clozapine": [
+[
+"Wikidata record Q221361",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q221361",
+"Wikidata"
+]
+],
+"loperamide": [
+[
+"Wikidata record Q423751",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q423751",
+"Wikidata"
+]
+],
+"amoxicillin": [
+[
+"Wikidata record Q201928",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q201928",
+"Wikidata"
+]
+],
+"azithromycin": [
+[
+"Wikidata record Q165399",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q165399",
+"Wikidata"
+]
+],
+"ondansetron": [
+[
+"Wikidata record Q410011",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q410011",
+"Wikidata"
+]
+],
+"azathioprine": [
+[
+"Wikidata record Q18939",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q18939",
+"Wikidata"
+]
+],
+"pembrolizumab": [
+[
+"Wikidata record Q13896859",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13896859",
+"Wikidata"
+]
+],
+"linezolid": [
+[
+"Wikidata record Q411377",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q411377",
+"Wikidata"
+]
+],
+"clomifene": [
+[
+"Wikidata record Q418730",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q418730",
+"Wikidata"
+]
+],
+"insulinglargine": [
+[
+"Wikidata record Q417317",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q417317",
+"Wikidata"
+]
+],
+"bergius": [
+[
+"Wikidata record Q2731491",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2731491",
+"Wikidata"
+]
+],
+"catreforming": [
+[
+"Wikidata record Q743447",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q743447",
+"Wikidata"
+]
+],
+"cvd": [
+[
+"Wikidata record Q505668",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q505668",
+"Wikidata"
+]
+],
+"thermography": [
+[
+"Wikidata record Q624587",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q624587",
+"Wikidata"
+]
+],
+"rotogravure": [
+[
+"Wikidata record Q635658",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q635658",
+"Wikidata"
+]
+],
+"zieglernatta": [
+[
+"Wikidata record Q198856",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q198856",
+"Wikidata"
+]
+],
+"cupellation": [
+[
+"Wikidata record Q903707",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q903707",
+"Wikidata"
+]
+],
+"sxew": [
+[
+"Wikidata record Q11079566",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11079566",
+"Wikidata"
+]
+],
+"gilchrist": [
+[
+"Wikidata record Q356282",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q356282",
+"Wikidata"
+]
+],
+"argonoxygen": [
+[
+"Wikidata record Q295905",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q295905",
+"Wikidata"
+]
+],
+"floatzone": [
+[
+"Wikidata record Q5459821",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5459821",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
