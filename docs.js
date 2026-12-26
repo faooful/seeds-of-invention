@@ -61404,6 +61404,278 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"carbonprint": [
+[
+"Wikidata record Q1933781",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1933781",
+"Wikidata"
+]
+],
+"ambrotype": [
+[
+"Wikidata record Q459832",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q459832",
+"Wikidata"
+]
+],
+"opalotype": [
+[
+"Wikidata record Q7095574",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7095574",
+"Wikidata"
+]
+],
+"electricflashlamp": [
+[
+"Wikidata record Q2577226",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2577226",
+"Wikidata"
+]
+],
+"slowmotion": [
+[
+"Wikidata record Q1899749",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1899749",
+"Wikidata"
+]
+],
+"rearprojection": [
+[
+"Wikidata record Q768292",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q768292",
+"Wikidata"
+]
+],
+"frontprojection": [
+[
+"Wikidata record Q1301572",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1301572",
+"Wikidata"
+]
+],
+"lapelmic": [
+[
+"Wikidata record Q3312047",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3312047",
+"Wikidata"
+]
+],
+"cinerama": [
+[
+"Wikidata record Q224655",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q224655",
+"Wikidata"
+]
+],
+"vistavision": [
+[
+"Wikidata record Q1788758",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1788758",
+"Wikidata"
+]
+],
+"technirama": [
+[
+"Wikidata record Q7447788",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7447788",
+"Wikidata"
+]
+],
+"toddao": [
+[
+"Wikidata record Q359612",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q359612",
+"Wikidata"
+]
+],
+"sensurround": [
+[
+"Wikidata record Q1413933",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1413933",
+"Wikidata"
+]
+],
+"smellovision": [
+[
+"Wikidata record Q362072",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q362072",
+"Wikidata"
+]
+],
+"reaperbinder": [
+[
+"Wikidata record Q1290617",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1290617",
+"Wikidata"
+]
+],
+"grainauger": [
+[
+"Wikidata record Q1974641",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1974641",
+"Wikidata"
+]
+],
+"flatpack": [
+[
+"Wikidata record Q1092595",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1092595",
+"Wikidata"
+]
+],
+"postdriver": [
+[
+"Wikidata record Q7233748",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7233748",
+"Wikidata"
+]
+],
+"moviola": [
+[
+"Wikidata record Q1372904",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1372904",
+"Wikidata"
+]
+],
+"opticalprinter": [
+[
+"Wikidata record Q8320",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q8320",
+"Wikidata"
+]
+],
+"cinemascope": [
+[
+"Wikidata record Q485544",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q485544",
+"Wikidata"
+]
+],
+"golftee": [
+[
+"Wikidata record Q1938377",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1938377",
+"Wikidata"
+]
+],
+"surfleash": [
+[
+"Wikidata record Q362783",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q362783",
+"Wikidata"
+]
+],
+"platinumprint": [
+[
+"Wikidata record Q2098669",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2098669",
+"Wikidata"
+]
+],
+"correctionpaper": [
+[
+"Wikidata record Q5172787",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5172787",
+"Wikidata"
+]
+],
+"carbonlesspaper": [
+[
+"Wikidata record Q1049261",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1049261",
+"Wikidata"
+]
+],
+"swivelchair": [
+[
+"Wikidata record Q3954162",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3954162",
+"Wikidata"
+]
+],
+"kneelingchair": [
+[
+"Wikidata record Q1508372",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1508372",
+"Wikidata"
+]
+],
+"dictabelt": [
+[
+"Wikidata record Q5273930",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5273930",
+"Wikidata"
+]
+],
+"spiralbinding": [
+[
+"Wikidata record Q838174",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q838174",
+"Wikidata"
+]
+],
+"letraset": [
+[
+"Wikidata record Q1821134",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1821134",
+"Wikidata"
+]
+],
+"corkboard": [
+[
+"Wikidata record Q183398",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q183398",
+"Wikidata"
+]
+],
+"geodreieck": [
+[
+"Wikidata record Q952519",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q952519",
+"Wikidata"
+]
+],
+"billybookcase": [
+[
+"Wikidata record Q862980",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q862980",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
