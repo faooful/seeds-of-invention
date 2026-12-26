@@ -4259,7 +4259,23 @@ window.NODES=[
 ["glassblock","Glass block",1886,"11 November 1886","Gustave Falconnier","A hollow brick of glass that lets in light but hides the view."],
 ["breadclip","Bread clip",1952,"1952","Floyd Paxton","A small plastic tag that holds a bread bag closed."],
 ["ferrofluid","Ferrofluid",1963,"1963","Steve Papell, NASA","A black liquid that jumps to a magnet."],
-["samariumcobalt","Samarium-cobalt magnet",1966,"1960s","Karl Strnat and Alden Ray","A very strong magnet that still works when it is hot."]
+["samariumcobalt","Samarium-cobalt magnet",1966,"1960s","Karl Strnat and Alden Ray","A very strong magnet that still works when it is hot."],
+["glasseye","Artificial eye",-2850,"about 2900 to 2800 BC","Not known","A false eye worn in place of a lost one."],
+["spirometer","Spirometer",1846,"1846","John Hutchinson","A machine that measures how much air your lungs can hold."],
+["slitlamp","Slit lamp",1911,"1911","Allvar Gullstrand","A microscope with a thin beam of light for looking into the eye."],
+["nicotinepatch","Nicotine patch",1984,"1984","Jed Rose, Murray Jarvik and Daniel Rose","A sticky patch that feeds nicotine through the skin to help people stop smoking."],
+["bvm","Bag valve mask (Ambu bag)",1956,"1956","Holger Hesse and Henning Ruben","A squeezable bag that pushes air into someone who has stopped breathing."],
+["ecmo","Artificial lung (ECMO)",1965,"1950s and 1960s","John Gibbon and C. Walton Lillehei","A machine that adds oxygen to the blood outside the body, for days at a time."],
+["balloonpump","Heart balloon pump",1967,"June 1967","Adrian Kantrowitz and Steven Phillips","A balloon in the main artery that swells and shrinks to help a weak heart."],
+["waterpik","Water flosser (Waterpik)",1962,"1962","Gerald Moyer and John Mattingly","A thin jet of water that cleans between the teeth."],
+["laryngealmask","Laryngeal mask",1982,"early 1980s","Archie Brain","A soft mask on a tube that sits over the windpipe while a patient is asleep."],
+["brachy","Brachytherapy",1901,"1901","Pierre Curie and Henri-Alexandre Danlos","Treating cancer by placing something radioactive right inside it."],
+["meg","Magnetic brain scanner (MEG)",1968,"1968","David Cohen","A helmet that feels the tiny magnetic fields made by thinking."],
+["microtome","Microtome",1770,"1770","George Adams Jr. and Alexander Cummings","A slicer that cuts plants and tissue thin enough for light to shine through."],
+["agar","Agar plate",1881,"1881","Fanny Hesse","A dish of seaweed jelly for growing germs."],
+["ect","Electroconvulsive therapy (ECT)",1938,"1938","Ugo Cerletti and Lucio Bini","A short electric current through the brain, used to treat severe depression."],
+["coulter","Coulter counter",1953,"20 October 1953","Wallace Coulter","A machine that counts blood cells as they pass through a tiny hole."],
+["litmus","Litmus",1300,"about 1300","Arnaldus de Villa Nova","A dye from lichens that turns red in acid and blue in its opposite."]
 ].map(([id,name,year,date,who,line])=>({id,name,year,date,who,line}));
 // from, to, kind, what happened, Wikipedia page checked in Dec 2026
 window.EDGES=[
@@ -10448,7 +10464,33 @@ window.EDGES=[
 ["samariumcobalt","solarchallenger","part","Its motors used samarium-cobalt magnets.","MacCready Solar Challenger"],
 ["samariumcobalt","f35","part","Each F-35 holds about 23 kg of samarium magnets.","Lockheed Martin F-35 Lightning II"],
 ["samariumcobalt","ndmagnet","grew","Neodymium magnets came next and are of similar strength.","Samarium–cobalt magnet"],
-["castiron","cokeiron","need","Darby wanted cheaper cast iron for his thin iron pots.","Cast iron"]
+["castiron","cokeiron","need","Darby wanted cheaper cast iron for his thin iron pots.","Cast iron"],
+["glass","glasseye","part","Venetians made false eyes of glass in the late 1500s.","Ocular prosthesis"],
+["ophthalmoscope","slitlamp","grew","Gullstrand's first model was called a large ophthalmoscope.","Slit lamp"],
+["bulb","slitlamp","part","A brighter light bulb replaced the first lamp.","Slit lamp"],
+["joystick","slitlamp","part","A joystick moves it to any part of the eye.","Slit lamp"],
+["slitlamp","confocal","idea","An eye doctor's slit lamp from 1940 is seen by some as the first step.","Confocal microscopy"],
+["spirometer","radiotherapy","part","It can tell the beam when a patient's breathing is right.","Radiation therapy"],
+["transdermalpatch","nicotinepatch","grew","It is a skin patch filled with nicotine.","Nicotine patch"],
+["ventilator","bvm","need","It keeps a patient breathing when the machine is not there.","Bag valve mask"],
+["ambulance","bvm","need","Ambulance crews carry one to help people breathe.","Bag valve mask"],
+["heartlung","ecmo","grew","It is a simpler heart-lung machine that can run for days.","Cardiopulmonary bypass"],
+["heparin","ecmo","part","Heparin stops the blood from clotting in the tubes.","Extracorporeal membrane oxygenation"],
+["catheter","balloonpump","part","The balloon rides on the end of a catheter.","Intra-aortic balloon pump"],
+["heartlung","balloonpump","need","It helps patients come off the heart-lung machine.","Intra-aortic balloon pump"],
+["laryngoscope","laryngealmask","need","It goes in without the metal scope that a breathing tube needs.","Laryngeal mask airway"],
+["dentalbraces","waterpik","need","It helps clean around the wires of braces.","Oral irrigator"],
+["radiotherapy","brachy","grew","It is radiotherapy with the source placed inside the body.","Brachytherapy"],
+["eeg","meg","idea","It aimed to give a picture as clear as an EEG.","Magnetoencephalography"],
+["squid","meg","part","SQUID sensors pick up the brain's faint magnetic field.","Magnetoencephalography"],
+["magnetometer","meg","part","It is a set of very sensitive magnetometers.","Magnetoencephalography"],
+["microtome","cryoem","part","Samples are cut into thin sections with a very cold microtome.","Cryo-electron microscopy"],
+["micro","microtome","need","Light had to pass through a sample for the microscope to show it.","Microtome"],
+["agar","petridish","part","The dish is usually filled with a layer of agar.","Petri dish"],
+["bunsen","agar","part","Work is done beside a Bunsen burner to keep stray germs away.","Agar plate"],
+["ect","chlorpromazine","need","The drug largely took the place of electric treatment.","Chlorpromazine"],
+["coulter","flowcyt","idea","It helped lead to the first cell sorters.","Coulter counter"],
+["litmus","hydroponics","part","Growers use litmus paper to check the water.","Hydroponics"]
 ].map(([from,to,kind,text,page])=>({from,to,kind,text,src:"https://en.wikipedia.org/wiki/"+page}));
 // the same kinds worded for the page of one invention ("this"), looking back or forward ("it")
 window.KIND_TEXT={

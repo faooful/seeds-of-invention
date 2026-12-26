@@ -43456,6 +43456,134 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"glasseye": [
+[
+"Wikidata record Q702379",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q702379",
+"Wikidata"
+]
+],
+"spirometer": [
+[
+"Wikidata record Q1344868",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1344868",
+"Wikidata"
+]
+],
+"slitlamp": [
+[
+"Wikidata record Q965041",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q965041",
+"Wikidata"
+]
+],
+"nicotinepatch": [
+[
+"Wikidata record Q2431064",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2431064",
+"Wikidata"
+]
+],
+"bvm": [
+[
+"Wikidata record Q813233",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q813233",
+"Wikidata"
+]
+],
+"ecmo": [
+[
+"Wikidata record Q1385195",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1385195",
+"Wikidata"
+]
+],
+"balloonpump": [
+[
+"Wikidata record Q1553842",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1553842",
+"Wikidata"
+]
+],
+"waterpik": [
+[
+"Wikidata record Q1457473",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1457473",
+"Wikidata"
+]
+],
+"laryngealmask": [
+[
+"Wikidata record Q1806426",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1806426",
+"Wikidata"
+]
+],
+"brachy": [
+[
+"Wikidata record Q896687",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q896687",
+"Wikidata"
+]
+],
+"meg": [
+[
+"Wikidata record Q384188",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q384188",
+"Wikidata"
+]
+],
+"microtome": [
+[
+"Wikidata record Q898419",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q898419",
+"Wikidata"
+]
+],
+"agar": [
+[
+"Wikidata record Q574816",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q574816",
+"Wikidata"
+]
+],
+"ect": [
+[
+"Wikidata record Q131543",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q131543",
+"Wikidata"
+]
+],
+"coulter": [
+[
+"Wikidata record Q2006868",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2006868",
+"Wikidata"
+]
+],
+"litmus": [
+[
+"Wikidata record Q185082",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q185082",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

@@ -71178,6 +71178,357 @@
    "file": "samariumcobalt.webp"
   }
  ],
+ "glasseye": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A modern artificial eye.",
+   "date": "2018",
+   "author": "Fabiosmayra",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Eye-prosthesis-brown.jpg",
+   "file": "glasseye.webp"
+  },
+  {
+   "w": 960,
+   "h": 697,
+   "caption": "A craftsman making a glass eye at a gas flame, between about 1915 and 1920.",
+   "date": "about 1917",
+   "author": "The Library of Congress",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Making_glass_eye_LOC_15601805189.jpg",
+   "file": "glasseye-2.webp"
+  }
+ ],
+ "spirometer": [
+  {
+   "w": 960,
+   "h": 833,
+   "caption": "A drawing of a breathing test with a modern spirometer.",
+   "date": "2013",
+   "author": "National Heart Lung and Blood Institute (NIH)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Spirometry_NIH.jpg",
+   "file": "spirometer.webp"
+  }
+ ],
+ "slitlamp": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A slit lamp in an eye clinic. The patient's chin goes on the rest at the left.",
+   "date": "2012",
+   "author": "Ben Schumin",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Retina_Group_slit_lamp_%28side_view%29.jpg",
+   "file": "slitlamp.webp"
+  }
+ ],
+ "nicotinepatch": [
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "A nicotine patch on an arm.",
+   "date": "2007",
+   "author": "RegBarc",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicoderm.JPG",
+   "file": "nicotinepatch.webp"
+  }
+ ],
+ "bvm": [
+  {
+   "w": 960,
+   "h": 654,
+   "caption": "The parts of the kit: a mask, a filter and the bag.",
+   "date": "2007",
+   "author": "Pflegewiki-User Würfel",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bag_valve_mask.jpg",
+   "file": "bvm.webp"
+  },
+  {
+   "w": 960,
+   "h": 915,
+   "caption": "A drawing of the bag being squeezed.",
+   "date": "",
+   "author": "Pearson Scott Foresman",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Resuscitator_3_-_Operation_%28PSF%29.png",
+   "file": "bvm-2.webp"
+  }
+ ],
+ "ecmo": [
+  {
+   "w": 799,
+   "h": 1000,
+   "caption": "The part that does the lungs' job, adding oxygen to the blood.",
+   "date": "2008",
+   "author": "Михаил Митин",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%BA%D1%81%D0%B8%D0%B3%D0%B5%D0%BD%D0%B0%D1%82%D0%BE%D1%80_QUADROX_%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8_MAQUET.jpg",
+   "file": "ecmo.webp"
+  }
+ ],
+ "balloonpump": [
+  {
+   "w": 600,
+   "h": 1000,
+   "caption": "A drawing of the balloon in the main artery, next to the heart.",
+   "date": "2017",
+   "author": "BruceBlaus",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Intraaortic_Balloon.png",
+   "file": "balloonpump.webp"
+  },
+  {
+   "w": 296,
+   "h": 1000,
+   "caption": "The balloon and its tube.",
+   "date": "",
+   "author": "DSCP",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Intra-aortic_balloon_pump.jpg",
+   "file": "balloonpump-2.webp"
+  }
+ ],
+ "waterpik": [
+  {
+   "w": 663,
+   "h": 1000,
+   "caption": "A modern Waterpik water flosser.",
+   "date": "2011",
+   "author": "Waterpikinc",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Water_Flosser.jpg",
+   "file": "waterpik.webp"
+  }
+ ],
+ "brachy": [
+  {
+   "w": 960,
+   "h": 707,
+   "caption": "An X-ray with radioactive beads, marked by the arrow, placed to treat prostate cancer.",
+   "date": "2016",
+   "author": "James Heilman, MD",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Brachytherapybeads.png",
+   "file": "brachy.webp"
+  }
+ ],
+ "meg": [
+  {
+   "w": 664,
+   "h": 1000,
+   "caption": "A person having a MEG scan at the National Institute of Mental Health.",
+   "date": "2009",
+   "author": "National Institute of Mental Health",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:NIMH_MEG.jpg",
+   "file": "meg.webp"
+  },
+  {
+   "w": 960,
+   "h": 161,
+   "caption": "The first recording of the brain's magnetic field made with a SQUID sensor.",
+   "date": "",
+   "author": "Sherrykhan78",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:MIT_EarlyYears-233a.jpg",
+   "file": "meg-2.webp"
+  }
+ ],
+ "microtome": [
+  {
+   "w": 517,
+   "h": 1000,
+   "caption": "A microtome from the 1770s.",
+   "date": "1774",
+   "author": "John Hill, 1774",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Cummings_1774_Microtome.jpg",
+   "file": "microtome.webp"
+  },
+  {
+   "w": 960,
+   "h": 584,
+   "caption": "A microtome made between 1905 and 1915.",
+   "date": "about 1910",
+   "author": "Tamorlan",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Microtome1905.JPG",
+   "file": "microtome-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Thin slices floating on water as they are cut.",
+   "date": "2004",
+   "author": "euphras",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Microtome-ultras.jpg",
+   "file": "microtome-3.webp"
+  }
+ ],
+ "laryngealmask": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A laryngeal mask. The soft end sits over the windpipe.",
+   "date": "",
+   "author": "Chris Wheatley",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Laryngeal_mask_100.jpg",
+   "file": "laryngealmask.webp"
+  }
+ ],
+ "agar": [
+  {
+   "w": 960,
+   "h": 867,
+   "caption": "Colonies of the bacterium E. coli growing on a plate of agar.",
+   "date": "2007",
+   "author": "Madprime",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ecoli_colonies.png",
+   "file": "agar.webp"
+  },
+  {
+   "w": 960,
+   "h": 609,
+   "caption": "Bacteria on agar that has had sheep blood added to feed them.",
+   "date": "1985",
+   "author": "Bill Branson – (Edited by Fir0002 )(Edited by Drhx )",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Agarplate_redbloodcells_edit.jpg",
+   "file": "agar-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 989,
+   "caption": "Bacteria on four kinds of agar plate. What is mixed into the agar decides what will grow.",
+   "date": "",
+   "author": "Centers for Disease Control and Prevention",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Agarplates.jpg",
+   "file": "agar-3.webp"
+  }
+ ],
+ "ect": [
+  {
+   "w": 960,
+   "h": 728,
+   "caption": "A modern ECT machine in a treatment room.",
+   "date": "2019",
+   "author": "Soggybread",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:MECTA_spECTrum_ECT.jpg",
+   "file": "ect.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "An older ECT machine once used at the Eg asylum in Norway.",
+   "date": "2013",
+   "author": "Bjoertvedt",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:NTM_Eg_Asyl_ECT_apparatus_IMG_0977.JPG",
+   "file": "ect-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 742,
+   "caption": "A Siemens Konvulsator III ECT machine from about 1960.",
+   "date": "2011",
+   "author": "Nasko",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Siemens_konvulsator_III_%28ECT_machine%29.jpg",
+   "file": "ect-3.webp"
+  }
+ ],
+ "coulter": [
+  {
+   "w": 960,
+   "h": 745,
+   "caption": "The Coulter Counter Model A in an old advertisement.",
+   "date": "1954",
+   "author": "Coulter Corporation",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Model_A_COULTER_COUNTER_from_Advertisement.jpg",
+   "file": "coulter.webp"
+  },
+  {
+   "w": 667,
+   "h": 1000,
+   "caption": "The tip of a Coulter counter counting cells in a liquid.",
+   "date": "",
+   "author": "National Cancer Institute",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Coultercounter.jpg",
+   "file": "coulter-2.webp"
+  }
+ ],
+ "litmus": [
+  {
+   "w": 960,
+   "h": 714,
+   "caption": "Litmus as a dry solid.",
+   "date": "2005",
+   "author": "User:BXXXD",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Lackmus.jpg",
+   "file": "litmus.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A lichen, Parmelia sulcata, growing on a birch.",
+   "date": "2006",
+   "author": "Kristian Peters -- Fabelfroh 09:10, 3 October 2006 (UTC)",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Parmelia_sulcata.jpeg",
+   "file": "litmus-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Blue and red litmus paper, each partly wetted to show the change of colour.",
+   "date": "2010",
+   "author": "Chemicalinterest",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Litmus_paper.JPG",
+   "file": "litmus-3.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,
