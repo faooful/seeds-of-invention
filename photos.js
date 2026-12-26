@@ -98870,6 +98870,539 @@ window.PHOTOS={
 "file": "doorcloser.webp"
 }
 ],
+"phoneconnector": [
+{
+"w": 960,
+"h": 990,
+"caption": "Old jack plugs.",
+"date": "2003",
+"author": "Andrewa at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Oldphoneplugs.jpg",
+"file": "phoneconnector.webp"
+}
+],
+"s100bus": [
+{
+"w": 960,
+"h": 919,
+"caption": "A computer card for the S-100 bus. The gold strip at the edge goes in the slot.",
+"date": "1986",
+"author": "Cromemco",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cromemco_XXU_S-100_processor.jpg",
+"file": "s100bus.webp"
+}
+],
+"shadowmask": [
+{
+"w": 573,
+"h": 1000,
+"caption": "The coloured dots of a shadow mask screen, seen up close.",
+"date": "2006",
+"author": "Selçuk Oral ( drumex )",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Shadow_mask_closeup_cursor.jpg",
+"file": "shadowmask.webp"
+}
+],
+"bowdencable": [
+{
+"w": 960,
+"h": 874,
+"caption": "A Bowden cable cut open to show the wire inside.",
+"date": "2007",
+"author": "Baran Ivo",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bowden.jpg",
+"file": "bowdencable.webp"
+}
+],
+"dotmatrixdisplay": [
+{
+"w": 960,
+"h": 640,
+"caption": "A small dot matrix display.",
+"date": "2009",
+"author": "oomlout",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:16x2_Character_LCD_Display.jpg",
+"file": "dotmatrixdisplay.webp"
+}
+],
+"internetradio": [
+{
+"w": 960,
+"h": 720,
+"caption": "The Kerbango, an early radio set for the internet.",
+"date": "about 2000",
+"author": "James Cridland from UK",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:A_Kerbango.jpg",
+"file": "internetradio.webp"
+}
+],
+"gis": [
+{
+"w": 960,
+"h": 633,
+"caption": "A computer map with layers for height, woods and houses, in Ohio.",
+"date": "2007",
+"author": "Jaknouse at English Wikipedia",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Gislayers.jpg",
+"file": "gis.webp"
+}
+],
+"dynamometercar": [
+{
+"w": 960,
+"h": 720,
+"caption": "A dynamometer car in the National Railway Museum, York.",
+"date": "2006",
+"author": "Marcin Wichary from San Francisco, U.S.A.",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:North_Eastern_Railway_Dynamometer_Car_National_Railway_Museum_York_Object_Number_1975-7050.jpg",
+"file": "dynamometercar.webp"
+}
+],
+"modelrocket": [
+{
+"w": 800,
+"h": 1000,
+"caption": "A model rocket shaped like the Saturn V takes off.",
+"date": "2009",
+"author": "Joe Schneid, Louisville, Kentucky",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:JMS_0067Crop.jpg",
+"file": "modelrocket.webp"
+}
+],
+"kraftprocess": [
+{
+"w": 960,
+"h": 672,
+"caption": "A kraft pulp and paper mill in The Pas, Canada.",
+"date": "2025",
+"author": "Quintin Soloviev",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Canadian_Kraft_Paper_mill_%28The_Pas%2C_MB%29.jpg",
+"file": "kraftprocess.webp"
+}
+],
+"super8film": [
+{
+"w": 960,
+"h": 666,
+"caption": "A Super 8 cartridge from 1980.",
+"date": "1980",
+"author": "Pantoine",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:S8cartridg.jpg",
+"file": "super8film.webp"
+}
+],
+"scrollwheel": [
+{
+"w": 960,
+"h": 841,
+"caption": "A Microsoft mouse with a scroll wheel.",
+"date": "2005",
+"author": "Darkone",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:3-Tasten-Maus_Microsoft.jpg",
+"file": "scrollwheel.webp"
+}
+],
+"osboard": [
+{
+"w": 960,
+"h": 640,
+"caption": "OSB up close.",
+"date": "2011",
+"author": "Lionel Allorge",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Oriented_strand_board_at_Courtab%C5%93uf_2011.jpg",
+"file": "osboard.webp"
+}
+],
+"smawelding": [
+{
+"w": 960,
+"h": 640,
+"caption": "Stick welding.",
+"date": "2020",
+"author": "Weldscientist",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Shielded_Metal_Arc_Welding.jpg",
+"file": "smawelding.webp"
+}
+],
+"trackcircuit": [
+{
+"w": 960,
+"h": 553,
+"caption": "William Robinson's own drawing of his track circuit.",
+"date": "1874",
+"author": "American Railway Association , New York, USA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Track_circuit_Robinson_1874.jpg",
+"file": "trackcircuit.webp"
+}
+],
+"albumenprint": [
+{
+"w": 960,
+"h": 755,
+"caption": "An albumen print by Francis Frith of a temple at Philae in Egypt.",
+"date": "1857",
+"author": "Francis Frith",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Hypaethral_Temple_Philae.jpg",
+"file": "albumenprint.webp"
+}
+],
+"expertsystem": [
+{
+"w": 507,
+"h": 1000,
+"caption": "A Symbolics Lisp machine, a computer made for programs like this.",
+"date": "1984",
+"author": "Symbolics3640.JPG : Michael L. Umbricht and Carl R. Friend / Retro-Computing Society of Rhode Island Native name Retro-Computing Society of Rhode Island Location Providence Coordinates 41° 49′ 06.71″ N, 71° 26′ 47.23″ W Established 1994 Website rcsri.org Authority file : Q18857750 institution QS:P195,Q18857750 derivative work: Ubcule",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Symbolics3640_Modified.JPG",
+"file": "expertsystem.webp"
+}
+],
+"frictionstir": [
+{
+"w": 960,
+"h": 639,
+"caption": "Welding the nose of the Orion spacecraft.",
+"date": "2010",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Bulkhead_%26_Nosecone_Of_Orion_Spacecraft_Joined_By_Friction_Stir_Welding.jpg",
+"file": "frictionstir.webp"
+}
+],
+"auv": [
+{
+"w": 960,
+"h": 679,
+"caption": "A robot submarine built by students in Cambridge.",
+"date": "2009",
+"author": "Paul Esparon, Sunil Shah, Dr Timothy Nickels and the 2008 CAUV team.",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Blackghost.jpg",
+"file": "auv.webp"
+}
+],
+"congreverocket": [
+{
+"w": 777,
+"h": 1000,
+"caption": "William Congreve with his rockets behind him, painted by James Lonsdale.",
+"date": "about 1807",
+"author": "Richie Bendall",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:William_Congreve_in_1807.png",
+"file": "congreverocket.webp"
+}
+],
+"compoundsteam": [
+{
+"w": 960,
+"h": 649,
+"caption": "A compound engine from 1910 at Coldharbour Mill, England.",
+"date": "1910",
+"author": "Chris Allen",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Coldharbour_Mill_steam_engine_-_geograph.org.uk_-_682088.jpg",
+"file": "compoundsteam.webp"
+}
+],
+"torpedoboat": [
+{
+"w": 960,
+"h": 460,
+"caption": "HMS Lightning.",
+"date": "1877",
+"author": "Author of article credited as \"Mr. Donaldson\"",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:HMS_Lightning_-_Torpedo_Boat_1877.jpg",
+"file": "torpedoboat.webp"
+}
+],
+"investmentcasting": [
+{
+"w": 960,
+"h": 720,
+"caption": "The wax shape of a jet engine blade. Metal takes its place later.",
+"date": "2011",
+"author": "Olivier Cleynen",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Turbine_blade_wax_piece.jpg",
+"file": "investmentcasting.webp"
+}
+],
+"chainlinkfence": [
+{
+"w": 960,
+"h": 640,
+"caption": "A chain-link fence with razor wire on top.",
+"date": "2007",
+"author": "Original uploader was J.smith at en.wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Chain-link_and_barbed_wire.jpg",
+"file": "chainlinkfence.webp"
+}
+],
+"crashcushion": [
+{
+"w": 960,
+"h": 960,
+"caption": "Sand barrels where a road splits, in New Brunswick, Canada.",
+"date": "2008",
+"author": "Verne Equinox",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:FitchBarrels2008.jpg",
+"file": "crashcushion.webp"
+}
+],
+"eyeshadow": [
+{
+"w": 960,
+"h": 640,
+"caption": "A palette of eye shadows.",
+"date": "2008",
+"author": "Anniina Rutanen",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Colours_-_make_up.jpg",
+"file": "eyeshadow.webp"
+}
+],
+"flyswatter": [
+{
+"w": 960,
+"h": 727,
+"caption": "A plastic fly swatter.",
+"date": "2004",
+"author": "The original uploader was Heron at English Wikipedia .",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fly-swatter.jpg",
+"file": "flyswatter.webp"
+}
+],
+"foamfinger": [
+{
+"w": 641,
+"h": 1000,
+"caption": "Steve Chmelar with the hand he made for his school's basketball team.",
+"date": "1971",
+"author": "The Ottumwa Courier",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Foam_Finger_1971.jpg",
+"file": "foamfinger.webp"
+}
+],
+"glassharp": [
+{
+"w": 960,
+"h": 816,
+"caption": "Robert Tiso playing the musical glasses.",
+"date": "2015",
+"author": "robert tiso",
+"licence": "Free to use",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Robert_tiso_glass_harp.jpg",
+"file": "glassharp.webp"
+}
+],
+"pillbox": [
+{
+"w": 960,
+"h": 696,
+"caption": "A Swedish pill box with four spaces for each day.",
+"date": "2010",
+"author": "Entheta",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Dosett.jpg",
+"file": "pillbox.webp"
+}
+],
+"towbar": [
+{
+"w": 960,
+"h": 720,
+"caption": "A tow ball with a socket for the lights beside it.",
+"date": "2006",
+"author": "Erik Larsen",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Kombi_anh%C3%A6ngertr%C3%A6k_med_stik.JPG",
+"file": "towbar.webp"
+}
+],
+"foosball": [
+{
+"w": 960,
+"h": 640,
+"caption": "A table football player.",
+"date": "2010",
+"author": "Panyd The muffin is not subtle",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fussball_Player.JPG",
+"file": "foosball.webp"
+}
+],
+"logflume": [
+{
+"w": 960,
+"h": 842,
+"caption": "A log flume at Särkänniemi, Tampere, Finland.",
+"date": "2013",
+"author": "Tiia Monto",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:S%C3%A4rk%C3%A4nniemi_-_Tukkijoki.jpg",
+"file": "logflume.webp"
+}
+],
+"rhinestone": [
+{
+"w": 960,
+"h": 638,
+"caption": "A tiara of rhinestones.",
+"date": "2005",
+"author": "de:User:Detlef_thomas",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Strass.jpg",
+"file": "rhinestone.webp"
+}
+],
+"castercup": [
+{
+"w": 756,
+"h": 1000,
+"caption": "A caster.",
+"date": "2010",
+"author": "Lambtron",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Swivel_caster.jpg",
+"file": "castercup.webp"
+}
+],
+"metalhalidelamp": [
+{
+"w": 960,
+"h": 638,
+"caption": "Metal-halide lamps at a baseball field.",
+"date": "2007",
+"author": "Mg rotc2487 at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Mhlightsbaseball.JPG",
+"file": "metalhalidelamp.webp"
+}
+],
+"chartrecorder": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A round chart recorder that draws the temperature of a building.",
+"date": "2012",
+"author": "ArnoldReinhold",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Circular_chart_recorder.agr.jpg",
+"file": "chartrecorder.webp"
+}
+],
+"scrunchie": [
+{
+"w": 960,
+"h": 551,
+"caption": "Two scrunchies.",
+"date": "2009",
+"author": "User:Nami-ja",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Chouchou.jpg",
+"file": "scrunchie.webp"
+}
+],
+"lipbalm": [
+{
+"w": 960,
+"h": 770,
+"caption": "Home-made lip balms.",
+"date": "2012",
+"author": "Francesca Cesa Bianchi, Milano",
+"licence": "CC BY-SA 3.0 it",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/it/",
+"page": "https://commons.wikimedia.org/wiki/File:Homemade_lip_balm.jpg",
+"file": "lipbalm.webp"
+}
+],
+"lintroller": [
+{
+"w": 960,
+"h": 447,
+"caption": "A lint roller. A used sheet peels off.",
+"date": "2023",
+"author": "Baruzza",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Lint_remover.png",
+"file": "lintroller.webp"
+}
+],
+"linearinduction": [
+{
+"w": 960,
+"h": 623,
+"caption": "The maglev shuttle at Birmingham airport was pushed by a motor of this kind.",
+"date": "2011",
+"author": "MaltaGC",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Birmingham_International_Maglev.jpg",
+"file": "linearinduction.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,

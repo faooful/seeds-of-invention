@@ -59056,6 +59056,382 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"phoneconnector": [
+[
+"Wikidata record Q394226",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q394226",
+"Wikidata"
+]
+],
+"s100bus": [
+[
+"Wikidata record Q1546156",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1546156",
+"Wikidata"
+]
+],
+"shadowmask": [
+[
+"Wikidata record Q1192335",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1192335",
+"Wikidata"
+]
+],
+"bowdencable": [
+[
+"Wikidata record Q895398",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q895398",
+"Wikidata"
+]
+],
+"dotmatrixdisplay": [
+[
+"Wikidata record Q1751778",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1751778",
+"Wikidata"
+]
+],
+"internetradio": [
+[
+"Wikidata record Q184973",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q184973",
+"Wikidata"
+]
+],
+"eloratingsystem": [
+[
+"Wikidata record Q105955",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q105955",
+"Wikidata"
+]
+],
+"gis": [
+[
+"Wikidata record Q483130",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q483130",
+"Wikidata"
+]
+],
+"dynamometercar": [
+[
+"Wikidata record Q5319127",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5319127",
+"Wikidata"
+]
+],
+"modelrocket": [
+[
+"Wikidata record Q1503383",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1503383",
+"Wikidata"
+]
+],
+"kraftprocess": [
+[
+"Wikidata record Q304698",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q304698",
+"Wikidata"
+]
+],
+"sulfiteprocess": [
+[
+"Wikidata record Q473243",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q473243",
+"Wikidata"
+]
+],
+"super8film": [
+[
+"Wikidata record Q1412320",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1412320",
+"Wikidata"
+]
+],
+"scrollwheel": [
+[
+"Wikidata record Q1091813",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1091813",
+"Wikidata"
+]
+],
+"osboard": [
+[
+"Wikidata record Q1225439",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1225439",
+"Wikidata"
+]
+],
+"smawelding": [
+[
+"Wikidata record Q1992360",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1992360",
+"Wikidata"
+]
+],
+"trackcircuit": [
+[
+"Wikidata record Q1150115",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1150115",
+"Wikidata"
+]
+],
+"albumenprint": [
+[
+"Wikidata record Q580807",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q580807",
+"Wikidata"
+]
+],
+"expertsystem": [
+[
+"Wikidata record Q184609",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q184609",
+"Wikidata"
+]
+],
+"frictionstir": [
+[
+"Wikidata record Q2068127",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2068127",
+"Wikidata"
+]
+],
+"auv": [
+[
+"Wikidata record Q257406",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q257406",
+"Wikidata"
+]
+],
+"congreverocket": [
+[
+"Wikidata record Q1344031",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1344031",
+"Wikidata"
+]
+],
+"compoundsteam": [
+[
+"Wikidata record Q16000066",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q16000066",
+"Wikidata"
+]
+],
+"torpedoboat": [
+[
+"Wikidata record Q324233",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q324233",
+"Wikidata"
+]
+],
+"investmentcasting": [
+[
+"Wikidata record Q11559461",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11559461",
+"Wikidata"
+]
+],
+"chainlinkfence": [
+[
+"Wikidata record Q1906859",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1906859",
+"Wikidata"
+]
+],
+"crashcushion": [
+[
+"John Fitch",
+"The life of the racing driver. Wikipedia",
+"https://en.wikipedia.org/wiki/John_Fitch_(racing_driver)",
+"Wikipedia"
+],
+[
+"Wikidata record Q519551",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q519551",
+"Wikidata"
+]
+],
+"eyeshadow": [
+[
+"Wikidata record Q964307",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q964307",
+"Wikidata"
+]
+],
+"flyswatter": [
+[
+"Wikidata record Q17292",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q17292",
+"Wikidata"
+]
+],
+"foamfinger": [
+[
+"Wikidata record Q1426152",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1426152",
+"Wikidata"
+]
+],
+"glassharp": [
+[
+"Wikidata record Q48230",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q48230",
+"Wikidata"
+]
+],
+"pillbox": [
+[
+"Wikidata record Q3388529",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3388529",
+"Wikidata"
+]
+],
+"towbar": [
+[
+"Wikidata record Q545837",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q545837",
+"Wikidata"
+]
+],
+"foosball": [
+[
+"Wikidata record Q14922",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q14922",
+"Wikidata"
+]
+],
+"logflume": [
+[
+"Wikidata record Q1412219",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1412219",
+"Wikidata"
+]
+],
+"rhinestone": [
+[
+"Wikidata record Q615476",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q615476",
+"Wikidata"
+]
+],
+"castercup": [
+[
+"Wikidata record Q1534874",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1534874",
+"Wikidata"
+]
+],
+"svmachine": [
+[
+"Wikidata record Q282453",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q282453",
+"Wikidata"
+]
+],
+"metalhalidelamp": [
+[
+"Wikidata record Q853887",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q853887",
+"Wikidata"
+]
+],
+"chartrecorder": [
+[
+"William Henry Bristol",
+"The life of the inventor. Wikipedia",
+"https://en.wikipedia.org/wiki/William_Henry_Bristol",
+"Wikipedia"
+],
+[
+"Wikidata record Q1924391",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1924391",
+"Wikidata"
+]
+],
+"scrunchie": [
+[
+"Rommy Hunt Revson",
+"The life of the inventor. Wikipedia",
+"https://en.wikipedia.org/wiki/Rommy_Hunt_Revson",
+"Wikipedia"
+],
+[
+"Wikidata record Q3743738",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3743738",
+"Wikidata"
+]
+],
+"lipbalm": [
+[
+"ChapStick",
+"The story of the brand. Wikipedia",
+"https://en.wikipedia.org/wiki/ChapStick",
+"Wikipedia"
+],
+[
+"Wikidata record Q1518347",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1518347",
+"Wikidata"
+]
+],
+"lintroller": [
+[
+"Wikidata record Q1392759",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1392759",
+"Wikidata"
+]
+],
+"linearinduction": [
+[
+"Wikidata record Q16928416",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q16928416",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
