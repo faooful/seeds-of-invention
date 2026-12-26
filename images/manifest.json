@@ -66308,6 +66308,543 @@
    "file": "ocarina-2.webp"
   }
  ],
+ "lyre": [
+  {
+   "w": 687,
+   "h": 1000,
+   "caption": "A muse playing a kind of lyre, on a Greek vase by the Achilles Painter.",
+   "date": "date not given",
+   "author": "Achilles Painter",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Mousai_Helikon_Staatliche_Antikensammlungen_Schoen80_n1.jpg",
+   "file": "lyre.webp"
+  }
+ ],
+ "kotoinstrument": [
+  {
+   "w": 960,
+   "h": 606,
+   "caption": "A modern koto with 13 strings.",
+   "date": "2007",
+   "author": "Smgregory",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Japanese_Koto.jpg",
+   "file": "kotoinstrument.webp"
+  },
+  {
+   "w": 960,
+   "h": 580,
+   "caption": "A woman playing the koto, drawn by Hasegawa Settei.",
+   "date": "1878",
+   "author": "Settei Hasegawa",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Lady_playing_koto.jpg",
+   "file": "kotoinstrument-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Michiyo Yagi playing a bass koto.",
+   "date": "2007",
+   "author": "jim",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Yagi_Michiyo_playing_koto.jpg",
+   "file": "kotoinstrument-3.webp"
+  }
+ ],
+ "shamisen": [
+  {
+   "w": 696,
+   "h": 1000,
+   "caption": "A singer with a shamisen, printed by Kitagawa Utamaro.",
+   "date": "1803",
+   "author": "Kitagawa Utamaro",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Maple_Leaves_Koyo_and_Shamisen_by_Kitagawa_Utamaro_c1803.png",
+   "file": "shamisen.webp"
+  },
+  {
+   "w": 669,
+   "h": 1000,
+   "caption": "Two shamisen with different necks and bodies.",
+   "date": "2011",
+   "author": "KogeJoe",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Shamisen_compare.JPG",
+   "file": "shamisen-2.webp"
+  }
+ ],
+ "pipa": [
+  {
+   "w": 627,
+   "h": 1000,
+   "caption": "A pipa from the Ming dynasty.",
+   "date": "about 1600",
+   "author": "The Metropolitan Museum of Art",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Pipa_MET_DP216710.jpg",
+   "file": "pipa.webp"
+  },
+  {
+   "w": 627,
+   "h": 1000,
+   "caption": "The back of the same Ming pipa, covered in small carved plaques.",
+   "date": "about 1600",
+   "author": "The Metropolitan Museum of Art",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Pipa_MET_DP218070.jpg",
+   "file": "pipa-2.webp"
+  }
+ ],
+ "keytar": [
+  {
+   "w": 960,
+   "h": 435,
+   "caption": "Herbie Hancock's Yamaha KX1, now in the Smithsonian.",
+   "date": "2017",
+   "author": "RadioFan",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_KX1.jpg",
+   "file": "keytar.webp"
+  },
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "George Mattson with his Syntar.",
+   "date": "2011",
+   "author": "Daniel Spils from Seattle, USA",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Syntar_inventor_George_Mattson.jpg",
+   "file": "keytar-2.webp"
+  }
+ ],
+ "graphpaper": [
+  {
+   "w": 960,
+   "h": 504,
+   "caption": "Three kinds of graph paper.",
+   "date": "2017",
+   "author": "Mikus",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Graph-paper-10sqsm-5sqin-4sqin.jpg",
+   "file": "graphpaper.webp"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Squared exercise books from Russian schools.",
+   "date": "2017",
+   "author": "Mikus",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Russian_school_graph_paper.jpg",
+   "file": "graphpaper-2.webp"
+  }
+ ],
+ "oilpaint": [
+  {
+   "w": 960,
+   "h": 797,
+   "caption": "View of Delft, painted in oils by Johannes Vermeer.",
+   "date": "about 1660",
+   "author": "Johannes Vermeer",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Vermeer-view-of-delft.jpg",
+   "file": "oilpaint.webp"
+  },
+  {
+   "w": 960,
+   "h": 558,
+   "caption": "Tubes of oil paint.",
+   "date": "2026",
+   "author": "W.carter",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Various_colors_of_oil_paint_tubes_1.jpg",
+   "file": "oilpaint-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Powdered colours on a market stall in Goa, India. Mixed with oil, powders like these become paint.",
+   "date": "date not given",
+   "author": "Dan Brady",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Indian_pigments.jpg",
+   "file": "oilpaint-3.webp"
+  }
+ ],
+ "acrylicpaint": [
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "A thin wash of acrylic over other colours.",
+   "date": "2007",
+   "author": "Hariadhi",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sapuan_akrilik.jpg",
+   "file": "acrylicpaint.webp"
+  },
+  {
+   "w": 960,
+   "h": 738,
+   "caption": "A still life in acrylics by Julien Grandgagnage.",
+   "date": "1993",
+   "author": "Julien Grandgagnage",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Acryl_Stilleven_met_blauwe_kan_Julien_Grandgagnage.jpg",
+   "file": "acrylicpaint-2.webp"
+  }
+ ],
+ "airbrush": [
+  {
+   "w": 960,
+   "h": 797,
+   "caption": "A Paasche airbrush, with a jar to hold the paint.",
+   "date": "2006",
+   "author": "Michel90",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:PaascheAirbrush.jpg",
+   "file": "airbrush.webp"
+  },
+  {
+   "w": 744,
+   "h": 1000,
+   "caption": "Women in Britain spraying paint with an aerograph in the First World War.",
+   "date": "1918",
+   "author": "George P. Lewis",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Employment_of_Women_in_Britain%2C_1914-1918_Q28177.jpg",
+   "file": "airbrush-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 531,
+   "caption": "An Aerograph Super 63 airbrush.",
+   "date": "2007",
+   "author": "Baselmans",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Airbrush.jpg",
+   "file": "airbrush-3.webp"
+  }
+ ],
+ "bassdrum": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A big orchestral bass drum, which is played by hand.",
+   "date": "2005",
+   "author": "Žiga",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Gran_cassa.jpg",
+   "file": "bassdrum.webp"
+  },
+  {
+   "w": 622,
+   "h": 1000,
+   "caption": "William Ludwig's drawing for his pedal patent.",
+   "date": "1909",
+   "author": "William F. Ludwig",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Ludwig_1909_pedal_patent.jpg",
+   "file": "bassdrum-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 994,
+   "caption": "A modern bass drum pedal.",
+   "date": "2006",
+   "author": "Stephan Czuratis",
+   "licence": "CC BY-SA 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:2006-07-06_dw5000_2.jpg",
+   "file": "bassdrum-3.webp"
+  }
+ ],
+ "timpani": [
+  {
+   "w": 829,
+   "h": 1000,
+   "caption": "The pedal that changes the note.",
+   "date": "2005",
+   "author": "Flamurai",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Dresden_pedal.jpg",
+   "file": "timpani.webp"
+  },
+  {
+   "w": 960,
+   "h": 545,
+   "caption": "Timpani sticks, with ends of different hardness.",
+   "date": "2005",
+   "author": "Flamurai",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Timpani_sticks.jpg",
+   "file": "timpani-2.webp"
+  },
+  {
+   "w": 922,
+   "h": 1000,
+   "caption": "A copper timpani tuned with a chain.",
+   "date": "2005",
+   "author": "Flamurai",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Chain_timpani.jpg",
+   "file": "timpani-3.webp"
+  }
+ ],
+ "stencil": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Hands in the Cueva de las Manos, Argentina.",
+   "date": "2005",
+   "author": "Mariano",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:SantaCruz-CuevaManos-P2210651b.jpg",
+   "file": "stencil.webp"
+  }
+ ],
+ "etching": [
+  {
+   "w": 673,
+   "h": 1000,
+   "caption": "The Soldier and his Wife, an etching by Daniel Hopfer.",
+   "date": "1500s",
+   "author": "Daniel Hopfer",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Soldier_and_his_Wife.jpg",
+   "file": "etching.webp"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "An etched landscape by Wolfram Gothe.",
+   "date": "1989",
+   "author": "Wolfram Gothe at German Wikipedia",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Aetzung_Landschaft.jpg",
+   "file": "etching-2.webp"
+  }
+ ],
+ "aquatint": [
+  {
+   "w": 703,
+   "h": 1000,
+   "caption": "A print from Goya's series Los Caprichos.",
+   "date": "1799",
+   "author": "Francisco Goya",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Museo_del_Prado_-_Goya_-_Caprichos_-_No._32_-_Por_que_fue_sensible.jpg",
+   "file": "aquatint.webp"
+  },
+  {
+   "w": 960,
+   "h": 735,
+   "caption": "The Iron Forge, an aquatint by Paul Sandby.",
+   "date": "1776",
+   "author": "Paul Sandby",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Iron_Forge_between_Dolgelli_and_Barmouth_in_Merioneth_Shire%2C_Plate_6_of_XII_Views_in_North_Wales_MET_DP104271.jpg",
+   "file": "aquatint-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A plate dusted with powdered resin, ready to be heated.",
+   "date": "2013",
+   "author": "Kou07kou",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Plaque_et_resine.JPG",
+   "file": "aquatint-3.webp"
+  }
+ ],
+ "linocut": [
+  {
+   "w": 960,
+   "h": 639,
+   "caption": "Cutting the design into the linoleum.",
+   "date": "2013",
+   "author": "Zephyris",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Preparing_a_Linocut_Design.jpg",
+   "file": "linocut.webp"
+  },
+  {
+   "w": 960,
+   "h": 639,
+   "caption": "Peeling the finished print off the block.",
+   "date": "2013",
+   "author": "Zephyris",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Printing_Using_a_Linocut_Design.jpg",
+   "file": "linocut-2.webp"
+  }
+ ],
+ "origami": [
+  {
+   "w": 960,
+   "h": 587,
+   "caption": "Two small paper cranes.",
+   "date": "2007",
+   "author": "Laitche",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Cranes_made_by_Origami_paper.jpg",
+   "file": "origami.webp"
+  },
+  {
+   "w": 686,
+   "h": 1000,
+   "caption": "A page from the oldest known origami book for fun.",
+   "date": "1797",
+   "author": "Shimokōbe Shūsui (Japanese, died 1797)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Hiden_Senbazuru_Orikata.jpg",
+   "file": "origami-2.webp"
+  }
+ ],
+ "papiermch": [
+  {
+   "w": 644,
+   "h": 1000,
+   "caption": "Part of a gilded picture frame from the 1600s, decorated with papier-mâché.",
+   "date": "2009",
+   "author": "The original uploader was Rodolph at English Wikipedia .",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Detail_of_C17th_papier-m%C3%A2ch%C3%A9_frame.jpg",
+   "file": "papiermch.webp"
+  },
+  {
+   "w": 960,
+   "h": 695,
+   "caption": "A papier-mâché model being made, with a balloon and paste.",
+   "date": "date not given",
+   "author": "Larry D. Moore",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Papier_mache.jpg",
+   "file": "papiermch-2.webp"
+  }
+ ],
+ "paperplane": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A paper plane.",
+   "date": "date not given",
+   "author": "Dietmar Rabich",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Papierflieger_--_2021_--_7215.jpg",
+   "file": "paperplane.webp"
+  }
+ ],
+ "skipole": [
+  {
+   "w": 749,
+   "h": 1000,
+   "caption": "Older wooden ski poles, from about 1950.",
+   "date": "2004",
+   "author": "Elf",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:OldSkiPoles_wb.jpg",
+   "file": "skipole.webp"
+  },
+  {
+   "w": 960,
+   "h": 844,
+   "caption": "The grip and strap of a modern cross-country pole.",
+   "date": "2018",
+   "author": "Tiia Monto",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ski_pole_grip_2.jpg",
+   "file": "skipole-2.webp"
+  }
+ ],
+ "skiboot": [
+  {
+   "w": 960,
+   "h": 847,
+   "caption": "Boots from Salomon that open at the back.",
+   "date": "2012",
+   "author": "Maury Markowitz",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Salomon_SX92.jpg",
+   "file": "skiboot.webp"
+  },
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "Worn plastic boots by Rosemount, from about 1968.",
+   "date": "2009",
+   "author": "Theodulf",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Rosemount_Ski_Boots.jpg",
+   "file": "skiboot-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Modern boots with four buckles, clipped into the skis.",
+   "date": "2010",
+   "author": "Chianti90",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Ski_boots_alpin_large.jpg",
+   "file": "skiboot-3.webp"
+  }
+ ],
+ "stilts": [
+  {
+   "w": 956,
+   "h": 1000,
+   "caption": "Stilt walkers on a Greek jar by the Swing Painter.",
+   "date": "about 540 BC",
+   "author": "Swing Painter",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Getty_Villa_-_Storage_Jar_with_a_chorus_of_Stilt_walkers_-_inv._VEX.2010.3.65.jpg",
+   "file": "stilts.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,

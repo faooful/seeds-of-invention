@@ -41824,6 +41824,174 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"lyre": [
+[
+"Wikidata record Q201129",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q201129",
+"Wikidata"
+]
+],
+"kotoinstrument": [
+[
+"Wikidata record Q289037",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q289037",
+"Wikidata"
+]
+],
+"shamisen": [
+[
+"Wikidata record Q241337",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q241337",
+"Wikidata"
+]
+],
+"pipa": [
+[
+"Wikidata record Q6685124",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6685124",
+"Wikidata"
+]
+],
+"keytar": [
+[
+"Wikidata record Q1112687",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1112687",
+"Wikidata"
+]
+],
+"graphpaper": [
+[
+"Wikidata record Q17310518",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q17310518",
+"Wikidata"
+]
+],
+"oilpaint": [
+[
+"Wikidata record Q296955",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q296955",
+"Wikidata"
+]
+],
+"acrylicpaint": [
+[
+"Wikidata record Q207849",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q207849",
+"Wikidata"
+]
+],
+"airbrush": [
+[
+"Wikidata record Q408151",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q408151",
+"Wikidata"
+]
+],
+"bassdrum": [
+[
+"Wikidata record Q211028",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q211028",
+"Wikidata"
+]
+],
+"timpani": [
+[
+"Wikidata record Q189737",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q189737",
+"Wikidata"
+]
+],
+"stencil": [
+[
+"Wikidata record Q504073",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q504073",
+"Wikidata"
+]
+],
+"etching": [
+[
+"Wikidata record Q186986",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q186986",
+"Wikidata"
+]
+],
+"aquatint": [
+[
+"Wikidata record Q473236",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q473236",
+"Wikidata"
+]
+],
+"linocut": [
+[
+"Wikidata record Q752633",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q752633",
+"Wikidata"
+]
+],
+"origami": [
+[
+"Wikidata record Q83357",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q83357",
+"Wikidata"
+]
+],
+"papiermch": [
+[
+"Wikidata record Q899363",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q899363",
+"Wikidata"
+]
+],
+"paperplane": [
+[
+"Wikidata record Q73767",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q73767",
+"Wikidata"
+]
+],
+"skipole": [
+[
+"Wikidata record Q2292640",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2292640",
+"Wikidata"
+]
+],
+"skiboot": [
+[
+"Wikidata record Q1661777",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1661777",
+"Wikidata"
+]
+],
+"stilts": [
+[
+"Wikidata record Q216940",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q216940",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
