@@ -71529,6 +71529,532 @@
    "file": "litmus-3.webp"
   }
  ],
+ "sem": [
+  {
+   "w": 714,
+   "h": 1000,
+   "caption": "Manfred von Ardenne's high-detail scanning electron microscope of 1937.",
+   "date": "1937",
+   "author": "Alexander von Ardenne",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:First_Scanning_Electron_Microscope_with_high_resolution_from_Manfred_von_Ardenne_1937.jpg",
+   "file": "sem.webp"
+  },
+  {
+   "w": 960,
+   "h": 731,
+   "caption": "Pollen from common plants, seen with a scanning electron microscope. The microscope shows no colour of its own.",
+   "date": "",
+   "author": "Dartmouth College Electron Microscope Facility",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Misc_pollen.jpg",
+   "file": "sem-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A later scanning electron microscope, a Philips XL30, with its sample chamber open.",
+   "date": "",
+   "author": "Olaboy",
+   "licence": "CC BY-SA 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:SEM_chamber1.JPG",
+   "file": "sem-3.webp"
+  }
+ ],
+ "aircrete": [
+  {
+   "w": 960,
+   "h": 791,
+   "caption": "Modern blocks made under the Ytong name.",
+   "date": "2023",
+   "author": "Leo Miregalitheo",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mau--_Yton_Steine_auf_Palette.jpg",
+   "file": "aircrete.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Blocks going into the steam oven to harden.",
+   "date": "2011",
+   "author": "Vkansagra",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:AAC_blocks_fed_in_to_autoclave.JPG",
+   "file": "aircrete-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "A close view of the bubbles inside the concrete. The scale is in centimetres.",
+   "date": "2009",
+   "author": "Marco Bernardini",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerated_autoclaved_concrete_-_detail.jpg",
+   "file": "aircrete-3.webp"
+  }
+ ],
+ "stackingchair": [
+  {
+   "w": 749,
+   "h": 1000,
+   "caption": "A Hille polypropylene chair.",
+   "date": "2011",
+   "author": "Ok2010",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Robin_Day_Hille_Polyprop_Chair.jpg",
+   "file": "stackingchair.webp"
+  },
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "Robin Day's chairs from 1963, stacked in a museum display.",
+   "date": "2021",
+   "author": "Mx. Granger",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Plastic_stacking_chairs_designed_by_Robin_Day.jpg",
+   "file": "stackingchair-2.webp"
+  }
+ ],
+ "sashwindow": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A very large sash window in an old pub in Bromyard, England.",
+   "date": "2006",
+   "author": "Stephen Lea",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:BigSashWindowBromyard.jpg",
+   "file": "sashwindow.webp"
+  }
+ ],
+ "terrazzo": [
+  {
+   "w": 960,
+   "h": 653,
+   "caption": "A terrazzo entrance in Staunton, Virginia.",
+   "date": "2014",
+   "author": "Ned Hartley",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Terrazzo_entryway.jpg",
+   "file": "terrazzo.webp"
+  },
+  {
+   "w": 960,
+   "h": 768,
+   "caption": "A terrazzo wall at Gamla stan metro station in Stockholm.",
+   "date": "2007",
+   "author": "Mats Halldin",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Gamla_stan_tunnelbana_terrazzo_070330.JPG",
+   "file": "terrazzo-2.webp"
+  }
+ ],
+ "garagedoor": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A modern garage door, partly open.",
+   "date": "2008",
+   "author": "Oleg Alexandrov",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Garage_door_sliding_up.jpg",
+   "file": "garagedoor.webp"
+  },
+  {
+   "w": 933,
+   "h": 1000,
+   "caption": "The springs, drums and cables that help lift a modern garage door.",
+   "date": "2024",
+   "author": "Blizzard6204",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Garage_door_hardware_-.jpg",
+   "file": "garagedoor-2.webp"
+  }
+ ],
+ "archx": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Arches of the Pont du Gard, a Roman aqueduct in France.",
+   "date": "2011",
+   "author": "michel3333FR",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Pont_du_Gard_-_panoramio_%2811%29.jpg",
+   "file": "archx.webp"
+  },
+  {
+   "w": 960,
+   "h": 642,
+   "caption": "Two levels of arches in the Mosque-Cathedral of Córdoba, Spain.",
+   "date": "2011",
+   "author": "Diego Tirira from Quito, Ecuador",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:ES_Cordoba_1104_%28150%29_%2817245613545%29.jpg",
+   "file": "archx-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 744,
+   "caption": "The Gateway Arch in St. Louis, a modern steel arch.",
+   "date": "2005",
+   "author": "Bev Sykes from Davis, CA, USA",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:St_Louis_Gateway_Arch.jpg",
+   "file": "archx-3.webp"
+  }
+ ],
+ "vault": [
+  {
+   "w": 639,
+   "h": 1000,
+   "caption": "The ribbed stone vaults of Saint-Séverin church in Paris.",
+   "date": "2007",
+   "author": "Romanceor",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Vo%C3%BBte_de_l%27%C3%A9glise_Saint-S%C3%A9verin_%C3%A0_Paris.jpg",
+   "file": "vault.webp"
+  }
+ ],
+ "flyingbuttress": [
+  {
+   "w": 747,
+   "h": 1000,
+   "caption": "Flying buttresses at Notre-Dame de Paris.",
+   "date": "2007",
+   "author": "Jean Lemoine from Béthisy-Saint-Martin, France",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Notre_Dame_buttress.jpg",
+   "file": "flyingbuttress.webp"
+  },
+  {
+   "w": 666,
+   "h": 1000,
+   "caption": "The basilica of Saint-Remi in Reims, which has some of the oldest that survive, from about 1170.",
+   "date": "2011",
+   "author": "Tony Bowden",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Basilique_Saint-Remi_de_Reims-6272373819.jpg",
+   "file": "flyingbuttress-2.webp"
+  }
+ ],
+ "yurt": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Yurts at a shepherds' camp in the Song-Kul valley, Kyrgyzstan.",
+   "date": "2019",
+   "author": "Myrzabek Ozubekov",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:SK_yurt_camp_%281_of_1%29-8.jpg",
+   "file": "yurt.webp"
+  },
+  {
+   "w": 960,
+   "h": 803,
+   "caption": "A Turkmen woman at the entrance to a yurt, in an early colour photograph.",
+   "date": "1911",
+   "author": "Sergei Prokudin-Gorskii",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Gorskii_04412u.jpg",
+   "file": "yurt-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Setting up a yurt. The folding wooden wall and the door come first.",
+   "date": "2007",
+   "author": "Aloxe",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Montage_d%27une_yourte_murs.jpg",
+   "file": "yurt-3.webp"
+  }
+ ],
+ "balloonframing": [
+  {
+   "w": 493,
+   "h": 1000,
+   "caption": "A balloon frame drawn for an encyclopedia.",
+   "date": "1911",
+   "author": "Encyclopædia Britannica, 1911",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:EB1911_Carpentry_Fig._36_-_Balloon_Frame.jpg",
+   "file": "balloonframing.webp"
+  }
+ ],
+ "logcabin": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The Nothnagle Log House in New Jersey, built in 1640.",
+   "date": "2010",
+   "author": "Smallbones",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Nothnagle_Log_House.JPG",
+   "file": "logcabin.webp"
+  },
+  {
+   "w": 960,
+   "h": 814,
+   "caption": "A woodcutters' log hut in a Russian forest, in an early colour photograph.",
+   "date": "1912",
+   "author": "Sergei Prokudin-Gorskii",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Gorskii_04654u.jpg",
+   "file": "logcabin-2.webp"
+  }
+ ],
+ "icecreamscoop": [
+  {
+   "w": 960,
+   "h": 927,
+   "caption": "Alfred Cralle's patent drawing.",
+   "date": "1897",
+   "author": "Alfred L. Cralle",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Patente_sacabolas_de_helado.jpg",
+   "file": "icecreamscoop.webp"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A later scoop by another maker, with liquid inside to carry warmth to the ice cream.",
+   "date": "2009",
+   "author": "Veganbaking.net",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ice_Cream_Scoop.jpg",
+   "file": "icecreamscoop-2.webp"
+  }
+ ],
+ "saltshaker": [
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "Shakers for salt, sugar and pepper.",
+   "date": "2006",
+   "author": "Paul Goyette",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Salt%2C_sugar_and_pepper_shakers.jpg",
+   "file": "saltshaker.webp"
+  },
+  {
+   "w": 500,
+   "h": 1000,
+   "caption": "An older silver pot for shaking pepper, marked London 1803.",
+   "date": "2017",
+   "author": "Charles J. Sharp",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Georgian_pepper_shaker_%28cropped%29.jpg",
+   "file": "saltshaker-2.webp"
+  }
+ ],
+ "bento": [
+  {
+   "w": 960,
+   "h": 728,
+   "caption": "A modern bento.",
+   "date": "2016",
+   "author": "Dllu",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bento_box_from_a_grocery_store.jpg",
+   "file": "bento.webp"
+  },
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "A Shōkadō bento, served in a black box with four parts.",
+   "date": "2006",
+   "author": "663highland",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Shokado01s3200.jpg",
+   "file": "bento-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 615,
+   "caption": "People enjoying the cherry blossom, by Hiroshige. Bento was eaten on days like this.",
+   "date": "",
+   "author": "Utagawa Hiroshige",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Gotenyama_hiroshige.jpg",
+   "file": "bento-3.webp"
+  }
+ ],
+ "cooler": [
+  {
+   "w": 895,
+   "h": 1000,
+   "caption": "A drawing from one of Laramy's patents for a portable ice chest.",
+   "date": "1953",
+   "author": "Richard C. Laramy, Joliet, Ill.",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:PortableIceChestPatent1955.jpg",
+   "file": "cooler.webp"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Large modern insulated food boxes, used after a storm in Texas.",
+   "date": "2008",
+   "author": "Greg Henshall",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:FEMA_-_39207_-_Food_storage_containers_stacked_on_shipping_pallets_in_Texas.jpg",
+   "file": "cooler-2.webp"
+  }
+ ],
+ "trousers": [
+  {
+   "w": 633,
+   "h": 1000,
+   "caption": "Scythian figures in gold, found at Kul-Oba in Crimea.",
+   "date": "",
+   "author": "PHGCOM",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Scythian_Kul_Oba_Crimea.jpg",
+   "file": "trousers.webp"
+  },
+  {
+   "w": 450,
+   "h": 1000,
+   "caption": "An Amazon in trousers on a Greek vase of about 470 BC.",
+   "date": "about 470 BC",
+   "author": "Marie-Lan Nguyen",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Amazon_trousers_BM_VaseB673.jpg",
+   "file": "trousers-2.webp"
+  }
+ ],
+ "sixpack": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Plastic six-pack rings.",
+   "date": "2007",
+   "author": "Staecker",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Six_pack_rings.JPG",
+   "file": "sixpack.webp"
+  }
+ ],
+ "skirt": [
+  {
+   "w": 714,
+   "h": 1000,
+   "caption": "A figure from the Vinča culture, thought to show a skirt.",
+   "date": "2007",
+   "author": "Дарко Максимовић",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Vincha_066.jpg",
+   "file": "skirt.webp"
+  },
+  {
+   "w": 579,
+   "h": 1000,
+   "caption": "An Egyptian official in a pleated kilt, about 2250 BC.",
+   "date": "2017",
+   "author": "Hol63 Ger",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Egyptian_kilt.jpg",
+   "file": "skirt-2.webp"
+  },
+  {
+   "w": 533,
+   "h": 1000,
+   "caption": "A Sumerian man in a long fringed skirt, about 3000 BC.",
+   "date": "2006",
+   "author": "Nevit Dilmen",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Fur_skirt.jpg",
+   "file": "skirt-3.webp"
+  }
+ ],
+ "waistcoat": [
+  {
+   "w": 565,
+   "h": 1000,
+   "caption": "A British waistcoat of flowered silk from 1747.",
+   "date": "1747",
+   "author": "Metropolitan Museum of Art; silk designed by Anna Maria Garthwaite",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Waistcoat_MET_C.I.66.14.2_S2.jpg",
+   "file": "waistcoat.webp"
+  },
+  {
+   "w": 667,
+   "h": 1000,
+   "caption": "A blue silk waistcoat from between 1861 and 1865.",
+   "date": "about 1863",
+   "author": "Kristof Vrancken, Modemuseum Hasselt",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Gilet_in_kobaltblauwe_zijde_versierd_met_florale_motieven_in_damast%2C_1861-1865%2C_MMH.2016.0034%2C_Modemuseum_Hasselt.jpg",
+   "file": "waistcoat-2.webp"
+  }
+ ],
+ "glove": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Silk mitts from the tombs at Mawangdui, 2nd century BC.",
+   "date": "2010",
+   "author": "Gary Todd from Xinzheng, China",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mawangdui_Han_Mitts_%2810113103185%29.jpg",
+   "file": "glove.webp"
+  },
+  {
+   "w": 960,
+   "h": 942,
+   "caption": "European gloves of silk and metal thread, from the late 1600s.",
+   "date": "late 1600s",
+   "author": "Metropolitan Museum of Art",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Gloves_MET_C.I.42.136ab_F.jpg",
+   "file": "glove-2.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,

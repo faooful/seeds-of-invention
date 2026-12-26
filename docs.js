@@ -43584,6 +43584,174 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"sem": [
+[
+"Wikidata record Q321095",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q321095",
+"Wikidata"
+]
+],
+"aircrete": [
+[
+"Wikidata record Q916964",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q916964",
+"Wikidata"
+]
+],
+"stackingchair": [
+[
+"Wikidata record Q7226871",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7226871",
+"Wikidata"
+]
+],
+"sashwindow": [
+[
+"Wikidata record Q2724263",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2724263",
+"Wikidata"
+]
+],
+"terrazzo": [
+[
+"Wikidata record Q1334655",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1334655",
+"Wikidata"
+]
+],
+"garagedoor": [
+[
+"Wikidata record Q627405",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q627405",
+"Wikidata"
+]
+],
+"archx": [
+[
+"Wikidata record Q12277",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12277",
+"Wikidata"
+]
+],
+"vault": [
+[
+"Wikidata record Q189771",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q189771",
+"Wikidata"
+]
+],
+"flyingbuttress": [
+[
+"Wikidata record Q2690580",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2690580",
+"Wikidata"
+]
+],
+"yurt": [
+[
+"Wikidata record Q15680",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q15680",
+"Wikidata"
+]
+],
+"balloonframing": [
+[
+"Wikidata record Q2131593",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2131593",
+"Wikidata"
+]
+],
+"logcabin": [
+[
+"Wikidata record Q695207",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q695207",
+"Wikidata"
+]
+],
+"icecreamscoop": [
+[
+"Wikidata record Q744849",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q744849",
+"Wikidata"
+]
+],
+"saltshaker": [
+[
+"Wikidata record Q1501968",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1501968",
+"Wikidata"
+]
+],
+"bento": [
+[
+"Wikidata record Q380532",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q380532",
+"Wikidata"
+]
+],
+"cooler": [
+[
+"Wikidata record Q1976332",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1976332",
+"Wikidata"
+]
+],
+"trousers": [
+[
+"Wikidata record Q39908",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q39908",
+"Wikidata"
+]
+],
+"sixpack": [
+[
+"Wikidata record Q2735953",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2735953",
+"Wikidata"
+]
+],
+"skirt": [
+[
+"Wikidata record Q2160801",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2160801",
+"Wikidata"
+]
+],
+"waistcoat": [
+[
+"Wikidata record Q958210",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q958210",
+"Wikidata"
+]
+],
+"glove": [
+[
+"Wikidata record Q169031",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q169031",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
