@@ -60636,6 +60636,294 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"loglflume": [
+[
+"Wikidata record Q1425792",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1425792",
+"Wikidata"
+]
+],
+"splashdam": [
+[
+"Wikidata record Q694417",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q694417",
+"Wikidata"
+]
+],
+"citrusreamer": [
+[
+"Wikidata record Q14902",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q14902",
+"Wikidata"
+]
+],
+"speedsquare": [
+[
+"Wikidata record Q7575612",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7575612",
+"Wikidata"
+]
+],
+"woodrouter": [
+[
+"Wikidata record Q642560",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q642560",
+"Wikidata"
+]
+],
+"teethwhiten": [
+[
+"Wikidata record Q143458",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q143458",
+"Wikidata"
+]
+],
+"inkeraser": [
+[
+"Wikidata record Q905623",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q905623",
+"Wikidata"
+]
+],
+"cotterpin": [
+[
+"Wikidata record Q1412569",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1412569",
+"Wikidata"
+]
+],
+"woodruffkey": [
+[
+"Wikidata record Q1424692",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1424692",
+"Wikidata"
+]
+],
+"powderpuff": [
+[
+"Wikidata record Q834440",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q834440",
+"Wikidata"
+]
+],
+"talkingclock": [
+[
+"Wikidata record Q7679856",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7679856",
+"Wikidata"
+]
+],
+"grabber": [
+[
+"Wikidata record Q7064337",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7064337",
+"Wikidata"
+]
+],
+"babyfood": [
+[
+"Wikidata record Q797971",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q797971",
+"Wikidata"
+]
+],
+"studfinder": [
+[
+"Wikidata record Q805083",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q805083",
+"Wikidata"
+]
+],
+"combinationsquare": [
+[
+"Wikidata record Q4822016",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4822016",
+"Wikidata"
+]
+],
+"radialarmsaw": [
+[
+"Wikidata record Q3475718",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3475718",
+"Wikidata"
+]
+],
+"tapedispenser": [
+[
+"Wikidata record Q331533",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q331533",
+"Wikidata"
+]
+],
+"dsccal": [
+[
+"Wikidata record Q904893",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q904893",
+"Wikidata"
+]
+],
+"rockwell": [
+[
+"Wikidata record Q502723",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q502723",
+"Wikidata"
+]
+],
+"brinell": [
+[
+"Wikidata record Q714750",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q714750",
+"Wikidata"
+]
+],
+"charpy": [
+[
+"Wikidata record Q653604",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q653604",
+"Wikidata"
+]
+],
+"dynamometer": [
+[
+"Wikidata record Q11223329",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11223329",
+"Wikidata"
+]
+],
+"pronybrake": [
+[
+"Wikidata record Q577817",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q577817",
+"Wikidata"
+]
+],
+"opisometer": [
+[
+"Wikidata record Q1794385",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1794385",
+"Wikidata"
+]
+],
+"planetable": [
+[
+"Wikidata record Q633685",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q633685",
+"Wikidata"
+]
+],
+"heliotrope": [
+[
+"Wikidata record Q1602577",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1602577",
+"Wikidata"
+]
+],
+"measwheel": [
+[
+"Wikidata record Q351704",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q351704",
+"Wikidata"
+]
+],
+"gunsight": [
+[
+"Wikidata record Q1755317",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1755317",
+"Wikidata"
+]
+],
+"wheellock": [
+[
+"Wikidata record Q1967985",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1967985",
+"Wikidata"
+]
+],
+"needlegun": [
+[
+"Wikidata record Q248292",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q248292",
+"Wikidata"
+]
+],
+"silencer": [
+[
+"Wikidata record Q219699",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q219699",
+"Wikidata"
+]
+],
+"harpoongun": [
+[
+"Wikidata record Q18348505",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q18348505",
+"Wikidata"
+]
+],
+"teargas": [
+[
+"Wikidata record Q190512",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q190512",
+"Wikidata"
+]
+],
+"convectionoven": [
+[
+"Wikidata record Q951722",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q951722",
+"Wikidata"
+]
+],
+"winescrewcap": [
+[
+"Wikidata record Q7439095",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7439095",
+"Wikidata"
+]
+],
+"batonr": [
+[
+"Wikidata record Q913345",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q913345",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

@@ -101262,6 +101262,435 @@ window.PHOTOS={
 "file": "raclette.webp"
 }
 ],
+"loglflume": [
+{
+"w": 960,
+"h": 876,
+"caption": "Building a high trestle for the Sanger Flume in California.",
+"date": "1889",
+"author": "Hume-Bennett Lumber Company",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:High-Trestle-Sanger-Flume.jpg",
+"file": "loglflume.webp"
+}
+],
+"splashdam": [
+{
+"w": 960,
+"h": 327,
+"caption": "A splash dam on Otter Run, Pennsylvania.",
+"date": "Before 1908",
+"author": "Unknown author",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Splash_Dam_2.JPG",
+"file": "splashdam.webp"
+}
+],
+"citrusreamer": [
+{
+"w": 960,
+"h": 554,
+"caption": "A hand-held lemon squeezer.",
+"date": "2012",
+"author": "Fritzs",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Zitronenpresse2.jpg",
+"file": "citrusreamer.webp"
+}
+],
+"speedsquare": [
+{
+"w": 960,
+"h": 813,
+"caption": "A Swanson speed square.",
+"date": "2009",
+"author": "Norvell IP",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Swanson_Speed_Square_by_NIP.JPG",
+"file": "speedsquare.webp"
+}
+],
+"woodrouter": [
+{
+"w": 960,
+"h": 642,
+"caption": "A modern plunge router.",
+"date": "2014",
+"author": "AussieLegend",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Modern_plunge_router.jpg",
+"file": "woodrouter.webp"
+}
+],
+"teethwhiten": [
+{
+"w": 960,
+"h": 510,
+"caption": "A shade guide used to compare the colour of teeth.",
+"date": "2015",
+"author": "Matthew Ferguson 57",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:VITA_shade_guide.jpg",
+"file": "teethwhiten.webp"
+}
+],
+"inkeraser": [
+{
+"w": 960,
+"h": 640,
+"caption": "An ink eraser pen.",
+"date": "2009",
+"author": "Eusebius",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Effaceur_ferm%C3%A9.JPG",
+"file": "inkeraser.webp"
+}
+],
+"powderpuff": [
+{
+"w": 670,
+"h": 1000,
+"caption": "Ellene Bailey's patent drawing for a later powder puff.",
+"date": "1892",
+"author": "Ellene Alice Bailey",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Bailey-powder-puff-1892.jpg",
+"file": "powderpuff.webp"
+}
+],
+"talkingclock": [
+{
+"w": 960,
+"h": 720,
+"caption": "The Seiko Pyramid Talk, a talking clock from 1984.",
+"date": "2006",
+"author": "Selçuk Oral ( drumex )",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Seiko_pyramid_talking_clock.jpg",
+"file": "talkingclock.webp"
+}
+],
+"grabber": [
+{
+"w": 932,
+"h": 1000,
+"caption": "Taking a cup from a high shelf with a reach extender.",
+"date": "2010",
+"author": "Eddau",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Reacher_Assistive_Technology_a.jpg",
+"file": "grabber.webp"
+}
+],
+"babyfood": [
+{
+"w": 960,
+"h": 641,
+"caption": "Jars of homemade baby food.",
+"date": "2013",
+"author": "Frédérique Voisin-Demery from Grenoble, France",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pur%C3%A9ed_veggies.jpg",
+"file": "babyfood.webp"
+}
+],
+"studfinder": [
+{
+"w": 500,
+"h": 1000,
+"caption": "A Bosch detector finding a steel pipe behind a board.",
+"date": "2016",
+"author": "Widar23",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bosch_GMS_120.jpg",
+"file": "studfinder.webp"
+}
+],
+"combinationsquare": [
+{
+"w": 960,
+"h": 960,
+"caption": "A Starrett combination square.",
+"date": "2016",
+"author": "Kyle Van Horn",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Combination_square.jpg",
+"file": "combinationsquare.webp"
+}
+],
+"radialarmsaw": [
+{
+"w": 960,
+"h": 639,
+"caption": "A woodworker using a radial arm saw in 2014.",
+"date": "2014",
+"author": "Airman 1st Class Areca T. Bell",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:633rd_LRS_cares_for_Langley%27s_cargo_140903-F-IT851-009.jpg",
+"file": "radialarmsaw.webp"
+}
+],
+"tapedispenser": [
+{
+"w": 960,
+"h": 710,
+"caption": "A small tape dispenser.",
+"date": "2007",
+"author": "Dnor",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Tejph%C3%A5llare.jpg",
+"file": "tapedispenser.webp"
+}
+],
+"dsccal": [
+{
+"w": 960,
+"h": 720,
+"caption": "Inside a differential scanning calorimeter, where the sample and reference sit.",
+"date": "2011",
+"author": "Inside_DSC.JPG : Aboalbiss derivative work: Walkerma",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Inside_DSC_small.jpg",
+"file": "dsccal.webp"
+}
+],
+"rockwell": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A Rockwell hardness tester.",
+"date": "2010",
+"author": "Three-quarter-ten",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Rockwell_hardness_tester_001.jpg",
+"file": "rockwell.webp"
+}
+],
+"brinell": [
+{
+"w": 960,
+"h": 772,
+"caption": "Testing a car part on a Brinell machine.",
+"date": "2025",
+"author": "Foundrax_Engineering_Products",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:A_Brinell_hardness_testing_machine.jpg",
+"file": "brinell.webp"
+}
+],
+"charpy": [
+{
+"w": 960,
+"h": 960,
+"caption": "A modern Charpy test machine.",
+"date": "2020",
+"author": "Ganitz",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:P%C3%A9ndulo_de_Charpy_Moderno.png",
+"file": "charpy.webp"
+}
+],
+"dynamometer": [
+{
+"w": 960,
+"h": 733,
+"caption": "A Heenan and Froude hydraulic dynamometer.",
+"date": "1905",
+"author": "Andy Dingley (scanner)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Hydraulic_dynamometer_%28Rankin_Kennedy%2C_Modern_Engines%2C_Vol_VI%29.jpg",
+"file": "dynamometer.webp"
+}
+],
+"opisometer": [
+{
+"w": 750,
+"h": 1000,
+"caption": "Measuring a route on a topographic map.",
+"date": "2007",
+"author": "Photograph: Frank C. Müller , Baden-Baden",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Kurvimeter_1_%28fcm%29.jpg",
+"file": "opisometer.webp"
+}
+],
+"planetable": [
+{
+"w": 960,
+"h": 808,
+"caption": "Making a map in France with a plane table.",
+"date": "About 1918",
+"author": "US Army Signal Corps",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:US_Army_Corps_of_Engineers_Map_Making%2C_World_War_I.jpg",
+"file": "planetable.webp"
+}
+],
+"heliotrope": [
+{
+"w": 960,
+"h": 821,
+"caption": "A heliotrope, drawn in 1866.",
+"date": "1866",
+"author": "US National Oceanic and Atmospheric Administration",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Heliotrope5.jpg",
+"file": "heliotrope.webp"
+}
+],
+"measwheel": [
+{
+"w": 942,
+"h": 1000,
+"caption": "Surveyors measuring a road with a wheel, by Wenzel Hollar.",
+"date": "1675",
+"author": "Wenzel Hollar",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Surveyor%27s_wheel_in_use.jpg",
+"file": "measwheel.webp"
+}
+],
+"gunsight": [
+{
+"w": 960,
+"h": 331,
+"caption": "Howard Grubb's design for a reflector sight.",
+"date": "1901",
+"author": "BRIG GEN TF RODENBOUGH USA EDITOR",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Reflector_reflex_sight_howard_grubb_1901.png",
+"file": "gunsight.webp"
+}
+],
+"wheellock": [
+{
+"w": 960,
+"h": 640,
+"caption": "A wheellock pistol taken apart.",
+"date": "2018",
+"author": "Rama",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Disassembled_pistol-P8050281-gradient.jpg",
+"file": "wheellock.webp"
+}
+],
+"needlegun": [
+{
+"w": 960,
+"h": 438,
+"caption": "The bolt of a Dreyse needle gun.",
+"date": "2010",
+"author": "PHGCOM",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Dreyse_mechanism_model_1865.jpg",
+"file": "needlegun.webp"
+}
+],
+"silencer": [
+{
+"w": 960,
+"h": 232,
+"caption": "A silencer cut open to show the baffles.",
+"date": "2017",
+"author": "gar2chan",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cross_section_of_a_suppressor_01_noBG.jpg",
+"file": "silencer.webp"
+}
+],
+"harpoongun": [
+{
+"w": 960,
+"h": 640,
+"caption": "A harpoon cannon outside the Scott Polar Research Institute.",
+"date": "2015",
+"author": "Rama",
+"licence": "CC BY-SA 2.0 fr",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/",
+"page": "https://commons.wikimedia.org/wiki/File:Harpoon_cannon-IMG_3915.jpg",
+"file": "harpoongun.webp"
+}
+],
+"teargas": [
+{
+"w": 960,
+"h": 639,
+"caption": "A tear gas canister bursting in the street.",
+"date": "2008",
+"author": "Original: User Ντουντούκα, φτώχεια και φιλότιμο of Athens Indymedia. Cropped and enhanced by Badseed",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Exploded_tear_gas_can_on_the_fly.jpg",
+"file": "teargas.webp"
+}
+],
+"convectionoven": [
+{
+"w": 944,
+"h": 1000,
+"caption": "An air fryer.",
+"date": "2024",
+"author": "Ashley Pomeroy",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Air_Fryer_5458.jpg",
+"file": "convectionoven.webp"
+}
+],
+"winescrewcap": [
+{
+"w": 747,
+"h": 1000,
+"caption": "A new screw cap ready to be fitted to a wine bottle.",
+"date": "2011",
+"author": "Agne27",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Wine_bottle_screwcap.JPG",
+"file": "winescrewcap.webp"
+}
+],
+"batonr": [
+{
+"w": 699,
+"h": 1000,
+"caption": "A British Army rubber bullet.",
+"date": "2010",
+"author": "37mm_baton_rounds.jpg : Andy Dingley derivative work: Binksternet",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Rubber_bullet.jpg",
+"file": "batonr.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
