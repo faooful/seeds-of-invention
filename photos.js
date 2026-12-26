@@ -8436,19 +8436,6 @@ window.PHOTOS={
 "file": "chandra.webp"
 }
 ],
-"dna": [
-{
-"w": 960,
-"h": 746,
-"caption": "An aluminium template for the base thymine, part of Crick and Watson's model of DNA. Science Museum, London.",
-"date": "28 August 2013",
-"author": "Science Museum, London / Science and Society Picture Library",
-"licence": "CC BY-SA 2.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Template_from_Crick_and_Watson%E2%80%99s_DNA_molecular_model%2C_1953._%289660573227%29.jpg",
-"file": "dna.webp"
-}
-],
 "dnaprofiling": [
 {
 "w": 960,
@@ -13280,19 +13267,6 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
 "page": "https://commons.wikimedia.org/wiki/File:JavaScript_code.png",
 "file": "javascript.webp"
-}
-],
-"bloodtype": [
-{
-"w": 707,
-"h": 1000,
-"caption": "Karl Landsteiner.",
-"date": "",
-"author": "Bachrach Studios",
-"licence": "Public domain",
-"licence_url": "",
-"page": "https://commons.wikimedia.org/wiki/File:Karl_Landsteiner_nobel.jpg",
-"file": "bloodtype.webp"
 }
 ],
 "minitel": [
@@ -35829,30 +35803,6 @@ window.PHOTOS={
 "file": "normandie2-2.webp"
 }
 ],
-"supercond": [
-{
-"w": 960,
-"h": 640,
-"caption": "A cooled superconductor floating above magnets.",
-"date": "",
-"author": "Henry Mühlpfordt",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Stickstoff_gek%C3%BChlter_Supraleiter_schwebt_%C3%BCber_Dauermagneten_2009-06-21.jpg",
-"file": "supercond.webp"
-},
-{
-"w": 960,
-"h": 720,
-"caption": "Ordinary cables, top, and the superconducting cable that carries the same current.",
-"date": "2006",
-"author": "Rama",
-"licence": "CC BY-SA 2.0 fr",
-"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/",
-"page": "https://commons.wikimedia.org/wiki/File:CERN-cables-p1030764.jpg",
-"file": "supercond-2.webp"
-}
-],
 "oao2": [
 {
 "w": 960,
@@ -45765,19 +45715,6 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Silica_Nanosphere_in_Optical_Tweezer.jpg",
 "file": "opticaltweezers.webp"
-}
-],
-"restriction": [
-{
-"w": 705,
-"h": 1000,
-"caption": "Pieces of DNA of different lengths, spread out in a gel.",
-"date": "2004",
-"author": "Sgroey",
-"licence": "CC BY-SA 4.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-"page": "https://commons.wikimedia.org/wiki/File:GelDoc_DNA_gel_electrophoresis_photograph_stained_with_ethidium_bromide_03.jpg",
-"file": "restriction.webp"
 }
 ],
 "rrdart": [
@@ -56562,19 +56499,6 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Carpenter_aurora_7.jpg",
 "file": "aurora7.webp"
-}
-],
-"germtheory": [
-{
-"w": 960,
-"h": 719,
-"caption": "A drawing of Pasteur's test with swan-necked flasks.",
-"date": "25 February 2010",
-"author": "Carmel830",
-"licence": "Public domain",
-"licence_url": "",
-"page": "https://commons.wikimedia.org/wiki/File:Experiment_Pasteur_English.jpg",
-"file": "germtheory.webp"
 }
 ],
 "drax": [
@@ -84336,19 +84260,6 @@ window.PHOTOS={
 "file": "crumpet.webp"
 }
 ],
-"riceq": [
-{
-"w": 960,
-"h": 640,
-"caption": "Many kinds of rice grain from a collection in the Philippines.",
-"date": "2010",
-"author": "IRRI Images",
-"licence": "CC BY 2.0",
-"licence_url": "https://creativecommons.org/licenses/by/2.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Rice_grains_%28IRRI%29.jpg",
-"file": "riceq.webp"
-}
-],
 "curryq": [
 {
 "w": 960,
@@ -87370,19 +87281,6 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by/2.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Poster_%22Stop_microbes_wash_your_hands%22.jpg",
 "file": "handwashing.webp"
-}
-],
-"vitaminq": [
-{
-"w": 960,
-"h": 766,
-"caption": "Vitamin B tablets.",
-"date": "2008",
-"author": "Ragesoss",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:B_vitamin_supplement_tablets.jpg",
-"file": "vitaminq.webp"
 }
 ],
 "cookbook": [
@@ -90619,19 +90517,6 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Apicius_1541.jpg",
 "file": "recipe.webp"
-}
-],
-"calorieq": [
-{
-"w": 521,
-"h": 1000,
-"caption": "The label that shows calories on packaged food in the United States, in its 2016 form.",
-"date": "2016",
-"author": "U.S. Food and Drug Administration",
-"licence": "Public domain",
-"licence_url": "",
-"page": "https://commons.wikimedia.org/wiki/File:FDA_Nutrition_Facts_Label_2016.png",
-"file": "calorieq.webp"
 }
 ],
 "rationing": [
@@ -95087,344 +94972,6 @@ window.PHOTOS={
 "file": "hifi.webp"
 }
 ],
-"chlorinex": [
-{
-"w": 749,
-"h": 1000,
-"caption": "Chlorine gas in a bottle.",
-"date": "2005",
-"author": "W. Oelen",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Chlorine_in_bottle.jpg",
-"file": "chlorinex.webp"
-}
-],
-"cobaltx": [
-{
-"w": 960,
-"h": 871,
-"caption": "A piece of pure cobalt.",
-"date": "2003",
-"author": "Alchemist-hp",
-"licence": "CC BY-SA 3.0 de",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
-"page": "https://commons.wikimedia.org/wiki/File:Kobalt_13g.jpg",
-"file": "cobaltx.webp"
-}
-],
-"fluorinex": [
-{
-"w": 787,
-"h": 1000,
-"caption": "Henri Moissan's apparatus for making fluorine, from his own book.",
-"date": "1887",
-"author": "Henri Moissan et E. Peuchot",
-"licence": "Public domain",
-"licence_url": "",
-"page": "https://commons.wikimedia.org/wiki/File:Recherches_sur_l%E2%80%99isolement_du_fluor%2C_Fig._5.PNG",
-"file": "fluorinex.webp"
-}
-],
-"goldx": [
-{
-"w": 960,
-"h": 622,
-"caption": "Crystals of pure gold, grown in a laboratory.",
-"date": "2009",
-"author": "Alchemist-hp",
-"licence": "CC BY-SA 3.0 de",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
-"page": "https://commons.wikimedia.org/wiki/File:Gold-crystals.jpg",
-"file": "goldx.webp"
-}
-],
-"graphitex": [
-{
-"w": 780,
-"h": 1000,
-"caption": "A piece of graphite from New Hampshire.",
-"date": "",
-"author": "Robert M. Lavinsky",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Graphite-233436.jpg",
-"file": "graphitex.webp"
-}
-],
-"iodinex": [
-{
-"w": 960,
-"h": 960,
-"caption": "Iodine turning into violet vapour.",
-"date": "2009",
-"author": "Jurii",
-"licence": "CC BY 3.0",
-"licence_url": "https://creativecommons.org/licenses/by/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Iodine-evaporating.jpg",
-"file": "iodinex.webp"
-}
-],
-"lithiumx": [
-{
-"w": 675,
-"h": 1000,
-"caption": "A piece of lithium kept in oil.",
-"date": "2005",
-"author": "W. Oelen",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Lithium_element.jpg",
-"file": "lithiumx.webp"
-}
-],
-"magnesiumx": [
-{
-"w": 960,
-"h": 769,
-"caption": "Rolls of magnesium sheet, with ingots.",
-"date": "",
-"author": "Mark Fergus",
-"licence": "CC BY 3.0",
-"licence_url": "https://creativecommons.org/licenses/by/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Mg_sheets_and_ingots.jpg",
-"file": "magnesiumx.webp"
-}
-],
-"mercuryx": [
-{
-"w": 960,
-"h": 720,
-"caption": "A pound coin floating on mercury.",
-"date": "2009",
-"author": "Alby",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Pound-coin-floating-in-mercury.jpg",
-"file": "mercuryx.webp"
-}
-],
-"nitrogenx": [
-{
-"w": 667,
-"h": 1000,
-"caption": "Liquid nitrogen being poured.",
-"date": "2011",
-"author": "Robin Müller",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Fluessiger_Stickstoff.jpg",
-"file": "nitrogenx.webp"
-}
-],
-"oxygenx": [
-{
-"w": 800,
-"h": 1000,
-"caption": "Liquid oxygen, which is pale blue.",
-"date": "2010",
-"author": "Staff Sgt. Nika Glover, U.S. Air Force",
-"licence": "Public domain",
-"licence_url": "",
-"page": "https://commons.wikimedia.org/wiki/File:Liquid_oxygen_in_a_beaker_%28cropped_and_retouched%29.jpg",
-"file": "oxygenx.webp"
-}
-],
-"phosphorusx": [
-{
-"w": 771,
-"h": 1000,
-"caption": "The Alchemist, by Joseph Wright of Derby, thought to show Hennig Brand finding phosphorus.",
-"date": "1771",
-"author": "Joseph Wright of Derby",
-"licence": "Public domain",
-"licence_url": "",
-"page": "https://commons.wikimedia.org/wiki/File:Joseph_Wright_of_Derby_The_Alchemist.jpg",
-"file": "phosphorusx.webp"
-}
-],
-"plutoniumx": [
-{
-"w": 960,
-"h": 913,
-"caption": "A ring of plutonium at Los Alamos.",
-"date": "1995",
-"author": "Los Alamos National Laboratory",
-"licence": "Free to use with credit",
-"licence_url": "",
-"page": "https://commons.wikimedia.org/wiki/File:Plutonium_ring.jpg",
-"file": "plutoniumx.webp"
-}
-],
-"siliconx": [
-{
-"w": 960,
-"h": 736,
-"caption": "A piece of very pure silicon.",
-"date": "2016",
-"author": "Rasiel Suarez on behalf of Luciteria LLC",
-"licence": "CC BY-SA 4.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-"page": "https://commons.wikimedia.org/wiki/File:A_piece_of_zone_refined_silicon.JPG",
-"file": "siliconx.webp"
-}
-],
-"silverx": [
-{
-"w": 960,
-"h": 753,
-"caption": "A crystal of pure silver.",
-"date": "2009",
-"author": "Alchemist-hp",
-"licence": "CC BY-SA 3.0 de",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
-"page": "https://commons.wikimedia.org/wiki/File:Silver_crystal.jpg",
-"file": "silverx.webp"
-}
-],
-"sodiumx": [
-{
-"w": 960,
-"h": 720,
-"caption": "Pieces of sodium metal.",
-"date": "2007",
-"author": "The original uploader was Dnn87 at English Wikipedia .",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Na_%28Sodium%29.jpg",
-"file": "sodiumx.webp"
-}
-],
-"sulfurx": [
-{
-"w": 960,
-"h": 800,
-"caption": "Sulphur crystals from a mine in Bolivia.",
-"date": "2021",
-"author": "Ivar Leidus",
-"licence": "CC BY-SA 4.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Sulfur_-_El_Desierto_mine%2C_San_Pablo_de_Napa%2C_Daniel_Campos_Province%2C_Potos%C3%AD%2C_Bolivia.jpg",
-"file": "sulfurx.webp"
-}
-],
-"tinx": [
-{
-"w": 960,
-"h": 592,
-"caption": "White tin, left, and the grey tin it can turn into in the cold.",
-"date": "2005",
-"author": "Alchemist-hp",
-"licence": "CC BY-SA 3.0 de",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
-"page": "https://commons.wikimedia.org/wiki/File:Sn-Alpha-Beta.jpg",
-"file": "tinx.webp"
-}
-],
-"titaniumx": [
-{
-"w": 960,
-"h": 603,
-"caption": "A bar of pure titanium crystals.",
-"date": "2009",
-"author": "Alchemist-hp ( pse-mendelejew.de )",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Titan-crystal_bar.JPG",
-"file": "titaniumx.webp"
-}
-],
-"chromiumx": [
-{
-"w": 960,
-"h": 960,
-"caption": "A piece of chromium.",
-"date": "2009",
-"author": "Jurii",
-"licence": "CC BY 3.0",
-"licence_url": "https://creativecommons.org/licenses/by/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Chromium.jpg",
-"file": "chromiumx.webp"
-}
-],
-"hydrogenx": [
-{
-"w": 960,
-"h": 664,
-"caption": "The airship Hindenburg, lifted by hydrogen, over New York on the day it burned.",
-"date": "1937",
-"author": "Associated Press",
-"licence": "Public domain",
-"licence_url": "",
-"page": "https://commons.wikimedia.org/wiki/File:Hindenburg_over_New_York_1937_%28cropped%29.jpg",
-"file": "hydrogenx.webp"
-}
-],
-"nickelx": [
-{
-"w": 960,
-"h": 700,
-"caption": "Nickeline, the reddish ore that miners mistook for copper.",
-"date": "2009",
-"author": "Didier Descouens",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Nickeline.jpg",
-"file": "nickelx.webp"
-}
-],
-"tungstenx": [
-{
-"w": 960,
-"h": 973,
-"caption": "A tungsten filament inside a halogen lamp.",
-"date": "2007",
-"author": "w:User:Planemad",
-"licence": "CC BY-SA 2.5",
-"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
-"page": "https://commons.wikimedia.org/wiki/File:Tungsten_filament_in_halogen_lamp.JPG",
-"file": "tungstenx.webp"
-}
-],
-"xenonx": [
-{
-"w": 960,
-"h": 720,
-"caption": "A big xenon lamp.",
-"date": "2005",
-"author": "Atlant",
-"licence": "CC BY 2.5",
-"licence_url": "https://creativecommons.org/licenses/by/2.5/",
-"page": "https://commons.wikimedia.org/wiki/File:Xenon_short_arc_1.jpg",
-"file": "xenonx.webp"
-}
-],
-"heliumx": [
-{
-"w": 634,
-"h": 1000,
-"caption": "The piece of the mineral cleveite that helium was first got from.",
-"date": "2012",
-"author": "UCL Mathematical and Physical Sciences from London, UK",
-"licence": "CC BY 2.0",
-"licence_url": "https://creativecommons.org/licenses/by/2.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Clevite_sample_%2835321726345%29.jpg",
-"file": "heliumx.webp"
-}
-],
-"acetonex": [
-{
-"w": 701,
-"h": 1000,
-"caption": "A bottle of acetone.",
-"date": "",
-"author": "LHcheM",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Sample_of_Acetone.jpg",
-"file": "acetonex.webp"
-}
-],
 "amplifierx": [
 {
 "w": 653,
@@ -95436,19 +94983,6 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:First_Audion_amplifier_1914.jpg",
 "file": "amplifierx.webp"
-}
-],
-"barleyx": [
-{
-"w": 866,
-"h": 1000,
-"caption": "A clay tablet recording monthly rations of barley, from Girsu in Iraq.",
-"date": "",
-"author": "Gavin.collins",
-"licence": "Public domain",
-"licence_url": "",
-"page": "https://commons.wikimedia.org/wiki/File:Issue_of_barley_rations.JPG",
-"file": "barleyx.webp"
 }
 ],
 "bugx": [
@@ -95477,84 +95011,6 @@ window.PHOTOS={
 "file": "christmasq.webp"
 }
 ],
-"citricacid": [
-{
-"w": 960,
-"h": 633,
-"caption": "Slices of citrus fruit.",
-"date": "",
-"author": "Scott Bauer, USDA",
-"licence": "Public domain",
-"licence_url": "",
-"page": "https://commons.wikimedia.org/wiki/File:Citrus_fruits.jpg",
-"file": "citricacid.webp"
-}
-],
-"horsepowerx": [
-{
-"w": 960,
-"h": 686,
-"caption": "A team of six horses at work in Pennsylvania.",
-"date": "",
-"author": "Smallbones",
-"licence": "CC0",
-"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-"page": "https://commons.wikimedia.org/wiki/File:6_horse_team_East_Lampeter_TWP_LanCo_PA_1.jpg",
-"file": "horsepowerx.webp"
-}
-],
-"hydrochloric": [
-{
-"w": 603,
-"h": 1000,
-"caption": "A bottle of hydrochloric acid.",
-"date": "",
-"author": "W. Oelen",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Hydrochloric_acid_30_percent.jpg",
-"file": "hydrochloric.webp"
-}
-],
-"hydrogenperoxide": [
-{
-"w": 960,
-"h": 720,
-"caption": "A railway tank car for hydrogen peroxide in Ontario, Canada.",
-"date": "",
-"author": "Kelisi",
-"licence": "CC BY-SA 4.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-"page": "https://commons.wikimedia.org/wiki/File:HydrogenPeroxideTankCarBoltonON.jpg",
-"file": "hydrogenperoxide.webp"
-}
-],
-"machnum": [
-{
-"w": 960,
-"h": 699,
-"caption": "A cloud forming around an F/A-18 as it nears the speed of sound.",
-"date": "",
-"author": "Realbigtaco",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:FA-18_going_transonic.JPG",
-"file": "machnum.webp"
-}
-],
-"maizex": [
-{
-"w": 734,
-"h": 1000,
-"caption": "Maize, from a German book of medicinal plants.",
-"date": "",
-"author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
-"licence": "Public domain",
-"licence_url": "",
-"page": "https://commons.wikimedia.org/wiki/File:Zea_mays_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-283.jpg",
-"file": "maizex.webp"
-}
-],
 "metadatax": [
 {
 "w": 960,
@@ -95568,32 +95024,6 @@ window.PHOTOS={
 "file": "metadatax.webp"
 }
 ],
-"methanolx": [
-{
-"w": 688,
-"h": 1000,
-"caption": "Methanol in a measuring cylinder.",
-"date": "",
-"author": "Danny S.",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Methanol_by_Danny_S._-_001.JPG",
-"file": "methanolx.webp"
-}
-],
-"petroleumx": [
-{
-"w": 960,
-"h": 960,
-"caption": "Crude oil in a beaker and a bottle.",
-"date": "2020",
-"author": "Nefronus",
-"licence": "CC0",
-"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Petroleum_sample.jpg",
-"file": "petroleumx.webp"
-}
-],
 "pixelx": [
 {
 "w": 960,
@@ -95605,175 +95035,6 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Closeup_of_pixels.JPG",
 "file": "pixelx.webp"
-}
-],
-"potatox": [
-{
-"w": 960,
-"h": 720,
-"caption": "Potatoes of many colours from the island of Chiloé, Chile.",
-"date": "",
-"author": "Avodrocc",
-"licence": "CC BY 2.0",
-"licence_url": "https://creativecommons.org/licenses/by/2.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Papas_de_colores_de_Chiloe.jpg",
-"file": "potatox.webp"
-}
-],
-"propanex": [
-{
-"w": 766,
-"h": 1000,
-"caption": "A bottle of propane.",
-"date": "",
-"author": "Hustvedt",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Propane_tank_20lb.jpg",
-"file": "propanex.webp"
-}
-],
-"tomatox": [
-{
-"w": 750,
-"h": 1000,
-"caption": "San Marzano tomatoes.",
-"date": "",
-"author": "Goldlocki",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:TomateSanMarzano.jpg",
-"file": "tomatox.webp"
-}
-],
-"wheatx": [
-{
-"w": 960,
-"h": 552,
-"caption": "Threshing wheat with cattle, a copy of an ancient Egyptian painting.",
-"date": "",
-"author": "Carlos E. Solivérez",
-"licence": "Public domain",
-"licence_url": "",
-"page": "https://commons.wikimedia.org/wiki/File:Trilla_del_trigo_en_el_Antiguo_Egipto.jpg",
-"file": "wheatx.webp"
-}
-],
-"naturalgasx": [
-{
-"w": 960,
-"h": 720,
-"caption": "Natural gas seeping from the ground and burning at Kenting, Taiwan.",
-"date": "2011",
-"author": "User: (WT-shared) Naplee12 at wts wikivoyage",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Chuhuo.jpg",
-"file": "naturalgasx.webp"
-}
-],
-"fluorescencex": [
-{
-"w": 960,
-"h": 619,
-"caption": "Minerals glowing under ultraviolet light. Each one gives off its own colour.",
-"date": "2005",
-"author": "( Hgrobe 06:16, 26 April 2006 (UTC)) - credit: Hannes Grobe/AWI",
-"licence": "CC BY-SA 2.5",
-"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
-"page": "https://commons.wikimedia.org/wiki/File:Fluorescent_minerals_hg.jpg",
-"file": "fluorescencex.webp"
-}
-],
-"milkx": [
-{
-"w": 960,
-"h": 962,
-"caption": "A glass of milk.",
-"date": "2017",
-"author": "NIAID",
-"licence": "CC BY 2.0",
-"licence_url": "https://creativecommons.org/licenses/by/2.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Glass_of_Milk_%2833657535532%29.jpg",
-"file": "milkx.webp"
-}
-],
-"honeyx": [
-{
-"w": 960,
-"h": 720,
-"caption": "Honeycomb, where bees store their honey.",
-"date": "",
-"author": "Merdal at Turkish Wikipedia",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Honey_comb.jpg",
-"file": "honeyx.webp"
-}
-],
-"cinnamonx": [
-{
-"w": 960,
-"h": 759,
-"caption": "Cinnamon sticks, which are rolled pieces of bark.",
-"date": "1996",
-"author": "Thiry",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Baton_de_cannelle.jpg",
-"file": "cinnamonx.webp"
-}
-],
-"vanillax": [
-{
-"w": 486,
-"h": 1000,
-"caption": "Six dried vanilla beans.",
-"date": "2005",
-"author": "B.navez",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Vanilla_6beans.JPG",
-"file": "vanillax.webp"
-}
-],
-"gingerx": [
-{
-"w": 960,
-"h": 751,
-"caption": "Fresh ginger. The part people eat is at the bottom of the stems.",
-"date": "2012",
-"author": "Sengai Podhuvan",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Fresh_ginger.jpg",
-"file": "gingerx.webp"
-}
-],
-"garlicx": [
-{
-"w": 960,
-"h": 720,
-"caption": "A garlic bulb with one clove taken out and peeled.",
-"date": "2009",
-"author": "Dubravko Sorić SoraZG on Flickr",
-"licence": "CC BY 2.0",
-"licence_url": "https://creativecommons.org/licenses/by/2.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Opened_garlic_bulb_with_garlic_clove.jpg",
-"file": "garlicx.webp"
-}
-],
-"pepperx": [
-{
-"w": 960,
-"h": 751,
-"caption": "Dried black and white peppercorns.",
-"date": "2005",
-"author": "en:User:Bunchofgrapes",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Dried_Peppercorns.jpg",
-"file": "pepperx.webp"
 }
 ],
 "rnb": [
@@ -95815,45 +95076,6 @@ window.PHOTOS={
 "file": "osmotic.webp"
 }
 ],
-"potassiumx": [
-{
-"w": 960,
-"h": 720,
-"caption": "Freshly cut pieces of potassium.",
-"date": "2007",
-"author": "Dnn87",
-"licence": "CC BY 3.0",
-"licence_url": "https://creativecommons.org/licenses/by/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Potassium.JPG",
-"file": "potassiumx.webp"
-}
-],
-"antimonyx": [
-{
-"w": 960,
-"h": 898,
-"caption": "A lump of antimony from Mexico, in the Natural History Museum in London.",
-"date": "2005",
-"author": "Aram Dulyan ( User:Aramgutang )",
-"licence": "Public domain",
-"licence_url": "",
-"page": "https://commons.wikimedia.org/wiki/File:Antimony_massive.jpg",
-"file": "antimonyx.webp"
-}
-],
-"arsenicx": [
-{
-"w": 749,
-"h": 1000,
-"caption": "A lump of grey arsenic in a jar.",
-"date": "2006",
-"author": "W. Oelen",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Arsenic_nodule.jpg",
-"file": "arsenicx.webp"
-}
-],
 "rockmusic": [
 {
 "w": 960,
@@ -95867,292 +95089,6 @@ window.PHOTOS={
 "file": "rockmusic.webp"
 }
 ],
-"bromine": [
-{
-"w": 960,
-"h": 950,
-"caption": "Liquid bromine and its orange vapour, sealed in glass inside a clear block.",
-"date": "2009",
-"author": "Alchemist-hp ( pse-mendelejew.de )",
-"licence": "CC BY-SA 3.0 de",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
-"page": "https://commons.wikimedia.org/wiki/File:Bromine_vial_in_acrylic_cube.jpg",
-"file": "bromine.webp"
-}
-],
-"beryllium": [
-{
-"w": 960,
-"h": 960,
-"caption": "A smooth lump of beryllium.",
-"date": "2009",
-"author": "Hi-Res Images of Chemical Elements",
-"licence": "CC BY 3.0",
-"licence_url": "https://creativecommons.org/licenses/by/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Beryllium_%28Be%29.jpg",
-"file": "beryllium.webp"
-}
-],
-"molybdenum": [
-{
-"w": 960,
-"h": 720,
-"caption": "A dark crystal of molybdenite, the ore of molybdenum, from Quebec.",
-"date": "2008",
-"author": "John Chapman ( Pyrope )",
-"licence": "CC BY-SA 4.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Molly_Hill_molybdenite.JPG",
-"file": "molybdenum.webp"
-}
-],
-"vanadiumx": [
-{
-"w": 960,
-"h": 382,
-"caption": "A crystal of vanadium that looks like a fish skeleton.",
-"date": "2023",
-"author": "Tavoromann",
-"licence": "CC BY-SA 4.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Vanadium_crystal.jpg",
-"file": "vanadiumx.webp"
-}
-],
-"palladiumx": [
-{
-"w": 960,
-"h": 960,
-"caption": "A piece of palladium.",
-"date": "2009",
-"author": "Hi-Res Images of Chemical Elements",
-"licence": "CC BY 3.0",
-"licence_url": "https://creativecommons.org/licenses/by/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Palladium_%2846_Pd%29.jpg",
-"file": "palladiumx.webp"
-}
-],
-"rhodium": [
-{
-"w": 960,
-"h": 674,
-"caption": "A white gold ring with a coating of rhodium.",
-"date": "2008",
-"author": "Schtone",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:White-gold--rhodium-plated.jpg",
-"file": "rhodium.webp"
-}
-],
-"germanium": [
-{
-"w": 960,
-"h": 960,
-"caption": "A 12-gram piece of germanium.",
-"date": "2009",
-"author": "Jurii",
-"licence": "CC BY 3.0",
-"licence_url": "https://creativecommons.org/licenses/by/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Polycrystalline-germanium.jpg",
-"file": "germanium.webp"
-}
-],
-"galliumx": [
-{
-"w": 960,
-"h": 720,
-"caption": "Crystals of very pure gallium.",
-"date": "2004",
-"author": "en:user:foobar",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Gallium_crystals.jpg",
-"file": "galliumx.webp"
-}
-],
-"indiumx": [
-{
-"w": 960,
-"h": 711,
-"caption": "Bars of pure indium, about a pound each.",
-"date": "2009",
-"author": "Nerdtalker",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Indium.jpg",
-"file": "indiumx.webp"
-}
-],
-"seleniumx": [
-{
-"w": 960,
-"h": 800,
-"caption": "Two forms of selenium, one black and one red.",
-"date": "2011",
-"author": "W. Oelen",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:SeBlackRed.jpg",
-"file": "seleniumx.webp"
-}
-],
-"neodymium": [
-{
-"w": 960,
-"h": 960,
-"caption": "Pure neodymium, sealed in glass so that air can't spoil it.",
-"date": "2009",
-"author": "Hi-Res Images of Chemical Elements",
-"licence": "CC BY 3.0",
-"licence_url": "https://creativecommons.org/licenses/by/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Ultrapure_neodymium_under_argon%2C_5_grams.jpg",
-"file": "neodymium.webp"
-}
-],
-"ceriumx": [
-{
-"w": 960,
-"h": 687,
-"caption": "A small piece of pure cerium, sealed in glass.",
-"date": "",
-"author": "Jurii",
-"licence": "CC BY 3.0",
-"licence_url": "https://creativecommons.org/licenses/by/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Cerium2.jpg",
-"file": "ceriumx.webp"
-}
-],
-"americium": [
-{
-"w": 960,
-"h": 720,
-"caption": "Inside a smoke detector. The round part with the warning label holds a speck of americium.",
-"date": "2009",
-"author": "MD111",
-"licence": "CC BY-SA 2.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-"page": "https://commons.wikimedia.org/wiki/File:InsideSmokeDetector.jpg",
-"file": "americium.webp"
-}
-],
-"caesium": [
-{
-"w": 960,
-"h": 720,
-"caption": "Crystals of pure caesium in a sealed tube.",
-"date": "2008",
-"author": "Dnn87",
-"licence": "CC BY 3.0",
-"licence_url": "https://creativecommons.org/licenses/by/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:CsCrystals.JPG",
-"file": "caesium.webp"
-}
-],
-"strontium": [
-{
-"w": 960,
-"h": 720,
-"caption": "Celestine from Poland, a mineral that contains strontium.",
-"date": "2004",
-"author": "Dlloyd at en.wikipedia",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Celestine_Poland.jpg",
-"file": "strontium.webp"
-}
-],
-"niobium": [
-{
-"w": 960,
-"h": 813,
-"caption": "Pieces of niobium one millimetre thick.",
-"date": "2006",
-"author": "User:Dschwen",
-"licence": "CC BY 2.5",
-"licence_url": "https://creativecommons.org/licenses/by/2.5/",
-"page": "https://commons.wikimedia.org/wiki/File:Niobium_metal.jpg",
-"file": "niobium.webp"
-}
-],
-"butanex": [
-{
-"w": 960,
-"h": 720,
-"caption": "Butane canisters for camping stoves.",
-"date": "2016",
-"author": "Blake Turner",
-"licence": "CC BY-SA 4.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Photo_D2.jpg",
-"file": "butanex.webp"
-}
-],
-"acetylene": [
-{
-"w": 906,
-"h": 1000,
-"caption": "A lit carbide lamp, which makes acetylene gas and burns it.",
-"date": "2006",
-"author": "Scott Ehardt",
-"licence": "Public domain",
-"licence_url": "",
-"page": "https://commons.wikimedia.org/wiki/File:Carbide_lamp_lit.jpg",
-"file": "acetylene.webp"
-}
-],
-"methane": [
-{
-"w": 960,
-"h": 720,
-"caption": "Bubbles of methane frozen into the ice of a lake.",
-"date": "2014",
-"author": "U.S. Geological Survey from Reston, VA, USA",
-"licence": "Public domain",
-"licence_url": "",
-"page": "https://commons.wikimedia.org/wiki/File:Frozen_Methane_Bubbles_%2811927906233%29.jpg",
-"file": "methane.webp"
-}
-],
-"phenol": [
-{
-"w": 427,
-"h": 1000,
-"caption": "An old bottle of phenol, sold as carbolic acid for killing germs.",
-"date": "2024",
-"author": "Museumjack",
-"licence": "CC BY 4.0",
-"licence_url": "https://creativecommons.org/licenses/by/4.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Bottle_of_Phenol.jpg",
-"file": "phenol.webp"
-}
-],
-"ammoniax": [
-{
-"w": 960,
-"h": 613,
-"caption": "A train carrying ammonia to Cork, in Ireland.",
-"date": "1991",
-"author": "Albert Bridge",
-"licence": "CC BY-SA 2.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Ammonia_Train.jpg",
-"file": "ammoniax.webp"
-}
-],
-"carbondioxide": [
-{
-"w": 960,
-"h": 824,
-"caption": "Pellets of dry ice, which is frozen carbon dioxide.",
-"date": "2007",
-"author": "Richard Wheeler ( Zephyris ) at en.wikipedia",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Dry_Ice_Pellets_Subliming.jpg",
-"file": "carbondioxide.webp"
-}
-],
 "saltpetre": [
 {
 "w": 960,
@@ -96164,474 +95100,6 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Potassium_nitrate.jpg",
 "file": "saltpetre.webp"
-}
-],
-"soybean": [
-{
-"w": 663,
-"h": 1000,
-"caption": "Different kinds of soybeans.",
-"date": "",
-"author": "Scott Bauer",
-"licence": "Public domain",
-"licence_url": "",
-"page": "https://commons.wikimedia.org/wiki/File:Soybeanvarieties.jpg",
-"file": "soybean.webp"
-}
-],
-"sugarcane": [
-{
-"w": 960,
-"h": 713,
-"caption": "Freshly cut sugarcane in Venezuela.",
-"date": "2006",
-"author": "ruurmo",
-"licence": "CC BY-SA 2.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Cut_sugarcane.jpg",
-"file": "sugarcane.webp"
-}
-],
-"barium": [
-{
-"w": 960,
-"h": 684,
-"caption": "Crystals of barium in a sealed tube.",
-"date": "2026",
-"author": "范皓程",
-"licence": "CC BY 4.0",
-"licence_url": "https://creativecommons.org/licenses/by/4.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Barium_crystals.jpg",
-"file": "barium.webp"
-}
-],
-"zirconium": [
-{
-"w": 960,
-"h": 751,
-"caption": "A rod of zirconium.",
-"date": "2006",
-"author": "Dschwen",
-"licence": "CC BY 2.5",
-"licence_url": "https://creativecommons.org/licenses/by/2.5/",
-"page": "https://commons.wikimedia.org/wiki/File:Zirconium_rod.jpg",
-"file": "zirconium.webp"
-}
-],
-"hafnium": [
-{
-"w": 960,
-"h": 720,
-"caption": "Shavings of pure hafnium.",
-"date": "2006",
-"author": "Deglr6328 at English Wikipedia",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Hafnium_bits.jpg",
-"file": "hafnium.webp"
-}
-],
-"appleq": [
-{
-"w": 960,
-"h": 830,
-"caption": "A mason bee on apple blossom. Bees help the fruit to form.",
-"date": "May 2005",
-"author": "Red58bill",
-"licence": "CC BY 3.0",
-"licence_url": "https://creativecommons.org/licenses/by/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Orchmason.jpg",
-"file": "appleq.webp"
-}
-],
-"orangeq": [
-{
-"w": 960,
-"h": 640,
-"caption": "Oranges, whole, halved and peeled.",
-"date": "2021",
-"author": "Ivar Leidus",
-"licence": "CC BY-SA 4.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg",
-"file": "orangeq.webp"
-}
-],
-"lemonx": [
-{
-"w": 960,
-"h": 720,
-"caption": "A lemon and lemon blossom on the tree.",
-"date": "2007",
-"author": "Elena Chochkova",
-"licence": "CC BY-SA 4.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-"page": "https://commons.wikimedia.org/wiki/File:P1030323.JPG",
-"file": "lemonx.webp"
-}
-],
-"grapex": [
-{
-"w": 960,
-"h": 640,
-"caption": "Purple and green grapes in southern Russia.",
-"date": "2009",
-"author": "Vyacheslav Argenberg",
-"licence": "CC BY 4.0",
-"licence_url": "https://creativecommons.org/licenses/by/4.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Grapes%2C_Rostov-on-Don%2C_Russia.jpg",
-"file": "grapex.webp"
-}
-],
-"olivex": [
-{
-"w": 960,
-"h": 972,
-"caption": "Olives on the tree in Jordan.",
-"date": "2006",
-"author": "en:User:Nickfraser",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Olivesfromjordan.jpg",
-"file": "olivex.webp"
-}
-],
-"onionx": [
-{
-"w": 960,
-"h": 960,
-"caption": "Red and brown onions, whole and cut.",
-"date": "2013",
-"author": "Colin",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Mixed_onions.jpg",
-"file": "onionx.webp"
-}
-],
-"carrotx": [
-{
-"w": 960,
-"h": 544,
-"caption": "A bundle of carrots with their leaves.",
-"date": "2019",
-"author": "Evan-Amos",
-"licence": "Public domain",
-"licence_url": "",
-"page": "https://commons.wikimedia.org/wiki/File:Vegetable-Carrot-Bundle-wStalks.jpg",
-"file": "carrotx.webp"
-}
-],
-"cabbagex": [
-{
-"w": 900,
-"h": 1000,
-"caption": "Picking cabbages, in a book of health advice from the 1400s.",
-"date": "1400s",
-"author": "Ibn Butlan",
-"licence": "Public domain",
-"licence_url": "",
-"page": "https://commons.wikimedia.org/wiki/File:Tacuinum_Sanitatis-cabbage_harvest.jpg",
-"file": "cabbagex.webp"
-}
-],
-"chilipepper": [
-{
-"w": 960,
-"h": 768,
-"caption": "Three kinds of chilli pepper, in green, yellow and red.",
-"date": "2014",
-"author": "Takeaway",
-"licence": "CC BY-SA 4.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Madame_Jeanette_and_other_chillies.jpg",
-"file": "chilipepper.webp"
-}
-],
-"avocadox": [
-{
-"w": 960,
-"h": 640,
-"caption": "A Hass avocado, whole and halved, grown in Colombia.",
-"date": "2022",
-"author": "Ivar Leidus",
-"licence": "CC BY-SA 4.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Avocado_Hass_-_single_and_halved.jpg",
-"file": "avocadox.webp"
-}
-],
-"strawberry": [
-{
-"w": 960,
-"h": 640,
-"caption": "Strawberries, one whole and one cut in half.",
-"date": "2020",
-"author": "Ivar Leidus",
-"licence": "CC BY-SA 4.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Garden_strawberry_%28Fragaria_%C3%97_ananassa%29.jpg",
-"file": "strawberry.webp"
-}
-],
-"peanutx": [
-{
-"w": 960,
-"h": 720,
-"caption": "Young peanut pods on the roots of a plant pulled from the ground.",
-"date": "2016",
-"author": "Delince",
-"licence": "CC BY-SA 4.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Developing_pods_of_Peanut.jpg",
-"file": "peanutx.webp"
-}
-],
-"cocoabean": [
-{
-"w": 960,
-"h": 638,
-"caption": "Cocoa beans in their white pulp, inside an opened pod in Costa Rica.",
-"date": "2015",
-"author": "Aude",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Cocoa_beans_in_cocoa_pod_at_El_Trapiche%2C_Costa_Rica.jpg",
-"file": "cocoabean.webp"
-}
-],
-"tobaccox": [
-{
-"w": 656,
-"h": 1000,
-"caption": "A tobacco leaf ready for picking.",
-"date": "2006",
-"author": "Pollinator",
-"licence": "CC BY 2.5",
-"licence_url": "https://creativecommons.org/licenses/by/2.5/",
-"page": "https://commons.wikimedia.org/wiki/File:Ripe_tobacco_leaf_3037.JPG",
-"file": "tobaccox.webp"
-}
-],
-"chickpea": [
-{
-"w": 960,
-"h": 777,
-"caption": "Chickpeas in their pods.",
-"date": "2007",
-"author": "Eitan Ferman",
-"licence": "Public domain",
-"licence_url": "",
-"page": "https://commons.wikimedia.org/wiki/File:Chickpea_pods.jpg",
-"file": "chickpea.webp"
-}
-],
-"pumpkinx": [
-{
-"w": 960,
-"h": 720,
-"caption": "Pumpkins at the French Market in New Orleans.",
-"date": "October 2008",
-"author": "Infrogmation of New Orleans",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:FrenchMarketPumpkinsB.jpg",
-"file": "pumpkinx.webp"
-}
-],
-"pineappleq": [
-{
-"w": 750,
-"h": 1000,
-"caption": "A pineapple growing on its plant.",
-"date": "2010",
-"author": "Dinkum",
-"licence": "CC0",
-"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Ananas_01.JPG",
-"file": "pineappleq.webp"
-}
-],
-"coconutx": [
-{
-"w": 960,
-"h": 720,
-"caption": "Coconuts on a palm on Bohol, in the Philippines.",
-"date": "2014",
-"author": "Judgefloro",
-"licence": "CC BY-SA 4.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-"page": "https://commons.wikimedia.org/wiki/File:JfBohol7038naturefvf_39.JPG",
-"file": "coconutx.webp"
-}
-],
-"saffron": [
-{
-"w": 960,
-"h": 640,
-"caption": "Saffron crocuses on a farm in Iran. The spice is the red threads in the middle.",
-"date": "2007",
-"author": "Safa.daneshvar",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:860808-Saffronfarm-01-IMG_7707-2.jpg",
-"file": "saffron.webp"
-}
-],
-"nutmeg": [
-{
-"w": 960,
-"h": 622,
-"caption": "A nutmeg fruit split open. The red web around the seed is mace, another spice.",
-"date": "2016",
-"author": "Slashme",
-"licence": "CC BY-SA 4.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Nutmeg_fruit_seed_and_aril.jpg",
-"file": "nutmeg.webp"
-}
-],
-"almondx": [
-{
-"w": 960,
-"h": 640,
-"caption": "Almonds in the shell, cracked open and peeled.",
-"date": "2021",
-"author": "Ivar Leidus",
-"licence": "CC BY-SA 4.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Almonds_-_in_shell%2C_shell_cracked_open%2C_shelled%2C_blanched.jpg",
-"file": "almondx.webp"
-}
-],
-"dogx": [
-{
-"w": 960,
-"h": 638,
-"caption": "Sled dogs resting after a race in Canada.",
-"date": "January 2011",
-"author": "M. Rehemtulla",
-"licence": "CC BY 2.0",
-"licence_url": "https://creativecommons.org/licenses/by/2.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Huskiesatrest.jpg",
-"file": "dogx.webp"
-}
-],
-"cattlex": [
-{
-"w": 960,
-"h": 643,
-"caption": "A cow by a lake in the Swiss mountains.",
-"date": "2009",
-"author": "Kim Hansen",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Cow_%28Fleckvieh_breed%29_Oeschinensee_Slaunger_2009-07-07.jpg",
-"file": "cattlex.webp"
-}
-],
-"sheepx": [
-{
-"w": 658,
-"h": 1000,
-"caption": "Sheep in a research flock in the United States.",
-"date": "",
-"author": "Keith Weller",
-"licence": "Public domain",
-"licence_url": "",
-"page": "https://commons.wikimedia.org/wiki/File:Flock_of_sheep.jpg",
-"file": "sheepx.webp"
-}
-],
-"goatx": [
-{
-"w": 960,
-"h": 638,
-"caption": "Goats that have climbed an argan tree in Morocco.",
-"date": "2015",
-"author": "Elena Tatiana Chis",
-"licence": "CC BY-SA 4.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Goats_in_an_argan_tree_Morocco.jpg",
-"file": "goatx.webp"
-}
-],
-"pigx": [
-{
-"w": 960,
-"h": 595,
-"caption": "Pigs on a farm in Finland.",
-"date": "2021",
-"author": "kallerna",
-"licence": "CC BY-SA 4.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Pig_farm_Vampula_1.jpg",
-"file": "pigx.webp"
-}
-],
-"chickenx": [
-{
-"w": 749,
-"h": 1000,
-"caption": "A cockerel and a hen on a perch.",
-"date": "2007",
-"author": "Andrei Niemimäki from Turku, Finland",
-"licence": "CC BY-SA 2.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Male_and_female_chicken_sitting_together.jpg",
-"file": "chickenx.webp"
-}
-],
-"horsex": [
-{
-"w": 960,
-"h": 661,
-"caption": "Two young Nokota horses, a breed from the American plains.",
-"date": "2010",
-"author": "Nokota_Horses.jpg : François Marchal derivative work: Dana boomer",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Nokota_Horses_cropped.jpg",
-"file": "horsex.webp"
-}
-],
-"camelx": [
-{
-"w": 960,
-"h": 762,
-"caption": "A two-humped Bactrian camel in Shanghai Zoo.",
-"date": "2011",
-"author": "J. Patrick Fischer",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:2011_Trampeltier_1528.JPG",
-"file": "camelx.webp"
-}
-],
-"donkeyx": [
-{
-"w": 960,
-"h": 643,
-"caption": "Working donkeys on the Greek island of Hydra.",
-"date": "1998",
-"author": "Mätes II.",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Esel_auf_Ydra.jpg",
-"file": "donkeyx.webp"
-}
-],
-"catx": [
-{
-"w": 960,
-"h": 587,
-"caption": "A tabby cat.",
-"date": "August 2010",
-"author": "Alvesgaspar",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Cat_August_2010-4.jpg",
-"file": "catx.webp"
 }
 ],
 "cryptanalysis": [
@@ -96866,19 +95334,6 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Simplex-method-3-dimensions.png",
 "file": "simplex.webp"
-}
-],
-"truffle": [
-{
-"w": 960,
-"h": 639,
-"caption": "White truffles from San Miniato in Italy.",
-"date": "2019",
-"author": "Stephencdickson",
-"licence": "CC BY-SA 4.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-"page": "https://commons.wikimedia.org/wiki/File:White_truffles_from_San_Miniato.jpg",
-"file": "truffle.webp"
 }
 ],
 "tempering": [
@@ -106057,6 +104512,227 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Flat_white_coffee_with_pretty_feather_pattern.jpg",
 "file": "flatwhite.webp"
+}
+],
+"peppersghost": [
+{
+"w": 960,
+"h": 876,
+"caption": "How the ghost was staged: the lit actor is under the stage and the glass leans towards the audience.",
+"date": "1865",
+"author": "Bertrand (no first name given)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Peppers_Ghost.jpg",
+"file": "peppersghost.webp"
+}
+],
+"swingtop": [
+{
+"w": 667,
+"h": 1000,
+"caption": "An empty bottle with a flip-top stopper.",
+"date": "2015",
+"author": "Quim Gil",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Swing-top_bottle.JPG",
+"file": "swingtop.webp"
+}
+],
+"bikecomputer": [
+{
+"w": 672,
+"h": 1000,
+"caption": "A small bicycle computer on the handlebars.",
+"date": "2006",
+"author": "No machine-readable author provided. Mnisawlpsa assumed (based on copyright claims).",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Cyclocomputer.jpg",
+"file": "bikecomputer.webp"
+}
+],
+"drum55": [
+{
+"w": 811,
+"h": 1000,
+"caption": "A steel drum of about 200 litres.",
+"date": "2005",
+"author": "Meggar at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Drum_%28container%29.jpg",
+"file": "drum55.webp"
+}
+],
+"grader": [
+{
+"w": 960,
+"h": 586,
+"caption": "A modern motor grader, with its blade between the wheels.",
+"date": "2024",
+"author": "Wikideas1",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Grader_2.jpg",
+"file": "grader.webp"
+}
+],
+"quonset": [
+{
+"w": 960,
+"h": 789,
+"caption": "American soldiers marching past Quonset huts in Ireland.",
+"date": "1942",
+"author": "US Army Signal Corps",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:American_troops_marching_to_quarters_in_Ireland_1942-02.jpg",
+"file": "quonset.webp"
+}
+],
+"telehandler": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Manitou telescopic handler with its arm raised.",
+"date": "2007",
+"author": "Norbert Schnitzler",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Manitou_MRT_1850_hl.jpg",
+"file": "telehandler.webp"
+}
+],
+"rooftoptent": [
+{
+"w": 960,
+"h": 640,
+"caption": "A tent opened out on a car roof, with its ladder down.",
+"date": "2021",
+"author": "W. Bulach",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:00_3292_Zelt_auf_dem_Autodach.jpg",
+"file": "rooftoptent.webp"
+}
+],
+"clublock": [
+{
+"w": 960,
+"h": 960,
+"caption": "A red Club lock on the steering wheel of an old car.",
+"date": "2008",
+"author": "Michael McCauslin from San Francisco, CA, USA",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:The_club_2009.jpg",
+"file": "clublock.webp"
+}
+],
+"smartglass": [
+{
+"w": 500,
+"h": 333,
+"caption": "The glass panel behind the driver of an ICE 3 train.",
+"date": "2007",
+"author": "Sebastian Terfloth",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Loungescheibe_milchig.jpg",
+"file": "smartglass.webp"
+}
+],
+"milkglass": [
+{
+"w": 960,
+"h": 784,
+"caption": "A milk glass bowl on a stem.",
+"date": "2007",
+"author": "Manfred Heyde",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bowl_milk_glass.jpg",
+"file": "milkglass.webp"
+}
+],
+"uraniumglass": [
+{
+"w": 646,
+"h": 1000,
+"caption": "A uranium glass vase glowing under ultraviolet light.",
+"date": "2009",
+"author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Fluorescent_Uranium_Depression_Glass.jpg",
+"file": "uraniumglass.webp"
+}
+],
+"thermite": [
+{
+"w": 960,
+"h": 646,
+"caption": "Tram rails being joined with molten metal.",
+"date": "2009",
+"author": "Iain Fergusson",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tram_Tracks_being_joined.jpg",
+"file": "thermite.webp"
+}
+],
+"electroless": [
+{
+"w": 800,
+"h": 1000,
+"caption": "Metal parts plated with electroless nickel.",
+"date": "2003",
+"author": "AliceLr",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:15.electroless.nickel.jpg",
+"file": "electroless.webp"
+}
+],
+"threadlocker": [
+{
+"w": 960,
+"h": 720,
+"caption": "Bolts with blue thread-locking fluid on their threads.",
+"date": "2009",
+"author": "Paul Breen",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Thread-locking_fluid_applied.jpg",
+"file": "threadlocker.webp"
+}
+],
+"gaffertape": [
+{
+"w": 960,
+"h": 768,
+"caption": "A roll of black gaffer tape.",
+"date": "2012",
+"author": "Marie-Lan Nguyen",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Black_gaffer_tape.jpg",
+"file": "gaffertape.webp"
+}
+],
+"explosionweld": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A ground sample of explosion-welded steel, with the wavy join near the top.",
+"date": "2011",
+"author": "Kat1100",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Explosionweldingsurface.JPG",
+"file": "explosionweld.webp"
 }
 ],
 "flyingboat": [
