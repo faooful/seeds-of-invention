@@ -44680,6 +44680,126 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"kiln": [
+[
+"Wikidata record Q1724341",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1724341",
+"Wikidata"
+]
+],
+"incense": [
+[
+"Wikidata record Q273131",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q273131",
+"Wikidata"
+]
+],
+"library": [
+[
+"Wikidata record Q7075",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7075",
+"Wikidata"
+]
+],
+"mosaicart": [
+[
+"Wikidata record Q133067",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q133067",
+"Wikidata"
+]
+],
+"dictionary": [
+[
+"Wikidata record Q23622",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q23622",
+"Wikidata"
+]
+],
+"tunnelx": [
+[
+"Wikidata record Q44377",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q44377",
+"Wikidata"
+]
+],
+"fresco": [
+[
+"Wikidata record Q134194",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q134194",
+"Wikidata"
+]
+],
+"icehouse": [
+[
+"Wikidata record Q253893",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q253893",
+"Wikidata"
+]
+],
+"encyclopedia": [
+[
+"Wikidata record Q5292",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5292",
+"Wikidata"
+]
+],
+"connectingrod": [
+[
+"Wikidata record Q221539",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q221539",
+"Wikidata"
+]
+],
+"quarantine": [
+[
+"Wikidata record Q182899",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q182899",
+"Wikidata"
+]
+],
+"cheque": [
+[
+"Wikidata record Q80042",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q80042",
+"Wikidata"
+]
+],
+"multiplexing": [
+[
+"Wikidata record Q222903",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q222903",
+"Wikidata"
+]
+],
+"oring": [
+[
+"Wikidata record Q942417",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q942417",
+"Wikidata"
+]
+],
+"variablepitch": [
+[
+"Wikidata record Q445623",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q445623",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

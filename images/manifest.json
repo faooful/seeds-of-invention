@@ -75169,6 +75169,419 @@
    "file": "desktopmetaphor.webp"
   }
  ],
+ "kiln": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A brick kiln in India, built of the bricks it fires.",
+   "date": "2015",
+   "author": "Suyash.dwivedi",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Indian_brick_kiln.jpg",
+   "file": "kiln.webp"
+  },
+  {
+   "w": 960,
+   "h": 700,
+   "caption": "The bottle-shaped kiln of the Farnham Pottery in Wrecclesham, England.",
+   "date": "2005",
+   "author": "Weydonian",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Farnham_Pottery%2C_Wrecclesham_-_bottle_kiln.jpg",
+   "file": "kiln-2.webp"
+  },
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "Rebuilding a traditional kiln in Cambodia.",
+   "date": "2007",
+   "author": "Sok CHHAN",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ancient_Cambodian_kiln_reconstitution.jpg",
+   "file": "kiln-3.webp"
+  }
+ ],
+ "incense": [
+  {
+   "w": 960,
+   "h": 828,
+   "caption": "Stone incense burner from Qustul in Nubia, about 3200 to 3000 BC.",
+   "date": "2014",
+   "author": "Daderot",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Qustul_Incense_Burner%2C_Qustal%2C_Nubia%2C_Cemetery_L%2C_tomb_24%2C_A-Group%2C_3200-3000_BC%2C_limestone_-_Oriental_Institute_Museum%2C_University_of_Chicago_-_DSC08007.JPG",
+   "file": "incense.webp"
+  },
+  {
+   "w": 960,
+   "h": 521,
+   "caption": "Egyptian bronze incense burner shaped like a boat, 7th century BC.",
+   "date": "",
+   "author": "Walters Art Museum",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Egyptian_-_Egyptian_Incense_Burner_-_Walters_54498_-_Side.jpg",
+   "file": "incense-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Coils of incense hanging in a temple in Zhaoqing, China.",
+   "date": "2003",
+   "author": "Denise Chan from Hong Kong, China",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Incense_coils.jpg",
+   "file": "incense-3.webp"
+  }
+ ],
+ "library": [
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "Clay tablets from the Library of Ashurbanipal, in the British Museum.",
+   "date": "2017",
+   "author": "Gary Todd",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Library_of_Ashurbanipal.jpg",
+   "file": "library.webp"
+  },
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "Drawers of a library card catalogue.",
+   "date": "2009",
+   "author": "Stuart Caie from Edinburgh, Scotland",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:2009_3962573662_card_catalog.jpg",
+   "file": "library-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Shelves in a public library in Hong Kong.",
+   "date": "2009",
+   "author": "Skwanem",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:HK_Wan_Chai_Library_Inside_Bookcase_a.jpg",
+   "file": "library-3.webp"
+  }
+ ],
+ "mosaicart": [
+  {
+   "w": 960,
+   "h": 767,
+   "caption": "Ceiling mosaic with the Lamb of God in San Vitale, Ravenna, finished in 547.",
+   "date": "2015",
+   "author": "Petar Milošević",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Basilica_of_San_Vitale_-_Lamb_of_God_mosaic.jpg",
+   "file": "mosaicart.webp"
+  },
+  {
+   "w": 960,
+   "h": 714,
+   "caption": "The Good Shepherd, a mosaic in Ravenna, Italy.",
+   "date": "2023",
+   "author": "Gsimonov",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ravenna_%E2%80%94_The_Good_Shepherd_mosaic.jpg",
+   "file": "mosaicart-2.webp"
+  }
+ ],
+ "dictionary": [
+  {
+   "w": 683,
+   "h": 1000,
+   "caption": "Clay tablet with a list of synonyms, from the Library of Ashurbanipal.",
+   "date": "2010",
+   "author": "Fæ",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Library_of_Ashurbanipal_synonym_list_tablet.jpg",
+   "file": "dictionary.webp"
+  },
+  {
+   "w": 960,
+   "h": 764,
+   "caption": "A Latin dictionary by Egidio Forcellini, first published in 1771.",
+   "date": "2005",
+   "author": "Dr. Marcus Gossler",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Latin_dictionary.jpg",
+   "file": "dictionary-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 784,
+   "caption": "The first dictionary of the Accademia della Crusca in Florence.",
+   "date": "2017",
+   "author": "Sailko",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Vocabolario_degli_accademici_della_crusca%2C_prima_edizione_per_giovanni_alberti%2C_venezia_1612%2C_01.jpg",
+   "file": "dictionary-3.webp"
+  }
+ ],
+ "tunnelx": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A narrowboat leaving the Chirk canal tunnel in Wales.",
+   "date": "2007",
+   "author": "Richard Green",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Southern_portal_of_Chirk_canal_tunnel_-_geograph.org.uk_-_1293092.jpg",
+   "file": "tunnelx.webp"
+  },
+  {
+   "w": 960,
+   "h": 641,
+   "caption": "A road tunnel in Guanajuato, Mexico.",
+   "date": "2011",
+   "author": "Gussisaurio",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Tunel_en_Guanajuato.jpg",
+   "file": "tunnelx-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "North entrance of the Atal Tunnel under the Himalayas in India.",
+   "date": "2022",
+   "author": "Jagseer S Sidhu",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Atal_Tunnel_02.jpg",
+   "file": "tunnelx-3.webp"
+  }
+ ],
+ "fresco": [
+  {
+   "w": 561,
+   "h": 1000,
+   "caption": "A fisherman with his catch, a fresco from Akrotiri on Santorini.",
+   "date": "",
+   "author": "Yann Forget",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Fresco_of_a_fisherman%2C_Akrotiri%2C_Greece.jpg",
+   "file": "fresco.webp"
+  },
+  {
+   "w": 960,
+   "h": 436,
+   "caption": "The Creation of Adam, painted by Michelangelo on the ceiling of the Sistine Chapel.",
+   "date": "about 1511",
+   "author": "Michelangelo",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Creaci%C3%B3n_de_Ad%C3%A1n_%28Miguel_%C3%81ngel%29.jpg",
+   "file": "fresco-2.webp"
+  }
+ ],
+ "icehouse": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A yakhchal, a domed ice house in Yazd province, Iran.",
+   "date": "2008",
+   "author": "Pastaitaken",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Yakhchal_of_Yazd_province.jpg",
+   "file": "icehouse.webp"
+  },
+  {
+   "w": 960,
+   "h": 639,
+   "caption": "An ice house in the woods near Arcen, Netherlands.",
+   "date": "2020",
+   "author": "Konijnewolf",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:IJskelder_Arcen_Ice_house_2020.jpg",
+   "file": "icehouse-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The ice house at Moggerhanger Park, England.",
+   "date": "2018",
+   "author": "KNFPen",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Moggerhanger_Park_Ice_House.jpg",
+   "file": "icehouse-3.webp"
+  }
+ ],
+ "encyclopedia": [
+  {
+   "w": 960,
+   "h": 639,
+   "caption": "A volume of the Yongle Encyclopedia in the National Library of China.",
+   "date": "2014",
+   "author": "LW Yang",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Yongle_Encyclopedia.jpg",
+   "file": "encyclopedia.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A copy of Pliny's Natural History written out by hand in 1446.",
+   "date": "2013",
+   "author": "Sailko",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Plinio_il_vecchio%2C_naturalis_historia%2C_1446%2C_manoscritto_S._XI.1%2C_02.JPG",
+   "file": "encyclopedia-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 914,
+   "caption": "The 15th edition of the Encyclopaedia Britannica.",
+   "date": "2006",
+   "author": "User:SEWilco",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Encyclopaedia_Britannica_15_with_2002.jpg",
+   "file": "encyclopedia-3.webp"
+  }
+ ],
+ "connectingrod": [
+  {
+   "w": 460,
+   "h": 1000,
+   "caption": "A piston on its connecting rod, from a car engine.",
+   "date": "",
+   "author": "Sonett72",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Piston_and_connecting_rod.jpg",
+   "file": "connectingrod.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A steam engine at the Bolton Steam Museum, with a rod turning the flywheel.",
+   "date": "2005",
+   "author": "Terry Whalebone",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Twin_Beam_Engine.jpg",
+   "file": "connectingrod-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 497,
+   "caption": "Connecting rods of a Renault aircraft engine, from its manual.",
+   "date": "about 1918",
+   "author": "Renault",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Renault_190HP_conrods_fig5.jpg",
+   "file": "connectingrod-3.webp"
+  }
+ ],
+ "quarantine": [
+  {
+   "w": 960,
+   "h": 611,
+   "caption": "The Columbia River Quarantine Station in Washington state, opened in 1899.",
+   "date": "2014",
+   "author": "Ian Poellet",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Columbia_River_Quarantine_Station_-_Knappton_Washington.jpg",
+   "file": "quarantine.webp"
+  }
+ ],
+ "cheque": [
+  {
+   "w": 960,
+   "h": 414,
+   "caption": "A cheque from the Standard Bank of South Africa.",
+   "date": "1933",
+   "author": "Standard Bank of South Africa and Government of South Africa.",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:1933_South_African_cheque.jpg",
+   "file": "cheque.webp"
+  },
+  {
+   "w": 960,
+   "h": 412,
+   "caption": "A cheque issued in London by Barclay and Tritton in 1793.",
+   "date": "2016",
+   "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Barclays_and_Co._cheque._For_39_pounds%2C_4_shillings%2C_and_2_pence._Issued_in_London_by_Messrs_Barclay_and_Tritton%2C_1793._On_display_at_the_British_Museum_in_London.jpg",
+   "file": "cheque-2.webp"
+  }
+ ],
+ "oring": [
+  {
+   "w": 565,
+   "h": 1000,
+   "caption": "Three O-rings beside a ruler.",
+   "date": "2005",
+   "author": "Sonett72 at English Wikipedia",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:O-rings.jpg",
+   "file": "oring.webp"
+  }
+ ],
+ "variablepitch": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A propeller on a Hercules transport plane, with blades that can turn to change pitch.",
+   "date": "",
+   "author": "Adrian Pingstone",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Hercules.propeller.details.jpg",
+   "file": "variablepitch.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Cutaway of a propeller hub that keeps the engine at constant speed.",
+   "date": "2010",
+   "author": "MKFI",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Cutaway_constant_speed_propeller_hub.JPG",
+   "file": "variablepitch-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A Stinson Reliant with a variable-pitch propeller.",
+   "date": "2008",
+   "author": "Ahunt",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Stinson_V77_Reliant_CF-CAJ_02.JPG",
+   "file": "variablepitch-3.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,
