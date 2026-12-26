@@ -39410,6 +39410,206 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"hpsauce": [
+[
+"Wikidata record Q1565841",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1565841",
+"Wikidata"
+]
+],
+"sriracha": [
+[
+"Wikidata record Q1392674",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1392674",
+"Wikidata"
+]
+],
+"frenchs": [
+[
+"Wikidata record Q5501652",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5501652",
+"Wikidata"
+]
+],
+"hellmannsandbestfo": [
+[
+"Wikidata record Q809061",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q809061",
+"Wikidata"
+]
+],
+"monsterenergy": [
+[
+"Wikidata record Q544293",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q544293",
+"Wikidata"
+]
+],
+"snapple": [
+[
+"Wikidata record Q7547340",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7547340",
+"Wikidata"
+]
+],
+"icecream": [
+[
+"Wikidata record Q13233",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13233",
+"Wikidata"
+]
+],
+"icecreamcone": [
+[
+"Wikidata record Q1156634",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1156634",
+"Wikidata"
+]
+],
+"icepop": [
+[
+"Wikidata record Q855373",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q855373",
+"Wikidata"
+]
+],
+"softserve": [
+[
+"Wikidata record Q1397211",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1397211",
+"Wikidata"
+]
+],
+"frozenyogurt": [
+[
+"Wikidata record Q13319",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13319",
+"Wikidata"
+]
+],
+"hagendazs": [
+[
+"Wikidata record Q1143333",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1143333",
+"Wikidata"
+]
+],
+"yogurt": [
+[
+"Wikidata record Q13317",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13317",
+"Wikidata"
+]
+],
+"cheezwhiz": [
+[
+"Wikidata record Q536691",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q536691",
+"Wikidata"
+]
+],
+"milkshake": [
+[
+"Wikidata record Q37159",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q37159",
+"Wikidata"
+]
+],
+"sundae": [
+[
+"Wikidata record Q859553",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q859553",
+"Wikidata"
+]
+],
+"bananasplit": [
+[
+"Wikidata record Q245752",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q245752",
+"Wikidata"
+]
+],
+"baskinrobbins": [
+[
+"Wikidata record Q584601",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q584601",
+"Wikidata"
+]
+],
+"benjerrys": [
+[
+"Wikidata record Q816412",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q816412",
+"Wikidata"
+]
+],
+"chocolatechipcooki": [
+[
+"Wikidata record Q14169302",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q14169302",
+"Wikidata"
+]
+],
+"fignewton": [
+[
+"Wikidata record Q17108527",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q17108527",
+"Wikidata"
+]
+],
+"marshmallow": [
+[
+"Wikidata record Q272198",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q272198",
+"Wikidata"
+]
+],
+"saltinecracker": [
+[
+"Wikidata record Q15060428",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q15060428",
+"Wikidata"
+]
+],
+"gummybear": [
+[
+"Wikidata record Q753053",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q753053",
+"Wikidata"
+]
+],
+"peeps": [
+[
+"Wikidata record Q7160341",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7160341",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

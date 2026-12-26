@@ -60276,6 +60276,550 @@
    "file": "irnbru.webp"
   }
  ],
+ "lucozade": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "An old Lucozade sign in Gunnersbury Park Museum, London.",
+   "date": "10 July 2024",
+   "author": "Matt Brown",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Lucozade_sign_Gunnersbury_Park_Museum_2024-07-10.jpg",
+   "file": "lucozade.webp"
+  }
+ ],
+ "sprite": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A can and a glass of Sprite.",
+   "date": "2026",
+   "author": "GuesanLoyalist",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:A_cup_and_can_of_Sprite.jpg",
+   "file": "sprite.webp"
+  }
+ ],
+ "mountaindew": [
+  {
+   "w": 524,
+   "h": 1000,
+   "caption": "Two sides of an old Mountain Dew bottle, probably from the 1960s.",
+   "date": "Photo 2004",
+   "author": "en:User:Cburnett",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Oldmtdewbottle.jpg",
+   "file": "mountaindew.webp"
+  }
+ ],
+ "ribena": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A glass of Ribena.",
+   "date": "1 September 2020",
+   "author": "Mx. Granger",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ribena_blackcurrant_juice_drink.jpg",
+   "file": "ribena.webp"
+  }
+ ],
+ "creamsoda": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Homemade cream soda being poured at a restaurant in California.",
+   "date": "11 April 2015",
+   "author": "City Foodsters",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Drink_Hand_crafted_cream_soda_%2818705306063%29.jpg",
+   "file": "creamsoda.webp"
+  }
+ ],
+ "hpsauce": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A bacon sandwich with HP Sauce, made in Cromer, England.",
+   "date": "4 September 2019",
+   "author": "Kolforn (Wikimedia)",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:-2019-09-04_Bacon_sandwich_with_HP_sauce%2C_Cromer.JPG",
+   "file": "hpsauce.webp"
+  }
+ ],
+ "sriracha": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A bottle of Thai chilli sauce from Si Racha, and a dish of it.",
+   "date": "12 August 2013",
+   "author": "Takeaway",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Siracha_sauce.jpg",
+   "file": "sriracha.webp"
+  }
+ ],
+ "frenchs": [
+  {
+   "w": 960,
+   "h": 896,
+   "caption": "A squeezy bottle of French's mustard.",
+   "date": "21 May 2006",
+   "author": "Aeæ",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:French%27s_classic_yellow_mustard.jpg",
+   "file": "frenchs.webp"
+  }
+ ],
+ "monsterenergy": [
+  {
+   "w": 667,
+   "h": 1000,
+   "caption": "A can of Monster.",
+   "date": "18 September 2024",
+   "author": "DYVER",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Monster_Energy_drink_%28cropped%29.jpg",
+   "file": "monsterenergy.webp"
+  }
+ ],
+ "snapple": [
+  {
+   "w": 960,
+   "h": 963,
+   "caption": "A \"Real Fact\" printed inside a Snapple bottle cap.",
+   "date": "18 April 2010",
+   "author": "SnappleTop",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Snapple_Real_Fact_735.jpg",
+   "file": "snapple.webp"
+  }
+ ],
+ "icecream": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Kulfi, an Indian frozen dessert, in a clay pot.",
+   "date": "Date unknown",
+   "author": "danchitnis",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Matkakulfi.jpg",
+   "file": "icecream.webp"
+  },
+  {
+   "w": 960,
+   "h": 709,
+   "caption": "An ice cream maker's stall at the Sydney markets, Australia.",
+   "date": "About 1910",
+   "author": "Rex Hazlewood",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Sydney_markets%2C_by_Rex_Hazlewood%2C_c._1911-1916_%289909471825%29_%282%29.jpg",
+   "file": "icecream-2.webp"
+  }
+ ],
+ "icecreamcone": [
+  {
+   "w": 734,
+   "h": 1000,
+   "caption": "A strawberry ice cream cone.",
+   "date": "10 September 2010",
+   "author": "TheCulinaryGeek from Chicago, USA",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Strawberry_ice_cream_cone_%285076899310%29.jpg",
+   "file": "icecreamcone.webp"
+  },
+  {
+   "w": 723,
+   "h": 1000,
+   "caption": "A magazine article on the story of the ice cream cone.",
+   "date": "September 1917",
+   "author": "Florence F. Fisher",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Scan_of_%22Romance_of_the_Ice_Cream_Cone%22_article%2C_Page_1%2C_Western_Confectioner_magazine%2C_September%2C_1917.jpg_01.jpg",
+   "file": "icecreamcone-2.webp"
+  }
+ ],
+ "icepop": [
+  {
+   "w": 802,
+   "h": 1000,
+   "caption": "A cucumber, elderflower and mint ice lolly.",
+   "date": "24 May 2015",
+   "author": "Ruth Hartnup from Vancouver, Canada",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Cucumber%2C_elderflower_and_mint_ice_pop_from_Nicepops_%2818159920902%29.jpg",
+   "file": "icepop.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A homemade fruit ice lolly, just out of its mould.",
+   "date": "21 March 2013",
+   "author": "Lablascovegmenu from London",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Fruit_ice_lollies_%288588758339%29.jpg",
+   "file": "icepop-2.webp"
+  }
+ ],
+ "softserve": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "Soft ice cream in a cone.",
+   "date": "2006",
+   "author": "Acidburn24m at English Wikipedia",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Soft_Ice_cream.jpg",
+   "file": "softserve.webp"
+  },
+  {
+   "w": 960,
+   "h": 694,
+   "caption": "A \"99\": soft ice cream with a chocolate flake, a British favourite.",
+   "date": "30 May 2010",
+   "author": "distillated",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:99_ice_cream.jpg",
+   "file": "softserve-2.webp"
+  }
+ ],
+ "frozenyogurt": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Homemade blueberry frozen yogurt.",
+   "date": "29 August 2010",
+   "author": "Kate Ter Haar from Cedarville, MI, USA",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Blueberry_frozen_yoghurt_%284937999312%29.jpg",
+   "file": "frozenyogurt.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Self-service frozen yogurt machines in Connecticut.",
+   "date": "4 January 2015",
+   "author": "Brianegge",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Peachwave_Self_Service_Yogurt_Machines.jpg",
+   "file": "frozenyogurt-2.webp"
+  }
+ ],
+ "hagendazs": [
+  {
+   "w": 960,
+   "h": 708,
+   "caption": "The first Häagen-Dazs shop, in Brooklyn, New York.",
+   "date": "13 September 2010",
+   "author": "Fuhghettaboutit",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:H%C3%A4agen-Dazs%27_first_shop.jpg",
+   "file": "hagendazs.webp"
+  }
+ ],
+ "yogurt": [
+  {
+   "w": 960,
+   "h": 806,
+   "caption": "A plate of yogurt.",
+   "date": "4 April 2006",
+   "author": "Rainer Zenz",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Joghurt.jpg",
+   "file": "yogurt.webp"
+  }
+ ],
+ "milkshake": [
+  {
+   "w": 729,
+   "h": 1000,
+   "caption": "A strawberry milkshake.",
+   "date": "1994",
+   "author": "Renee Comet (Photographer)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Strawberry_milk_shake_%28cropped%29.jpg",
+   "file": "milkshake.webp"
+  },
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "Milkshakes at a diner, served with the metal mixing cups.",
+   "date": "3 July 2010",
+   "author": "Lauren Michell Rabaino from San Luis Obispo, California, United States",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Milkshakes_at_Mels_Diner.jpg",
+   "file": "milkshake-2.webp"
+  }
+ ],
+ "sundae": [
+  {
+   "w": 639,
+   "h": 1000,
+   "caption": "A strawberry sundae.",
+   "date": "Date unknown",
+   "author": "USDA photo by: Ken Hammond",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:StrawberrySundae.jpg",
+   "file": "sundae.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The sign in Two Rivers, Wisconsin that claims the sundae for the town.",
+   "date": "19 April 2011",
+   "author": "Porterhse",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Wisconsin_Historical_Marker_ice_cream_sundae.jpg",
+   "file": "sundae-2.webp"
+  }
+ ],
+ "bananasplit": [
+  {
+   "w": 960,
+   "h": 643,
+   "caption": "A banana split.",
+   "date": "15 August 2009",
+   "author": "Edward Allen Lim",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Banana_split_1.jpg",
+   "file": "bananasplit.webp"
+  }
+ ],
+ "baskinrobbins": [
+  {
+   "w": 960,
+   "h": 549,
+   "caption": "A Baskin-Robbins shop in Portland, Oregon.",
+   "date": "8 August 2013",
+   "author": "Steve Morgan",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:A_1967_Baskin-Robbins_store_in_Hillsdale%2C_Portland%2C_Oregon_%282013%29.jpg",
+   "file": "baskinrobbins.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Tubs of ice cream in a Baskin-Robbins shop in Tennessee.",
+   "date": "22 December 2025",
+   "author": "Harrison Keely",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ice_cream_flavors_at_a_Baskin-Robbins_ice_cream_parlor_in_Ooltewah%2C_Tennessee.jpg",
+   "file": "baskinrobbins-2.webp"
+  }
+ ],
+ "benjerrys": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The Ben & Jerry's factory in Waterbury, Vermont.",
+   "date": "24 May 2023",
+   "author": "Ɱ",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ben_%26_Jerry%27s_factory.jpg",
+   "file": "benjerrys.webp"
+  },
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "Jerry Greenfield (left) and Ben Cohen, who started the company.",
+   "date": "24 October 2010",
+   "author": "Dismas",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ben_and_Jerry.jpg",
+   "file": "benjerrys-2.webp"
+  }
+ ],
+ "chocolatechipcooki": [
+  {
+   "w": 960,
+   "h": 668,
+   "caption": "A chocolate chip cookie.",
+   "date": "11 December 2004",
+   "author": "brainloc on sxc.hu (Bob Smith)",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Choco_chip_cookie.png",
+   "file": "chocolatechipcooki.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Toll House cookies cooling on a baking sheet.",
+   "date": "2 December 2006",
+   "author": "Kevin Lawver",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Toll_House_cookies.jpg",
+   "file": "chocolatechipcooki-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 658,
+   "caption": "The Toll House Inn in Whitman, Massachusetts, before it burned down in 1984.",
+   "date": "Before 1984",
+   "author": "John Margolies, Library of Congress",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Toll_House_Inn_Restaurant.jpg",
+   "file": "chocolatechipcooki-3.webp"
+  }
+ ],
+ "fignewton": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A Fig Newton, cut to show the fig inside.",
+   "date": "1 July 2020",
+   "author": "Famartin",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:2020-07-01_21_36_31_An_individual_Nabisco_Fig_Newton_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg",
+   "file": "fignewton.webp"
+  }
+ ],
+ "marshmallow": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Marshmallows today.",
+   "date": "10 July 2013",
+   "author": "John Morgan",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:White_Marshmallows.jpg",
+   "file": "marshmallow.webp"
+  },
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "The marshmallow plant, whose root made the first ones.",
+   "date": "27 June 2009",
+   "author": "H. Zell",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Althaea_officinalis_002.JPG",
+   "file": "marshmallow-2.webp"
+  }
+ ],
+ "saltinecracker": [
+  {
+   "w": 960,
+   "h": 423,
+   "caption": "Saltine crackers.",
+   "date": "12 September 2010",
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Saltine-Crackers.JPG",
+   "file": "saltinecracker.webp"
+  }
+ ],
+ "gummybear": [
+  {
+   "w": 960,
+   "h": 639,
+   "caption": "Gummy bears on a market stall in France.",
+   "date": "11 August 2013",
+   "author": "Jebulon",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Oursons_g%C3%A9latine_march%C3%A9_Rouffignac.jpg",
+   "file": "gummybear.webp"
+  },
+  {
+   "w": 960,
+   "h": 312,
+   "caption": "Haribo's Goldbears.",
+   "date": "December 2006",
+   "author": "Roberta F.",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Haribo_gb.jpg",
+   "file": "gummybear-2.webp"
+  }
+ ],
+ "peeps": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "Peeps in an Easter basket.",
+   "date": "1 April 2023",
+   "author": "Zeete",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Just_Born_Peeps_in_an_Easter_Basket.jpg",
+   "file": "peeps.webp"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The Peeps car outside the factory in Bethlehem, Pennsylvania.",
+   "date": "3 February 2024",
+   "author": "Zeete",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Just_Born_building%2C_Bethlehem%2C_PA.jpg",
+   "file": "peeps-2.webp"
+  }
+ ],
+ "babybel": [
+  {
+   "w": 960,
+   "h": 532,
+   "caption": "A wedge of The Laughing Cow with crackers.",
+   "date": "5 May 2011",
+   "author": "Dwight Burdette",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Wedge_of_Laughing_Cow_spreadable_cheese_Original_Creamy_Swiss_flavor.JPG",
+   "file": "babybel.webp"
+  }
+ ],
+ "cheezwhiz": [
+  {
+   "w": 960,
+   "h": 636,
+   "caption": "Cheesesteaks topped with cheese sauce. Cheez Whiz is a common choice for it.",
+   "date": "10 January 2013",
+   "author": "jeffreyw",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Cheesesteak_sandwiches_with_pickles.jpg",
+   "file": "cheezwhiz.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,
