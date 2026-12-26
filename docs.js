@@ -62516,6 +62516,230 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"micacap": [
+[
+"Wikidata record Q1531441",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1531441",
+"Wikidata"
+]
+],
+"humbucker": [
+[
+"Wikidata record Q516104",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q516104",
+"Wikidata"
+]
+],
+"phaser": [
+[
+"Wikidata record Q1551588",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1551588",
+"Wikidata"
+]
+],
+"ebow": [
+[
+"Wikidata record Q1273117",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1273117",
+"Wikidata"
+]
+],
+"stylophone": [
+[
+"Wikidata record Q1799406",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1799406",
+"Wikidata"
+]
+],
+"preparedpiano": [
+[
+"Wikidata record Q754186",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q754186",
+"Wikidata"
+]
+],
+"toypiano": [
+[
+"Wikidata record Q1300012",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1300012",
+"Wikidata"
+]
+],
+"repetition": [
+[
+"Wikidata record Q1410936",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1410936",
+"Wikidata"
+]
+],
+"chinrest": [
+[
+"Wikidata record Q1742233",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1742233",
+"Wikidata"
+]
+],
+"milkcarton": [
+[
+"Wikidata record Q3444710",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3444710",
+"Wikidata"
+]
+],
+"linearray": [
+[
+"Wikidata record Q1826385",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1826385",
+"Wikidata"
+]
+],
+"mbe": [
+[
+"Wikidata record Q898542",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q898542",
+"Wikidata"
+]
+],
+"vumeter": [
+[
+"Wikidata record Q285136",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q285136",
+"Wikidata"
+]
+],
+"zonemelt": [
+[
+"Wikidata record Q219909",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q219909",
+"Wikidata"
+]
+],
+"directdrive": [
+[
+"Wikidata record Q16973802",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q16973802",
+"Wikidata"
+]
+],
+"multitrack": [
+[
+"Wikidata record Q1552913",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1552913",
+"Wikidata"
+]
+],
+"twelveinch": [
+[
+"Wikidata record Q918887",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q918887",
+"Wikidata"
+]
+],
+"flexidisc": [
+[
+"Wikidata record Q2288072",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2288072",
+"Wikidata"
+]
+],
+"sostenuto": [
+[
+"Wikidata record Q4591805",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4591805",
+"Wikidata"
+]
+],
+"dtssound": [
+[
+"Wikidata record Q44299010",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q44299010",
+"Wikidata"
+]
+],
+"thx": [
+[
+"Wikidata record Q1044630",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1044630",
+"Wikidata"
+]
+],
+"dcc": [
+[
+"Wikidata record Q598944",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q598944",
+"Wikidata"
+]
+],
+"sacd": [
+[
+"Wikidata record Q212960",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q212960",
+"Wikidata"
+]
+],
+"cassingle": [
+[
+"Wikidata record Q3246734",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3246734",
+"Wikidata"
+]
+],
+"dbxnr": [
+[
+"Wikidata record Q344489",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q344489",
+"Wikidata"
+]
+],
+"flysystem": [
+[
+"Wikidata record Q228266",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q228266",
+"Wikidata"
+]
+],
+"revolvingstage": [
+[
+"Wikidata record Q253227",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q253227",
+"Wikidata"
+]
+],
+"ambisonics": [
+[
+"Wikidata record Q457547",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q457547",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

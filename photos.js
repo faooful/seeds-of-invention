@@ -103875,6 +103875,331 @@ window.PHOTOS={
 "file": "bassreflex.webp"
 }
 ],
+"micacap": [
+{
+"w": 960,
+"h": 638,
+"caption": "Silver mica capacitors.",
+"date": "",
+"author": "Mataresephotos",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Silver_mica_capacitors.jpg",
+"file": "micacap.webp"
+}
+],
+"humbucker": [
+{
+"w": 960,
+"h": 720,
+"caption": "A P.A.F. humbucker pickup under the strings of a Gibson Les Paul guitar.",
+"date": "2010",
+"author": "Raphael Kirchner",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:PAF-Pickup-1.jpg",
+"file": "humbucker.webp"
+}
+],
+"ebow": [
+{
+"w": 960,
+"h": 720,
+"caption": "A guitarist playing with an EBow in Paris.",
+"date": "2007",
+"author": "David Monniaux",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:EBow_P1400291.JPG",
+"file": "ebow.webp"
+}
+],
+"stylophone": [
+{
+"w": 960,
+"h": 960,
+"caption": "A Stylophone with its metal keyboard and pen.",
+"date": "2023",
+"author": "MenRmemes",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Stylophone3d.jpg",
+"file": "stylophone.webp"
+}
+],
+"preparedpiano": [
+{
+"w": 960,
+"h": 634,
+"caption": "Forks and a knife laid across piano strings, on an instrument prepared by Andrea Neumann.",
+"date": "2010",
+"author": "Susanna Bolle / Non-Event",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Prepared_piano_board_Neumann.jpg",
+"file": "preparedpiano.webp"
+}
+],
+"toypiano": [
+{
+"w": 960,
+"h": 992,
+"caption": "A toy grand piano made by Schoenhut.",
+"date": "2009",
+"author": "Fanda1a",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Schoenhut_379_Concert_Grand.jpg",
+"file": "toypiano.webp"
+}
+],
+"repetition": [
+{
+"w": 960,
+"h": 640,
+"caption": "A cut-away model of a Steinway grand piano's action.",
+"date": "2007",
+"author": "Jorge Royan",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Munich_-_Deutsches_Museum_-_07-9693.jpg",
+"file": "repetition.webp"
+}
+],
+"chinrest": [
+{
+"w": 960,
+"h": 658,
+"caption": "A chin rest clamped to a violin.",
+"date": "2014",
+"author": "Pjt56 --- If you use the picture outside Wikipedia I would appreciate a short e-mail to  or a message on my discussion page",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:ViolinChinRest-pjt.JPG",
+"file": "chinrest.webp"
+}
+],
+"milkcarton": [
+{
+"w": 960,
+"h": 905,
+"caption": "Cartons of many kinds. The yellow one in the middle has the roof-shaped top of a milk carton.",
+"date": "2007",
+"author": "Rlsheehan at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Several_Cartons.jpg",
+"file": "milkcarton.webp"
+}
+],
+"linearray": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A line array of JBL loudspeakers hanging at a show.",
+"date": "2009",
+"author": "Ville Hyvönen from helsinki / tallinn, Finland",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:JBL_VerTec_line_arrays_%284889_x_9_%26_4880a_subs_x_4%29.jpg",
+"file": "linearray.webp"
+}
+],
+"mbe": [
+{
+"w": 960,
+"h": 655,
+"caption": "A molecular-beam epitaxy machine at the Czech Academy of Sciences.",
+"date": "2017",
+"author": "Akademie věd České republiky / Czech Academy of Sciences (Pavlína Jáchimová)",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:FZU_MBE_Veeco_PJachimova_20.jpg",
+"file": "mbe.webp"
+}
+],
+"vumeter": [
+{
+"w": 960,
+"h": 562,
+"caption": "A VU meter.",
+"date": "2006",
+"author": "Iainf 05:15, 12 August 2006 (UTC)",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:VU_Meter.jpg",
+"file": "vumeter.webp"
+}
+],
+"zonemelt": [
+{
+"w": 833,
+"h": 1000,
+"caption": "A glowing melted zone at the start of making a silicon crystal.",
+"date": "2005",
+"author": "Matthias Renner",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Si-crystal_floatingzone.jpg",
+"file": "zonemelt.webp"
+}
+],
+"directdrive": [
+{
+"w": 960,
+"h": 609,
+"caption": "A Technics SL-1200 MK2, a later direct-drive turntable from the same maker.",
+"date": "2008",
+"author": "derivative work: 32bitmaschine",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Technics_SL-1200MK2-2.jpg",
+"file": "directdrive.webp"
+}
+],
+"multitrack": [
+{
+"w": 668,
+"h": 1000,
+"caption": "An eight-track tape recorder at the Stax studio in Memphis.",
+"date": "2022",
+"author": "Bubba73",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Stax_Records%2C_Memphis%2C_TN%2C_US_%2806%29.jpg",
+"file": "multitrack.webp"
+}
+],
+"twelveinch": [
+{
+"w": 960,
+"h": 916,
+"caption": "A 12-inch single on the Capitol label.",
+"date": "2007",
+"author": "Ramon Vasconcellos",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:12_Inch_Single_BBQ_Band.jpg",
+"file": "twelveinch.webp"
+}
+],
+"flexidisc": [
+{
+"w": 960,
+"h": 720,
+"caption": "A blue flexi disc bound into the Soviet magazine Krugozor.",
+"date": "2014",
+"author": "Andshel",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:%D0%96%D1%83%D1%80%D0%BD%D0%B0%D0%BB_%D0%9A%D1%80%D1%83%D0%B3%D0%BE%D0%B7%D0%BE%D1%80_%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8C_1970_%D1%80%D0%B0%D0%B7%D0%B2%D0%BE%D1%80%D0%BE%D1%82.JPG",
+"file": "flexidisc.webp"
+}
+],
+"sostenuto": [
+{
+"w": 960,
+"h": 760,
+"caption": "The three pedals of a Steinway grand piano. The sostenuto is the one in the middle.",
+"date": "2011",
+"author": "Fanoftheworld",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Steinway_grand_piano_-_pedals.jpg",
+"file": "sostenuto.webp"
+}
+],
+"dtssound": [
+{
+"w": 960,
+"h": 960,
+"caption": "A DTS sound disc sent to cinemas with Jurassic Park in 1993.",
+"date": "2017",
+"author": "ElmoBlues",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Jurassic_Park_DTS_CD-ROM_Disc_%281993%29.jpg",
+"file": "dtssound.webp"
+}
+],
+"dcc": [
+{
+"w": 960,
+"h": 555,
+"caption": "A Digital Compact Cassette.",
+"date": "2007",
+"author": "Paul Forsdick",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Digital_Compact_Cassette_front.jpg",
+"file": "dcc.webp"
+}
+],
+"sacd": [
+{
+"w": 960,
+"h": 966,
+"caption": "The playing side of a Super Audio CD.",
+"date": "2024",
+"author": "R2D2Poland",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Back_of_SACD.png",
+"file": "sacd.webp"
+}
+],
+"dbxnr": [
+{
+"w": 695,
+"h": 1000,
+"caption": "A Panasonic portable cassette player with dbx noise reduction, a model from 1982.",
+"date": "2007",
+"author": "ProhibitOnions at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Panasonic_RQ-J20X_20070627.jpg",
+"file": "dbxnr.webp"
+}
+],
+"flysystem": [
+{
+"w": 867,
+"h": 1000,
+"caption": "The row of rope locks on a counterweight fly system.",
+"date": "2011",
+"author": "User:Catsquisher",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Locking_rail.jpg",
+"file": "flysystem.webp"
+}
+],
+"revolvingstage": [
+{
+"w": 960,
+"h": 640,
+"caption": "A turning stage in an old kabuki theatre in Gifu, Japan.",
+"date": "2019",
+"author": "杉山宣嗣",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:%E6%9D%91%E5%9B%BD%E5%BA%A7_%28%E5%B2%90%E9%98%9C%E7%9C%8C%E5%90%84%E5%8B%99%E3%83%B6%E5%8E%9F%E5%B8%82%29--%E5%BB%BB%E3%82%8A%E8%88%9E%E5%8F%B0murakuniza016.jpg",
+"file": "revolvingstage.webp"
+}
+],
+"ambisonics": [
+{
+"w": 960,
+"h": 759,
+"caption": "A microphone built to record in every direction for ambisonics.",
+"date": "2006",
+"author": "Paul Hodges",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Nimbus-Halliday-Microphone-A.jpg",
+"file": "ambisonics.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
