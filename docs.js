@@ -48398,6 +48398,406 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"riceq": [
+[
+"Wikidata record Q5090",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5090",
+"Wikidata"
+]
+],
+"curryq": [
+[
+"Wikidata record Q164606",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q164606",
+"Wikidata"
+]
+],
+"currypowder": [
+[
+"Wikidata record Q1144935",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1144935",
+"Wikidata"
+]
+],
+"latte": [
+[
+"Wikidata record Q841774",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q841774",
+"Wikidata"
+]
+],
+"icedcoffee": [
+[
+"Wikidata record Q968554",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q968554",
+"Wikidata"
+]
+],
+"margarita": [
+[
+"Wikidata record Q657621",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q657621",
+"Wikidata"
+]
+],
+"bloodymary": [
+[
+"Wikidata record Q207711",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q207711",
+"Wikidata"
+]
+],
+"vermouth": [
+[
+"Wikidata record Q231088",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q231088",
+"Wikidata"
+]
+],
+"rumq": [
+[
+"Wikidata record Q492554",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q492554",
+"Wikidata"
+]
+],
+"porter": [
+[
+"Wikidata record Q954166",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q954166",
+"Wikidata"
+]
+],
+"paleale": [
+[
+"Wikidata record Q1543214",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1543214",
+"Wikidata"
+]
+],
+"wheatbeer": [
+[
+"Wikidata record Q131413",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q131413",
+"Wikidata"
+]
+],
+"greentea": [
+[
+"Wikidata record Q484083",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q484083",
+"Wikidata"
+]
+],
+"earlgrey": [
+[
+"Wikidata record Q207788",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q207788",
+"Wikidata"
+]
+],
+"mincepie": [
+[
+"Wikidata record Q14552548",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q14552548",
+"Wikidata"
+]
+],
+"yorkshirepudding": [
+[
+"Wikidata record Q951669",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q951669",
+"Wikidata"
+]
+],
+"scotchegg": [
+[
+"Wikidata record Q1568296",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1568296",
+"Wikidata"
+]
+],
+"bangers": [
+[
+"Wikidata record Q2882471",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2882471",
+"Wikidata"
+]
+],
+"blt": [
+[
+"Wikidata record Q796270",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q796270",
+"Wikidata"
+]
+],
+"reuben": [
+[
+"Wikidata record Q3180957",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3180957",
+"Wikidata"
+]
+],
+"philly": [
+[
+"Wikidata record Q1068892",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1068892",
+"Wikidata"
+]
+],
+"poboy": [
+[
+"Wikidata record Q4992018",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4992018",
+"Wikidata"
+]
+],
+"bahnmi": [
+[
+"Wikidata record Q615392",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q615392",
+"Wikidata"
+]
+],
+"panini": [
+[
+"Wikidata record Q1366456",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1366456",
+"Wikidata"
+]
+],
+"croque": [
+[
+"Wikidata record Q738",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q738",
+"Wikidata"
+]
+],
+"corndog": [
+[
+"Wikidata record Q1133127",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1133127",
+"Wikidata"
+]
+],
+"onionring": [
+[
+"Wikidata record Q244611",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q244611",
+"Wikidata"
+]
+],
+"buffalowing": [
+[
+"Wikidata record Q1072203",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1072203",
+"Wikidata"
+]
+],
+"friedchicken": [
+[
+"Wikidata record Q1065241",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1065241",
+"Wikidata"
+]
+],
+"butterchicken": [
+[
+"Wikidata record Q1322549",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1322549",
+"Wikidata"
+]
+],
+"tikka": [
+[
+"Wikidata record Q654159",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q654159",
+"Wikidata"
+]
+],
+"biryani": [
+[
+"Wikidata record Q271555",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q271555",
+"Wikidata"
+]
+],
+"piccalilli": [
+[
+"Wikidata record Q1363716",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1363716",
+"Wikidata"
+]
+],
+"onionsoup": [
+[
+"Wikidata record Q244617",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q244617",
+"Wikidata"
+]
+],
+"bechamel": [
+[
+"Wikidata record Q209974",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q209974",
+"Wikidata"
+]
+],
+"hollandaise": [
+[
+"Wikidata record Q58259",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q58259",
+"Wikidata"
+]
+],
+"bearnaise": [
+[
+"Wikidata record Q58265",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q58265",
+"Wikidata"
+]
+],
+"tartaresauce": [
+[
+"Wikidata record Q348947",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q348947",
+"Wikidata"
+]
+],
+"bbqsauce": [
+[
+"Wikidata record Q807791",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q807791",
+"Wikidata"
+]
+],
+"ranch": [
+[
+"Wikidata record Q507816",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q507816",
+"Wikidata"
+]
+],
+"thousandisland": [
+[
+"Wikidata record Q1199019",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1199019",
+"Wikidata"
+]
+],
+"bakedalaska": [
+[
+"Wikidata record Q540289",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q540289",
+"Wikidata"
+]
+],
+"carrotcake": [
+[
+"Wikidata record Q656071",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q656071",
+"Wikidata"
+]
+],
+"battenberg": [
+[
+"Wikidata record Q167309",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q167309",
+"Wikidata"
+]
+],
+"birthdaycake": [
+[
+"Wikidata record Q1195276",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1195276",
+"Wikidata"
+]
+],
+"strudel": [
+[
+"Wikidata record Q261387",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q261387",
+"Wikidata"
+]
+],
+"keylime": [
+[
+"Wikidata record Q1518169",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1518169",
+"Wikidata"
+]
+],
+"pumpkinpie": [
+[
+"Wikidata record Q2118270",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2118270",
+"Wikidata"
+]
+],
+"bananabread": [
+[
+"Wikidata record Q806097",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q806097",
+"Wikidata"
+]
+],
+"ciabatta": [
+[
+"Wikidata record Q246703",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q246703",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

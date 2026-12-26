@@ -84336,6 +84336,643 @@ window.PHOTOS={
 "file": "crumpet.webp"
 }
 ],
+"riceq": [
+{
+"w": 960,
+"h": 640,
+"caption": "Many kinds of rice grain from a collection in the Philippines.",
+"date": "2010",
+"author": "IRRI Images",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Rice_grains_%28IRRI%29.jpg",
+"file": "riceq.webp"
+}
+],
+"curryq": [
+{
+"w": 960,
+"h": 750,
+"caption": "Japanese curry with rice.",
+"date": "2017",
+"author": "Ocdp",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Kare-Raisu.jpg",
+"file": "curryq.webp"
+}
+],
+"currypowder": [
+{
+"w": 960,
+"h": 766,
+"caption": "The first known advertisement for curry powder, 1784.",
+"date": "1784",
+"author": "Sorlie's Perfumery Warehouse, Piccadilly, London",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sorlie%27s_Curry_Powder_advertisement_1784.jpg",
+"file": "currypowder.webp"
+}
+],
+"latte": [
+{
+"w": 960,
+"h": 830,
+"caption": "A caffè latte in a glass, served in South Australia.",
+"date": "2024",
+"author": "B adger1",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Caffe_Latte_at_Pulse_Cafe.jpg",
+"file": "latte.webp"
+}
+],
+"icedcoffee": [
+{
+"w": 740,
+"h": 1000,
+"caption": "Australian iced coffee, usually made with ice cream.",
+"date": "2014",
+"author": "MusikAnimal",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Australian_iced_coffee.jpg",
+"file": "icedcoffee.webp"
+}
+],
+"margarita": [
+{
+"w": 852,
+"h": 1000,
+"caption": "A margarita with a salted rim.",
+"date": "2009",
+"author": "Akke Monasso",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:MargaritaReal.jpg",
+"file": "margarita.webp"
+}
+],
+"bloodymary": [
+{
+"w": 665,
+"h": 1000,
+"caption": "A Bloody Mary with a stick of celery.",
+"date": "2010",
+"author": "Evan Swigart from Chicago, USA",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bloody_Mary_Coctail_with_celery_stalk_-_Evan_Swigart.jpg",
+"file": "bloodymary.webp"
+}
+],
+"vermouth": [
+{
+"w": 960,
+"h": 809,
+"caption": "Four bottles of vermouth from Spain, Italy and France.",
+"date": "2020",
+"author": "Kenneth C. Zirkel",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Four_bottles_of_vermouth.jpg",
+"file": "vermouth.webp"
+}
+],
+"rumq": [
+{
+"w": 960,
+"h": 720,
+"caption": "The grog tub on HMS Cavalier.",
+"date": "2014",
+"author": "Hammersfan",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:HMS_Cavalier_grog_tub.jpg",
+"file": "rumq.webp"
+}
+],
+"porter": [
+{
+"w": 763,
+"h": 1000,
+"caption": "A modern porter in the glass and in its can.",
+"date": "2021",
+"author": "Voorjon",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Porter_Example_%28cropped%29.jpg",
+"file": "porter.webp"
+}
+],
+"paleale": [
+{
+"w": 960,
+"h": 794,
+"caption": "A label for McEwan's India Pale Ale from Edinburgh.",
+"date": "undated",
+"author": "Kim Traynor",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:McEwan%27s_India_Pale_Ale_label.jpg",
+"file": "paleale.webp"
+}
+],
+"wheatbeer": [
+{
+"w": 960,
+"h": 686,
+"caption": "A cloudy German wheat beer in its tall glass.",
+"date": "2018",
+"author": "Thcipriani",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hefeweizen_Glass.jpg",
+"file": "wheatbeer.webp"
+}
+],
+"greentea": [
+{
+"w": 960,
+"h": 720,
+"caption": "Green tea, from left to right: used leaves, dry leaves and the drink.",
+"date": "2011",
+"author": "Alessandro Martini",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Green_tea_3_appearances.jpg",
+"file": "greentea.webp"
+}
+],
+"earlgrey": [
+{
+"w": 960,
+"h": 640,
+"caption": "Earl Grey tea in a pot and a glass.",
+"date": "2010",
+"author": "André Helbig",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Frisch_aufgebr%C3%BChter_EarlGrey_Tee.jpg",
+"file": "earlgrey.webp"
+}
+],
+"mincepie": [
+{
+"w": 960,
+"h": 677,
+"caption": "A mince pie cut in half.",
+"date": "2006",
+"author": "Jmb",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Mince_Pie.jpg",
+"file": "mincepie.webp"
+}
+],
+"yorkshirepudding": [
+{
+"w": 960,
+"h": 640,
+"caption": "A plate of Yorkshire puddings.",
+"date": "2008",
+"author": "Sam Greenhalgh",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Yorkshire_Puddings_on_plate.jpg",
+"file": "yorkshirepudding.webp"
+}
+],
+"scotchegg": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Scotch egg cut in half.",
+"date": "2007",
+"author": "Unhindered by Talent",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:One_scotch_egg_%28No_jar_of_Marmite%29.jpg",
+"file": "scotchegg.webp"
+}
+],
+"bangers": [
+{
+"w": 960,
+"h": 540,
+"caption": "Sausages and mash with peas and gravy.",
+"date": "2018",
+"author": "anokarina",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sausage_and_mash_with_peas.jpg",
+"file": "bangers.webp"
+}
+],
+"blt": [
+{
+"w": 960,
+"h": 681,
+"caption": "A BLT on toast.",
+"date": "2011",
+"author": "jeffreyw",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mmm..._BLT_for_me%21_%285487341380%29.jpg",
+"file": "blt.webp"
+}
+],
+"reuben": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Reuben from Katz's Delicatessen in New York.",
+"date": "2007",
+"author": "Ernesto Andrade",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Katz%27s_Deli_-_Lunch.jpg",
+"file": "reuben.webp"
+}
+],
+"philly": [
+{
+"w": 960,
+"h": 636,
+"caption": "Cheesesteaks with fried onions and pickles.",
+"date": "2013",
+"author": "jeffreyw",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cheesesteak_sandwiches_with_pickles.jpg",
+"file": "philly.webp"
+}
+],
+"poboy": [
+{
+"w": 960,
+"h": 808,
+"caption": "A fried shrimp po' boy in New Orleans.",
+"date": "2005",
+"author": "Perlow",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Shrimppoboy.jpg",
+"file": "poboy.webp"
+}
+],
+"bahnmi": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A bánh mì stall in Ho Chi Minh City.",
+"date": "2010",
+"author": "Matt Stabile",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_m%C3%AC_Vi%E1%BB%87t_Anh%2C_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh.jpg",
+"file": "bahnmi.webp"
+}
+],
+"croque": [
+{
+"w": 960,
+"h": 640,
+"caption": "A croque monsieur fresh from the grill.",
+"date": "undated",
+"author": "Michael Brewer",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Croque_monsieur.jpg",
+"file": "croque.webp"
+}
+],
+"corndog": [
+{
+"w": 960,
+"h": 638,
+"caption": "Corn dogs from Japan, one cut open.",
+"date": "2017",
+"author": "Ocdp",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Corn_dog_001.jpg",
+"file": "corndog.webp"
+}
+],
+"onionring": [
+{
+"w": 845,
+"h": 1000,
+"caption": "A basket of onion rings.",
+"date": "2009",
+"author": "Jonathunder",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:OnionRings.JPG",
+"file": "onionring.webp"
+}
+],
+"buffalowing": [
+{
+"w": 960,
+"h": 645,
+"caption": "Buffalo wings with a dip and celery.",
+"date": "2012",
+"author": "Clotee Pridgen Allochuku",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Buffalo_wings-01.jpg",
+"file": "buffalowing.webp"
+}
+],
+"friedchicken": [
+{
+"w": 960,
+"h": 664,
+"caption": "Fried chicken pieces from an American restaurant chain.",
+"date": "2011",
+"author": "Evan-Amos",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fried-Chicken-Set.jpg",
+"file": "friedchicken.webp"
+}
+],
+"butterchicken": [
+{
+"w": 751,
+"h": 1000,
+"caption": "Homemade butter chicken topped with cream.",
+"date": "2020",
+"author": "Yuvraj Singh 97",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Butter_Chicken_%26_Butter_Naan_-_Home_-_Chandigarh_-_India_-_0006.jpg",
+"file": "butterchicken.webp"
+}
+],
+"tikka": [
+{
+"w": 960,
+"h": 994,
+"caption": "Chicken tikka masala.",
+"date": "2007",
+"author": "Michael Hays",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Chicken_tikka_masala_%28cropped%29.jpg",
+"file": "tikka.webp"
+}
+],
+"biryani": [
+{
+"w": 960,
+"h": 617,
+"caption": "Hyderabad-style biryani.",
+"date": "2021",
+"author": "Mahi Tatavarty",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:%22Hyderabadi_Dum_Biryani%22.jpg",
+"file": "biryani.webp"
+}
+],
+"piccalilli": [
+{
+"w": 859,
+"h": 1000,
+"caption": "Hannah Glasse's recipe for \"Paco-Lilla, or India Pickle\".",
+"date": "1758",
+"author": "Hannah Glasse",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Hannah_Glasse%27s_Paco-Lilla_1758.jpg",
+"file": "piccalilli.webp"
+}
+],
+"onionsoup": [
+{
+"w": 960,
+"h": 640,
+"caption": "French onion soup under toasted bread and cheese.",
+"date": "2014",
+"author": "Ludovic Péron",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Soupe_%C3%A0_l%27oignon.jpg",
+"file": "onionsoup.webp"
+}
+],
+"bechamel": [
+{
+"w": 960,
+"h": 675,
+"caption": "Béchamel sauce being stirred in a pan.",
+"date": "2021",
+"author": "Jacek Halicki",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2021_Sos_beszamelowy.jpg",
+"file": "bechamel.webp"
+}
+],
+"hollandaise": [
+{
+"w": 960,
+"h": 640,
+"caption": "Hollandaise sauce poured over eggs Benedict.",
+"date": "2017",
+"author": "Mark Miller",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hollandaise_sauce.jpg",
+"file": "hollandaise.webp"
+}
+],
+"bearnaise": [
+{
+"w": 960,
+"h": 720,
+"caption": "Béarnaise sauce with a sprig of tarragon.",
+"date": "2015",
+"author": "Alexander Guy",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:B%C3%A9arnaise_sauce_with_Tarragon_garnish.jpeg",
+"file": "bearnaise.webp"
+}
+],
+"tartaresauce": [
+{
+"w": 960,
+"h": 638,
+"caption": "Tartar sauce with fried food.",
+"date": "2010",
+"author": "jeffreyw",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tartar_Sauce.jpg",
+"file": "tartaresauce.webp"
+}
+],
+"ranch": [
+{
+"w": 747,
+"h": 1000,
+"caption": "A jar of homemade ranch dressing.",
+"date": "2009",
+"author": "Whitney from Chicago, IL",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ranch_dressing.jpg",
+"file": "ranch.webp"
+}
+],
+"thousandisland": [
+{
+"w": 960,
+"h": 720,
+"caption": "A bowl of Thousand Island dressing.",
+"date": "2010",
+"author": "Rainer Z ...",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Thousand-Island-Dressing.jpg",
+"file": "thousandisland.webp"
+}
+],
+"bakedalaska": [
+{
+"w": 960,
+"h": 720,
+"caption": "Baked Alaska at Delmonico's in New York.",
+"date": "2020",
+"author": "Zheng Zhou",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Baked_Alaska.jpg",
+"file": "bakedalaska.webp"
+}
+],
+"carrotcake": [
+{
+"w": 960,
+"h": 728,
+"caption": "A slice of carrot cake with icing between the layers.",
+"date": "2016",
+"author": "Elitre",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Carrot_cake_at_America_Graffiti_%28cropped%29.jpg",
+"file": "carrotcake.webp"
+}
+],
+"battenberg": [
+{
+"w": 960,
+"h": 484,
+"caption": "A homemade Battenberg cake.",
+"date": "undated",
+"author": "Henrycooksey",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Battenbergcake.jpg",
+"file": "battenberg.webp"
+}
+],
+"birthdaycake": [
+{
+"w": 960,
+"h": 355,
+"caption": "Candles spelling Happy Birthday.",
+"date": "2005",
+"author": "Ed g2s",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Birthday_candles.jpg",
+"file": "birthdaycake.webp"
+}
+],
+"strudel": [
+{
+"w": 960,
+"h": 640,
+"caption": "Strudel in the Czech Republic.",
+"date": "2005",
+"author": "che",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Strudel.jpg",
+"file": "strudel.webp"
+}
+],
+"keylime": [
+{
+"w": 960,
+"h": 720,
+"caption": "A slice of Key lime pie with whipped cream.",
+"date": "2025",
+"author": "Louiemantia",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Slice_of_Key_Lime_Pie.jpg",
+"file": "keylime.webp"
+}
+],
+"pumpkinpie": [
+{
+"w": 960,
+"h": 438,
+"caption": "A pumpkin pie with a slice cut out.",
+"date": "2011",
+"author": "Evan-Amos",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pumpkin-Pie-Whole-Slice.jpg",
+"file": "pumpkinpie.webp"
+}
+],
+"bananabread": [
+{
+"w": 960,
+"h": 720,
+"caption": "A sliced loaf of banana bread.",
+"date": "2020",
+"author": "Shisma",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Banana_bread_slices.jpg",
+"file": "bananabread.webp"
+}
+],
+"ciabatta": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A ciabatta, cut to show the big holes.",
+"date": "undated",
+"author": "Vincent Talleu",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ciabatta_cut.JPG",
+"file": "ciabatta.webp"
+}
+],
+"bbqsauce": [
+{
+"w": 960,
+"h": 991,
+"caption": "Bottles of barbecue sauce from St. Louis.",
+"date": "2006",
+"author": "Whitebox at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Maulls24oz.jpg",
+"file": "bbqsauce.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
