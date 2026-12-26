@@ -49430,6 +49430,374 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"anime": [
+[
+"Wikidata record Q1107",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1107",
+"Wikidata"
+]
+],
+"westernfilm": [
+[
+"Wikidata record Q172980",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q172980",
+"Wikidata"
+]
+],
+"radiodrama": [
+[
+"Wikidata record Q2635894",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2635894",
+"Wikidata"
+]
+],
+"realitytv": [
+[
+"Wikidata record Q182415",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q182415",
+"Wikidata"
+]
+],
+"documentary": [
+[
+"Wikidata record Q93204",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q93204",
+"Wikidata"
+]
+],
+"baseballq": [
+[
+"Wikidata record Q5369",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5369",
+"Wikidata"
+]
+],
+"bowlingq": [
+[
+"Wikidata record Q172809",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q172809",
+"Wikidata"
+]
+],
+"footballq": [
+[
+"Wikidata record Q2736",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2736",
+"Wikidata"
+]
+],
+"minigolf": [
+[
+"Wikidata record Q754796",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q754796",
+"Wikidata"
+]
+],
+"rpgq": [
+[
+"Wikidata record Q1643932",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1643932",
+"Wikidata"
+]
+],
+"olympicgames": [
+[
+"Wikidata record Q5389",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5389",
+"Wikidata"
+]
+],
+"paralympics": [
+[
+"Wikidata record Q73633",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q73633",
+"Wikidata"
+]
+],
+"worldcup": [
+[
+"Wikidata record Q19317",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q19317",
+"Wikidata"
+]
+],
+"nobel": [
+[
+"Wikidata record Q7191",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7191",
+"Wikidata"
+]
+],
+"worldsfair": [
+[
+"Wikidata record Q172754",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q172754",
+"Wikidata"
+]
+],
+"firebrigade": [
+[
+"Wikidata record Q6498663",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6498663",
+"Wikidata"
+]
+],
+"policeq": [
+[
+"Wikidata record Q35535",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q35535",
+"Wikidata"
+]
+],
+"patentq": [
+[
+"Wikidata record Q253623",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q253623",
+"Wikidata"
+]
+],
+"trademark": [
+[
+"Wikidata record Q167270",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q167270",
+"Wikidata"
+]
+],
+"weekend": [
+[
+"Wikidata record Q30722989",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q30722989",
+"Wikidata"
+]
+],
+"calculus": [
+[
+"Wikidata record Q149972",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q149972",
+"Wikidata"
+]
+],
+"cartesian": [
+[
+"Wikidata record Q62912",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q62912",
+"Wikidata"
+]
+],
+"binarynumber": [
+[
+"Wikidata record Q3913",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3913",
+"Wikidata"
+]
+],
+"pi": [
+[
+"Wikidata record Q167",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q167",
+"Wikidata"
+]
+],
+"siunits": [
+[
+"Wikidata record Q12457",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12457",
+"Wikidata"
+]
+],
+"metricsystem": [
+[
+"Wikidata record Q232405",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q232405",
+"Wikidata"
+]
+],
+"celsius": [
+[
+"Wikidata record Q25267",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q25267",
+"Wikidata"
+]
+],
+"fahrenheit": [
+[
+"Wikidata record Q42289",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q42289",
+"Wikidata"
+]
+],
+"kelvin": [
+[
+"Wikidata record Q11579",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11579",
+"Wikidata"
+]
+],
+"beaufort": [
+[
+"Wikidata record Q170464",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q170464",
+"Wikidata"
+]
+],
+"richterscale": [
+[
+"Wikidata record Q38768",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q38768",
+"Wikidata"
+]
+],
+"decibel": [
+[
+"Wikidata record Q5329",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5329",
+"Wikidata"
+]
+],
+"probability": [
+[
+"Wikidata record Q9492",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q9492",
+"Wikidata"
+]
+],
+"trigonometry": [
+[
+"Wikidata record Q8084",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q8084",
+"Wikidata"
+]
+],
+"booleanalgebra": [
+[
+"Wikidata record Q173183",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q173183",
+"Wikidata"
+]
+],
+"infotheory": [
+[
+"Wikidata record Q131222",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q131222",
+"Wikidata"
+]
+],
+"graphtheory": [
+[
+"Wikidata record Q131476",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q131476",
+"Wikidata"
+]
+],
+"geometry": [
+[
+"Wikidata record Q162886",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q162886",
+"Wikidata"
+]
+],
+"hieroglyphs": [
+[
+"Wikidata record Q132659",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q132659",
+"Wikidata"
+]
+],
+"shorthand": [
+[
+"Wikidata record Q181066",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q181066",
+"Wikidata"
+]
+],
+"bestseller": [
+[
+"Wikidata record Q193934",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q193934",
+"Wikidata"
+]
+],
+"punctuation": [
+[
+"Wikidata record Q82622",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q82622",
+"Wikidata"
+]
+],
+"questionmark": [
+[
+"Wikidata record Q11169",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11169",
+"Wikidata"
+]
+],
+"hashtag": [
+[
+"Wikidata record Q278485",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q278485",
+"Wikidata"
+]
+],
+"isbn": [
+[
+"Wikidata record Q33057",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q33057",
+"Wikidata"
+]
+],
+"deweydecimal": [
+[
+"Wikidata record Q48460",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q48460",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

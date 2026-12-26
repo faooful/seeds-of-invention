@@ -85970,6 +85970,524 @@ window.PHOTOS={
 "file": "primemeridian.webp"
 }
 ],
+"anime": [
+{
+"w": 960,
+"h": 640,
+"caption": "The main street of Akihabara in Tokyo, known for its anime shops.",
+"date": "2010s",
+"author": "ElHeineken",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Akihabara_Night.jpg",
+"file": "anime.webp"
+}
+],
+"westernfilm": [
+{
+"w": 917,
+"h": 1000,
+"caption": "A Texas cowboy painted by Stanley L. Wood, the kind of scene Western films brought to the screen.",
+"date": "about 1900",
+"author": "Stanley L. Wood",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Stanley_L._Wood00.jpg",
+"file": "westernfilm.webp"
+}
+],
+"radiodrama": [
+{
+"w": 960,
+"h": 697,
+"caption": "Recording a radio play in the Netherlands, with objects on the table to make the sounds.",
+"date": "1949",
+"author": "Wiel van der Randen",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Opname_van_een_hoorspel_Recording_a_radio_play.jpg",
+"file": "radiodrama.webp"
+}
+],
+"documentary": [
+{
+"w": 960,
+"h": 760,
+"caption": "Mikhail Kaufman filming from the front of a train.",
+"date": "1929",
+"author": "Dziga Vertov",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Mikhail_kaufman_on_train.jpg",
+"file": "documentary.webp"
+}
+],
+"baseballq": [
+{
+"w": 960,
+"h": 640,
+"caption": "A batter waits for the pitch in a Chicago ballpark.",
+"date": "2006",
+"author": "SecondPrint Productions",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:David-ortiz-batters-box.JPG",
+"file": "baseballq.webp"
+}
+],
+"bowlingq": [
+{
+"w": 960,
+"h": 587,
+"caption": "A drawing of the best place for the ball to hit the pins.",
+"date": "2020",
+"author": "RCraig09",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:20200127_Bowling_ball_and_pins_for_strike_-_front_view.png",
+"file": "bowlingq.webp"
+}
+],
+"footballq": [
+{
+"w": 960,
+"h": 720,
+"caption": "The first handwritten Laws of the Game, from 1863.",
+"date": "written 1863",
+"author": "Adrian Roebuck",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Original_laws_of_the_game_1863.jpg",
+"file": "footballq.webp"
+}
+],
+"minigolf": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A miniature golf course in Cape May, New Jersey.",
+"date": "2015",
+"author": "TMBLover at English Wikipedia",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cape_May_Mini_Golf.jpg",
+"file": "minigolf.webp"
+}
+],
+"rpgq": [
+{
+"w": 960,
+"h": 822,
+"caption": "Dice with 4 to 20 sides, used in role-playing games.",
+"date": "2010",
+"author": "Diacritica",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:6dice%28cropped%29.jpg",
+"file": "rpgq.webp"
+}
+],
+"olympicgames": [
+{
+"w": 960,
+"h": 472,
+"caption": "The ancient running track at Olympia, Greece.",
+"date": "2004",
+"author": "The original uploader was Drno at German Wikipedia .",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Olympia-stadion.jpg",
+"file": "olympicgames.webp"
+}
+],
+"paralympics": [
+{
+"w": 960,
+"h": 505,
+"caption": "The opening of the Athens Paralympics.",
+"date": "2004",
+"author": "Alexignatiou",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Paralympics_Opening_Ceremony.jpg",
+"file": "paralympics.webp"
+}
+],
+"worldcup": [
+{
+"w": 960,
+"h": 539,
+"caption": "The Estadio Centenario in Montevideo, Uruguay.",
+"date": "2017",
+"author": "Marcelo Campi from Costa de Oro, Uruguay",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Estadio_Centenario_%28vista_a%C3%A9rea%29.jpg",
+"file": "worldcup.webp"
+}
+],
+"nobel": [
+{
+"w": 960,
+"h": 666,
+"caption": "Alfred Nobel's will, which set up the prizes.",
+"date": "1895",
+"author": "Prolineserver",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Alfred_Nobels_will-November_25th%2C_1895.jpg",
+"file": "nobel.webp"
+}
+],
+"worldsfair": [
+{
+"w": 469,
+"h": 1000,
+"caption": "A poster for the Brussels fair of 1897, by Henri Privat-Livemont.",
+"date": "1897",
+"author": "Henri Privat-Livemont",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:International_Exhibition_Brussels_par_Privat-Livemont.jpg",
+"file": "worldsfair.webp"
+}
+],
+"firebrigade": [
+{
+"w": 960,
+"h": 607,
+"caption": "A fire engine of 1951 once used by an English brigade.",
+"date": "2008",
+"author": "Rodhullandemu",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Dennis1951FireTender.jpg",
+"file": "firebrigade.webp"
+}
+],
+"patentq": [
+{
+"w": 960,
+"h": 533,
+"caption": "The Venetian patent law of 1474.",
+"date": "1474",
+"author": "Senate of Venice",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Venetian_Patent_Statute_1474.png",
+"file": "patentq.webp"
+}
+],
+"trademark": [
+{
+"w": 784,
+"h": 1000,
+"caption": "The Bass brewery label, the oldest mark on the British trademark register.",
+"date": "1876",
+"author": "Pioneer Brewing Company Limited",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Bass_logo_oldest_trademark.jpg",
+"file": "trademark.webp"
+}
+],
+"weekend": [
+{
+"w": 960,
+"h": 720,
+"caption": "A wall calendar with the weekends marked.",
+"date": "2014",
+"author": "Merrilee",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Almost_empty_calendar.JPG",
+"file": "weekend.webp"
+}
+],
+"calculus": [
+{
+"w": 712,
+"h": 1000,
+"caption": "Isaac Newton, in a copy of a portrait by Godfrey Kneller.",
+"date": "1689",
+"author": "Godfrey Kneller",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:GodfreyKneller-IsaacNewton-1689.jpg",
+"file": "calculus.webp"
+}
+],
+"cartesian": [
+{
+"w": 855,
+"h": 1000,
+"caption": "René Descartes, engraved by Gérard Edelinck.",
+"date": "about 1700",
+"author": "Gérard Edelinck / After Frans Hals",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Ren%C3%A9_Descartes%2C_bust%2C_three-quarter_facing_left_in_an_oval_border%2C_%28white_background_removed%29.png",
+"file": "cartesian.webp"
+}
+],
+"binarynumber": [
+{
+"w": 810,
+"h": 1000,
+"caption": "Gottfried Wilhelm Leibniz, painted by Christoph Bernhard Francke.",
+"date": "before 1729",
+"author": "Christoph Bernhard Francke",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Gottfried_Wilhelm_Leibniz%2C_Bernhard_Christoph_Francke.jpg",
+"file": "binarynumber.webp"
+}
+],
+"pi": [
+{
+"w": 750,
+"h": 1000,
+"caption": "Archimedes as the painter Domenico Fetti imagined him.",
+"date": "about 1620",
+"author": "Domenico Fetti",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Domenico-Fetti_Archimedes_1620.jpg",
+"file": "pi.webp"
+}
+],
+"siunits": [
+{
+"w": 731,
+"h": 1000,
+"caption": "A near perfect silicon ball made to help define the kilogram.",
+"date": "2008",
+"author": "CSIRO",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Silicon_sphere_for_Avogadro_project.jpg",
+"file": "siunits.webp"
+}
+],
+"metricsystem": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A tape measure, a thermometer, a one kilogram weight and an electrical meter, all in metric units.",
+"date": "2011",
+"author": "Martinvl",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:FourMetricInstruments.JPG",
+"file": "metricsystem.webp"
+}
+],
+"celsius": [
+{
+"w": 960,
+"h": 834,
+"caption": "A thermometer in ice water shows 0 degrees Celsius.",
+"date": "2018",
+"author": "Ulflund",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Melting_ice_thermometer.jpg",
+"file": "celsius.webp"
+}
+],
+"fahrenheit": [
+{
+"w": 960,
+"h": 963,
+"caption": "A thermometer with Fahrenheit on the outside and Celsius on the inside.",
+"date": "2006",
+"author": "Stilfehler",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Raumthermometer_Fahrenheit%2BCelsius.jpg",
+"file": "fahrenheit.webp"
+}
+],
+"kelvin": [
+{
+"w": 575,
+"h": 1000,
+"caption": "A thermometer marked in degrees Celsius and in kelvins.",
+"date": "2014",
+"author": "Martinvl",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:CelsiusKelvinThermometer.jpg",
+"file": "kelvin.webp"
+}
+],
+"beaufort": [
+{
+"w": 960,
+"h": 678,
+"caption": "A sea at force 12, the top of the scale.",
+"date": "2005",
+"author": "NOAA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Beaufort_scale_12_notext.jpg",
+"file": "beaufort.webp"
+},
+{
+"w": 795,
+"h": 1000,
+"caption": "Francis Beaufort, painted by Stephen Pearce.",
+"date": "1855",
+"author": "Stephen Pearce",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:FrancisBeaufort.jpg",
+"file": "beaufort-2.webp"
+}
+],
+"richterscale": [
+{
+"w": 633,
+"h": 1000,
+"caption": "Charles Richter.",
+"date": "about 1970",
+"author": "Caltech",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:CharlesRichter.jpg",
+"file": "richterscale.webp"
+}
+],
+"probability": [
+{
+"w": 763,
+"h": 1000,
+"caption": "Christiaan Huygens, painted by Caspar Netscher.",
+"date": "1671",
+"author": "Caspar Netscher",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Caspar_Netscher_-_Christiaan_Huygens%2C_the_astronomer%2C_1671.jpg",
+"file": "probability.webp"
+}
+],
+"trigonometry": [
+{
+"w": 960,
+"h": 720,
+"caption": "A ship's sextant. Trigonometry turns its angles into a position.",
+"date": "2006",
+"author": "Ken Walker",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Frieberger_drum_marine_sextant.jpg",
+"file": "trigonometry.webp"
+}
+],
+"graphtheory": [
+{
+"w": 960,
+"h": 757,
+"caption": "A drawing of the seven bridges of Königsberg.",
+"date": "modern drawing",
+"author": "Bogdan Giuşcă",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Konigsberg_bridges.png",
+"file": "graphtheory.webp"
+}
+],
+"geometry": [
+{
+"w": 850,
+"h": 1000,
+"caption": "Raphael's painting of Euclid teaching geometry, in The School of Athens.",
+"date": "about 1510",
+"author": "Raphael",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sanzio_01_Euclid.jpg",
+"file": "geometry.webp"
+}
+],
+"hieroglyphs": [
+{
+"w": 960,
+"h": 805,
+"caption": "An ivory label for King Den of Egypt, from about 3000 BC.",
+"date": "about 3000 BC",
+"author": "CaptMondo",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:IvoryLabelOfDen-BritishMuseum-August19-08.jpg",
+"file": "hieroglyphs.webp"
+}
+],
+"shorthand": [
+{
+"w": 774,
+"h": 1000,
+"caption": "A page written in Groote shorthand, a Dutch system.",
+"date": "2011",
+"author": "Fairlynuts",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Groote.jpg",
+"file": "shorthand.webp"
+}
+],
+"bestseller": [
+{
+"w": 960,
+"h": 640,
+"caption": "The glued spine of a paperback.",
+"date": "2010s",
+"author": "Photograph: Frank C. Müller , Frankfurt am Main",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Buchbindung_01_%28fcm%29.jpg",
+"file": "bestseller.webp"
+}
+],
+"questionmark": [
+{
+"w": 960,
+"h": 461,
+"caption": "An early question mark in a medieval manuscript in Bern, Switzerland.",
+"date": "medieval",
+"author": "e-codices",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Punctus_interrogativus_from_Bern%2C_B%C3%BCrgerbibliothek_Cod._162%2C_f._15r.jpg",
+"file": "questionmark.webp"
+}
+],
+"hashtag": [
+{
+"w": 960,
+"h": 640,
+"caption": "Chris Messina speaking in Austin, Texas.",
+"date": "2010",
+"author": "Ken Yeung",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Chris_Messina_-_South_by_Southwest_2010_%281%29.jpg",
+"file": "hashtag.webp"
+}
+],
+"deweydecimal": [
+{
+"w": 960,
+"h": 720,
+"caption": "Library shelves in Hong Kong labeled with Dewey numbers.",
+"date": "2009",
+"author": "Skwanem",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:HK_Wan_Chai_Library_Inside_Bookcase_a.jpg",
+"file": "deweydecimal.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
