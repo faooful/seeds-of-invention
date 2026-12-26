@@ -117033,6 +117033,1033 @@ window.PHOTOS={
 "file": "buildingsoc.webp"
 }
 ],
+"renault4": [
+{
+"w": 960,
+"h": 576,
+"caption": "A Renault 4 of 1980.",
+"date": "2008",
+"author": "Charles01",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Renault_4_Aardenburg_April_2008.JPG",
+"file": "renault4.webp"
+}
+],
+"sl300": [
+{
+"w": 960,
+"h": 632,
+"caption": "A 1956 Mercedes-Benz 300 SL with everything open, doors included.",
+"date": "2007",
+"author": "Writegeist",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:56_300SL_Gullwing_opened_up.JPG",
+"file": "sl300.webp"
+}
+],
+"renaultespace": [
+{
+"w": 960,
+"h": 592,
+"caption": "A first-generation Renault Espace of 1987.",
+"date": "2021",
+"author": "Vauxford",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1987_Renault_Espace_TSE_2.0.jpg",
+"file": "renaultespace.webp"
+}
+],
+"humvee": [
+{
+"w": 960,
+"h": 640,
+"caption": "A US Marine Corps Humvee.",
+"date": "2015",
+"author": "U.S. Marine Corps photo by Lance Cpl. Olivia G. Ortiz/Released",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:2015_MCAS_Beaufort_Air_Show_041215-M-CG676-161.jpg",
+"file": "humvee.webp"
+}
+],
+"volvopv": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Volvo PV444.",
+"date": "2014",
+"author": "Uffebos",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Volvo_PV_444_LS_1957_Rubinr%C3%B6d_%28cropped%29.JPG",
+"file": "volvopv.webp"
+}
+],
+"hispanosuiza": [
+{
+"w": 960,
+"h": 632,
+"caption": "A Hispano-Suiza H6 of 1921, with a body by Chavet.",
+"date": "2022",
+"author": "Mr.choppers",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1921_Hispano-Suiza_H6B_Tourer_by_Chavet%2C_front_right_2.jpg",
+"file": "hispanosuiza.webp"
+}
+],
+"triumphspeedtwin": [
+{
+"w": 960,
+"h": 720,
+"caption": "A later Triumph Speed Twin at a show in Dorset.",
+"date": "2009",
+"author": "Thruxton",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Triumph_Speed_Twin_motorcycle.JPG",
+"file": "triumphspeedtwin.webp"
+}
+],
+"ducati916": [
+{
+"w": 960,
+"h": 671,
+"caption": "A Ducati 916.",
+"date": "2009",
+"author": "Deko4you",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ducati916.jpg",
+"file": "ducati916.webp"
+}
+],
+"reliantrobin": [
+{
+"w": 960,
+"h": 624,
+"caption": "A Reliant Robin of 1975.",
+"date": "2013",
+"author": "Charles01",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Reliant_Robin_registered_July_1975_748cc_at_Knebworth_2013.JPG",
+"file": "reliantrobin.webp"
+}
+],
+"renaulttwizy": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Renault Twizy in Rome.",
+"date": "2016",
+"author": "Mariordo (Mario Roberto Durán Ortiz)",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Renault_Twizy_ZE_Rome_04_2016_6415.JPG",
+"file": "renaulttwizy.webp"
+}
+],
+"pacer": [
+{
+"w": 960,
+"h": 639,
+"caption": "A Class 142 Pacer.",
+"date": "2008",
+"author": "Hugh Llewelyn",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hugh_llewelyn_142_017_%286285803767%29.jpg",
+"file": "pacer.webp"
+}
+],
+"f27": [
+{
+"w": 960,
+"h": 531,
+"caption": "An Aer Lingus Friendship at Manchester in 1965.",
+"date": "1965",
+"author": "RuthAS",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Aer_Lingus_Fokker_Friendship_Manchester_1965.jpg",
+"file": "f27.webp"
+}
+],
+"beechbonanza": [
+{
+"w": 960,
+"h": 720,
+"caption": "A V-tailed Bonanza of 1965.",
+"date": "2007",
+"author": "Tom Fleischman ( Tfleischman at English Wikipedia )",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:V-Tailed_Beechcraft_Bonanza.jpg",
+"file": "beechbonanza.webp"
+}
+],
+"cirrussr22": [
+{
+"w": 960,
+"h": 714,
+"caption": "A Cirrus SR22 in flight.",
+"date": "2013",
+"author": "FlugKerl2",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:SR22-G5.jpg",
+"file": "cirrussr22.webp"
+}
+],
+"skycrane": [
+{
+"w": 839,
+"h": 1000,
+"caption": "The Skycrane Olga lifting part of the CN Tower, March 1975.",
+"date": "1975",
+"author": "WikiPedant",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:CN_Tower40_construction_skycrane_March_1975_01c.jpg",
+"file": "skycrane.webp"
+}
+],
+"andreadoria": [
+{
+"w": 960,
+"h": 759,
+"caption": "The Andrea Doria going down on 26 July 1956.",
+"date": "1956",
+"author": "United States Coast Guard",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Andrea_Doria_USCG_1.jpg",
+"file": "andreadoria.webp"
+}
+],
+"snowdon": [
+{
+"w": 960,
+"h": 638,
+"caption": "A Snowdon Mountain Railway train on the climb.",
+"date": "2012",
+"author": "Bert Kaufmann from Roermond, Netherlands",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Journey_to_Snowdon_Summit_%287478150130%29.jpg",
+"file": "snowdon.webp"
+}
+],
+"bernina": [
+{
+"w": 960,
+"h": 593,
+"caption": "A Bernina train on the spiral viaduct at Brusio.",
+"date": "2012",
+"author": "Kabelleger / David Gubler ( http://www.bahnbilder.ch )",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:RhB_ABe_4-4_III_Kreisviadukt_Brusio.jpg",
+"file": "bernina.webp"
+}
+],
+"darjeeling": [
+{
+"w": 960,
+"h": 739,
+"caption": "A stop on the Darjeeling railway in 1895.",
+"date": "1895",
+"author": "Jackson, William Henry",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Darjeeling_Railway_1895.jpg",
+"file": "darjeeling.webp"
+}
+],
+"congestionpricing": [
+{
+"w": 960,
+"h": 720,
+"caption": "A gantry in Singapore that charges cars as they drive under it.",
+"date": "2007",
+"author": "VK35 at English Wikipedia",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:027_ERP_gantry.jpg",
+"file": "congestionpricing.webp"
+}
+],
+"magicround": [
+{
+"w": 960,
+"h": 450,
+"caption": "Swindon's Magic Roundabout.",
+"date": "2005",
+"author": "Dickbauch stitched by Marku1988 This panoramic image was created with Panorama Perfect (stitched images may differ from reality) .",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Magic_RoundaboutP_db.jpg",
+"file": "magicround.webp"
+}
+],
+"woonerf": [
+{
+"w": 960,
+"h": 720,
+"caption": "A woonerf in Łódź, Poland.",
+"date": "2017",
+"author": "Zorro2212",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Woonerf%2C_%C5%81%C3%B3d%C5%BA_Zacisze_Street_2017_01.jpg",
+"file": "woonerf.webp"
+}
+],
+"twinotter": [
+{
+"w": 960,
+"h": 632,
+"caption": "A Twin Otter coming in to land in 1987.",
+"date": "1987",
+"author": "Phillip Capper from Wellington, New Zealand",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:This_is_a_perfectly_normal_approach_for_a_Twin_Otter.jpg",
+"file": "twinotter.webp"
+}
+],
+"wordle": [
+{
+"w": 960,
+"h": 999,
+"caption": "A Wordle result, shared as coloured squares.",
+"date": "2022",
+"author": "Levi OP",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Wordle_Emoji_Screenshot.png",
+"file": "wordle.webp"
+}
+],
+"finalfantasy": [
+{
+"w": 960,
+"h": 640,
+"caption": "Hironobu Sakaguchi, creator of Final Fantasy, in 2007.",
+"date": "2007",
+"author": "Georges Seguin ( Okki )",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hironobu_Sakaguchi_20070706_Japan_Expo_1.jpg",
+"file": "finalfantasy.webp"
+}
+],
+"secondlife": [
+{
+"w": 500,
+"h": 375,
+"caption": "A room built by a user inside Second Life.",
+"date": "2015",
+"author": "Froukje hoorenbeek",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:User_generated_content_in_the_virtual_world_Second_Life.png",
+"file": "secondlife.webp"
+}
+],
+"ultimaonline": [
+{
+"w": 960,
+"h": 640,
+"caption": "Richard Garriott, Starr Long, Raph Koster and Rich Vogel of the Ultima Online team, in 2018.",
+"date": "2018",
+"author": "Official GDC",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Richard_garriott_starr_long_raph_koster_rich_vogel_gdc_2018.jpeg",
+"file": "ultimaonline.webp"
+}
+],
+"mortalkombat": [
+{
+"w": 960,
+"h": 640,
+"caption": "Playing a Mortal Kombat arcade machine at a games show.",
+"date": "2015",
+"author": "Daniel Benavides from Austin, TX",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:PAX_South_2015_-_Mortal_Kombat_arcade_%2816165005248%29.jpg",
+"file": "mortalkombat.webp"
+}
+],
+"fortnite": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Fortnite stand at a games conference.",
+"date": "2018",
+"author": "Official GDC",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fortnite_Battle_Royale_at_GDC_2018.jpg",
+"file": "fortnite.webp"
+}
+],
+"mariokart": [
+{
+"w": 734,
+"h": 1000,
+"caption": "Shigeru Miyamoto, the game's producer, in 2015.",
+"date": "2015",
+"author": "大臣官房人事課",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Shigeru_Miyamoto_20150610_%28cropped_2%29.jpg",
+"file": "mariokart.webp"
+}
+],
+"guitarhero": [
+{
+"w": 360,
+"h": 1000,
+"caption": "The guitar-shaped controller for Guitar Hero.",
+"date": "2008",
+"author": "Y2kcrazyjoker4 at en.wikipedia.org ; cutout in Photoshop and reuploaded to Commons as a PNG with transparency by en:User:Tkgd2007",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Guitar-hero-controller.png",
+"file": "guitarhero.webp"
+}
+],
+"parappa": [
+{
+"w": 832,
+"h": 1000,
+"caption": "Masaya Matsuura, creator of PaRappa the Rapper, in 2009.",
+"date": "2009",
+"author": "Jontintinjordan",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Masaya-matsuura_%28cropped%29.jpg",
+"file": "parappa.webp"
+}
+],
+"frogger": [
+{
+"w": 758,
+"h": 1000,
+"caption": "An advertisement for the Frogger arcade machine, December 1981.",
+"date": "1981",
+"author": "Sega/Gremlin",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sega_-_Gremlin_-_Frogger_-_December_1st_1981_Play_Meter_advert.jpg",
+"file": "frogger.webp"
+}
+],
+"qbert": [
+{
+"w": 960,
+"h": 640,
+"caption": "Warren Davis, the programmer of Q*bert, in 2017.",
+"date": "2017",
+"author": "Gage Skidmore",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Warren_Davis_by_Gage_Skidmore.jpg",
+"file": "qbert.webp"
+}
+],
+"leagueleg": [
+{
+"w": 960,
+"h": 720,
+"caption": "The 2016 League of Legends world final at the Staples Center in Los Angeles.",
+"date": "2016",
+"author": "Patar knight",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:LOL2016WorldsFinalsArena.jpg",
+"file": "leagueleg.webp"
+}
+],
+"misox": [
+{
+"w": 960,
+"h": 640,
+"caption": "Miso paste.",
+"date": "2013",
+"author": "https://publicdomainq.net/miso-0018849/",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Miso_001.jpg",
+"file": "misox.webp"
+}
+],
+"combatg": [
+{
+"w": 960,
+"h": 587,
+"caption": "An Atari 2600 with its joystick. Combat was one of its first games.",
+"date": "2011",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Atari-2600-Wood-4Sw-Set.png",
+"file": "combatg.webp"
+}
+],
+"pitfall": [
+{
+"w": 735,
+"h": 1000,
+"caption": "David Crane, creator of Pitfall!, in 2013.",
+"date": "2013",
+"author": "Jason Scott",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:David_Crane_%2810453626776%29_%28cropped%29.jpg",
+"file": "pitfall.webp"
+}
+],
+"rogue": [
+{
+"w": 960,
+"h": 627,
+"caption": "Rogue, with a dungeon drawn in typed characters.",
+"date": "2021",
+"author": "Thedarkb",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Rogue_Screenshot.png",
+"file": "rogue.webp"
+}
+],
+"nokiasnake": [
+{
+"w": 562,
+"h": 1000,
+"caption": "A Nokia 6110, the first phone with Snake.",
+"date": "2018",
+"author": "Raimond Spekking",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Nokia_6110_blue-92107.jpg",
+"file": "nokiasnake.webp"
+}
+],
+"carpaccio": [
+{
+"w": 960,
+"h": 720,
+"caption": "Carpaccio at Harry's Bar in Venice, where it was invented.",
+"date": "2024",
+"author": "Nurban",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Carpaccio_Cipriani.jpg",
+"file": "carpaccio.webp"
+}
+],
+"cronut": [
+{
+"w": 960,
+"h": 812,
+"caption": "A Cronut.",
+"date": "2014",
+"author": "LWYang from USA",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Dominique_Ansel_Bakery_%2815900018301%29.jpg",
+"file": "cronut.webp"
+}
+],
+"tonkatsu": [
+{
+"w": 960,
+"h": 719,
+"caption": "Tonkatsu from a shop in Tokyo.",
+"date": "2024",
+"author": "ＫｏＺ",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:%22Amai-Yuwaku%22_Special_Loin_Pork_Cutlet1.jpg",
+"file": "tonkatsu.webp"
+}
+],
+"crispyduck": [
+{
+"w": 960,
+"h": 673,
+"caption": "Peking duck being carved at the table.",
+"date": "2014",
+"author": "City Foodsters",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Peking_Duck%2C_2014_%2802%29.jpg",
+"file": "crispyduck.webp"
+}
+],
+"azulg": [
+{
+"w": 960,
+"h": 720,
+"caption": "A game of Azul, with its tiles on the round displays.",
+"date": "2018",
+"author": "Pongrácz Zsolt",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Azul_tiles.jpg",
+"file": "azulg.webp"
+}
+],
+"tickettoride": [
+{
+"w": 960,
+"h": 432,
+"caption": "A two-player game of Ticket to Ride: Europe.",
+"date": "2021",
+"author": "GordonJ86",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Europe_Game.jpg",
+"file": "tickettoride.webp"
+}
+],
+"pandemicg": [
+{
+"w": 960,
+"h": 720,
+"caption": "A game of Pandemic in play.",
+"date": "2015",
+"author": "Padaguan",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pandemic_board_game.jpg",
+"file": "pandemicg.webp"
+}
+],
+"dominiong": [
+{
+"w": 960,
+"h": 720,
+"caption": "Players at a game of Dominion.",
+"date": "2011",
+"author": "Logan Ingalls from South Boston, MA, USA",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Dominion_at_pax_east_2011.jpg",
+"file": "dominiong.webp"
+}
+],
+"acquire": [
+{
+"w": 960,
+"h": 720,
+"caption": "Acquire, with its tiles, buildings and share cards.",
+"date": "2007",
+"author": "Chunky Rice at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Acquire_game.JPG",
+"file": "acquire.webp"
+}
+],
+"tacticsg": [
+{
+"w": 960,
+"h": 648,
+"caption": "The original Tactics, released in 1954.",
+"date": "1954",
+"author": "Kurzon",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Tactics_%281954%29.jpg",
+"file": "tacticsg.webp"
+}
+],
+"explodingk": [
+{
+"w": 960,
+"h": 689,
+"caption": "Early decks of Exploding Kittens, during play testing.",
+"date": "2015",
+"author": "Geraldshields11",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Exploding_Kittens_game_play_test_01.JPG",
+"file": "explodingk.webp"
+}
+],
+"cardsagainst": [
+{
+"w": 960,
+"h": 721,
+"caption": "A black card and a white card from the game.",
+"date": "2014",
+"author": "tom_bullock",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cards_Against_Humanity_%2815711676205%29.jpg",
+"file": "cardsagainst.webp"
+}
+],
+"balderdash": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Balderdash box, board and pieces.",
+"date": "2024",
+"author": "Harrison Keely",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:The_Balderdash_board_game_and_pieces_01.jpg",
+"file": "balderdash.webp"
+}
+],
+"bunco": [
+{
+"w": 960,
+"h": 918,
+"caption": "Three dice, as used in bunco.",
+"date": "2013",
+"author": "PierreSelim",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Three_six-sided_dice.jpg",
+"file": "bunco.webp"
+}
+],
+"bopit": [
+{
+"w": 960,
+"h": 619,
+"caption": "A Bop It.",
+"date": "2005",
+"author": "Nv8200p at English Wikipedia",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bop_it.jpg",
+"file": "bopit.webp"
+}
+],
+"euchre": [
+{
+"w": 960,
+"h": 938,
+"caption": "The five highest cards in euchre when spades are trumps.",
+"date": "",
+"author": "— atchius ( msg )",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Euchre.jpg",
+"file": "euchre.webp"
+}
+],
+"skat": [
+{
+"w": 960,
+"h": 640,
+"caption": "A game of skat.",
+"date": "2023",
+"author": "Steffen Prößdorf",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2023-08-26_Skatspiel_1DX_0740_by_Stepro.jpg",
+"file": "skat.webp"
+}
+],
+"fifteenp": [
+{
+"w": 960,
+"h": 807,
+"caption": "A solved 15 puzzle.",
+"date": "2023",
+"author": "Arcinides",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:15-Puzzle_solved.png",
+"file": "fifteenp.webp"
+}
+],
+"chicagol": [
+{
+"w": 960,
+"h": 611,
+"caption": "A postcard of the Chicago \"L\" crossing the river.",
+"date": "1919",
+"author": "Gerson Bros., Chicago",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:L_Train_over_Jack-Knife_Bridge%2C_Chicago_%28front%29.png",
+"file": "chicagol.webp"
+}
+],
+"farkle": [
+{
+"w": 960,
+"h": 713,
+"caption": "Six dice, as thrown in farkle.",
+"date": "2012",
+"author": "McGeddon",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Six_Farkle_dice.jpg",
+"file": "farkle.webp"
+}
+],
+"bae146": [
+{
+"w": 960,
+"h": 650,
+"caption": "A BAe 146 in September 1981.",
+"date": "1981",
+"author": "Aero Icarus from Zürich, Switzerland",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:British_Aerospace_BAe_146-100%3B_G-SSSH%2C_September_1981_BQF_%288353053593%29.jpg",
+"file": "bae146.webp"
+}
+],
+"atr42": [
+{
+"w": 960,
+"h": 578,
+"caption": "An ATR 42 at Toulouse on 16 August 1984.",
+"date": "1984",
+"author": "André Cros",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:16.08.84_1er_Vol_de_l%27ATR_42_%281984%29_-_53Fi2096_%28cropped%29.jpg",
+"file": "atr42.webp"
+}
+],
+"embraer145": [
+{
+"w": 960,
+"h": 720,
+"caption": "Inside an American Eagle Embraer 145.",
+"date": "2012",
+"author": "Cory W. Watts from Madison, Wisconsin, United States of America",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:American_Eagle_EMB-145LR_%28N627AE%29_%286983751319%29.jpg",
+"file": "embraer145.webp"
+}
+],
+"crj": [
+{
+"w": 960,
+"h": 639,
+"caption": "A Lufthansa Regional CRJ at Toulouse.",
+"date": "2009",
+"author": "Laurent ERRERA from L'Union, France",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bombardier_CRJ-100_Lufthansa_D-ACJJ_-_MSN_7298_-_Now_in_UTair_fleet_as_VQ-BGU_%283238726666%29.jpg",
+"file": "crj.webp"
+}
+],
+"b767": [
+{
+"w": 960,
+"h": 639,
+"caption": "The first Boeing 767, flying past Mount Rainier.",
+"date": "1982",
+"author": "Seattle Municipal Archives",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Boeing_767_over_Mount_Rainier%2C_circa_1980s.jpg",
+"file": "b767.webp"
+}
+],
+"md80": [
+{
+"w": 960,
+"h": 640,
+"caption": "An American Airlines MD-80 at Dallas/Fort Worth.",
+"date": "2014",
+"author": "Grant Wickes from Plano, TX (Dallas), USA",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:American_Airlines_MD-80_N983TW_Photo_236_%2813836608743%29.jpg",
+"file": "md80.webp"
+}
+],
+"il62": [
+{
+"w": 960,
+"h": 640,
+"caption": "An Ilyushin Il-62 of the airline Rossiya.",
+"date": "2006",
+"author": "Juergen Lehle",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Rossija_IL62_RA-86467.jpg",
+"file": "il62.webp"
+}
+],
+"convair880": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Convair 880 in flight.",
+"date": "1959",
+"author": "Convair",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Air-to-air_with_a_Convair_880.jpg",
+"file": "convair880.webp"
+}
+],
+"kingair": [
+{
+"w": 960,
+"h": 720,
+"caption": "A King Air at Centennial Airport, Colorado.",
+"date": "2008",
+"author": "Avitya at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:KingAirC90AtCentennial.jpg",
+"file": "kingair.webp"
+}
+],
+"gulfstream2": [
+{
+"w": 960,
+"h": 629,
+"caption": "A Gulfstream II changed into a flying test plane.",
+"date": "2007",
+"author": "Alan Radecki Akradecki",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ng-GII-bams-N82CR-070709-01-16.jpg",
+"file": "gulfstream2.webp"
+}
+],
+"da42": [
+{
+"w": 960,
+"h": 643,
+"caption": "A Diamond DA42 from below.",
+"date": "2013",
+"author": "bomberpilot",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Diamond_DA42_%288738055731%29.jpg",
+"file": "da42.webp"
+}
+],
+"pittsspecial": [
+{
+"w": 943,
+"h": 1000,
+"caption": "Little Stinker, the oldest Pitts Special still in existence.",
+"date": "2007",
+"author": "Ad Meskens",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pitts_Curtis_S1C.JPG",
+"file": "pittsspecial.webp"
+}
+],
+"ercoupe": [
+{
+"w": 960,
+"h": 641,
+"caption": "An Ercoupe in flight.",
+"date": "2009",
+"author": "D. Miller from MI. USA",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1947_Ercoupe_415-CD_%283865765932%29.jpg",
+"file": "ercoupe.webp"
+}
+],
+"stearman": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Stearman Model 75 in Navy yellow.",
+"date": "2019",
+"author": "Alan Wilson",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Boeing_PT-17-BW_Kaydet_%E2%80%9823_-_23_-_U.S.Navy%E2%80%99_%28N7058Q%29_%2850906088841%29.jpg",
+"file": "stearman.webp"
+}
+],
+"dragonrapide": [
+{
+"w": 960,
+"h": 770,
+"caption": "A Dragon Rapide at Kemble, England.",
+"date": "2007",
+"author": "Arpingstone",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Dragon_rapide_g-aeml_flying_arp.jpg",
+"file": "dragonrapide.webp"
+}
+],
+"an124": [
+{
+"w": 960,
+"h": 640,
+"caption": "An An-124 in flight.",
+"date": "2008",
+"author": "Alex Beltyukov",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BD%D1%82%D0%BE%D0%BD%D0%BE%D0%B2_%D0%90%D0%BD-124_9773054055093%2C_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0_-_%D0%94%D0%BE%D0%BC%D0%BE%D0%B4%D0%B5%D0%B4%D0%BE%D0%B2%D0%BE_RP2297.jpg",
+"file": "an124.webp"
+}
+],
+"ec135": [
+{
+"w": 960,
+"h": 719,
+"caption": "An EC135 rescue helicopter of the German motoring club ADAC.",
+"date": "2008",
+"author": "Carsondelake",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Helicopter_EC135_taking_off_from_Bonn_university_clinic_helipad.JPG",
+"file": "ec135.webp"
+}
+],
+"dash8": [
+{
+"w": 960,
+"h": 944,
+"caption": "A Dash 8 Q400 taking off from Birmingham, England.",
+"date": "",
+"author": "Edit Mytwocents, photo Adrian Pingstone",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Dash_8_in_planform_arp_rotated_03.jpg",
+"file": "dash8.webp"
+}
+],
+"citationx": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Citation I jet in Barcelona.",
+"date": "2010",
+"author": "Luc Verkuringen",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:CN_Air_Cessna_501_Citation_I_SP.jpg",
+"file": "citationx.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
