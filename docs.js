@@ -43752,6 +43752,174 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"diecasting": [
+[
+"Wikidata record Q3325511",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3325511",
+"Wikidata"
+]
+],
+"wok": [
+[
+"Wikidata record Q208364",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q208364",
+"Wikidata"
+]
+],
+"weathervane": [
+[
+"Wikidata record Q524738",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q524738",
+"Wikidata"
+]
+],
+"snowshoe": [
+[
+"Wikidata record Q214724",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q214724",
+"Wikidata"
+]
+],
+"sheetmusic": [
+[
+"Wikidata record Q187947",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q187947",
+"Wikidata"
+]
+],
+"snowplow": [
+[
+"Wikidata record Q14976",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q14976",
+"Wikidata"
+]
+],
+"chandelier": [
+[
+"Wikidata record Q191709",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q191709",
+"Wikidata"
+]
+],
+"silhouette": [
+[
+"Wikidata record Q898700",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q898700",
+"Wikidata"
+]
+],
+"spoon": [
+[
+"Wikidata record Q81895",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q81895",
+"Wikidata"
+]
+],
+"sari": [
+[
+"Wikidata record Q172827",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q172827",
+"Wikidata"
+]
+],
+"zipline": [
+[
+"Wikidata record Q1154882",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1154882",
+"Wikidata"
+]
+],
+"petticoat": [
+[
+"Wikidata record Q1062620",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1062620",
+"Wikidata"
+]
+],
+"pliers": [
+[
+"Wikidata record Q13049940",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13049940",
+"Wikidata"
+]
+],
+"fishhook": [
+[
+"Wikidata record Q205276",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q205276",
+"Wikidata"
+]
+],
+"goldenhind": [
+[
+"Wikidata record Q546198",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q546198",
+"Wikidata"
+]
+],
+"bluenose": [
+[
+"Wikidata record Q886009",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q886009",
+"Wikidata"
+]
+],
+"sandcasting": [
+[
+"Wikidata record Q5980103",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5980103",
+"Wikidata"
+]
+],
+"hottub": [
+[
+"Wikidata record Q1936429",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1936429",
+"Wikidata"
+]
+],
+"bustle": [
+[
+"Wikidata record Q535576",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q535576",
+"Wikidata"
+]
+],
+"tambourine": [
+[
+"Wikidata record Q193666",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q193666",
+"Wikidata"
+]
+],
+"brass": [
+[
+"Wikidata record Q39782",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q39782",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

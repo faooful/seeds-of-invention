@@ -72055,6 +72055,554 @@
    "file": "glove-2.webp"
   }
  ],
+ "diecasting": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A modern die casting machine.",
+   "date": "2009",
+   "author": "PlugPray",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Diecasting_machine_cold_chamber.jpg",
+   "file": "diecasting.webp"
+  },
+  {
+   "w": 960,
+   "h": 680,
+   "caption": "A car engine block made by casting light metal.",
+   "date": "2005",
+   "author": "160SX",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_6-cylinder_block_Al-Mg.jpg",
+   "file": "diecasting-2.webp"
+  }
+ ],
+ "wok": [
+  {
+   "w": 960,
+   "h": 569,
+   "caption": "A wok on a Chinese stove.",
+   "date": "2001",
+   "author": "Clemens Pfeiffer",
+   "licence": "CC BY 1.0",
+   "licence_url": "https://creativecommons.org/licenses/by/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Wok-on-chinese-stove.jpg",
+   "file": "wok.webp"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A pottery model of a stove from Han dynasty China.",
+   "date": "2008",
+   "author": "Gary Lee Todd",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Han_Dynasty_pottery_stove.JPG",
+   "file": "wok-2.webp"
+  }
+ ],
+ "weathervane": [
+  {
+   "w": 960,
+   "h": 719,
+   "caption": "The rooster vane from Brescia, Italy, made in 820. It is the oldest rooster vane that survives.",
+   "date": "2020",
+   "author": "Wolfgang Moroder",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Museo_di_Santa_Giulia_gallo_segnavento_Brescia.jpg",
+   "file": "weathervane.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A weather vane with a rooster and the points of the compass.",
+   "date": "2006",
+   "author": "Nevit Dilmen",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Wind_vane_05643.jpg",
+   "file": "weathervane-2.webp"
+  },
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "Weather vanes on the town hall in Tallinn, Estonia.",
+   "date": "2007",
+   "author": "Terker",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:VanaToomas.jpg",
+   "file": "weathervane-3.webp"
+  }
+ ],
+ "snowshoe": [
+  {
+   "w": 960,
+   "h": 936,
+   "caption": "A wooden ski-snowshoe found in the ice at Lendbreen, Norway, from between 791 and 540 BC.",
+   "date": "2018",
+   "author": "Vegard Vike, Museum of Cultural History, University of Oslo; drawing Ingvild Tinglum Bøckman",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Prehistoric_and_Medieval_Skis_from_Glaciers_and_Ice_Patches_in_Norway_Fig_3_The_Lendbreen_ski-snowshoe.png",
+   "file": "snowshoe.webp"
+  },
+  {
+   "w": 886,
+   "h": 1000,
+   "caption": "A snowshoe from the 1800s made by the Montagnais people of Canada.",
+   "date": "2016",
+   "author": "Daderot",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Beaver-tail_snowshoes%2C_Montagnais%2C_1800s%2C_wood%2C_gut_-_Ch%C3%A2teau_Ramezay_-_Montreal%2C_Canada_-_DSC07387.jpg",
+   "file": "snowshoe-2.webp"
+  }
+ ],
+ "sheetmusic": [
+  {
+   "w": 683,
+   "h": 1000,
+   "caption": "The title page of a printed score by Hector Berlioz.",
+   "date": "1863",
+   "author": "Adam Cuerden",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Hector_Berlioz%2C_B%C3%A9atrice_et_B%C3%A9n%C3%A9dict_score_title_page_-_Restoration.jpg",
+   "file": "sheetmusic.webp"
+  },
+  {
+   "w": 632,
+   "h": 1000,
+   "caption": "Music in Johann Sebastian Bach's own hand, from the 1740s.",
+   "date": "about 1744",
+   "author": "Johann Sebastian Bach",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:DwtkII-as-dur-fuga.jpg",
+   "file": "sheetmusic-2.webp"
+  }
+ ],
+ "snowplow": [
+  {
+   "w": 960,
+   "h": 713,
+   "caption": "An older snow plough pulled by horses in Stockholm.",
+   "date": "1909",
+   "author": "Axel Malmström",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Sn%C3%B6plog_1909.jpg",
+   "file": "snowplow.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Modern snow ploughs with towed blades clearing a road in Missouri.",
+   "date": "2008",
+   "author": "SnowKing1",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:TowPLow_front_view2.JPG",
+   "file": "snowplow-2.webp"
+  }
+ ],
+ "chandelier": [
+  {
+   "w": 960,
+   "h": 741,
+   "caption": "Chandeliers in the Hall of Mirrors at Versailles.",
+   "date": "2017",
+   "author": "Zairon",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Versailles_Ch%C3%A2teau_de_Versailles_Innen_Grande_Galerie_05.jpg",
+   "file": "chandelier.webp"
+  },
+  {
+   "w": 800,
+   "h": 1000,
+   "caption": "A Byzantine lamp ring from the 500s. Glass oil lamps sat in the holes.",
+   "date": "500s",
+   "author": "Metropolitan Museum of Art",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Polycandelon_MET_DT4521.jpg",
+   "file": "chandelier-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 682,
+   "caption": "The great ring-shaped chandelier in Hildesheim Cathedral, Germany.",
+   "date": "about 2003",
+   "author": "bph",
+   "licence": "Free to use with credit",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Hildesheim_Dom_Radleuchter.jpg",
+   "file": "chandelier-3.webp"
+  }
+ ],
+ "silhouette": [
+  {
+   "w": 632,
+   "h": 1000,
+   "caption": "A silhouette thought to show the writer Jane Austen.",
+   "date": "about 1810",
+   "author": "Attributed to Mrs. Collins",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:JaneAustenSilhouette.png",
+   "file": "silhouette.webp"
+  },
+  {
+   "w": 818,
+   "h": 1000,
+   "caption": "A man tracing a sitter's shadow by candlelight.",
+   "date": "",
+   "author": "Johann Rudolph Schellenberg; Wellcome Collection",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:A_man_drawing_the_silhouette_of_a_seated_woman_on_translucen_Wellcome_V0049670.jpg",
+   "file": "silhouette-2.webp"
+  }
+ ],
+ "spoon": [
+  {
+   "w": 960,
+   "h": 821,
+   "caption": "The Ice Age spoon carved from reindeer antler.",
+   "date": "2013",
+   "author": "Didier Descouens",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Cuill%C3%A8re_Fontal%C3%A8s_Pal%C3%A9olithique_MHNT.PRE.2010.0.11.1.jpg",
+   "file": "spoon.webp"
+  },
+  {
+   "w": 960,
+   "h": 429,
+   "caption": "Roman silver spoons from the Hoxne hoard, about 1,600 years old.",
+   "date": "2010",
+   "author": "Mike Peel",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Hoxne_Hoard_20.jpg",
+   "file": "spoon-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A bronze spoon from Shang dynasty China.",
+   "date": "2007",
+   "author": "Gary Todd from Xinzheng, China",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Shang_Bronze_Spoon_%289930355444%29.jpg",
+   "file": "spoon-3.webp"
+  }
+ ],
+ "sari": [
+  {
+   "w": 419,
+   "h": 1000,
+   "caption": "A silk sari from Banaras, India, woven in the 1950s.",
+   "date": "1950s",
+   "author": "Hiart",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sari_from_India%2C_Uttar_Pradesh%2C_Banaras%2C_Honolulu_Museum_of_Art_5375.1.JPG",
+   "file": "sari.webp"
+  },
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "Modern saris on show in a shop in India.",
+   "date": "2018",
+   "author": "Suyash.dwivedi",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sari_on_mannequin_for_demo.jpg",
+   "file": "sari-2.webp"
+  }
+ ],
+ "zipline": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A modern zip line over the rainforest in Costa Rica.",
+   "date": "2005",
+   "author": "Khaufle at English Wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Zip-line_over_rainforest_canopy_4_January_2005%2C_Costa_Rica.jpg",
+   "file": "zipline.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Crossing a gorge by cable near Key Monastery in India.",
+   "date": "2010",
+   "author": "John Hill",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Flying_foxes_across_river_chasm_in_Ladakh.jpg",
+   "file": "zipline-2.webp"
+  }
+ ],
+ "petticoat": [
+  {
+   "w": 806,
+   "h": 1000,
+   "caption": "A Portuguese petticoat of embroidered silk, about 1760.",
+   "date": "about 1760",
+   "author": "Los Angeles County Museum of Art",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Woman%27s_Petticoat_LACMA_M.63.55.3.jpg",
+   "file": "petticoat.webp"
+  },
+  {
+   "w": 960,
+   "h": 952,
+   "caption": "An American petticoat from between 1855 and 1865.",
+   "date": "about 1860",
+   "author": "Metropolitan Museum of Art",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Petticoat_MET_50.10.17_CP4.jpg",
+   "file": "petticoat-2.webp"
+  }
+ ],
+ "pliers": [
+  {
+   "w": 960,
+   "h": 686,
+   "caption": "A blacksmith holding hot metal with a long-handled tool.",
+   "date": "2015",
+   "author": "Wagner Gomes",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ferreiro_ou_metal%C3%BArgico_tradicional.jpg",
+   "file": "pliers.webp"
+  },
+  {
+   "w": 960,
+   "h": 480,
+   "caption": "Modern pliers.",
+   "date": "2010",
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Tool-pliers.jpg",
+   "file": "pliers-2.webp"
+  }
+ ],
+ "fishhook": [
+  {
+   "w": 556,
+   "h": 1000,
+   "caption": "A drawing of a Stone Age hook of bone, found in Skåne, Sweden.",
+   "date": "1917",
+   "author": "Nordisk familjebok, 1917",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Metkrok_av_ben_fr%C3%A5n_sten%C3%A5ldern%2C_funnen_i_Sk%C3%A5ne.flip.jpg",
+   "file": "fishhook.webp"
+  },
+  {
+   "w": 630,
+   "h": 1000,
+   "caption": "A Māori fish hook of bone, from the 1800s.",
+   "date": "2011",
+   "author": "Vassil",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:MAP_Expo_Maori_Hame%C3%A7on_13012012_4.jpg",
+   "file": "fishhook-2.webp"
+  },
+  {
+   "w": 882,
+   "h": 1000,
+   "caption": "Modern steel fish hooks.",
+   "date": "2007",
+   "author": "Mike Cline",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Fish_hooks.jpg",
+   "file": "fishhook-3.webp"
+  }
+ ],
+ "goldenhind": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A full-size copy of the Golden Hind in London.",
+   "date": "2007",
+   "author": "Jose L. Marin",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Francis-drake-galleon-southwark-london-uk.jpg",
+   "file": "goldenhind.webp"
+  },
+  {
+   "w": 960,
+   "h": 721,
+   "caption": "Another full-size copy, in Brixham harbour.",
+   "date": "2003",
+   "author": "Arpingstone",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Brixham.hind.750pix.jpg",
+   "file": "goldenhind-2.webp"
+  }
+ ],
+ "bluenose": [
+  {
+   "w": 960,
+   "h": 666,
+   "caption": "Bluenose under full sail in 1921.",
+   "date": "1921",
+   "author": "Wallace R. MacAskill",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Bluenose_sailing_1921.jpg",
+   "file": "bluenose.webp"
+  },
+  {
+   "w": 960,
+   "h": 692,
+   "caption": "Bluenose on a Canadian stamp of 1928.",
+   "date": "1928",
+   "author": "Canada Post Office",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Canada_bluenose_1928_issue-50c.jpg",
+   "file": "bluenose-2.webp"
+  }
+ ],
+ "sandcasting": [
+  {
+   "w": 960,
+   "h": 571,
+   "caption": "Parts cast in sand, in bronze on the left and aluminium on the right.",
+   "date": "2005",
+   "author": "Glenn McKechnie",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:SandMoldBronzeAluminium.jpg",
+   "file": "sandcasting.webp"
+  },
+  {
+   "w": 960,
+   "h": 648,
+   "caption": "The two halves of the sand mould that made parts like these.",
+   "date": "2005",
+   "author": "Glenn McKechnie",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:SandMoldCopeDragCores.jpg",
+   "file": "sandcasting-2.webp"
+  }
+ ],
+ "hottub": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A modern hot tub at a trade fair in Brno, Czech Republic.",
+   "date": "2011",
+   "author": "Pavel Ševela",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Building_Fairs_Brno_2011_%28170%29.jpg",
+   "file": "hottub.webp"
+  }
+ ],
+ "bustle": [
+  {
+   "w": 747,
+   "h": 1000,
+   "caption": "An English bustle of about 1885, made of cotton and steel.",
+   "date": "about 1885",
+   "author": "Los Angeles County Museum of Art",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Bustle_c._1885.jpg",
+   "file": "bustle.webp"
+  },
+  {
+   "w": 960,
+   "h": 825,
+   "caption": "English bustles from between 1875 and 1885.",
+   "date": "about 1880",
+   "author": "Marshall Astor",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:English_bustles_1875-1885_LACMA.jpg",
+   "file": "bustle-2.webp"
+  }
+ ],
+ "tambourine": [
+  {
+   "w": 960,
+   "h": 765,
+   "caption": "A pandeiro, a tambourine played in Brazil.",
+   "date": "2007",
+   "author": "Frenciscobcn",
+   "licence": "CC BY-SA 1.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Pandeiro_new_30-09-07.jpg",
+   "file": "tambourine.webp"
+  },
+  {
+   "w": 900,
+   "h": 1000,
+   "caption": "A woman with a mirror and a tambourine on a Greek vase of about 320 BC.",
+   "date": "about 320 BC",
+   "author": "Marie-Lan Nguyen",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Woman_mirror_tambourine_MBA_Lyon_L631.jpg",
+   "file": "tambourine-2.webp"
+  }
+ ],
+ "brass": [
+  {
+   "w": 960,
+   "h": 978,
+   "caption": "A Persian astrolabe of brass from the 1650s.",
+   "date": "1650s",
+   "author": "Metropolitan Museum of Art",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Planispheric_Astrolabe_MET_DP105325.jpg",
+   "file": "brass.webp"
+  },
+  {
+   "w": 651,
+   "h": 1000,
+   "caption": "Brass trumpets and a flugelhorn.",
+   "date": "2006",
+   "author": "Miskatonic",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Trumpets02262006.jpg",
+   "file": "brass-2.webp"
+  },
+  {
+   "w": 610,
+   "h": 1000,
+   "caption": "A brass jug from Iran, made in the 600s.",
+   "date": "600s",
+   "author": "Walters Art Museum",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Iranian_-_Ewer_-_Walters_54457_-_Profile.jpg",
+   "file": "brass-3.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,
