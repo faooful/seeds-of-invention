@@ -59181,6 +59181,412 @@ window.PHOTOS={
 "file": "motioncapture.webp"
 }
 ],
+"electrictoothbrush": [
+{
+"w": 960,
+"h": 498,
+"caption": "A Motodent electric toothbrush in a museum.",
+"date": "2019",
+"author": "Gazebo",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Motodent-electric-toothbrush.jpg",
+"file": "electrictoothbrush.webp"
+}
+],
+"shavingbrush": [
+{
+"w": 700,
+"h": 1000,
+"caption": "A shaving brush.",
+"date": "3 September 2010",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Shaving-Brush.jpg",
+"file": "shavingbrush.webp"
+}
+],
+"shavingcream": [
+{
+"w": 663,
+"h": 1000,
+"caption": "Shaving cream put on with a brush.",
+"date": "5 May 2010",
+"author": "Ryan Hyde",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Shaving_cream.jpg",
+"file": "shavingcream.webp"
+}
+],
+"babybottle": [
+{
+"w": 750,
+"h": 1000,
+"caption": "An early medieval feeding bottle found at Barton upon Humber, England.",
+"date": "3 March 2022",
+"author": "Lajmmoore",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Infant_feeding_bottle%2C_Castledyke_Cemetery.jpg",
+"file": "babybottle.webp"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "An animal-shaped drinking pot for a baby, about 3,000 years old, from Bavaria.",
+"date": "7 June 2013",
+"author": "Photographed by User:Bullenwächter",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sauggef%C3%A4%C3%9F_Regensburg-Harting.jpg",
+"file": "babybottle-2.webp"
+}
+],
+"sanitarynapkin": [
+{
+"w": 960,
+"h": 649,
+"caption": "A washable cloth pad.",
+"date": "20 April 2006",
+"author": "English Wikipedia user: en:User:Sonjaaa",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Clothpad.jpg",
+"file": "sanitarynapkin.webp"
+}
+],
+"babycarriage": [
+{
+"w": 960,
+"h": 720,
+"caption": "An old pram.",
+"date": "1 August 2007",
+"author": "Jason7825 at en.wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Baby_pram.jpg",
+"file": "babycarriage.webp"
+},
+{
+"w": 960,
+"h": 796,
+"caption": "An advert for children's carriages in Boston.",
+"date": "1868",
+"author": "Boston Directory",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Kimball_BostonDirectory_1868.png",
+"file": "babycarriage-2.webp"
+}
+],
+"pacifier": [
+{
+"w": 383,
+"h": 1000,
+"caption": "Christian Meinecke's \"baby comforter\", from the patent.",
+"date": "1900",
+"author": "Christian W. Meinecke (US patent drawing)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Baby_Comforter_1900.jpg",
+"file": "pacifier.webp"
+}
+],
+"treadmill": [
+{
+"w": 960,
+"h": 656,
+"caption": "The astronaut T. J. Creamer running on the space station, held down by straps.",
+"date": "8 January 2010",
+"author": "w:NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:T.J._Creamer_ISS022-E-020918_%288_Jan._2010%29.jpg",
+"file": "treadmill.webp"
+}
+],
+"exoskeleton": [
+{
+"w": 606,
+"h": 1000,
+"caption": "A drawing of General Electric's Hardiman, a powered suit.",
+"date": "31 August 1971",
+"author": "Fick, Bruce R. ; Makinson, John B. GENERAL ELECTRIC CO SCHENECTADY NY SPECIALTY MATERIALS HANDLING PRODUCTS OPERATION",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Hardiman_I.png",
+"file": "exoskeleton.webp"
+}
+],
+"spinningtop": [
+{
+"w": 960,
+"h": 641,
+"caption": "A Roman wooden top found in Egypt, 1st to 3rd century.",
+"date": "1 February 2014",
+"author": "G.dallorto",
+"licence": "Free to use with credit",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:2447_-_Museo_archeologico_di_Milano_-_Trottola%2C_da_Tebtynis%2C_sec._I-III_d.C._-_Foto_Giovanni_Dall%27Orto%2C_1_feb_2014.jpg",
+"file": "spinningtop.webp"
+}
+],
+"backgammon": [
+{
+"w": 960,
+"h": 625,
+"caption": "A modern backgammon set.",
+"date": "6 March 2013",
+"author": "Ptkfgs",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Backgammon_lg.png",
+"file": "backgammon.webp"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "A stone board for a Roman game much like backgammon, at Aphrodisias, Turkey.",
+"date": "24 June 2012",
+"author": "wneuheisel",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Roman_Game_of_12_Lines_Board_-_Aphrodisias.jpg",
+"file": "backgammon-2.webp"
+}
+],
+"mahjong": [
+{
+"w": 960,
+"h": 651,
+"caption": "A full set of mahjong tiles.",
+"date": "3 November 2025",
+"author": "Hlfxcuc",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mahjong_Tiles.jpg",
+"file": "mahjong.webp"
+}
+],
+"tarot": [
+{
+"w": 960,
+"h": 606,
+"caption": "Cards from the Visconti-Sforza tarot, painted by Bonifacio Bembo.",
+"date": "Mid-15th century",
+"author": "Bonifacio Bembo (original)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Viscontisforzatarot.jpg",
+"file": "tarot.webp"
+},
+{
+"w": 960,
+"h": 613,
+"caption": "Cards from an animal tarot pack first designed in Bavaria in the late 18th century.",
+"date": "1 August 2021",
+"author": "Bermicourt",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tiertarock_-_the_Trull_-_IMG_7832.jpg",
+"file": "tarot-2.webp"
+}
+],
+"risk": [
+{
+"w": 960,
+"h": 586,
+"caption": "A game of Risk at a street café in Amsterdam.",
+"date": "September 2008",
+"author": "Jorge Royan",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Amsterdam_-_Risk_players_-_1136_%28cropped%29.jpg",
+"file": "risk.webp"
+}
+],
+"uno": [
+{
+"w": 960,
+"h": 627,
+"caption": "Uno cards and their box.",
+"date": "30 June 2005",
+"author": "en:User:Cburnett",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Uno.jpg",
+"file": "uno.webp"
+}
+],
+"dungeonsdragons": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Dungeons & Dragons game in progress.",
+"date": "8 August 2003",
+"author": "Philip Mitchell",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:D%26D_Game_1.jpg",
+"file": "dungeonsdragons.webp"
+},
+{
+"w": 960,
+"h": 771,
+"caption": "Dice with 4 to 20 sides, used in the game.",
+"date": "16 February 2022",
+"author": "Turn2538",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Dungeons_%26_Dragons_Dice.jpg",
+"file": "dungeonsdragons-2.webp"
+}
+],
+"magicthegathering": [
+{
+"w": 960,
+"h": 494,
+"caption": "Players at a Magic tournament in Rostock, Germany.",
+"date": "6 November 2004",
+"author": "Sebastian Rittau",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Magic_Players.jpg",
+"file": "magicthegathering.webp"
+}
+],
+"catan": [
+{
+"w": 960,
+"h": 540,
+"caption": "A game of Catan.",
+"date": "15 February 2019",
+"author": "Yonghokim",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:A_game_of_Settlers_of_Catan.jpg",
+"file": "catan.webp"
+}
+],
+"battleship": [
+{
+"w": 960,
+"h": 863,
+"caption": "A plastic board game version of Battleship.",
+"date": "30 December 2011",
+"author": "This image is a work by Pavel Ševela (sevela.p). When reusing, please credit me as: Pavel Ševela / Wikimedia Commons . I would appreciate being notified if you use my work outside Wikimedia. Do not copy this image illegally by ignoring the terms of the license below, as it is not in the public domain. If you would like special permission to use, license, or purchase the image please contact me to negotiate terms. More of my work can be found in my personal gallery .",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hra_n%C3%A1mo%C5%99n%C3%AD_bitva_%281%29.jpg",
+"file": "battleship.webp"
+}
+],
+"azimuththruster": [
+{
+"w": 960,
+"h": 787,
+"caption": "A thruster that can turn in any direction, under a ship in dry dock.",
+"date": "12 July 2004",
+"author": "Siemens AG",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Siemens_Schottel_Propulsor.jpg",
+"file": "azimuththruster.webp"
+}
+],
+"bulbousbow": [
+{
+"w": 960,
+"h": 720,
+"caption": "The bulbous bow of the cruise ship Zaandam in dry dock.",
+"date": "7 July 2006",
+"author": "S*anner 06n2ey at en.wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Passenger_ship_Zaandam_in_drydock.jpg",
+"file": "bulbousbow.webp"
+}
+],
+"inflatableboat": [
+{
+"w": 891,
+"h": 1000,
+"caption": "Peter Halkett's inflatable boat for two.",
+"date": "About 1845",
+"author": "John Halkett, father of Peter Halkett",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Halkett_Boat.jpg",
+"file": "inflatableboat.webp"
+}
+],
+"kortnozzle": [
+{
+"w": 960,
+"h": 499,
+"caption": "The towboat Dolphin I in dry dock in Louisiana.",
+"date": "2008",
+"author": "Joe Schneid, Louisville, Kentucky",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Towboat_Dolphin_I.jpg",
+"file": "kortnozzle.webp"
+}
+],
+"pumpjet": [
+{
+"w": 960,
+"h": 720,
+"caption": "Water jets driving the fast ferry Natchan World in Yokohama, Japan.",
+"date": "7 March 2009",
+"author": "Mytrajectory22",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pump-jet_on_NatchanWorld_02.JPG",
+"file": "pumpjet.webp"
+}
+],
+"rigidinflatableboa": [
+{
+"w": 960,
+"h": 640,
+"caption": "A rigid inflatable lifeboat at Falmouth, England.",
+"date": "26 August 2006",
+"author": "Dyvroeth at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Falmouth_irb_02.jpg",
+"file": "rigidinflatableboa.webp"
+}
+],
+"voithschneiderprop": [
+{
+"w": 951,
+"h": 1000,
+"caption": "A Voith Schneider propeller. The blades hang under the ship and spin round together.",
+"date": "28 October 2007",
+"author": "Voith AG, Heidenheim, Germany",
+"licence": "Free to use with credit",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:VSPreal.jpg",
+"file": "voithschneiderprop.webp"
+}
+],
+"tricyclex": [
+{
+"w": 817,
+"h": 1000,
+"caption": "A modern upright tricycle.",
+"date": "Date unknown",
+"author": "TRIKER",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:TAYLORTRIKE.jpg",
+"file": "tricyclex.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,

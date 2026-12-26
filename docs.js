@@ -38794,6 +38794,158 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"electrictoothbrush": [
+[
+"Wikidata record Q979744",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q979744",
+"Wikidata"
+]
+],
+"shavingbrush": [
+[
+"Wikidata record Q199990",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q199990",
+"Wikidata"
+]
+],
+"shavingcream": [
+[
+"Wikidata record Q413152",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q413152",
+"Wikidata"
+]
+],
+"babybottle": [
+[
+"Wikidata record Q797906",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q797906",
+"Wikidata"
+]
+],
+"sanitarynapkin": [
+[
+"Wikidata record Q235693",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q235693",
+"Wikidata"
+]
+],
+"babycarriage": [
+[
+"Wikidata record Q55304203",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q55304203",
+"Wikidata"
+]
+],
+"pacifier": [
+[
+"Wikidata record Q152596",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q152596",
+"Wikidata"
+]
+],
+"treadmill": [
+[
+"Wikidata record Q839144",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q839144",
+"Wikidata"
+]
+],
+"exoskeleton": [
+[
+"Wikidata record Q938523",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q938523",
+"Wikidata"
+]
+],
+"spinningtop": [
+[
+"Wikidata record Q23856",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q23856",
+"Wikidata"
+]
+],
+"backgammon": [
+[
+"Wikidata record Q11411",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11411",
+"Wikidata"
+]
+],
+"mahjong": [
+[
+"Wikidata record Q12263",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12263",
+"Wikidata"
+]
+],
+"tarot": [
+[
+"Wikidata record Q583269",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q583269",
+"Wikidata"
+]
+],
+"risk": [
+[
+"Wikidata record Q12541",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12541",
+"Wikidata"
+]
+],
+"uno": [
+[
+"Wikidata record Q17267",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q17267",
+"Wikidata"
+]
+],
+"dungeonsdragons": [
+[
+"Wikidata record Q1375",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1375",
+"Wikidata"
+]
+],
+"magicthegathering": [
+[
+"Wikidata record Q207302",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q207302",
+"Wikidata"
+]
+],
+"catan": [
+[
+"Wikidata record Q17271",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q17271",
+"Wikidata"
+]
+],
+"battleship": [
+[
+"Wikidata record Q953491",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q953491",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
