@@ -56710,6 +56710,704 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"neonx": [
+[
+"Wikidata record Q654",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q654",
+"Wikidata"
+]
+],
+"kryptonx": [
+[
+"Wikidata record Q888",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q888",
+"Wikidata"
+]
+],
+"polonium": [
+[
+"Wikidata record Q979",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q979",
+"Wikidata"
+]
+],
+"technetium": [
+[
+"Wikidata record Q1054",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1054",
+"Wikidata"
+]
+],
+"boronx": [
+[
+"Wikidata record Q618",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q618",
+"Wikidata"
+]
+],
+"europium": [
+[
+"Wikidata record Q1396",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1396",
+"Wikidata"
+]
+],
+"hourx": [
+[
+"Wikidata record Q25235",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q25235",
+"Wikidata"
+]
+],
+"minutex": [
+[
+"Wikidata record Q7727",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7727",
+"Wikidata"
+]
+],
+"inchx": [
+[
+"Wikidata record Q218593",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q218593",
+"Wikidata"
+]
+],
+"yardx": [
+[
+"Wikidata record Q482798",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q482798",
+"Wikidata"
+]
+],
+"poundx": [
+[
+"Wikidata record Q100995",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q100995",
+"Wikidata"
+]
+],
+"literx": [
+[
+"Wikidata record Q11582",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11582",
+"Wikidata"
+]
+],
+"kilogramx": [
+[
+"Wikidata record Q11570",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11570",
+"Wikidata"
+]
+],
+"hectare": [
+[
+"Wikidata record Q35852",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q35852",
+"Wikidata"
+]
+],
+"lightyear": [
+[
+"Wikidata record Q531",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q531",
+"Wikidata"
+]
+],
+"parsec": [
+[
+"Wikidata record Q12129",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12129",
+"Wikidata"
+]
+],
+"faradx": [
+[
+"Wikidata record Q131255",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q131255",
+"Wikidata"
+]
+],
+"coulombx": [
+[
+"Wikidata record Q25406",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q25406",
+"Wikidata"
+]
+],
+"teslaunit": [
+[
+"Wikidata record Q163343",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q163343",
+"Wikidata"
+]
+],
+"curieunit": [
+[
+"Wikidata record Q229354",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q229354",
+"Wikidata"
+]
+],
+"candelax": [
+[
+"Wikidata record Q83216",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q83216",
+"Wikidata"
+]
+],
+"caratx": [
+[
+"Wikidata record Q261247",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q261247",
+"Wikidata"
+]
+],
+"baudx": [
+[
+"Wikidata record Q192027",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q192027",
+"Wikidata"
+]
+],
+"octanerating": [
+[
+"Wikidata record Q193423",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q193423",
+"Wikidata"
+]
+],
+"gravityx": [
+[
+"Wikidata record Q134465",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q134465",
+"Wikidata"
+]
+],
+"relativitys": [
+[
+"Wikidata record Q11455",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11455",
+"Wikidata"
+]
+],
+"relativityg": [
+[
+"Wikidata record Q11452",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11452",
+"Wikidata"
+]
+],
+"quantumm": [
+[
+"Wikidata record Q944",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q944",
+"Wikidata"
+]
+],
+"evolutionx": [
+[
+"Wikidata record Q1063",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1063",
+"Wikidata"
+]
+],
+"natselect": [
+[
+"Wikidata record Q20124",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q20124",
+"Wikidata"
+]
+],
+"celltheory": [
+[
+"Wikidata record Q177935",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q177935",
+"Wikidata"
+]
+],
+"atomictheory": [
+[
+"Wikidata record Q210553",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q210553",
+"Wikidata"
+]
+],
+"bigbang": [
+[
+"Wikidata record Q323",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q323",
+"Wikidata"
+]
+],
+"platetectonics": [
+[
+"Wikidata record Q7950",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7950",
+"Wikidata"
+]
+],
+"thermodyn": [
+[
+"Wikidata record Q177045",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q177045",
+"Wikidata"
+]
+],
+"energyconserv": [
+[
+"Wikidata record Q11382",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11382",
+"Wikidata"
+]
+],
+"ohmslaw": [
+[
+"Wikidata record Q41591",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q41591",
+"Wikidata"
+]
+],
+"boyleslaw": [
+[
+"Wikidata record Q175974",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q175974",
+"Wikidata"
+]
+],
+"snellslaw": [
+[
+"Wikidata record Q208391",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q208391",
+"Wikidata"
+]
+],
+"dopplereffect": [
+[
+"Wikidata record Q76436",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q76436",
+"Wikidata"
+]
+],
+"photoelectric": [
+[
+"Wikidata record Q83213",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q83213",
+"Wikidata"
+]
+],
+"halleffect": [
+[
+"Wikidata record Q10656",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q10656",
+"Wikidata"
+]
+],
+"fouriertrans": [
+[
+"Wikidata record Q6520159",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6520159",
+"Wikidata"
+]
+],
+"maxwelleq": [
+[
+"Wikidata record Q51501",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q51501",
+"Wikidata"
+]
+],
+"archimedesp": [
+[
+"Wikidata record Q181404",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q181404",
+"Wikidata"
+]
+],
+"bernoulli": [
+[
+"Wikidata record Q181328",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q181328",
+"Wikidata"
+]
+],
+"pascalslaw": [
+[
+"Wikidata record Q190760",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q190760",
+"Wikidata"
+]
+],
+"moorelaw": [
+[
+"Wikidata record Q178655",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q178655",
+"Wikidata"
+]
+],
+"mendel": [
+[
+"Wikidata record Q185055",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q185055",
+"Wikidata"
+]
+],
+"mitosis": [
+[
+"Wikidata record Q14763008",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q14763008",
+"Wikidata"
+]
+],
+"photosynth": [
+[
+"Wikidata record Q11982",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11982",
+"Wikidata"
+]
+],
+"enzymex": [
+[
+"Wikidata record Q8047",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q8047",
+"Wikidata"
+]
+],
+"cryptanalysis": [
+[
+"Al-Kindi",
+"Who al-Kindi was and where he worked. Wikipedia",
+"https://en.wikipedia.org/wiki/Al-Kindi",
+"Wikipedia"
+],
+[
+"Wikidata record Q897511",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q897511",
+"Wikidata"
+]
+],
+"floatingpoint": [
+[
+"Wikidata record Q117879",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q117879",
+"Wikidata"
+]
+],
+"hashfunction": [
+[
+"Hans Peter Luhn",
+"Who Luhn was and his work at IBM. Wikipedia",
+"https://en.wikipedia.org/wiki/Hans_Peter_Luhn",
+"Wikipedia"
+],
+[
+"Wikidata record Q183427",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q183427",
+"Wikidata"
+]
+],
+"binarysearch": [
+[
+"Wikidata record Q243754",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q243754",
+"Wikidata"
+]
+],
+"quicksort": [
+[
+"Wikidata record Q486598",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q486598",
+"Wikidata"
+]
+],
+"dijkstra": [
+[
+"Wikidata record Q8548",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q8548",
+"Wikidata"
+]
+],
+"linkedlist": [
+[
+"Wikidata record Q7003418",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7003418",
+"Wikidata"
+]
+],
+"stackcs": [
+[
+"Wikidata record Q177929",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q177929",
+"Wikidata"
+]
+],
+"fftx": [
+[
+"John Tukey",
+"Who Tukey was. Wikipedia",
+"https://en.wikipedia.org/wiki/John_Tukey",
+"Wikipedia"
+],
+[
+"Wikidata record Q623950",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q623950",
+"Wikidata"
+]
+],
+"kalman": [
+[
+"Wikidata record Q846780",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q846780",
+"Wikidata"
+]
+],
+"montecarlo": [
+[
+"Wikidata record Q232207",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q232207",
+"Wikidata"
+]
+],
+"hammingcode": [
+[
+"Wikidata record Q853922",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q853922",
+"Wikidata"
+]
+],
+"paritybit": [
+[
+"Wikidata record Q625502",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q625502",
+"Wikidata"
+]
+],
+"sterling": [
+[
+"Wikidata record Q31576",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q31576",
+"Wikidata"
+]
+],
+"babbitt": [
+[
+"Wikidata record Q862484",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q862484",
+"Wikidata"
+]
+],
+"ultramarine": [
+[
+"Wikidata record Q219660",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q219660",
+"Wikidata"
+]
+],
+"vermilion": [
+[
+"Wikidata record Q737438",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q737438",
+"Wikidata"
+]
+],
+"leadwhite": [
+[
+"Wikidata record Q656004",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q656004",
+"Wikidata"
+]
+],
+"tyrianpurple": [
+[
+"Wikidata record Q5180360",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5180360",
+"Wikidata"
+]
+],
+"woodpulp": [
+[
+"Wikidata record Q672506",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q672506",
+"Wikidata"
+]
+],
+"rubyx": [
+[
+"Wikidata record Q43088",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q43088",
+"Wikidata"
+]
+],
+"gianduja": [
+[
+"Wikidata record Q2270630",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2270630",
+"Wikidata"
+]
+],
+"wroughtiron": [
+[
+"Wikidata record Q860451",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q860451",
+"Wikidata"
+]
+],
+"cupronickel": [
+[
+"Wikidata record Q649090",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q649090",
+"Wikidata"
+]
+],
+"kohl": [
+[
+"Wikidata record Q1342346",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1342346",
+"Wikidata"
+]
+],
+"fertilizer": [
+[
+"Wikidata record Q83323",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q83323",
+"Wikidata"
+]
+],
+"sciencekit": [
+[
+"Wikidata record Q905419",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q905419",
+"Wikidata"
+]
+],
+"porridge": [
+[
+"Wikidata record Q186817",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q186817",
+"Wikidata"
+]
+],
+"tandoor": [
+[
+"Wikidata record Q379831",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q379831",
+"Wikidata"
+]
+],
+"simplex": [
+[
+"Wikidata record Q134164",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q134164",
+"Wikidata"
+]
+],
+"trigx": [
+[
+"Wikidata record Q13647261",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13647261",
+"Wikidata"
+]
+],
+"pnjunction": [
+[
+"Wikidata record Q176300",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q176300",
+"Wikidata"
+]
+],
+"truffle": [
+[
+"Wikidata record Q2690965",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2690965",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

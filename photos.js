@@ -96634,6 +96634,253 @@ window.PHOTOS={
 "file": "catx.webp"
 }
 ],
+"cryptanalysis": [
+{
+"w": 960,
+"h": 963,
+"caption": "The first page of Al-Kindi's book on reading secret messages, the oldest known guide to code breaking.",
+"date": "",
+"author": "Al-Kindi",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Al-kindi-cryptanalysis.png",
+"file": "cryptanalysis.webp"
+}
+],
+"stackcs": [
+{
+"w": 741,
+"h": 1000,
+"caption": "A stack of plates. A computer's stack works the same way: last on, first off.",
+"date": "2018",
+"author": "Foto: Jonn Leffmann",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tallrik_-_Ystad-2018.jpg",
+"file": "stackcs.webp"
+}
+],
+"sterling": [
+{
+"w": 421,
+"h": 1000,
+"caption": "Two forks made of sterling silver.",
+"date": "2005",
+"author": "Image taken by Shoshanah and cropped by Josh Thompson 19:15, 20 May 2007 (UTC)",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:StirlingSilverForks.jpg",
+"file": "sterling.webp"
+}
+],
+"babbitt": [
+{
+"w": 960,
+"h": 668,
+"caption": "Bars of babbitt metal, ready for melting.",
+"date": "2012",
+"author": "WillisPThomas",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pigs_and_Bars_of_Babbitt.jpg",
+"file": "babbitt.webp"
+}
+],
+"vermilion": [
+{
+"w": 960,
+"h": 948,
+"caption": "Vermilion powder.",
+"date": "2014",
+"author": "Kardinal9",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Vermilion_pigment.jpg",
+"file": "vermilion.webp"
+}
+],
+"leadwhite": [
+{
+"w": 960,
+"h": 720,
+"caption": "An old tin of white lead paint.",
+"date": "2010",
+"author": "Thester11",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Lead_Paint2.JPG",
+"file": "leadwhite.webp"
+}
+],
+"tyrianpurple": [
+{
+"w": 960,
+"h": 924,
+"caption": "Cloth dyed purple, next to the sea snails that each dye came from.",
+"date": "2018",
+"author": "Photograph: U.Name.Me Derivative work: TeKaBe",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Purple_Purpur_%28retouched%29.jpg",
+"file": "tyrianpurple.webp"
+}
+],
+"woodpulp": [
+{
+"w": 960,
+"h": 403,
+"caption": "Fibres in a paper tissue, seen through a microscope.",
+"date": "2006",
+"author": "No machine-readable author provided. Akroti~commonswiki assumed (based on copyright claims).",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Paperfibersar.jpg",
+"file": "woodpulp.webp"
+}
+],
+"ultramarine": [
+{
+"w": 960,
+"h": 720,
+"caption": "Man-made ultramarine powder.",
+"date": "2004",
+"author": "Palladian",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ultramarinepigment.jpg",
+"file": "ultramarine.webp"
+}
+],
+"gianduja": [
+{
+"w": 960,
+"h": 517,
+"caption": "Two gianduiotti, the chocolates of Turin.",
+"date": "2009",
+"author": "Clop",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Gianduiotti.jpg",
+"file": "gianduja.webp"
+}
+],
+"wroughtiron": [
+{
+"w": 960,
+"h": 720,
+"caption": "A wrought iron balcony in Paris.",
+"date": "2015",
+"author": "Tangopaso",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Rue_Fabert%2C_38bis_balcony.jpg",
+"file": "wroughtiron.webp"
+}
+],
+"cupronickel": [
+{
+"w": 960,
+"h": 472,
+"caption": "A cupronickel coin of Euthydemus II, from about 185 to 180 BC.",
+"date": "",
+"author": "CNG Coins",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Euthydemos_II_cupro-nickel.jpg",
+"file": "cupronickel.webp"
+}
+],
+"fertilizer": [
+{
+"w": 960,
+"h": 720,
+"caption": "Modern fertilizer. Each colour is a different ingredient.",
+"date": "2025",
+"author": "Wee Hong",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bulk-blend_fertiliser.jpg",
+"file": "fertilizer.webp"
+}
+],
+"sciencekit": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Gilbert chemistry set from the 1940s, in a museum in Washington State.",
+"date": "2008",
+"author": "Joe Mabel",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1940s_Gilbert_chemistry_set_04.jpg",
+"file": "sciencekit.webp"
+}
+],
+"porridge": [
+{
+"w": 960,
+"h": 640,
+"caption": "A bowl of oat porridge with milk.",
+"date": "1994",
+"author": "Renee Comet (Photographer)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Oatmeal_%281%29.jpg",
+"file": "porridge.webp"
+}
+],
+"tandoor": [
+{
+"w": 960,
+"h": 720,
+"caption": "Flatbread baking on the walls of an oven in Yemen.",
+"date": "2006",
+"author": "Franco Pecchio from Milano, Italy",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:200612_Yemen-212_%28354275379%29.jpg",
+"file": "tandoor.webp"
+}
+],
+"trigx": [
+{
+"w": 960,
+"h": 724,
+"caption": "A wooden quadrant for working with angles, from the 1800s.",
+"date": "1840",
+"author": "Khalili Collections",
+"licence": "CC BY-SA 3.0 igo",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+"page": "https://commons.wikimedia.org/wiki/File:Khalili_Collection_Islamic_Art_sci_0040.1_CROP.jpg",
+"file": "trigx.webp"
+}
+],
+"simplex": [
+{
+"w": 960,
+"h": 960,
+"caption": "A drawing of the path that the simplex method takes along the edges of a shape.",
+"date": "2006",
+"author": "User:Sdo",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Simplex-method-3-dimensions.png",
+"file": "simplex.webp"
+}
+],
+"truffle": [
+{
+"w": 960,
+"h": 639,
+"caption": "White truffles from San Miniato in Italy.",
+"date": "2019",
+"author": "Stephencdickson",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:White_truffles_from_San_Miniato.jpg",
+"file": "truffle.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
