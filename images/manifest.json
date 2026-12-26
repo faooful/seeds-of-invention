@@ -63654,6 +63654,1091 @@
    "file": "ziptie-2.webp"
   }
  ],
+ "burette": [
+  {
+   "w": 562,
+   "h": 1000,
+   "caption": "A glass burette with its scale marked down the side.",
+   "date": "2017",
+   "author": "Chanunchida.suthi",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Specification_of_burette.jpg",
+   "file": "burette.webp"
+  },
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "The small plastic tap that controls the flow in a burette.",
+   "date": "2017",
+   "author": "Chanunchida.suthi",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Stopcock_.jpg",
+   "file": "burette-2.webp"
+  }
+ ],
+ "hygrometer": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A later hair hygrometer, made in East Germany.",
+   "date": "2004",
+   "author": "Daniel FR at de.wikipedia.org",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Haar-Hygrometer.jpg",
+   "file": "hygrometer.webp"
+  },
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A hygrometer in its case that uses whalebone in place of hair.",
+   "date": "2005",
+   "author": "Rama",
+   "licence": "CC BY-SA 3.0 fr",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/fr/",
+   "page": "https://commons.wikimedia.org/wiki/File:Whalebone_hygrometer-MHS_1085-P4070321-gradient.jpg",
+   "file": "hygrometer-2.webp"
+  }
+ ],
+ "socketwrench": [
+  {
+   "w": 960,
+   "h": 425,
+   "caption": "A modern ratchet handle with a set of sockets.",
+   "date": "2008",
+   "author": "Kae",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Socket_wrench_and_sockets.JPG",
+   "file": "socketwrench.webp"
+  },
+  {
+   "w": 960,
+   "h": 588,
+   "caption": "Socket wrenches with heads that bend.",
+   "date": "2014",
+   "author": "J.C. Fields ( Talk ) ( Uploads )",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Craftsman_Saltus_wrenches.jpg",
+   "file": "socketwrench-2.webp"
+  }
+ ],
+ "sparkchamber": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A demonstration spark chamber in Amsterdam.",
+   "date": "2016",
+   "author": "Jan1959",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Spark_chamber_demonstration_v2.jpg",
+   "file": "sparkchamber.webp"
+  },
+  {
+   "w": 960,
+   "h": 756,
+   "caption": "Particle tracks from a collision at CERN, seen in a streamer chamber, a close relative.",
+   "date": "1982",
+   "author": "UA5 collaboration, CERN",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:CERN_UA5_-_ppbar_interaction_at_540GeV.jpg",
+   "file": "sparkchamber-2.webp"
+  }
+ ],
+ "babymonitor": [
+  {
+   "w": 897,
+   "h": 1000,
+   "caption": "A modern baby monitor, with one unit for the baby and one for the parent.",
+   "date": "2006",
+   "author": "Joris",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Babymonitor.JPG",
+   "file": "babymonitor.webp"
+  }
+ ],
+ "eggcarton": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A carton of ten eggs, made of pressed paper.",
+   "date": "2010",
+   "author": "Ischa1",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Eierdoosmet10eierengevuld2010.jpg",
+   "file": "eggcarton.webp"
+  },
+  {
+   "w": 960,
+   "h": 746,
+   "caption": "A clear plastic carton for 24 eggs.",
+   "date": "2018",
+   "author": "Rlsheehan",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Plastic_egg_carton.jpg",
+   "file": "eggcarton-2.webp"
+  }
+ ],
+ "fireescape": [
+  {
+   "w": 777,
+   "h": 1000,
+   "caption": "A fire escape on a building in Greenwich Village, New York.",
+   "date": "2016",
+   "author": "Spencer Means on Flickr",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Fire_escape%2C_West_10th_Street%2C_Greenwich_Village%2C_NYC.jpg",
+   "file": "fireescape.webp"
+  },
+  {
+   "w": 681,
+   "h": 1000,
+   "caption": "Drawings from Anna Connelly's fire escape patent.",
+   "date": "1887",
+   "author": "Anna Connelly",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:US368816-drawings-page-1.png",
+   "file": "fireescape-2.webp"
+  }
+ ],
+ "stopsign": [
+  {
+   "w": 926,
+   "h": 1000,
+   "caption": "A stop sign in Australia.",
+   "date": "2008",
+   "author": "Bidgee",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:STOP_sign.jpg",
+   "file": "stopsign.webp"
+  }
+ ],
+ "buoy": [
+  {
+   "w": 496,
+   "h": 1000,
+   "caption": "A lit buoy on the River Elbe in Germany.",
+   "date": "2009",
+   "author": "Astielau",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Lateral_Buoy.jpg",
+   "file": "buoy.webp"
+  },
+  {
+   "w": 791,
+   "h": 1000,
+   "caption": "The Red Buoy, painted by Paul Signac.",
+   "date": "1895",
+   "author": "Paul Signac",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Paul_Signac_La_bouee_rouge.jpg",
+   "file": "buoy-2.webp"
+  }
+ ],
+ "emergencypositioni": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A group of early emergency beacons for ships.",
+   "date": "",
+   "author": "NOAA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Sbeacons.jpg",
+   "file": "emergencypositioni.webp"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "An emergency beacon for aircraft.",
+   "date": "2013",
+   "author": "Mdarcangelo",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Emergency_Locator_Transmitter.jpg",
+   "file": "emergencypositioni-2.webp"
+  }
+ ],
+ "mouthwash": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A capful of mouthwash, a later kind.",
+   "date": "2011",
+   "author": "Erschaffung at German Wikipedia",
+   "licence": "CC BY-SA 3.0 de",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+   "page": "https://commons.wikimedia.org/wiki/File:Fertiges_Mundwasser_dosiert_in_zugeh%C3%B6riger_Verschlusskappe.jpg",
+   "file": "mouthwash.webp"
+  }
+ ],
+ "dentalbraces": [
+  {
+   "w": 960,
+   "h": 402,
+   "caption": "Modern metal braces on both rows of teeth.",
+   "date": "2012",
+   "author": "MAKY.OREL",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Orthobraces_-_dental_braces_lower_upper_jaw.jpg",
+   "file": "dentalbraces.webp"
+  },
+  {
+   "w": 960,
+   "h": 609,
+   "caption": "A set of braces after it was taken off.",
+   "date": "2011",
+   "author": "Sputnikcccp at English Wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Dental_braces.jpg",
+   "file": "dentalbraces-2.webp"
+  }
+ ],
+ "carabiner": [
+  {
+   "w": 960,
+   "h": 999,
+   "caption": "Modern climbing carabiners of several shapes.",
+   "date": "2010",
+   "author": "Zakabog",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Assorted_Biners.jpg",
+   "file": "carabiner.webp"
+  },
+  {
+   "w": 702,
+   "h": 1000,
+   "caption": "Spring hooks on a horse's muzzle, drawn by Martin Löffelholz.",
+   "date": "about 1505",
+   "author": "Martin Löffelholz von Kolberg",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Codex_Loeffelholz_F_38v_-_detail_-_carabiner.png",
+   "file": "carabiner-2.webp"
+  }
+ ],
+ "spokeshave": [
+  {
+   "w": 960,
+   "h": 353,
+   "caption": "Two metal spokeshaves, one flat and one rounded.",
+   "date": "2009",
+   "author": "Simon A. Eugster",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Spokeshaves_standard_and_rounded.jpg",
+   "file": "spokeshave.webp"
+  },
+  {
+   "w": 960,
+   "h": 717,
+   "caption": "A furniture maker shapes a curved piece of wood.",
+   "date": "2018",
+   "author": "Alex081056",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Utilisation_d%27un_wabstringue_-_Mobilier_National.jpg",
+   "file": "spokeshave-2.webp"
+  }
+ ],
+ "wallplug": [
+  {
+   "w": 960,
+   "h": 639,
+   "caption": "Modern plastic wall plugs made by Rawlplug.",
+   "date": "2014",
+   "author": "Rawlplug/Joanna Korzeniewska-Wieczorek",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Wall_plugs_plastic_%28cropped%29.jpg",
+   "file": "wallplug.webp"
+  },
+  {
+   "w": 960,
+   "h": 610,
+   "caption": "Rawlings's drawing of a screw inside a wall plug.",
+   "date": "1911",
+   "author": "en:John Joseph Rawlings",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Wall_plug_drawing_1911_.jpg",
+   "file": "wallplug-2.webp"
+  }
+ ],
+ "mitersaw": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "An electric mitre saw.",
+   "date": "2007",
+   "author": "Ewen Roberts modified by Luigi Chiesa",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mitre_saw_white.jpg",
+   "file": "mitersaw.webp"
+  },
+  {
+   "w": 960,
+   "h": 708,
+   "caption": "A power mitre saw with a piece of wood in place.",
+   "date": "2006",
+   "author": "Lance Fisher",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:MiterSaw.jpg",
+   "file": "mitersaw-2.webp"
+  }
+ ],
+ "revolver": [
+  {
+   "w": 960,
+   "h": 459,
+   "caption": "A Colt Paterson revolver, fifth model.",
+   "date": "2016",
+   "author": "Hmaag",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Colt_Paterson_5th_Model.jpg",
+   "file": "revolver.webp"
+  },
+  {
+   "w": 960,
+   "h": 608,
+   "caption": "A Colt Paterson in its case, with its tools.",
+   "date": "2013",
+   "author": "Hmaag",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Colt_Paterson_Belt_2nd_Model.jpg",
+   "file": "revolver-2.webp"
+  }
+ ],
+ "milkbottle": [
+  {
+   "w": 960,
+   "h": 716,
+   "caption": "Milk bottles from the late 1800s and after.",
+   "date": "2007",
+   "author": "Potomacbase at English Wikipedia",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Milk_Bottles_of_the_Late_19th_century.jpg",
+   "file": "milkbottle.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "American milk bottles from the 1920s to the 1960s.",
+   "date": "",
+   "author": "Bruce C. Cooper (image)",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Abbotts_Glass_Milk_Bottles_1920s-1960s.jpg",
+   "file": "milkbottle-2.webp"
+  }
+ ],
+ "gokart": [
+  {
+   "w": 960,
+   "h": 584,
+   "caption": "Go-karts on an indoor track.",
+   "date": "2008",
+   "author": "Look Sharp!",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:IndoorKartRacing.jpg",
+   "file": "gokart.webp"
+  }
+ ],
+ "turnsignal": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "The back of a coach in Thailand, with rows of signal lights.",
+   "date": "2004",
+   "author": "User:Mattes",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Reisebus.Heck.jpg",
+   "file": "turnsignal.webp"
+  }
+ ],
+ "stenotype": [
+  {
+   "w": 960,
+   "h": 807,
+   "caption": "A shorthand machine by Miles Bartholomew from 1879, a later design.",
+   "date": "2017",
+   "author": "Martin Howard",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Stenograph_1a%2C_Miles_Bartholomew.jpg",
+   "file": "stenotype.webp"
+  },
+  {
+   "w": 960,
+   "h": 637,
+   "caption": "A modern shorthand machine with a screen.",
+   "date": "2012",
+   "author": "© Ra Boe / Wikipedia",
+   "licence": "CC BY-SA 3.0 de",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+   "page": "https://commons.wikimedia.org/wiki/File:Landtagsprojekt_Sachsen-Anhalt_by-RaBoe_2012_043.jpg",
+   "file": "stenotype-2.webp"
+  }
+ ],
+ "teddybear": [
+  {
+   "w": 777,
+   "h": 1000,
+   "caption": "A teddy bear from the early 1900s, at the Smithsonian.",
+   "date": "2012",
+   "author": "Smithsonian Museum of Natural History",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Teddy_bear_early_1900s_-_Smithsonian_Museum_of_Natural_History.jpg",
+   "file": "teddybear.webp"
+  },
+  {
+   "w": 703,
+   "h": 1000,
+   "caption": "A copy of Steiff's first bear with moving arms and legs.",
+   "date": "by 2006",
+   "author": "MatthiasKabel",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Nachbildung_55PB_Steiff_Museum_Giengen.jpg",
+   "file": "teddybear-2.webp"
+  }
+ ],
+ "turntable": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A small turntable for slate wagons in Wales.",
+   "date": "2007",
+   "author": "Dan Crow",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Wagon_turntable.jpg",
+   "file": "turntable.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A railway turntable in Toronto, seen from the CN Tower.",
+   "date": "2012",
+   "author": "bobistraveling",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Rail_turntable_viewed_from_the_CN_Tower.jpg",
+   "file": "turntable-2.webp"
+  }
+ ],
+ "commonrail": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The common rail is the long pipe on this Volvo diesel engine.",
+   "date": "",
+   "author": "Panoha",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Common_rail_D7E.jpg",
+   "file": "commonrail.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A fuel injector from a common rail engine.",
+   "date": "",
+   "author": "Panoha",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bosch_common_rail_injector.JPG",
+   "file": "commonrail-2.webp"
+  }
+ ],
+ "parasailing": [
+  {
+   "w": 960,
+   "h": 389,
+   "caption": "A parasail towed behind a yacht.",
+   "date": "2024",
+   "author": "Helge V. Keitel",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Parasailing_from_a_yacht.jpg",
+   "file": "parasailing.webp"
+  },
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A parasail lifting off from a boat in Connecticut in 1981.",
+   "date": "1981",
+   "author": "Mchouteau",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:ParasailClose.jpg",
+   "file": "parasailing-2.webp"
+  }
+ ],
+ "alarmclock": [
+  {
+   "w": 787,
+   "h": 1000,
+   "caption": "A wind-up alarm clock with two bells on top, a later design.",
+   "date": "2010",
+   "author": "Sun Ladder",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:2010-07-20_Black_windup_alarm_clock_face.jpg",
+   "file": "alarmclock.webp"
+  }
+ ],
+ "cuckooclock": [
+  {
+   "w": 666,
+   "h": 1000,
+   "caption": "A painted cuckoo clock from the Black Forest, a later one.",
+   "date": "",
+   "author": "Deutsches Uhrenmuseum Furtwangen",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Lacquered_shield_cuckoo_clock%2C_ca._1860.jpeg",
+   "file": "cuckooclock.webp"
+  },
+  {
+   "w": 679,
+   "h": 1000,
+   "caption": "A cuckoo clock with wooden wheels from about 1780.",
+   "date": "2011",
+   "author": "Museumsfoto",
+   "licence": "CC BY 3.0 de",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/de/",
+   "page": "https://commons.wikimedia.org/wiki/File:Wildi-Kuckuck.jpg",
+   "file": "cuckooclock-2.webp"
+  }
+ ],
+ "grandfatherclock": [
+  {
+   "w": 332,
+   "h": 1000,
+   "caption": "A tall carved grandfather clock that runs for eight days.",
+   "date": "2015",
+   "author": "AKS.9955",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Longcase_clock.JPG",
+   "file": "grandfatherclock.webp"
+  },
+  {
+   "w": 597,
+   "h": 1000,
+   "caption": "A drawing of the works inside an English grandfather clock.",
+   "date": "1874",
+   "author": "Edmund Beckett (Lord) Grimsthorpe",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Longcase_clock_movement.png",
+   "file": "grandfatherclock-2.webp"
+  }
+ ],
+ "mobilityscooter": [
+  {
+   "w": 960,
+   "h": 698,
+   "caption": "Modern mobility scooters at a zoo in Australia.",
+   "date": "2007",
+   "author": "Phasmatisnox at English Wikipedia",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mobility_scooter_zoo.jpg",
+   "file": "mobilityscooter.webp"
+  }
+ ],
+ "walkingframe": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A modern folding walking frame with two wheels.",
+   "date": "2006",
+   "author": "The original uploader was High Plains Drifter at English Wikipedia .",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Walker._frame.jpg",
+   "file": "walkingframe.webp"
+  }
+ ],
+ "tartan": [
+  {
+   "w": 960,
+   "h": 643,
+   "caption": "Tartan on the loom in Lochcarron, Scotland.",
+   "date": "2007",
+   "author": "Karora",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Tartan_Weaving_in_Lochcarron.jpg",
+   "file": "tartan.webp"
+  }
+ ],
+ "nailclipper": [
+  {
+   "w": 960,
+   "h": 398,
+   "caption": "Three kinds of modern nail clipper.",
+   "date": "2010",
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Nail-clippers-variety.jpg",
+   "file": "nailclipper.webp"
+  }
+ ],
+ "scaffolding": [
+  {
+   "w": 960,
+   "h": 735,
+   "caption": "Scaffolding with the new clamps around Buckingham Palace.",
+   "date": "1913",
+   "author": "Scaffolding Great Britain",
+   "licence": "Free to use",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Buckingham_palace1913.jpg",
+   "file": "scaffolding.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Tokyo Skytree going up behind its scaffolding.",
+   "date": "2009",
+   "author": "Namazu-tron",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Sky_Tree_under_construction_20090510.jpg",
+   "file": "scaffolding-2.webp"
+  }
+ ],
+ "xylophone": [
+  {
+   "w": 960,
+   "h": 596,
+   "caption": "A modern xylophone with its beaters.",
+   "date": "2008",
+   "author": "Roumpf",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Xylophone.jpg",
+   "file": "xylophone.webp"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A large wooden xylophone from Nigeria.",
+   "date": "2023",
+   "author": "AID Project",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ogbongelenge.jpg",
+   "file": "xylophone-2.webp"
+  }
+ ],
+ "marbles": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Glass marbles with coloured swirls.",
+   "date": "2009",
+   "author": "Wendy",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Marble_collector_-_Flickr_-_smkybear.jpg",
+   "file": "marbles.webp"
+  }
+ ],
+ "pretzel": [
+  {
+   "w": 960,
+   "h": 678,
+   "caption": "Sweet and salty pretzels from Germany.",
+   "date": "2010",
+   "author": "Sundar1",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:BrezelnSalz02_%28cropped%29.JPG",
+   "file": "pretzel.webp"
+  },
+  {
+   "w": 594,
+   "h": 1000,
+   "caption": "A royal feast with a pretzel on the table, perhaps the oldest picture of one.",
+   "date": "12th century",
+   "author": "Herrad of Landsberg",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Hortus_Deliciarum_1190.jpg",
+   "file": "pretzel-2.webp"
+  }
+ ],
+ "vasa": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The bow of the Vasa in its museum in Stockholm.",
+   "date": "2009",
+   "author": "JavierKohen",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Vasa_from_the_Bow.jpg",
+   "file": "vasa.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The lower gun deck of the Vasa.",
+   "date": "2009",
+   "author": "Peter Isotalo",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Vasa-lower_gun_deck-2.jpg",
+   "file": "vasa-2.webp"
+  }
+ ],
+ "sts1": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "STS-1 takes off with John Young and Robert Crippen on board.",
+   "date": "April 12, 1981",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Space_Shuttle_Columbia_launching.jpg",
+   "file": "sts1.webp"
+  },
+  {
+   "w": 960,
+   "h": 760,
+   "caption": "The STS-1 crew, John Young and Robert Crippen, with a model of the shuttle.",
+   "date": "1979",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Sts-1_crew.jpg",
+   "file": "sts1-2.webp"
+  }
+ ],
+ "blueprint": [
+  {
+   "w": 960,
+   "h": 426,
+   "caption": "A blueprint of a US Navy warship.",
+   "date": "1944",
+   "author": "U.S. Navy Bureau of Ships",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:John_C._Butler-class_destroyer_escort_outboard_profile%2C_29_September_1944_%2820737474%29.JPG",
+   "file": "blueprint.webp"
+  },
+  {
+   "w": 960,
+   "h": 596,
+   "caption": "A blueprint for a petrol station in Toronto.",
+   "date": "1936",
+   "author": "Joy Oil Co Ltd",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Joy_Oil_gas_station_blueprints.jpg",
+   "file": "blueprint-2.webp"
+  }
+ ],
+ "impactwrench": [
+  {
+   "w": 960,
+   "h": 884,
+   "caption": "An impact wrench driven by compressed air.",
+   "date": "2006",
+   "author": "Bushytails at English Wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Impact_wrench_01.jpg",
+   "file": "impactwrench.webp"
+  },
+  {
+   "w": 960,
+   "h": 713,
+   "caption": "Several air-powered impact wrenches.",
+   "date": "2006",
+   "author": "Bushytails",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Impact_wrenches_02.jpg",
+   "file": "impactwrench-2.webp"
+  }
+ ],
+ "climbingharness": [
+  {
+   "w": 859,
+   "h": 1000,
+   "caption": "A modern climbing harness with leg loops.",
+   "date": "2008",
+   "author": "Savant-fou",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Baudrier.jpg",
+   "file": "climbingharness.webp"
+  }
+ ],
+ "gingerbeer": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Modern ginger beers from several makers.",
+   "date": "2015",
+   "author": "Aatu Dorochenko",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ginger_beer_bottle_assortment.jpg",
+   "file": "gingerbeer.webp"
+  },
+  {
+   "w": 801,
+   "h": 1000,
+   "caption": "An old stoneware ginger beer bottle in the Auckland Museum.",
+   "date": "2020",
+   "author": "Auckland Museum Collections from Auckland, Aotearoa New Zealand",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bottle%2C_ginger_beer_%2851360080511%29_%28cropped%29.jpg",
+   "file": "gingerbeer-2.webp"
+  }
+ ],
+ "corrugatedgalvanise": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A church made of corrugated iron in Kilburn, London.",
+   "date": "2007",
+   "author": "Oxyman",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Corrugated_iron_church_Kilburn.jpg",
+   "file": "corrugatedgalvanise.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A close view of the waves in corrugated iron.",
+   "date": "2007",
+   "author": "Billbeee at English Wikipedia",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Corrugated-galv-iron.JPG",
+   "file": "corrugatedgalvanise-2.webp"
+  }
+ ],
+ "backhoeloader": [
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "A backhoe loader, with a digging arm behind and a wide bucket in front.",
+   "date": "2008",
+   "author": "Shaun Greiner from Creve Coeur, United States of America",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Backhoe_loader_Cat420E_left.jpg",
+   "file": "backhoeloader.webp"
+  },
+  {
+   "w": 960,
+   "h": 515,
+   "caption": "A JCB backhoe loader in India.",
+   "date": "2021",
+   "author": "Arjun Sinh Jadeja",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Jcb.backhoe-loader.jpg",
+   "file": "backhoeloader-2.webp"
+  }
+ ],
+ "pointeshoe": [
+  {
+   "w": 667,
+   "h": 1000,
+   "caption": "Modern pointe shoes, with the dancer on the tips of the toes.",
+   "date": "2008",
+   "author": "Lambtron",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:PointeShoes.jpg",
+   "file": "pointeshoe.webp"
+  }
+ ],
+ "poloshirt": [
+  {
+   "w": 755,
+   "h": 1000,
+   "caption": "A striped Lacoste polo shirt with its small crocodile.",
+   "date": "2006",
+   "author": "Marubatsu",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Tennis-shirt-lacoste.jpg",
+   "file": "poloshirt.webp"
+  }
+ ],
+ "snapfastener": [
+  {
+   "w": 807,
+   "h": 1000,
+   "caption": "Snap fasteners on a piece of leather.",
+   "date": "2009",
+   "author": "Grkauls",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Druckknopf.jpg",
+   "file": "snapfastener.webp"
+  },
+  {
+   "w": 960,
+   "h": 662,
+   "caption": "The four parts of a snap fastener that is riveted on.",
+   "date": "2014",
+   "author": "Nate Wessel",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Rivet_snap_parts.jpg",
+   "file": "snapfastener-2.webp"
+  }
+ ],
+ "suspenders": [
+  {
+   "w": 896,
+   "h": 1000,
+   "caption": "A man in San Francisco wearing white braces.",
+   "date": "2006",
+   "author": "Brett L.",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Man_wearing_suspenders.jpg",
+   "file": "suspenders.webp"
+  }
+ ],
+ "shoelace": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A pair of modern black shoelaces.",
+   "date": "2005",
+   "author": "Jonas Bergsten",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Shoelaces_20050719_001.jpg",
+   "file": "shoelace.webp"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Three kinds of hard tip, made of copper, plastic and brass.",
+   "date": "2008",
+   "author": "Ian W. Fieggen",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Three_Different_Aglets.jpg",
+   "file": "shoelace-2.webp"
+  }
+ ],
+ "earmuffs": [
+  {
+   "w": 667,
+   "h": 1000,
+   "caption": "Modern earmuffs for cold weather.",
+   "date": "2018",
+   "author": "Toglenn",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Cold-Weather_Ear_Muffs_2017.jpg",
+   "file": "earmuffs.webp"
+  }
+ ],
+ "fork": [
+  {
+   "w": 960,
+   "h": 851,
+   "caption": "Forks for different jobs, from a dessert fork to a carving fork.",
+   "date": "",
+   "author": "Mark A. Taff",
+   "licence": "CC BY-SA 3.0 us",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/us/",
+   "page": "https://commons.wikimedia.org/wiki/File:Assorted_forks.jpg",
+   "file": "fork.webp"
+  }
+ ],
+ "mobilecrane": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A truck crane helping to build a bridge in Ljubljana, Slovenia.",
+   "date": "2011",
+   "author": "Petar Milošević",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Truck-mounted_crane_building_a_bridge.jpg",
+   "file": "mobilecrane.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A very large mobile crane that can lift 1,000 tonnes.",
+   "date": "2013",
+   "author": "Integrated.me.services",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mobile_Cranes.jpg",
+   "file": "mobilecrane-2.webp"
+  }
+ ],
+ "concretepump": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Builders guide the hose of a concrete pump.",
+   "date": "",
+   "author": "WTF Formwork",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Concrete_pump_.JPG",
+   "file": "concretepump.webp"
+  },
+  {
+   "w": 960,
+   "h": 650,
+   "caption": "A concrete pump reaches over a wall on a building site in the United States.",
+   "date": "",
+   "author": "Steve Pivnick, U.S. Air Force",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Construction_site_with_concrete_pump_truck.JPG",
+   "file": "concretepump-2.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,

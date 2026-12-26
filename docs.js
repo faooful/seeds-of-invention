@@ -40760,6 +40760,454 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"burette": [
+[
+"Wikidata record Q201554",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q201554",
+"Wikidata"
+]
+],
+"hygrometer": [
+[
+"Wikidata record Q183173",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q183173",
+"Wikidata"
+]
+],
+"socketwrench": [
+[
+"Wikidata record Q947463",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q947463",
+"Wikidata"
+]
+],
+"sparkchamber": [
+[
+"Wikidata record Q1474375",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1474375",
+"Wikidata"
+]
+],
+"babymonitor": [
+[
+"Wikidata record Q797895",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q797895",
+"Wikidata"
+]
+],
+"eggcarton": [
+[
+"Wikidata record Q959287",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q959287",
+"Wikidata"
+]
+],
+"fireescape": [
+[
+"Wikidata record Q1430596",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1430596",
+"Wikidata"
+]
+],
+"stopsign": [
+[
+"Wikidata record Q250429",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q250429",
+"Wikidata"
+]
+],
+"buoy": [
+[
+"Wikidata record Q30026",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q30026",
+"Wikidata"
+]
+],
+"emergencypositioni": [
+[
+"Wikidata record Q420122",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q420122",
+"Wikidata"
+]
+],
+"mouthwash": [
+[
+"Wikidata record Q518968",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q518968",
+"Wikidata"
+]
+],
+"dentalbraces": [
+[
+"Wikidata record Q143977",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q143977",
+"Wikidata"
+]
+],
+"carabiner": [
+[
+"Wikidata record Q588395",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q588395",
+"Wikidata"
+]
+],
+"spokeshave": [
+[
+"Wikidata record Q2304176",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2304176",
+"Wikidata"
+]
+],
+"wallplug": [
+[
+"Wikidata record Q1098256",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1098256",
+"Wikidata"
+]
+],
+"mitersaw": [
+[
+"Wikidata record Q373255",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q373255",
+"Wikidata"
+]
+],
+"revolver": [
+[
+"Wikidata record Q602877",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q602877",
+"Wikidata"
+]
+],
+"milkbottle": [
+[
+"Wikidata record Q2995020",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2995020",
+"Wikidata"
+]
+],
+"gokart": [
+[
+"Wikidata record Q15037754",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q15037754",
+"Wikidata"
+]
+],
+"operation": [
+[
+"Wikidata record Q3033529",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3033529",
+"Wikidata"
+]
+],
+"turnsignal": [
+[
+"Wikidata record Q964912",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q964912",
+"Wikidata"
+]
+],
+"stenotype": [
+[
+"Wikidata record Q1686903",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1686903",
+"Wikidata"
+]
+],
+"teddybear": [
+[
+"Wikidata record Q213477",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q213477",
+"Wikidata"
+]
+],
+"turntable": [
+[
+"Wikidata record Q730493",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q730493",
+"Wikidata"
+]
+],
+"commonrail": [
+[
+"Wikidata record Q747223",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q747223",
+"Wikidata"
+]
+],
+"parasailing": [
+[
+"Wikidata record Q1194872",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1194872",
+"Wikidata"
+]
+],
+"nailclipper": [
+[
+"Wikidata record Q270380",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q270380",
+"Wikidata"
+]
+],
+"scaffolding": [
+[
+"Wikidata record Q233320",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q233320",
+"Wikidata"
+]
+],
+"xylophone": [
+[
+"Wikidata record Q165666",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q165666",
+"Wikidata"
+]
+],
+"fork": [
+[
+"Wikidata record Q81881",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q81881",
+"Wikidata"
+]
+],
+"marbles": [
+[
+"Wikidata record Q200199",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q200199",
+"Wikidata"
+]
+],
+"pretzel": [
+[
+"Wikidata record Q160525",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q160525",
+"Wikidata"
+]
+],
+"vasa": [
+[
+"Wikidata record Q219821",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q219821",
+"Wikidata"
+]
+],
+"sts1": [
+[
+"Wikidata record Q217543",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q217543",
+"Wikidata"
+]
+],
+"blueprint": [
+[
+"Wikidata record Q422321",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q422321",
+"Wikidata"
+]
+],
+"impactwrench": [
+[
+"Wikidata record Q13575304",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13575304",
+"Wikidata"
+]
+],
+"climbingharness": [
+[
+"Wikidata record Q284523",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q284523",
+"Wikidata"
+]
+],
+"cluedo": [
+[
+"Wikidata record Q17245",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q17245",
+"Wikidata"
+]
+],
+"gingerbeer": [
+[
+"Wikidata record Q1448819",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1448819",
+"Wikidata"
+]
+],
+"corrugatedgalvanise": [
+[
+"Wikidata record Q1432769",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1432769",
+"Wikidata"
+]
+],
+"backhoeloader": [
+[
+"Wikidata record Q913743",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q913743",
+"Wikidata"
+]
+],
+"pointeshoe": [
+[
+"Wikidata record Q908570",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q908570",
+"Wikidata"
+]
+],
+"poloshirt": [
+[
+"Wikidata record Q755313",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q755313",
+"Wikidata"
+]
+],
+"snapfastener": [
+[
+"Wikidata record Q2720040",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2720040",
+"Wikidata"
+]
+],
+"suspenders": [
+[
+"Wikidata record Q109742",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q109742",
+"Wikidata"
+]
+],
+"shoelace": [
+[
+"Wikidata record Q559045",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q559045",
+"Wikidata"
+]
+],
+"earmuffs": [
+[
+"Wikidata record Q953631",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q953631",
+"Wikidata"
+]
+],
+"pantyhose": [
+[
+"Wikidata record Q276389",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q276389",
+"Wikidata"
+]
+],
+"mobilecrane": [
+[
+"Wikidata record Q782664",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q782664",
+"Wikidata"
+]
+],
+"concretepump": [
+[
+"Wikidata record Q786115",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q786115",
+"Wikidata"
+]
+],
+"alarmclock": [
+[
+"Wikidata record Q212758",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q212758",
+"Wikidata"
+]
+],
+"cuckooclock": [
+[
+"Wikidata record Q155518",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q155518",
+"Wikidata"
+]
+],
+"grandfatherclock": [
+[
+"Wikidata record Q10781974",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q10781974",
+"Wikidata"
+]
+],
+"mobilityscooter": [
+[
+"Wikidata record Q1051178",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1051178",
+"Wikidata"
+]
+],
+"walkingframe": [
+[
+"Wikidata record Q1444064",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1444064",
+"Wikidata"
+]
+],
+"tartan": [
+[
+"Wikidata record Q216797",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q216797",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
