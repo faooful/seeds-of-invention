@@ -48798,6 +48798,310 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"gintonic": [
+[
+"Wikidata record Q704357",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q704357",
+"Wikidata"
+]
+],
+"daiquiri": [
+[
+"Wikidata record Q917361",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q917361",
+"Wikidata"
+]
+],
+"oldfashioned": [
+[
+"Wikidata record Q497448",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q497448",
+"Wikidata"
+]
+],
+"manhattan": [
+[
+"Wikidata record Q1414032",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1414032",
+"Wikidata"
+]
+],
+"tomcollins": [
+[
+"Wikidata record Q703541",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q703541",
+"Wikidata"
+]
+],
+"singaporesling": [
+[
+"Wikidata record Q703910",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q703910",
+"Wikidata"
+]
+],
+"negroni": [
+[
+"Wikidata record Q1401202",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1401202",
+"Wikidata"
+]
+],
+"aperol": [
+[
+"Wikidata record Q668635",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q668635",
+"Wikidata"
+]
+],
+"moscowmule": [
+[
+"Wikidata record Q1507096",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1507096",
+"Wikidata"
+]
+],
+"pinacolada": [
+[
+"Wikidata record Q745886",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q745886",
+"Wikidata"
+]
+],
+"longisland": [
+[
+"Wikidata record Q1052769",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1052769",
+"Wikidata"
+]
+],
+"cosmopolitan": [
+[
+"Wikidata record Q268057",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q268057",
+"Wikidata"
+]
+],
+"mulledwine": [
+[
+"Wikidata record Q6584",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6584",
+"Wikidata"
+]
+],
+"ricotta": [
+[
+"Wikidata record Q216781",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q216781",
+"Wikidata"
+]
+],
+"brie": [
+[
+"Wikidata record Q193411",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q193411",
+"Wikidata"
+]
+],
+"gorgonzola": [
+[
+"Wikidata record Q209044",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q209044",
+"Wikidata"
+]
+],
+"roquefort": [
+[
+"Wikidata record Q189221",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q189221",
+"Wikidata"
+]
+],
+"edam": [
+[
+"Wikidata record Q597473",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q597473",
+"Wikidata"
+]
+],
+"halloumi": [
+[
+"Wikidata record Q549793",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q549793",
+"Wikidata"
+]
+],
+"gouda": [
+[
+"Wikidata record Q593675",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q593675",
+"Wikidata"
+]
+],
+"stilton": [
+[
+"Wikidata record Q466749",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q466749",
+"Wikidata"
+]
+],
+"camembert": [
+[
+"Wikidata record Q131480",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q131480",
+"Wikidata"
+]
+],
+"boxing": [
+[
+"Wikidata record Q32112",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q32112",
+"Wikidata"
+]
+],
+"tictactoe": [
+[
+"Wikidata record Q210339",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q210339",
+"Wikidata"
+]
+],
+"polo": [
+[
+"Wikidata record Q134211",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q134211",
+"Wikidata"
+]
+],
+"tag": [
+[
+"Wikidata record Q102843",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q102843",
+"Wikidata"
+]
+],
+"slotmachineq": [
+[
+"Wikidata record Q228044",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q228044",
+"Wikidata"
+]
+],
+"bridgeg": [
+[
+"Wikidata record Q188966",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q188966",
+"Wikidata"
+]
+],
+"fencing": [
+[
+"Wikidata record Q12100",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12100",
+"Wikidata"
+]
+],
+"rugby": [
+[
+"Wikidata record Q5378",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5378",
+"Wikidata"
+]
+],
+"snooker": [
+[
+"Wikidata record Q11015",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11015",
+"Wikidata"
+]
+],
+"icehockey": [
+[
+"Wikidata record Q41466",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q41466",
+"Wikidata"
+]
+],
+"waterpolo": [
+[
+"Wikidata record Q7707",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7707",
+"Wikidata"
+]
+],
+"softball": [
+[
+"Wikidata record Q171038",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q171038",
+"Wikidata"
+]
+],
+"grandprix": [
+[
+"Wikidata record Q1089579",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1089579",
+"Wikidata"
+]
+],
+"motocross": [
+[
+"Wikidata record Q215862",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q215862",
+"Wikidata"
+]
+],
+"nascar": [
+[
+"Wikidata record Q233929",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q233929",
+"Wikidata"
+]
+],
+"triathlon": [
+[
+"Wikidata record Q10980",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q10980",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

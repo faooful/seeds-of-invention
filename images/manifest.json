@@ -84972,6 +84972,474 @@
    "file": "bbqsauce.webp"
   }
  ],
+ "gintonic": [
+  {
+   "w": 960,
+   "h": 822,
+   "caption": "A gin and tonic with lime. The gin and tonic water stand behind.",
+   "date": "2009",
+   "author": "NotFromUtrecht",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Gin_and_Tonic_with_ingredients.jpg",
+   "file": "gintonic.webp"
+  }
+ ],
+ "daiquiri": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A daiquiri in a cocktail glass.",
+   "date": "2015",
+   "author": "Will Shenton",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Classic_Daiquiri_in_Cocktail_Glass.jpg",
+   "file": "daiquiri.webp"
+  }
+ ],
+ "oldfashioned": [
+  {
+   "w": 810,
+   "h": 1000,
+   "caption": "A whiskey old fashioned over a ball of ice, with orange peel.",
+   "date": "2013",
+   "author": "Erich Wagner ( www.eventografie.de )",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Whiskey_Old_Fashioned1.jpg",
+   "file": "oldfashioned.webp"
+  }
+ ],
+ "manhattan": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A Manhattan.",
+   "date": "2010",
+   "author": "Babbage",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Manhattan_cocktail.jpg",
+   "file": "manhattan.webp"
+  }
+ ],
+ "tomcollins": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A Tom Collins at a bar in San Francisco.",
+   "date": "2015",
+   "author": "Will Shenton",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Collins.jpg",
+   "file": "tomcollins.webp"
+  }
+ ],
+ "singaporesling": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A Singapore sling at the Long Bar of the Raffles Hotel in Singapore.",
+   "date": "2026",
+   "author": "Paul2520",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Singapore_Sling_and_peanuts_at_the_Raffles_Hotel_Long_Bar_in_Singapore.jpg",
+   "file": "singaporesling.webp"
+  }
+ ],
+ "negroni": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A negroni over ice with a slice of orange.",
+   "date": "2018",
+   "author": "Desdealbert00",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:C%C3%B3ctel_Negroni_Campari.jpg",
+   "file": "negroni.webp"
+  }
+ ],
+ "aperol": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "An Aperol spritz on the deck of a ferry.",
+   "date": "2019",
+   "author": "JIP",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Aperol_Spritz_aboard_Viking_Mariella.jpg",
+   "file": "aperol.webp"
+  }
+ ],
+ "moscowmule": [
+  {
+   "w": 960,
+   "h": 968,
+   "caption": "A Moscow mule in its copper mug.",
+   "date": "2020",
+   "author": "Gordito1869",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Cocktail_Moscow_Mule_im_Kupferbecher_mit_Minze.jpg",
+   "file": "moscowmule.webp"
+  }
+ ],
+ "pinacolada": [
+  {
+   "w": 940,
+   "h": 1000,
+   "caption": "A plaque in Old San Juan. It credits Ramón Portas Mingot with the drink in 1963, one of several rival claims.",
+   "date": "2007",
+   "author": "Alessandro Cai ( OliverZena )",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Pi%C3%B1a_Colada_plate_in_Old_San_Juan%2C_Puerto_Rico.jpg",
+   "file": "pinacolada.webp"
+  }
+ ],
+ "longisland": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A Long Island iced tea at a bar.",
+   "date": "2014",
+   "author": "Eduardo Quagliato from Curitiba, Paraná, Brasil",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Long_Island_Iced_Teas.jpg",
+   "file": "longisland.webp"
+  }
+ ],
+ "cosmopolitan": [
+  {
+   "w": 665,
+   "h": 1000,
+   "caption": "A cosmopolitan in a martini glass.",
+   "date": "2010",
+   "author": "TheCulinaryGeek from Chicago, USA",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Cosmopolitan_%285076906532%29.jpg",
+   "file": "cosmopolitan.webp"
+  }
+ ],
+ "mulledwine": [
+  {
+   "w": 960,
+   "h": 854,
+   "caption": "Mugs of mulled wine at the Christmas market in Osnabrück, Germany.",
+   "date": "2015",
+   "author": "Basotxerri",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Gl%C3%BChwein_Weinnachtsmarkt_OS.JPG",
+   "file": "mulledwine.webp"
+  }
+ ],
+ "ricotta": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Fresh ricotta draining in small baskets.",
+   "date": "2024",
+   "author": "8w9d",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ricotte_fresche.jpg",
+   "file": "ricotta.webp"
+  }
+ ],
+ "brie": [
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "A wedge of Brie de Meaux.",
+   "date": "2014",
+   "author": "Coyau",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Brie_01.jpg",
+   "file": "brie.webp"
+  }
+ ],
+ "gorgonzola": [
+  {
+   "w": 960,
+   "h": 721,
+   "caption": "Gorgonzola cut into pieces.",
+   "date": "2022",
+   "author": "Peachyeung316",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Gongonzola_from_Baci.jpg",
+   "file": "gorgonzola.webp"
+  }
+ ],
+ "roquefort": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A piece of Roquefort with its blue veins.",
+   "date": "2015",
+   "author": "Thesupermat",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Wikicheese_-_Roquefort_-_20150417_-_003.jpg",
+   "file": "roquefort.webp"
+  }
+ ],
+ "edam": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A small Edam in red wax, with a cheese slicer.",
+   "date": "2006",
+   "author": "Yvwv",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:SmallEdamCheese.jpg",
+   "file": "edam.webp"
+  }
+ ],
+ "halloumi": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Grilled slices of halloumi.",
+   "date": "2011",
+   "author": "Hmioannou",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Grilled_Halloumi.jpg",
+   "file": "halloumi.webp"
+  }
+ ],
+ "gouda": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A wedge of aged Gouda.",
+   "date": "2006",
+   "author": "Jon Sullivan",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Aged_Gouda_cheese.jpg",
+   "file": "gouda.webp"
+  }
+ ],
+ "stilton": [
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "A piece of blue Stilton.",
+   "date": "2015",
+   "author": "Coyau",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Blue_Stilton_01.jpg",
+   "file": "stilton.webp"
+  }
+ ],
+ "camembert": [
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "A Camembert from Normandy.",
+   "date": "2015",
+   "author": "Coyau",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Camembert_de_Normandie_%28AOP%29_11.jpg",
+   "file": "camembert.webp"
+  }
+ ],
+ "boxing": [
+  {
+   "w": 960,
+   "h": 637,
+   "caption": "A women's boxing match in Montevideo, Uruguay.",
+   "date": "2008",
+   "author": "Niicolás Celaya",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Boxing_in_Uruguay_-_Palacio_Pe%C3%B1arol.jpg",
+   "file": "boxing.webp"
+  }
+ ],
+ "polo": [
+  {
+   "w": 643,
+   "h": 1000,
+   "caption": "A polo match in a Persian poem about the ball and the mallet, late 1500s.",
+   "date": "late 16th century",
+   "author": "Shah Mahmud Nishapuri",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Polo_game_from_poem_Guy_u_Chawgan.jpg",
+   "file": "polo.webp"
+  }
+ ],
+ "tag": [
+  {
+   "w": 960,
+   "h": 570,
+   "caption": "The winning tug of war team of Queen Mary's Army Auxiliary Corps in the First World War.",
+   "date": "1918",
+   "author": "National Library NZ on The Commons",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Queen_Mary%27s_Auxilary_Army_Corps_tug-o-war%2C_3_August_1918_%28cropped%29.jpg",
+   "file": "tag.webp"
+  }
+ ],
+ "slotmachineq": [
+  {
+   "w": 960,
+   "h": 719,
+   "caption": "An ace and a jack, which make a blackjack.",
+   "date": "2006",
+   "author": "Rickyar",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:BlackJackGame.jpg",
+   "file": "slotmachineq.webp"
+  }
+ ],
+ "bridgeg": [
+  {
+   "w": 614,
+   "h": 1000,
+   "caption": "John Collinson's rules for \"Biritch, or Russian Whist\".",
+   "date": "1886",
+   "author": "John Collinson",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Biritch%2C_or_Russian_Whist_by_John_Collinson_1886.png",
+   "file": "bridgeg.webp"
+  }
+ ],
+ "fencing": [
+  {
+   "w": 960,
+   "h": 803,
+   "caption": "The fencing school at Leiden University, in an engraving of 1610.",
+   "date": "1610",
+   "author": "Jan van 't Woudt (Johannes Woudanus)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:FencingSchoolLeiden1610.jpg",
+   "file": "fencing.webp"
+  }
+ ],
+ "rugby": [
+  {
+   "w": 960,
+   "h": 787,
+   "caption": "The Scotland team that played England in the first international match, in Edinburgh.",
+   "date": "1871",
+   "author": "ER Yerbury (source: [1] )",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Scotland_rugbyteam_1871.jpg",
+   "file": "rugby.webp"
+  }
+ ],
+ "snooker": [
+  {
+   "w": 960,
+   "h": 614,
+   "caption": "A full set of snooker balls.",
+   "date": "2011",
+   "author": "barfisch",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Set_of_Snookerballs.png",
+   "file": "snooker.webp"
+  }
+ ],
+ "icehockey": [
+  {
+   "w": 960,
+   "h": 695,
+   "caption": "Pittsburgh scores against Washington in a professional match.",
+   "date": "2017",
+   "author": "Keith Allison from Hanover, MD, USA",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Pittsburgh_Penguins%2C_Washington_Capitals%2C_Bryan_Rust_%2833744033514%29.jpg",
+   "file": "icehockey.webp"
+  }
+ ],
+ "waterpolo": [
+  {
+   "w": 960,
+   "h": 616,
+   "caption": "A water polo match at the Athens Olympics.",
+   "date": "2004",
+   "author": "Prisonblues at English Wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Waterpolo_man_up.jpg",
+   "file": "waterpolo.webp"
+  }
+ ],
+ "softball": [
+  {
+   "w": 960,
+   "h": 680,
+   "caption": "A Chicago indoor baseball team, in what may be the first photo of a softball.",
+   "date": "about 1897",
+   "author": "Copyright by X.O. Howe, 1897",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Chicago_Softball_Team_in_1897.jpg",
+   "file": "softball.webp"
+  }
+ ],
+ "motocross": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A rider in the air at a world championship race in Portugal.",
+   "date": "2008",
+   "author": "Adriskala",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Mundial_de_motocross.JPG",
+   "file": "motocross.webp"
+  }
+ ],
+ "nascar": [
+  {
+   "w": 960,
+   "h": 616,
+   "caption": "The start of a NASCAR season race.",
+   "date": "2015",
+   "author": "Nascarking",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Green_flag_at_Daytona.JPG",
+   "file": "nascar.webp"
+  }
+ ],
+ "triathlon": [
+  {
+   "w": 960,
+   "h": 721,
+   "caption": "The cycling part of the women's triathlon at the Paris Olympics.",
+   "date": "2024",
+   "author": "Rz98",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Paris2024_-_Triathlon_-_04_-_Cyclisme_Femmes.jpg",
+   "file": "triathlon.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,
