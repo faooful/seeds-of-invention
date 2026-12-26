@@ -63078,6 +63078,412 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"graduatedcylinder": [
+[
+"Louis-Bernard Guyton de Morveau",
+"The life of its inventor. Wikipedia",
+"https://en.wikipedia.org/wiki/Louis-Bernard_Guyton_de_Morveau",
+"Wikipedia"
+],
+[
+"Wikidata record Q213452",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q213452",
+"Wikidata"
+]
+],
+"loafer": [
+[
+"Wikidata record Q1888786",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1888786",
+"Wikidata"
+]
+],
+"limejuice": [
+[
+"Wikidata record Q12324500",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12324500",
+"Wikidata"
+]
+],
+"looper": [
+[
+"Wikidata record Q4043097",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4043097",
+"Wikidata"
+]
+],
+"paperweight": [
+[
+"Wikidata record Q914149",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q914149",
+"Wikidata"
+]
+],
+"ultracent": [
+[
+"Theodor Svedberg",
+"The life of its inventor. Wikipedia",
+"https://en.wikipedia.org/wiki/Theodor_Svedberg",
+"Wikipedia"
+],
+[
+"Wikidata record Q2029259",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2029259",
+"Wikidata"
+]
+],
+"stratego": [
+[
+"Wikidata record Q241538",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q241538",
+"Wikidata"
+]
+],
+"sossoap": [
+[
+"Wikidata record Q7387259",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7387259",
+"Wikidata"
+]
+],
+"rollerreef": [
+[
+"Wikidata record Q475731",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q475731",
+"Wikidata"
+]
+],
+"rimfire": [
+[
+"Wikidata record Q1289462",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1289462",
+"Wikidata"
+]
+],
+"mirv": [
+[
+"Wikidata record Q521297",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q521297",
+"Wikidata"
+]
+],
+"azipod": [
+[
+"Wikidata record Q4034663",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4034663",
+"Wikidata"
+]
+],
+"buffer": [
+[
+"Wikidata record Q937976",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q937976",
+"Wikidata"
+]
+],
+"sunbed": [
+[
+"Wikidata record Q646347",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q646347",
+"Wikidata"
+]
+],
+"unionsuit": [
+[
+"Wikidata record Q110852693",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q110852693",
+"Wikidata"
+]
+],
+"ragdoll": [
+[
+"Wikidata record Q2918349",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2918349",
+"Wikidata"
+]
+],
+"rubberglove": [
+[
+"Wikidata record Q1039512",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1039512",
+"Wikidata"
+]
+],
+"breakfastcereal": [
+[
+"Wikidata record Q768267",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q768267",
+"Wikidata"
+]
+],
+"filmcap": [
+[
+"Wikidata record Q145796",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q145796",
+"Wikidata"
+]
+],
+"singlecoil": [
+[
+"Wikidata record Q1456436",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1456436",
+"Wikidata"
+]
+],
+"timerswitch": [
+[
+"Wikidata record Q7805441",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7805441",
+"Wikidata"
+]
+],
+"riaa": [
+[
+"Wikidata record Q923115",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q923115",
+"Wikidata"
+]
+],
+"tamoxifen": [
+[
+"Wikidata record Q412178",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q412178",
+"Wikidata"
+]
+],
+"brassvalve": [
+[
+"Wikidata record Q117802881",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q117802881",
+"Wikidata"
+]
+],
+"jigger": [
+[
+"Wikidata record Q505913",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q505913",
+"Wikidata"
+]
+],
+"waxedcotton": [
+[
+"Wikidata record Q7975708",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7975708",
+"Wikidata"
+]
+],
+"digitalvideo": [
+[
+"Wikidata record Q173131",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q173131",
+"Wikidata"
+]
+],
+"pushbutton": [
+[
+"Wikidata record Q7261720",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7261720",
+"Wikidata"
+]
+],
+"cobalttherapy": [
+[
+"Wikidata record Q1512385",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1512385",
+"Wikidata"
+]
+],
+"vcs3": [
+[
+"Wikidata record Q514109",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q514109",
+"Wikidata"
+]
+],
+"guidedbus": [
+[
+"Wikidata record Q836547",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q836547",
+"Wikidata"
+]
+],
+"gyrotron": [
+[
+"Wikidata record Q1254606",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1254606",
+"Wikidata"
+]
+],
+"isotype": [
+[
+"Wikidata record Q735209",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q735209",
+"Wikidata"
+]
+],
+"guesswho": [
+[
+"Wikidata record Q2610927",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2610927",
+"Wikidata"
+]
+],
+"isdn": [
+[
+"Wikidata record Q170397",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q170397",
+"Wikidata"
+]
+],
+"diphvac": [
+[
+"Gaston Ramon",
+"The life of its inventor. Wikipedia",
+"https://en.wikipedia.org/wiki/Gaston_Ramon",
+"Wikipedia"
+],
+[
+"Wikidata record Q4007175",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4007175",
+"Wikidata"
+]
+],
+"mond": [
+[
+"Ludwig Mond",
+"The life of its inventor. Wikipedia",
+"https://en.wikipedia.org/wiki/Ludwig_Mond",
+"Wikipedia"
+],
+[
+"Wikidata record Q904171",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q904171",
+"Wikidata"
+]
+],
+"ninetracktape": [
+[
+"Wikidata record Q4032660",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4032660",
+"Wikidata"
+]
+],
+"optimist": [
+[
+"Wikidata record Q661496",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q661496",
+"Wikidata"
+]
+],
+"ort": [
+[
+"Wikidata record Q1381652",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1381652",
+"Wikidata"
+]
+],
+"ovaltine": [
+[
+"Wikidata record Q685005",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q685005",
+"Wikidata"
+]
+],
+"raildetector": [
+[
+"Wikidata record Q5251114",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5251114",
+"Wikidata"
+]
+],
+"qualityc": [
+[
+"Wikidata record Q1356717",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1356717",
+"Wikidata"
+]
+],
+"milkcrate": [
+[
+"Wikidata record Q2933349",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2933349",
+"Wikidata"
+]
+],
+"twofactorauthentic": [
+[
+"Wikidata record Q7878662",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7878662",
+"Wikidata"
+]
+],
+"zoomapp": [
+[
+"Zoom Communications",
+"The company behind it. Wikipedia",
+"https://en.wikipedia.org/wiki/Zoom_Communications",
+"Wikipedia"
+],
+[
+"Wikidata record Q94979732",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q94979732",
+"Wikidata"
+]
+],
+"scotchbrite": [
+[
+"Wikidata record Q7435496",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7435496",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

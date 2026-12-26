@@ -104681,6 +104681,591 @@ window.PHOTOS={
 "file": "detachcollar.webp"
 }
 ],
+"graduatedcylinder": [
+{
+"w": 795,
+"h": 1000,
+"caption": "Measuring cylinders that hold from 10 to 100 millilitres.",
+"date": "2016",
+"author": "Praphai Donphaimueang",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Different_types_of_graduated_cylinder-_10ml%2C_25ml%2C_50ml_and_100_ml_graduated_cylinder.jpg",
+"file": "graduatedcylinder.webp"
+}
+],
+"loafer": [
+{
+"w": 869,
+"h": 1000,
+"caption": "A pair of black loafers.",
+"date": "2025",
+"author": "Goodreg3",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Loafers_being_worn.jpg",
+"file": "loafer.webp"
+}
+],
+"limejuice": [
+{
+"w": 366,
+"h": 1000,
+"caption": "A bottle of Rose's Lime Juice.",
+"date": "2009",
+"author": "H005",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Rose%27s_Lime_Juice.JPG",
+"file": "limejuice.webp"
+}
+],
+"looper": [
+{
+"w": 960,
+"h": 462,
+"caption": "A Boss loop pedal, worked with the feet.",
+"date": "2009",
+"author": "Massygo",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Boss_RC-50_Loop_Station.jpg",
+"file": "looper.webp"
+}
+],
+"paperweight": [
+{
+"w": 960,
+"h": 960,
+"caption": "An antique paperweight from Clichy, France, with a green and white swirl.",
+"date": "2019",
+"author": "Lesbeatiques",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Antique_Clichy_Swirl_Paperweight_.jpg",
+"file": "paperweight.webp"
+}
+],
+"ultracent": [
+{
+"w": 847,
+"h": 1000,
+"caption": "A Beckman Coulter ultracentrifuge in a laboratory.",
+"date": "2011",
+"author": "real name: Matylda Sęk pl.wiki: Cygaretka commons: Cygaretka",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Beckman-Coulter_ultracentrifuge_XL-100K_-01.jpg",
+"file": "ultracent.webp"
+}
+],
+"stratego": [
+{
+"w": 960,
+"h": 720,
+"caption": "People playing Stratego at a games fair in Essen, Germany.",
+"date": "2008",
+"author": "Matěj Baťha",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Essen_2008_50016.jpg",
+"file": "stratego.webp"
+}
+],
+"sossoap": [
+{
+"w": 960,
+"h": 833,
+"caption": "An S.O.S pad of steel wool with soap.",
+"date": "2026",
+"author": "Chris Woodrich",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:SOS_brand_steel_wool_with_soap%2C_Canada%2C_2026-03-08.jpg",
+"file": "sossoap.webp"
+}
+],
+"rollerreef": [
+{
+"w": 663,
+"h": 1000,
+"caption": "The drum at the foot of a roller-furling jib.",
+"date": "2011",
+"author": "Robert Neff",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Jib_rollerfurler.jpg",
+"file": "rollerreef.webp"
+}
+],
+"rimfire": [
+{
+"w": 960,
+"h": 485,
+"caption": "A tin of small .22 BB Cap rimfire rounds.",
+"date": "2015",
+"author": "Calvinal",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:.22_BB_with_Container.jpg",
+"file": "rimfire.webp"
+}
+],
+"mirv": [
+{
+"w": 833,
+"h": 1000,
+"caption": "The cluster of warheads from a Peacekeeper missile, on show in a museum.",
+"date": "2016",
+"author": "Wilson44691",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:LGM-118A_Peacekeeper_MIRV.jpg",
+"file": "mirv.webp"
+}
+],
+"azipod": [
+{
+"w": 960,
+"h": 720,
+"caption": "The first Azipod, fitted to a ship in 1990.",
+"date": "2011",
+"author": "Kovako-1",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:First_Azipod.jpg",
+"file": "azipod.webp"
+}
+],
+"buffer": [
+{
+"w": 960,
+"h": 782,
+"caption": "A modern railway buffer cut open to show the inside.",
+"date": "2008",
+"author": "Oxyman",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:OLEO_type_4_railway_buffer_1.jpg",
+"file": "buffer.webp"
+}
+],
+"sunbed": [
+{
+"w": 960,
+"h": 640,
+"caption": "Inside a tanning bed.",
+"date": "2009",
+"author": "TimOve",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tanning_bed%2C_May_2009_%28brightened%29.jpg",
+"file": "sunbed.webp"
+}
+],
+"unionsuit": [
+{
+"w": 541,
+"h": 1000,
+"caption": "A union suit seen from the front.",
+"date": "2008",
+"author": "Socksguy at en.wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Unionsuit_Front.JPG",
+"file": "unionsuit.webp"
+}
+],
+"ragdoll": [
+{
+"w": 960,
+"h": 629,
+"caption": "Hand-made rag dolls.",
+"date": "2006",
+"author": "Anne Norman",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hand_made_dolls.jpg",
+"file": "ragdoll.webp"
+}
+],
+"rubberglove": [
+{
+"w": 960,
+"h": 719,
+"caption": "Rubber gloves being made in Sydney, Australia.",
+"date": "1939",
+"author": "Ray Olson",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Rubber_Glove_1938_SLNSW_FL9613382.jpg",
+"file": "rubberglove.webp"
+}
+],
+"breakfastcereal": [
+{
+"w": 960,
+"h": 963,
+"caption": "A modern cold cereal with milk.",
+"date": "2022",
+"author": "Th78blue",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Golden_Grahams_cereal%2C_with_milk.jpg",
+"file": "breakfastcereal.webp"
+}
+],
+"filmcap": [
+{
+"w": 960,
+"h": 720,
+"caption": "Plastic film capacitors of several shapes.",
+"date": "",
+"author": "Elcap, Jens Both",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Wiki-Folkos-P1090317-1.jpg",
+"file": "filmcap.webp"
+}
+],
+"singlecoil": [
+{
+"w": 619,
+"h": 1000,
+"caption": "George Beauchamp's patent drawing of the guitar with the first good pickup.",
+"date": "1934",
+"author": "George D. Beauchamp",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:RickenbackerFryingpanPatentDiagram.png",
+"file": "singlecoil.webp"
+}
+],
+"timerswitch": [
+{
+"w": 960,
+"h": 720,
+"caption": "A plug-in time switch with a dial for the hours.",
+"date": "2008",
+"author": "KVDP",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Time_switch.JPG",
+"file": "timerswitch.webp"
+}
+],
+"tamoxifen": [
+{
+"w": 960,
+"h": 645,
+"caption": "Tamoxifen tablets sold as Nolvadex.",
+"date": "2010",
+"author": "Editor182",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Nolvadex.jpg",
+"file": "tamoxifen.webp"
+}
+],
+"brassvalve": [
+{
+"w": 960,
+"h": 640,
+"caption": "Valve keys on a brass instrument.",
+"date": "2014",
+"author": "Loadmaster (David R. Tribble) This image was made by Loadmaster (David R. Tribble) . Email the author: David R. Tribble Also see my personal gallery at Google Photos",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Brass-instrument-keys-2759.jpg",
+"file": "brassvalve.webp"
+}
+],
+"jigger": [
+{
+"w": 960,
+"h": 478,
+"caption": "Double jiggers of several shapes.",
+"date": "2015",
+"author": "Jan Lehnen",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bartool14.jpg",
+"file": "jigger.webp"
+}
+],
+"waxedcotton": [
+{
+"w": 960,
+"h": 639,
+"caption": "Water sitting in beads on waxed cotton canvas.",
+"date": "2026",
+"author": "David kss7",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Martexin_Waxed_Canvas_Water_Resistance.jpg",
+"file": "waxedcotton.webp"
+}
+],
+"pushbutton": [
+{
+"w": 960,
+"h": 711,
+"caption": "A push-button telephone made by Western Electric in 1980.",
+"date": "2016",
+"author": "Jonathan Mauer",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:AT%26T_push_button_telephone_western_electric_model_2500_dmg_black.jpg",
+"file": "pushbutton.webp"
+}
+],
+"cobalttherapy": [
+{
+"w": 960,
+"h": 959,
+"caption": "Italy's first cobalt therapy machine, in Borgo Valsugana.",
+"date": "1951",
+"author": "Unknown author",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Eldorado_A.jpeg",
+"file": "cobalttherapy.webp"
+}
+],
+"vcs3": [
+{
+"w": 891,
+"h": 1000,
+"caption": "An EMS VCS 3 synthesiser. The grid of pins joins its parts together.",
+"date": "2008",
+"author": "The Standard Deviant",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:EMS_VCS_3.jpg",
+"file": "vcs3.webp"
+}
+],
+"guidedbus": [
+{
+"w": 960,
+"h": 640,
+"caption": "A bus on the O-Bahn guided busway in Adelaide.",
+"date": "2023",
+"author": "Tomoyn",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Scania_K280UB_O-Bahn_Bus.jpg",
+"file": "guidedbus.webp"
+}
+],
+"gyrotron": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A gyrotron that heats plasma in the Wendelstein 7-X fusion experiment.",
+"date": "2020",
+"author": "I2ho7p",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:W7-X_gyrotron.jpg",
+"file": "gyrotron.webp"
+}
+],
+"isotype": [
+{
+"w": 960,
+"h": 713,
+"caption": "A page from a book by Otto Neurath, on show in London.",
+"date": "1937",
+"author": "Otto Neurath",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Basic_by_Isotype.jpg",
+"file": "isotype.webp"
+}
+],
+"guesswho": [
+{
+"w": 697,
+"h": 1000,
+"caption": "A giant game of Guess Who? at a games fair in Germany.",
+"date": "2008",
+"author": "Matěj Baťha",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Essen08_-_Kdo_jsem.jpg",
+"file": "guesswho.webp"
+}
+],
+"isdn": [
+{
+"w": 960,
+"h": 720,
+"caption": "A British Telecom ISDN box on a hospital wall.",
+"date": "2021",
+"author": "Secretlondon",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:ISDN_box_on_wall_June_21.jpg",
+"file": "isdn.webp"
+}
+],
+"diphvac": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Japanese vaccine against diphtheria and tetanus.",
+"date": "2016",
+"author": "melvil",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:DT-vaccine.jpg",
+"file": "diphvac.webp"
+}
+],
+"mond": [
+{
+"w": 960,
+"h": 640,
+"caption": "Nickel balls made by the Mond process.",
+"date": "2010",
+"author": "René Rausch",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Nickel_kugeln.jpg",
+"file": "mond.webp"
+}
+],
+"ninetracktape": [
+{
+"w": 960,
+"h": 720,
+"caption": "Tape drives of the kind that read nine-track tape.",
+"date": "2008",
+"author": "Erik Pitti from San Diego, CA, USA",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:IBM_System_360_tape_drives.jpg",
+"file": "ninetracktape.webp"
+}
+],
+"optimist": [
+{
+"w": 667,
+"h": 1000,
+"caption": "An Optimist ready to sail in Brighton, South Australia.",
+"date": "2010",
+"author": "Bilby",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Optimist_on_the_beach.jpg",
+"file": "optimist.webp"
+}
+],
+"ort": [
+{
+"w": 960,
+"h": 643,
+"caption": "A cholera patient drinking oral rehydration solution.",
+"date": "1992",
+"author": "Centers for Disease Control and Prevention",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Cholera_rehydration_nurses.jpg",
+"file": "ort.webp"
+}
+],
+"ovaltine": [
+{
+"w": 960,
+"h": 720,
+"caption": "A jar and a cup of Ovomaltine, the Swiss name for Ovaltine.",
+"date": "2007",
+"author": "Leon Brocard",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ovomaltine_Cup.jpg",
+"file": "ovaltine.webp"
+}
+],
+"raildetector": [
+{
+"w": 960,
+"h": 720,
+"caption": "A defect detector beside a North American railway.",
+"date": "2011",
+"author": "Sturmovik",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:CSX-Cumberland-Sub-133-Great-Cacapon-HBD-DED-tk2.jpg",
+"file": "raildetector.webp"
+}
+],
+"qualityc": [
+{
+"w": 960,
+"h": 583,
+"caption": "A control chart for making silicon chips. Dashed lines mark the limits.",
+"date": "2024",
+"author": "DeminJanu",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Example_Control_Chart_-_DSE_Si_Etch.jpg",
+"file": "qualityc.webp"
+}
+],
+"milkcrate": [
+{
+"w": 960,
+"h": 720,
+"caption": "Plastic milk crates.",
+"date": "2008",
+"author": "Collin Anderson from South Bend",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Milk_Crates_%282913156998%29.jpg",
+"file": "milkcrate.webp"
+}
+],
+"twofactorauthentic": [
+{
+"w": 960,
+"h": 720,
+"caption": "An RSA SecurID token, which shows a new code every minute.",
+"date": "",
+"author": "Ocrho",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:SecureID_token_new.JPG",
+"file": "twofactorauthentic.webp"
+}
+],
+"zoomapp": [
+{
+"w": 960,
+"h": 547,
+"caption": "A group meeting on Zoom.",
+"date": "2020",
+"author": "English: Andrew Krizhanovsky Русский: Андрей Крижановский",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Zoom_participants_Bubrikh_readings_2020_conference.png",
+"file": "zoomapp.webp"
+}
+],
+"scotchbrite": [
+{
+"w": 960,
+"h": 640,
+"caption": "The surface of a Scotch-Brite pad, close up.",
+"date": "2016",
+"author": "Matthew Bellemare",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:95_105_Scotch_Brite_%28155385643%29.jpeg",
+"file": "scotchbrite.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
