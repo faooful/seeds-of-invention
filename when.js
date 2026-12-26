@@ -6536,5 +6536,13 @@ window.WHEN={
 "rimless":{"name": "Rimless glasses", "year": 1885, "shown": "1880s", "who": "Not known", "people": [], "precision": "approximate", "source": "https://en.wikipedia.org/wiki/Rimless eyeglasses"},
 "geomag":{"name": "Geomag", "year": 1998, "shown": "May 1998", "who": "Claudio Vicentelli", "people": ["Claudio Vicentelli"], "date": "1998-05", "precision": "month", "event": "Geomag was created", "source": "https://en.wikipedia.org/wiki/Geomag"},
 "modelkit":{"name": "Plastic model kit", "year": 1936, "shown": "End of 1936", "who": "Frog", "people": [], "precision": "approximate", "source": "https://en.wikipedia.org/wiki/Plastic model kit"},
-"sillystring":{"name": "Silly String", "year": 1972, "shown": "1972", "who": "Leonard A. Fish and Robert P. Cox", "people": ["Leonard A. Fish", "Robert P. Cox"], "precision": "year", "source": "https://en.wikipedia.org/wiki/Silly String"}
+"sillystring":{"name": "Silly String", "year": 1972, "shown": "1972", "who": "Leonard A. Fish and Robert P. Cox", "people": ["Leonard A. Fish", "Robert P. Cox"], "precision": "year", "source": "https://en.wikipedia.org/wiki/Silly String"},
+"electrolytic":{"name": "Electrolytic capacitor", "year": 1896, "shown": "1896", "who": "Charles Pollak", "people": ["Charles Pollak"], "precision": "year", "source": "https://en.wikipedia.org/wiki/Electrolytic capacitor"},
+"smd":{"name": "Surface-mount technology", "year": 1960, "shown": "1960", "who": "IBM", "people": [], "precision": "year", "source": "https://en.wikipedia.org/wiki/Surface-mount technology"},
+"tiltshift":{"name": "Shift lens", "year": 1962, "shown": "1962", "who": "Nikon", "people": [], "precision": "year", "source": "https://en.wikipedia.org/wiki/Tilt–shift photography#Perspective-control lenses"},
+"reedrelay":{"name": "Reed relay", "year": 1936, "shown": "1930s", "who": "Bell System", "people": [], "precision": "approximate", "source": "https://en.wikipedia.org/wiki/Reed relay"},
+"stereomic":{"name": "Stereo microscope", "year": 1892, "shown": "1892", "who": "Horatio Saltonstall Greenough", "people": ["Horatio Saltonstall Greenough"], "precision": "year", "source": "https://en.wikipedia.org/wiki/Stereo microscope"},
+"variablecap":{"name": "Variable capacitor", "year": 1893, "shown": "1893", "who": "Dezső Korda", "people": ["Dezső Korda"], "date": "1893-12-13", "precision": "day", "event": "Korda received his German patent", "source": "https://en.wikipedia.org/wiki/Variable capacitor"},
+"coronagraph":{"name": "Coronagraph", "year": 1931, "shown": "1931", "who": "Bernard Lyot", "people": ["Bernard Lyot"], "precision": "year", "source": "https://en.wikipedia.org/wiki/Coronagraph"},
+"schmidtcam":{"name": "Schmidt camera", "year": 1930, "shown": "1930", "who": "Bernhard Schmidt", "people": ["Bernhard Schmidt"], "precision": "year", "source": "https://en.wikipedia.org/wiki/Schmidt camera"}
 };

@@ -62356,6 +62356,70 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"electrolytic": [
+[
+"Wikidata record Q1326992",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1326992",
+"Wikidata"
+]
+],
+"smd": [
+[
+"Wikidata record Q191042",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q191042",
+"Wikidata"
+]
+],
+"tiltshift": [
+[
+"Wikidata record Q14090321",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q14090321",
+"Wikidata"
+]
+],
+"reedrelay": [
+[
+"Wikidata record Q376185",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q376185",
+"Wikidata"
+]
+],
+"stereomic": [
+[
+"Wikidata record Q912094",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q912094",
+"Wikidata"
+]
+],
+"variablecap": [
+[
+"Wikidata record Q1347410",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1347410",
+"Wikidata"
+]
+],
+"coronagraph": [
+[
+"Wikidata record Q835032",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q835032",
+"Wikidata"
+]
+],
+"schmidtcam": [
+[
+"Wikidata record Q891841",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q891841",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

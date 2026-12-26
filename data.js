@@ -6537,7 +6537,15 @@ window.NODES=[
 ["rimless","Rimless glasses",1885,"1880s","Not known","Glasses with no frame around the lenses"],
 ["geomag","Geomag",1998,"May 1998","Claudio Vicentelli","A building toy of magnetic rods and steel balls"],
 ["modelkit","Plastic model kit",1936,"End of 1936","Frog","A small plastic model that you glue together"],
-["sillystring","Silly String",1972,"1972","Leonard A. Fish and Robert P. Cox","Foamy plastic string that squirts from a can"]
+["sillystring","Silly String",1972,"1972","Leonard A. Fish and Robert P. Cox","Foamy plastic string that squirts from a can"],
+["electrolytic","Electrolytic capacitor",1896,"1896","Charles Pollak","A small can that stores a lot of charge on an oxide skin"],
+["smd","Surface-mount technology",1960,"1960","IBM","Tiny parts soldered flat onto a circuit board, with no wires through it"],
+["tiltshift","Shift lens",1962,"1962","Nikon","A lens that slides sideways to keep tall buildings straight"],
+["reedrelay","Reed relay",1936,"1930s","Bell System","A relay whose contacts are sealed in a glass tube"],
+["stereomic","Stereo microscope",1892,"1892","Horatio Saltonstall Greenough","A microscope for both eyes that shows depth"],
+["variablecap","Variable capacitor",1893,"1893","Dezső Korda","A capacitor you turn to tune a radio"],
+["coronagraph","Coronagraph",1931,"1931","Bernard Lyot","A telescope that hides the Sun to show the glow around it"],
+["schmidtcam","Schmidt camera",1930,"1930","Bernhard Schmidt","A telescope that photographs a wide patch of sky at once"]
 ].map(([id,name,year,date,who,line])=>({id,name,year,date,who,line}));
 // from, to, kind, what happened, Wikipedia page checked in Dec 2026
 window.EDGES=[
@@ -17187,7 +17195,20 @@ window.EDGES=[
 ["ndmagnet","geomag","part","Each rod has a neodymium magnet at both ends.","Geomag"],
 ["injection","modelkit","made","The first plastic models were made by injection moulding.","Plastic model kit"],
 ["plastercast","sillystring","need","The inventors wanted a spray-on plaster cast for a broken leg.","Silly String"],
-["aerosol","sillystring","part","The string squirts from an aerosol can.","Silly String"]
+["aerosol","sillystring","part","The string squirts from an aerosol can.","Silly String"],
+["aluminium","electrolytic","made","Pollak used electrodes of aluminium with a skin of oxide.","Electrolytic capacitor"],
+["pcb","smd","grew","The parts are fixed straight onto the surface of a printed circuit board.","Surface-mount technology"],
+["smd","saturn","part","The guidance computer of the Saturn V was built this way.","Surface-mount technology"],
+["slr","tiltshift","need","Nikon made its shift lens for 35 mm single-lens reflex cameras.","Tilt–shift photography#Perspective-control lenses"],
+["relay","reedrelay","grew","A reed relay is a relay that uses reed switches.","Reed relay"],
+["reedswitch","reedrelay","part","An electromagnet works one or more reed switches.","Reed relay"],
+["micro","stereomic","grew","It is a microscope with a separate light path for each eye.","Stereo microscope"],
+["variablecap","tunedcircuit","part","Turning the capacitor changes the frequency of a tuned circuit.","Variable capacitor"],
+["coronagraph","skylab","part","Skylab carried a coronagraph to watch the Sun.","Coronagraph"],
+["coronagraph","soho","part","The SOHO spacecraft used coronagraphs, free from the glare of the sky.","Coronagraph"],
+["reflector","schmidtcam","grew","It is a reflecting telescope with a correcting plate in front.","Schmidt camera"],
+["schmidtcam","maksutov","idea","Maksutov started from the idea of the Schmidt camera and replaced its complicated plate.","Maksutov telescope"],
+["schmidtcam","kepler","part","The Kepler space telescope was built around a Schmidt camera.","Kepler space telescope"]
 ].map(([from,to,kind,text,page])=>({from,to,kind,text,src:"https://en.wikipedia.org/wiki/"+page}));
 // the same kinds worded for the page of one invention ("this"), looking back or forward ("it")
 window.KIND_TEXT={

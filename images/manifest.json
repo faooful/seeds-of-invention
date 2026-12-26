@@ -103731,6 +103731,97 @@
    "file": "sillystring.webp"
   }
  ],
+ "electrolytic": [
+  {
+   "w": 960,
+   "h": 559,
+   "caption": "Electrolytic capacitors of different sizes and kinds.",
+   "date": "2014",
+   "author": "Elcap",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Electrolytic_capacitors-P1090328.JPG",
+   "file": "electrolytic.webp"
+  }
+ ],
+ "smd": [
+  {
+   "w": 960,
+   "h": 750,
+   "caption": "Tiny surface-mounted parts on a circuit board.",
+   "date": "2004",
+   "author": "en:User:John Fader",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Smt_closeup.jpg",
+   "file": "smd.webp"
+  }
+ ],
+ "tiltshift": [
+  {
+   "w": 960,
+   "h": 716,
+   "caption": "A Nikon camera with a 35 mm shift lens.",
+   "date": "2006",
+   "author": "The original uploader was Jeff Dean at German Wikipedia .",
+   "licence": "Free to use with credit",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:35mmPC500.jpg",
+   "file": "tiltshift.webp"
+  }
+ ],
+ "stereomic": [
+  {
+   "w": 594,
+   "h": 1000,
+   "caption": "A brass microscope with two eyepieces from about 1880, before Greenough's design.",
+   "date": "2014",
+   "author": "Daderot",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Binocular_Microsope%2C_c._1880_-_Museum_of_Science_and_Industry_%28Chicago%29_-_DSC06410.JPG",
+   "file": "stereomic.webp"
+  }
+ ],
+ "variablecap": [
+  {
+   "w": 960,
+   "h": 757,
+   "caption": "A tuning capacitor from an AM radio. The rotor plates turn between the fixed ones.",
+   "date": "2005",
+   "author": "The original uploader was Ulfbastel at German Wikipedia .",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Variable_Capacitor.jpg",
+   "file": "variablecap.webp"
+  }
+ ],
+ "coronagraph": [
+  {
+   "w": 960,
+   "h": 741,
+   "caption": "The Sun's corona seen by the coronagraph on the Solar Maximum Mission satellite.",
+   "date": "May 5, 1980",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Cp22liberationdaytransient.png",
+   "file": "coronagraph.webp"
+  }
+ ],
+ "schmidtcam": [
+  {
+   "w": 960,
+   "h": 689,
+   "caption": "The Schmidt telescope at the old Brorfelde Observatory in Denmark.",
+   "date": "2012",
+   "author": "Mogens Engelund",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Brorfelde_Schmidt_Telescope.jpg",
+   "file": "schmidtcam.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,
