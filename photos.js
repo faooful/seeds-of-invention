@@ -57452,6 +57452,370 @@ window.PHOTOS={
 "file": "lipstick.webp"
 }
 ],
+"hovis": [
+{
+"w": 960,
+"h": 718,
+"caption": "A Hovis loaf at the top of Gold Hill in Shaftesbury, the street in its famous advertisement.",
+"date": "19 April 2014",
+"author": "Sandister Tei. Sandister Tei",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hovis_Bread_Monument_%28Gold_Hill%29.JPG",
+"file": "hovis.webp"
+}
+],
+"windlass": [
+{
+"w": 960,
+"h": 719,
+"caption": "A lifting bridge at Turnbridge in Huddersfield, raised with a windlass.",
+"date": "4 May 2006",
+"author": "Richard Harvey",
+"licence": "CC BY-SA 2.0 uk",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/uk/",
+"page": "https://commons.wikimedia.org/wiki/File:Turnbridge_Liftbridge_RLH.jpg",
+"file": "windlass.webp"
+}
+],
+"silo": [
+{
+"w": 568,
+"h": 1000,
+"caption": "A concrete silo being built in New York state.",
+"date": "30 July 2015",
+"author": "B137",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Silo_construction.jpg",
+"file": "silo.webp"
+}
+],
+"margarine": [
+{
+"w": 960,
+"h": 628,
+"caption": "A postcard of margarine being made at Swift & Company.",
+"date": "Date unknown",
+"author": "Swift & Company (Fort Worth, Texas)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Swift%27s_Premium_Oleomargarine_%2820107649%29.jpg",
+"file": "margarine.webp"
+}
+],
+"carwash": [
+{
+"w": 960,
+"h": 720,
+"caption": "Inside a tunnel car wash in Grand Rapids, Michigan.",
+"date": "18 June 2007",
+"author": "CurranH",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Auto_wash_interior.jpg",
+"file": "carwash.webp"
+}
+],
+"centrifuge": [
+{
+"w": 837,
+"h": 1000,
+"caption": "A 19th century hand-turned centrifuge in the German Pharmacy Museum.",
+"date": "2 March 2008",
+"author": "Kierano",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:19thCentrifuge.JPG",
+"file": "centrifuge.webp"
+}
+],
+"pasta": [
+{
+"w": 960,
+"h": 720,
+"caption": "Fresh and dried pasta.",
+"date": "12 July 2016",
+"author": "David Adam Kess",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:%28Pasta%29_by_David_Adam_Kess_%28pic.2%29.jpg",
+"file": "pasta.webp"
+}
+],
+"sake": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A glass of sake overflowing into a wooden box, in Tokyo.",
+"date": "10 December 2018",
+"author": "Intforce",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Overflowing_sake_glass_in_masu.jpg",
+"file": "sake.webp"
+}
+],
+"pigiron": [
+{
+"w": 960,
+"h": 746,
+"caption": "Casting pig iron at the Iroquois smelter in Chicago.",
+"date": "Between 1890 and 1901",
+"author": "Detroit Publishing Co., publisher",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Casting_pig_iron%2C_Iroquois_smelter%2C_Chicago.jpg",
+"file": "pigiron.webp"
+}
+],
+"butterchurn": [
+{
+"w": 960,
+"h": 790,
+"caption": "A large clay churn from the Copper Age, in the Israel Museum.",
+"date": "17 January 2011",
+"author": "Hanay",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Big_Chalcolithic_churn.JPG",
+"file": "butterchurn.webp"
+}
+],
+"kimchi": [
+{
+"w": 960,
+"h": 640,
+"caption": "Six kinds of kimchi.",
+"date": "Before 17 July 2015",
+"author": "국립국어원",
+"licence": "CC BY-SA 2.0 kr",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/kr/",
+"page": "https://commons.wikimedia.org/wiki/File:Various_kimchi.jpg",
+"file": "kimchi.webp"
+}
+],
+"mustard": [
+{
+"w": 960,
+"h": 635,
+"caption": "A dish of mustard.",
+"date": "6 July 2014",
+"author": "fuji01",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mustard.JPG",
+"file": "mustard.webp"
+}
+],
+"radiatorcar": [
+{
+"w": 882,
+"h": 1000,
+"caption": "A modern aluminium radiator.",
+"date": "29 May 2006",
+"author": "Bill Wrigley",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Automobile_radiator.jpg",
+"file": "radiatorcar.webp"
+}
+],
+"chisel": [
+{
+"w": 960,
+"h": 720,
+"caption": "Stone chisels from Schleswig-Holstein, made between 4100 and 2700 BC.",
+"date": "14 October 2011",
+"author": "Bullenwächter",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Neolithic_chisels_4100-2700_BC.jpg",
+"file": "chisel.webp"
+}
+],
+"hamradio": [
+{
+"w": 960,
+"h": 640,
+"caption": "The astronaut Doug Wheelock using a ham radio on the International Space Station.",
+"date": "5 September 2010",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:ISS-24_Doug_Wheelock_uses_ham_radio_system_1.jpg",
+"file": "hamradio.webp"
+}
+],
+"holepunch": [
+{
+"w": 789,
+"h": 1000,
+"caption": "Hole punches in three sizes.",
+"date": "5 May 2005",
+"author": "Flominator",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:3_perforators.jpg",
+"file": "holepunch.webp"
+}
+],
+"crayon": [
+{
+"w": 960,
+"h": 660,
+"caption": "An early advertisement for Crayola crayons.",
+"date": "March 1905",
+"author": "Binney & Smith",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Crayola_Ad_1905.jpg",
+"file": "crayon.webp"
+}
+],
+"aerialworkplatform": [
+{
+"w": 960,
+"h": 720,
+"caption": "A lift platform used to change a poster in London.",
+"date": "14 April 2016",
+"author": "Philafrenzy",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Replacing_an_advertising_poster_in_London_using_an_articulated_platform_02.JPG",
+"file": "aerialworkplatform.webp"
+}
+],
+"tanktruck": [
+{
+"w": 960,
+"h": 720,
+"caption": "An oil delivery truck in Cape Cod, Massachusetts.",
+"date": "5 August 2025",
+"author": "Connor Williams",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cape_Cod_Oil_truck.jpg",
+"file": "tanktruck.webp"
+}
+],
+"dumbwaiter": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A restored Matot dumbwaiter.",
+"date": "17 September 2015",
+"author": "Duffymatot",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Matot_Dumbwaiter_Restored.JPG",
+"file": "dumbwaiter.webp"
+}
+],
+"paternosterlift": [
+{
+"w": 900,
+"h": 1000,
+"caption": "The paternoster lift in Finland's parliament.",
+"date": "2 April 2009",
+"author": "kallerna",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Paternoster_Eduskuntatalo.jpg",
+"file": "paternosterlift.webp"
+}
+],
+"botox": [
+{
+"w": 960,
+"h": 639,
+"caption": "A patient having Botox injections.",
+"date": "28 January 2020",
+"author": "D. Schwarzburg",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Doctor_performing_Botox_injection.jpg",
+"file": "botox.webp"
+}
+],
+"bathtub": [
+{
+"w": 960,
+"h": 829,
+"caption": "A clay bathtub from Mycenaean Greece.",
+"date": "19 October 2016",
+"author": "Le plombier du désert",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Baignoire_en_terre_cuite_p%C3%A9riode_myc%C3%A9nienne.jpg",
+"file": "bathtub.webp"
+}
+],
+"decaf": [
+{
+"w": 643,
+"h": 1000,
+"caption": "A New York newspaper advertisement for Kaffee HAG.",
+"date": "July 1914",
+"author": "Kaffee HAG",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Kaffee_hag_newspaper_ad.png",
+"file": "decaf.webp"
+}
+],
+"tissue": [
+{
+"w": 960,
+"h": 747,
+"caption": "A person using a paper tissue.",
+"date": "22 August 2018",
+"author": "NIAID",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tissue_%2846057881222%29.jpg",
+"file": "tissue.webp"
+}
+],
+"stairlift": [
+{
+"w": 960,
+"h": 720,
+"caption": "A stairlift, folded up.",
+"date": "12 August 2007",
+"author": "The original uploader was Mind meal at English Wikipedia .",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Stairlift.jpg",
+"file": "stairlift.webp"
+}
+],
+"carouselslideproje": [
+{
+"w": 960,
+"h": 641,
+"caption": "A Kodak Carousel projector with a tray of 140 slides.",
+"date": "2 June 2016",
+"author": "Steve Morgan",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Kodak_Carousel_4400_projector_with_140-slide_tray.jpg",
+"file": "carouselslideproje.webp"
+}
+],
+"blockandtackle": [
+{
+"w": 960,
+"h": 720,
+"caption": "Pulleys with ropes in Kampen, in the Netherlands.",
+"date": "25 February 2006",
+"author": "GK Bloemsma",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:PulleyShip.JPG",
+"file": "blockandtackle.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,

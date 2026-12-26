@@ -37706,6 +37706,222 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"silo": [
+[
+"Wikidata record Q213643",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q213643",
+"Wikidata"
+]
+],
+"margarine": [
+[
+"Wikidata record Q4287",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4287",
+"Wikidata"
+]
+],
+"carwash": [
+[
+"Wikidata record Q1139861",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1139861",
+"Wikidata"
+]
+],
+"centrifuge": [
+[
+"Wikidata record Q191134",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q191134",
+"Wikidata"
+]
+],
+"diningcar": [
+[
+"Wikidata record Q917028",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q917028",
+"Wikidata"
+]
+],
+"pasta": [
+[
+"Wikidata record Q178",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q178",
+"Wikidata"
+]
+],
+"sake": [
+[
+"Wikidata record Q170219",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q170219",
+"Wikidata"
+]
+],
+"pigiron": [
+[
+"Wikidata record Q901785",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q901785",
+"Wikidata"
+]
+],
+"butterchurn": [
+[
+"Wikidata record Q1018079",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1018079",
+"Wikidata"
+]
+],
+"kimchi": [
+[
+"Wikidata record Q141898",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q141898",
+"Wikidata"
+]
+],
+"mustard": [
+[
+"Wikidata record Q131748",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q131748",
+"Wikidata"
+]
+],
+"radiatorcar": [
+[
+"Wikidata record Q1163026",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1163026",
+"Wikidata"
+]
+],
+"chisel": [
+[
+"Wikidata record Q474188",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q474188",
+"Wikidata"
+]
+],
+"hamradio": [
+[
+"Wikidata record Q185727",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q185727",
+"Wikidata"
+]
+],
+"holepunch": [
+[
+"Wikidata record Q183413",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q183413",
+"Wikidata"
+]
+],
+"crayon": [
+[
+"Wikidata record Q69158",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q69158",
+"Wikidata"
+]
+],
+"aerialworkplatform": [
+[
+"Wikidata record Q6078052",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6078052",
+"Wikidata"
+]
+],
+"tanktruck": [
+[
+"Wikidata record Q20465",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q20465",
+"Wikidata"
+]
+],
+"dumbwaiter": [
+[
+"Wikidata record Q5313763",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5313763",
+"Wikidata"
+]
+],
+"paternosterlift": [
+[
+"Wikidata record Q836968",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q836968",
+"Wikidata"
+]
+],
+"botox": [
+[
+"Wikidata record Q208413",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q208413",
+"Wikidata"
+]
+],
+"bathtub": [
+[
+"Wikidata record Q152095",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q152095",
+"Wikidata"
+]
+],
+"decaf": [
+[
+"Wikidata record Q3497571",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3497571",
+"Wikidata"
+]
+],
+"tissue": [
+[
+"Wikidata record Q4795516",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4795516",
+"Wikidata"
+]
+],
+"stairlift": [
+[
+"Wikidata record Q1894866",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1894866",
+"Wikidata"
+]
+],
+"carouselslideproje": [
+[
+"Wikidata record Q1044697",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1044697",
+"Wikidata"
+]
+],
+"blockandtackle": [
+[
+"Wikidata record Q2397030",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2397030",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
