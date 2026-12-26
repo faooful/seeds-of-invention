@@ -59948,6 +59948,174 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"engineorder": [
+[
+"Wikidata record Q1262266",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1262266",
+"Wikidata"
+]
+],
+"jawsoflife": [
+[
+"Wikidata record Q611035",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q611035",
+"Wikidata"
+]
+],
+"dustmask": [
+[
+"Wikidata record Q271779",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q271779",
+"Wikidata"
+]
+],
+"moneycounter": [
+[
+"Wikidata record Q5194984",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5194984",
+"Wikidata"
+]
+],
+"fatbike": [
+[
+"Wikidata record Q5437341",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5437341",
+"Wikidata"
+]
+],
+"fishingfloat": [
+[
+"Wikidata record Q1500696",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1500696",
+"Wikidata"
+]
+],
+"platformscreen": [
+[
+"Wikidata record Q570730",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q570730",
+"Wikidata"
+]
+],
+"dyepack": [
+[
+"Wikidata record Q3509171",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3509171",
+"Wikidata"
+]
+],
+"whackamole": [
+[
+"Wikidata record Q1431716",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1431716",
+"Wikidata"
+]
+],
+"hackysack": [
+[
+"Wikidata record Q845399",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q845399",
+"Wikidata"
+]
+],
+"busstop": [
+[
+"Wikidata record Q953806",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q953806",
+"Wikidata"
+]
+],
+"koosh": [
+[
+"Wikidata record Q1567192",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1567192",
+"Wikidata"
+]
+],
+"snowcone": [
+[
+"Wikidata record Q13312",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13312",
+"Wikidata"
+]
+],
+"slushie": [
+[
+"Wikidata record Q13296",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13296",
+"Wikidata"
+]
+],
+"handblender": [
+[
+"Wikidata record Q1934490",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1934490",
+"Wikidata"
+]
+],
+"sodasiphon": [
+[
+"Wikidata record Q2061094",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2061094",
+"Wikidata"
+]
+],
+"armbands": [
+[
+"Wikidata record Q1457356",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1457356",
+"Wikidata"
+]
+],
+"shotclock": [
+[
+"Wikidata record Q261338",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q261338",
+"Wikidata"
+]
+],
+"jumbotron": [
+[
+"Wikidata record Q4384874",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4384874",
+"Wikidata"
+]
+],
+"jockstrap": [
+[
+"Wikidata record Q10940",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q10940",
+"Wikidata"
+]
+],
+"halfpipe": [
+[
+"Wikidata record Q847120",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q847120",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
