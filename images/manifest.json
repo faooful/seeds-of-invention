@@ -62968,6 +62968,692 @@
    "file": "greetingcard.webp"
   }
  ],
+ "trombone": [
+  {
+   "w": 960,
+   "h": 334,
+   "caption": "A modern tenor trombone.",
+   "date": "2023",
+   "author": "Yamaha Corporation",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_Tenor_trombone_YSL-891Z_%28re-crop%29.jpg",
+   "file": "trombone.webp"
+  },
+  {
+   "w": 960,
+   "h": 179,
+   "caption": "A modern copy of a sackbut, the early trombone.",
+   "date": "2022",
+   "author": "University of Edinburgh",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:MIMEd_6111._Tenor_sackbut_in_A%2C_Monk_model.png",
+   "file": "trombone-2.webp"
+  }
+ ],
+ "frenchhorn": [
+  {
+   "w": 960,
+   "h": 953,
+   "caption": "A French horn from before valves were common, made in Paris around 1826.",
+   "date": "2006",
+   "author": "Gaius Cornelius",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Natural_Horn_%28instrument%29.JPG",
+   "file": "frenchhorn.webp"
+  }
+ ],
+ "cornet": [
+  {
+   "w": 960,
+   "h": 708,
+   "caption": "An echo cornet made in England in 1884, with a second bell for quiet echoes.",
+   "date": "2018",
+   "author": "Auckland Museum",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Echo_Cornet.jpg",
+   "file": "cornet.webp"
+  },
+  {
+   "w": 960,
+   "h": 643,
+   "caption": "Connie Jones playing the cornet in New Orleans.",
+   "date": "2009",
+   "author": "Vincent & Bella Productions",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Connie_Jones_Silver_Cornet.jpg",
+   "file": "cornet-2.webp"
+  }
+ ],
+ "tuba": [
+  {
+   "w": 482,
+   "h": 1000,
+   "caption": "A bass tuba made in 1839 by Johann Gottfried Moritz, one of the tuba's inventors.",
+   "date": "2025",
+   "author": "Simon Schnepp, Musikinstrumenten-Museum Berlin",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Musikinstrumenten-Museum_Berlin_-_Ba%C3%9Ftuba_in_F_-_1107508_%28rot1%29.jpg",
+   "file": "tuba.webp"
+  }
+ ],
+ "sousaphone": [
+  {
+   "w": 505,
+   "h": 1000,
+   "caption": "A modern sousaphone.",
+   "date": "2017",
+   "author": "Yamaha Corporation",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_Sousaphone_YSH-411.jpg",
+   "file": "sousaphone.webp"
+  },
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "Early sousaphones in a museum in California.",
+   "date": "2012",
+   "author": "doryfour",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sousaphones_%281893%29%2C_Museum_of_Making_Music.jpg",
+   "file": "sousaphone-2.webp"
+  }
+ ],
+ "celesta": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A celesta by Schiedmayer, a German maker.",
+   "date": "2014",
+   "author": "Schiedmayer Celesta GmbH",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Celesta_Schiedmayer_Studio.jpg",
+   "file": "celesta.webp"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The hammers inside a celesta.",
+   "date": "2013",
+   "author": "Schiedmayer Celesta GmbH",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Celesta_Schiedmayer_mechanism_2.jpg",
+   "file": "celesta-2.webp"
+  }
+ ],
+ "bedpan": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A drawing of modern bedpans and urine bottles.",
+   "date": "2017",
+   "author": "BruceBlaus",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Different_Types_of_Bedpans.png",
+   "file": "bedpan.webp"
+  },
+  {
+   "w": 960,
+   "h": 639,
+   "caption": "A green pottery bedpan from England, made between 1501 and 1700.",
+   "date": "",
+   "author": "Science Museum, London; Wellcome Images",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bed_pan%2C_England%2C_1501-1700_Wellcome_L0058377.jpg",
+   "file": "bedpan-2.webp"
+  }
+ ],
+ "surgicalmask": [
+  {
+   "w": 960,
+   "h": 607,
+   "caption": "Modern disposable surgical masks.",
+   "date": "2020",
+   "author": "NurseTogether",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Surgical_face_mask.jpg",
+   "file": "surgicalmask.webp"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A surgical mask being worn during an operation.",
+   "date": "2007",
+   "author": "Artur Bergman",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:CPMC_Surgery_%28412142792%29.jpg",
+   "file": "surgicalmask-2.webp"
+  }
+ ],
+ "operatingtheater": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The Old Operating Theatre in London, from before germ-free surgery.",
+   "date": "2010",
+   "author": "Mike Peel",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Old_Operating_Theatre.jpg",
+   "file": "operatingtheater.webp"
+  }
+ ],
+ "eyechart": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A Japanese eye chart, a different kind that uses rings.",
+   "date": "2015",
+   "author": "Ucsfmedicine",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Japanese_eye_chart.JPG",
+   "file": "eyechart.webp"
+  }
+ ],
+ "phoropter": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The side of a phoropter that the patient looks through.",
+   "date": "2012",
+   "author": "Ben Schumin",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Phoropter_at_Rodman_%26_Engelstein_office_2.jpg",
+   "file": "phoropter.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Two early makes from 1917, by Shigon and by DeZeng.",
+   "date": "2015",
+   "author": "DigbyDalton",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:1917phoroptor.JPG",
+   "file": "phoropter-2.webp"
+  }
+ ],
+ "straightrazor": [
+  {
+   "w": 960,
+   "h": 641,
+   "caption": "A French cut-throat razor with a horn handle.",
+   "date": "2011",
+   "author": "CoffeeAddict",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Navaja_francesa.jpg",
+   "file": "straightrazor.webp"
+  }
+ ],
+ "broom": [
+  {
+   "w": 891,
+   "h": 1000,
+   "caption": "Flat brooms for sale in the street.",
+   "date": "2007",
+   "author": "Edal Anton Lefterov",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:BroomsforSale.jpg",
+   "file": "broom.webp"
+  },
+  {
+   "w": 960,
+   "h": 698,
+   "caption": "A cane broom around 2,000 years old, found in Dunhuang, China.",
+   "date": "",
+   "author": "British Museum",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Broom_Han_Dynasty_British_Museum_MAS.776.jpg",
+   "file": "broom-2.webp"
+  }
+ ],
+ "dishwashingliquid": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A bottle of washing-up liquid.",
+   "date": "",
+   "author": "M.Minderhoud",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Afwasmiddel.jpg",
+   "file": "dishwashingliquid.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Washing dishes by hand in a sink.",
+   "date": "2013",
+   "author": "Quadell",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Hand_wash_dishes.jpeg",
+   "file": "dishwashingliquid-2.webp"
+  }
+ ],
+ "hairclipper": [
+  {
+   "w": 960,
+   "h": 710,
+   "caption": "Hand-worked hair clippers.",
+   "date": "2008",
+   "author": "Lemur12",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Manual_hair_clippers.JPG",
+   "file": "hairclipper.webp"
+  },
+  {
+   "w": 664,
+   "h": 1000,
+   "caption": "Cady Coleman cutting Paolo Nespoli's hair on the International Space Station. A vacuum hose catches the hair.",
+   "date": "2011",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Haircut_in_ISS_ISS026-E-017741.jpg",
+   "file": "hairclipper-2.webp"
+  }
+ ],
+ "hairspray": [
+  {
+   "w": 562,
+   "h": 1000,
+   "caption": "Cans of hair spray.",
+   "date": "",
+   "author": "Trekphiler",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Hairspray.JPG",
+   "file": "hairspray.webp"
+  }
+ ],
+ "jacuzzi": [
+  {
+   "w": 695,
+   "h": 1000,
+   "caption": "A Jacuzzi Bros. shop window, when the firm sold water pumps.",
+   "date": "1960",
+   "author": "Jacuzzi",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Historic_Jacuzzi_Bros._storefront.jpg",
+   "file": "jacuzzi.webp"
+  }
+ ],
+ "plunger": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A plunger in a kitchen sink.",
+   "date": "",
+   "author": "M.Minderhoud",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Plopper.jpg",
+   "file": "plunger.webp"
+  }
+ ],
+ "hairconditioner": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "Modern shampoo and conditioner bottles.",
+   "date": "2007",
+   "author": "eliazar",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Herbalessencebottles.jpg",
+   "file": "hairconditioner.webp"
+  }
+ ],
+ "shower": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A rib shower from a mansion in Michigan, which sprays from all around.",
+   "date": "2010",
+   "author": "Doug Coldwell",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Rib_shower_1.JPG",
+   "file": "shower.webp"
+  }
+ ],
+ "firehose": [
+  {
+   "w": 751,
+   "h": 1000,
+   "caption": "A fire hose on a cobbled street.",
+   "date": "2009",
+   "author": "Jip Valentijn",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Firehose.jpg",
+   "file": "firehose.webp"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A folded hose and an extinguisher in a wall cabinet.",
+   "date": "2011",
+   "author": "Raysonho",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:FireHose2.JPG",
+   "file": "firehose-2.webp"
+  }
+ ],
+ "firesprinklersystem": [
+  {
+   "w": 960,
+   "h": 637,
+   "caption": "A sprinkler head. Its small red bulb breaks when it gets hot.",
+   "date": "2010",
+   "author": "Brandon Leon",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Fire_sprinkler_roof_mount_side_view.jpg",
+   "file": "firesprinklersystem.webp"
+  },
+  {
+   "w": 665,
+   "h": 1000,
+   "caption": "Fittings and signs for a garage sprinkler system in New York.",
+   "date": "2006",
+   "author": "Wusel007",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Garage_Sprinkler_in_NYC.JPG",
+   "file": "firesprinklersystem-2.webp"
+  }
+ ],
+ "humidifier": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A modern humidifier that makes a cool mist with very fast vibrations.",
+   "date": "2016",
+   "author": "Roecrew",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ultrasonic_Cool_Mist_Humidifier.jpg",
+   "file": "humidifier.webp"
+  }
+ ],
+ "airfreshener": [
+  {
+   "w": 837,
+   "h": 1000,
+   "caption": "Spray air fresheners.",
+   "date": "2012",
+   "author": "KRoock74",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Febreze_air_fresheners.JPG",
+   "file": "airfreshener.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "An automatic air freshener.",
+   "date": "2019",
+   "author": "Kskhh",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Automatic_Air_Freshner.jpg",
+   "file": "airfreshener-2.webp"
+  }
+ ],
+ "dimmer": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A sliding dimmer switch in a California home.",
+   "date": "2008",
+   "author": "BrokenSphere",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Electric_residential_lighting_dimmer_switch.JPG",
+   "file": "dimmer.webp"
+  },
+  {
+   "w": 960,
+   "h": 304,
+   "caption": "A dimmer unit for theatre lights.",
+   "date": "2006",
+   "author": "JWGreen",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Etcdimmer.JPG",
+   "file": "dimmer-2.webp"
+  }
+ ],
+ "lightswitch": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "Light switches taken out of the wall to show the wiring.",
+   "date": "2010",
+   "author": "Oleg Alexandrov",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Opened_light_switch.JPG",
+   "file": "lightswitch.webp"
+  },
+  {
+   "w": 960,
+   "h": 919,
+   "caption": "An old style push-button light switch.",
+   "date": "2007",
+   "author": "krazykarl0",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Push_Button_Light_Switch.jpg",
+   "file": "lightswitch-2.webp"
+  }
+ ],
+ "panicbar": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "Push bars on the doors of a US school.",
+   "date": "2017",
+   "author": "Scott Brody",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Set_of_Crash_Bar_Doors.jpg",
+   "file": "panicbar.webp"
+  },
+  {
+   "w": 903,
+   "h": 1000,
+   "caption": "A fire door with panic bars.",
+   "date": "2017",
+   "author": "Bleatmidge",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Flamedoor.jpg",
+   "file": "panicbar-2.webp"
+  }
+ ],
+ "powerstrip": [
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "A power strip under a desk.",
+   "date": "2019",
+   "author": "SurgeIntern",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Tricklestar_Plug_Strip.jpg",
+   "file": "powerstrip.webp"
+  },
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "Two French power strips.",
+   "date": "2006",
+   "author": "Ziltro",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:2_French_extension_leads.JPG",
+   "file": "powerstrip-2.webp"
+  }
+ ],
+ "electricaltape": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A roll of standard black electrical tape.",
+   "date": "2005",
+   "author": "Jonas Bergsten",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Electrical-tape_black.jpg",
+   "file": "electricaltape.webp"
+  },
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "An old tin of 3M's Scotch electrical tape, this one made of glass cloth.",
+   "date": "2019",
+   "author": "Mblumber",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Old_Scotch_electrical_tape.jpg",
+   "file": "electricaltape-2.webp"
+  }
+ ],
+ "torx": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A tiny Torx screw in a computer hard drive.",
+   "date": "2008",
+   "author": "Hmms",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Torx_screw.JPG",
+   "file": "torx.webp"
+  },
+  {
+   "w": 960,
+   "h": 577,
+   "caption": "Four sizes of Torx bit.",
+   "date": "2009",
+   "author": "Afrank99",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Torx-Bits_T15-T20-T25-T30.jpg",
+   "file": "torx-2.webp"
+  }
+ ],
+ "lockingpliers": [
+  {
+   "w": 960,
+   "h": 418,
+   "caption": "A pair of locking pliers.",
+   "date": "2011",
+   "author": "Nerijp",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Pince_%C3%A9tau.jpg",
+   "file": "lockingpliers.webp"
+  }
+ ],
+ "torquewrench": [
+  {
+   "w": 960,
+   "h": 234,
+   "caption": "A beam torque wrench. The straight bar points to the reading as the handle bends.",
+   "date": "2006",
+   "author": "EncMstr",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Torque_wrench_side_view_0691.jpg",
+   "file": "torquewrench.webp"
+  },
+  {
+   "w": 960,
+   "h": 199,
+   "caption": "Two torque wrenches made by Warren and Brown.",
+   "date": "2023",
+   "author": "Doug butler",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Two_W%26B_torque_wrenches.jpg",
+   "file": "torquewrench-2.webp"
+  }
+ ],
+ "draftingmachine": [
+  {
+   "w": 960,
+   "h": 680,
+   "caption": "A drawing office near Milan, with a drafting machine on each board.",
+   "date": "1963",
+   "author": "Paolo Monti",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Paolo_Monti_-_Servizio_fotografico_%28Sesto_San_Giovanni%2C_1963%29_-_BEIC_6346938.jpg",
+   "file": "draftingmachine.webp"
+  }
+ ],
+ "crowbar": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A steel crowbar with two working ends.",
+   "date": "2006",
+   "author": "Juha Kämäräinen",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Crowbar_without_haft.jpg",
+   "file": "crowbar.webp"
+  }
+ ],
+ "ziptie": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Cable ties in several sizes and colours.",
+   "date": "2008",
+   "author": "Silverxxx",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Cable_ties.jpg",
+   "file": "ziptie.webp"
+  },
+  {
+   "w": 960,
+   "h": 541,
+   "caption": "A cut through a cable tie, showing the catch that grips the teeth.",
+   "date": "2010",
+   "author": "Mushrooshi",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:ZipTieCrossSection.JPG",
+   "file": "ziptie-2.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,

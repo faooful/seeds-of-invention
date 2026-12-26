@@ -40466,6 +40466,300 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"trombone": [
+[
+"Wikidata record Q8350",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q8350",
+"Wikidata"
+]
+],
+"frenchhorn": [
+[
+"Wikidata record Q163759",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q163759",
+"Wikidata"
+]
+],
+"cornet": [
+[
+"Wikidata record Q202027",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q202027",
+"Wikidata"
+]
+],
+"tuba": [
+[
+"Wikidata record Q131168",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q131168",
+"Wikidata"
+]
+],
+"sousaphone": [
+[
+"Wikidata record Q499387",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q499387",
+"Wikidata"
+]
+],
+"celesta": [
+[
+"Wikidata record Q320341",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q320341",
+"Wikidata"
+]
+],
+"bedpan": [
+[
+"Wikidata record Q1940345",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1940345",
+"Wikidata"
+]
+],
+"cochlearimplant": [
+[
+"Wikidata record Q724965",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q724965",
+"Wikidata"
+],
+[
+"Cochlear implants",
+"More pictures on Wikimedia Commons",
+"https://commons.wikimedia.org/wiki/Category:Cochlear_implants",
+"Commons"
+]
+],
+"surgicalmask": [
+[
+"Wikidata record Q10282403",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q10282403",
+"Wikidata"
+]
+],
+"operatingtheater": [
+[
+"Wikidata record Q1060822",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1060822",
+"Wikidata"
+]
+],
+"eyechart": [
+[
+"Wikidata record Q1094496",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1094496",
+"Wikidata"
+]
+],
+"phoropter": [
+[
+"Wikidata record Q1816480",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1816480",
+"Wikidata"
+]
+],
+"straightrazor": [
+[
+"Wikidata record Q597040",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q597040",
+"Wikidata"
+]
+],
+"broom": [
+[
+"Wikidata record Q172833",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q172833",
+"Wikidata"
+]
+],
+"dishwashingliquid": [
+[
+"Wikidata record Q1517816",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1517816",
+"Wikidata"
+]
+],
+"hairclipper": [
+[
+"Wikidata record Q925577",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q925577",
+"Wikidata"
+]
+],
+"hairspray": [
+[
+"Wikidata record Q1058689",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1058689",
+"Wikidata"
+]
+],
+"jacuzzi": [
+[
+"Wikidata record Q1122179",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1122179",
+"Wikidata"
+]
+],
+"plunger": [
+[
+"Wikidata record Q906997",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q906997",
+"Wikidata"
+]
+],
+"shower": [
+[
+"Wikidata record Q7863",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7863",
+"Wikidata"
+]
+],
+"hairconditioner": [
+[
+"Wikidata record Q1056607",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1056607",
+"Wikidata"
+]
+],
+"firehose": [
+[
+"Wikidata record Q1410061",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1410061",
+"Wikidata"
+]
+],
+"firesprinklersystem": [
+[
+"Wikidata record Q220224",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q220224",
+"Wikidata"
+]
+],
+"humidifier": [
+[
+"Wikidata record Q1073283",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1073283",
+"Wikidata"
+]
+],
+"airfreshener": [
+[
+"Wikidata record Q2419566",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2419566",
+"Wikidata"
+]
+],
+"dimmer": [
+[
+"Wikidata record Q1162598",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1162598",
+"Wikidata"
+]
+],
+"lightswitch": [
+[
+"Wikidata record Q962420",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q962420",
+"Wikidata"
+]
+],
+"panicbar": [
+[
+"Wikidata record Q5182390",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5182390",
+"Wikidata"
+]
+],
+"powerstrip": [
+[
+"Wikidata record Q1754646",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1754646",
+"Wikidata"
+]
+],
+"electricaltape": [
+[
+"Wikidata record Q914940",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q914940",
+"Wikidata"
+]
+],
+"torx": [
+[
+"Wikidata record Q1417378",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1417378",
+"Wikidata"
+]
+],
+"lockingpliers": [
+[
+"Wikidata record Q261937",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q261937",
+"Wikidata"
+]
+],
+"torquewrench": [
+[
+"Wikidata record Q1571051",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1571051",
+"Wikidata"
+]
+],
+"draftingmachine": [
+[
+"Wikidata record Q1109946",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1109946",
+"Wikidata"
+]
+],
+"crowbar": [
+[
+"Wikidata record Q13681",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13681",
+"Wikidata"
+]
+],
+"ziptie": [
+[
+"Wikidata record Q1500589",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1500589",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
