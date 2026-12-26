@@ -104734,6 +104734,227 @@
    "file": "explosionweld.webp"
   }
  ],
+ "hyperbaric": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A patient lying in a clear pressure chamber.",
+   "date": "2008",
+   "author": "Original uploader was James Heilman, MD at en.wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:HyperBaric_Oxygen_Therapy_Chamber_2008.jpg",
+   "file": "hyperbaric.webp"
+  }
+ ],
+ "tractionsplint": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A Thomas leg splint in the Thackray Museum of Medicine.",
+   "date": "2024",
+   "author": "Museumjack",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_splint.jpg",
+   "file": "tractionsplint.webp"
+  }
+ ],
+ "luer": [
+  {
+   "w": 960,
+   "h": 166,
+   "caption": "A syringe with a Luer lock and the needle that fits it.",
+   "date": "2005",
+   "author": "William Rafti of the William Rafti Institute",
+   "licence": "Free to use with credit",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Syringe_and_hypodermic.jpg",
+   "file": "luer.webp"
+  }
+ ],
+ "facelift": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "Areas of skin loosened in different kinds of facelift.",
+   "date": "2012",
+   "author": "GBdeZeeuw",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Facelift_incisions_and_undermining_of_different_procedures.jpg",
+   "file": "facelift.webp"
+  }
+ ],
+ "plasmapheresis": [
+  {
+   "w": 960,
+   "h": 676,
+   "caption": "Edwin Cohn and José Antonio Grifols Lucas show plasma exchange at a congress in Lisbon.",
+   "date": "1951",
+   "author": "Grifols",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Grifols_Cohn_1951.jpg",
+   "file": "plasmapheresis.webp"
+  }
+ ],
+ "epidural": [
+  {
+   "w": 543,
+   "h": 1000,
+   "caption": "A sealed epidural kit.",
+   "date": "2025",
+   "author": "Sgroey",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Epidural_kit_in_sterile_packaging.jpg",
+   "file": "epidural.webp"
+  }
+ ],
+ "intramednail": [
+  {
+   "w": 850,
+   "h": 1000,
+   "caption": "X-rays of a shin bone held by a metal nail.",
+   "date": "2026",
+   "author": "A. Bäumchen, R. Reinardt, F. Scherf, S. Diebels, A. Andres & M. Roland",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:B%C3%A4umchen_et_al._Ann_Biomed_Eng_%282026%29_Fig_7AC.jpg",
+   "file": "intramednail.webp"
+  }
+ ],
+ "vacutainer": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "Blood tubes with coloured stoppers.",
+   "date": "2014",
+   "author": "Tannim101",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Vacutainer_blood_bottles.jpg",
+   "file": "vacutainer.webp"
+  }
+ ],
+ "harringtonrod": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A drawing of a Harrington rod on the spine.",
+   "date": "2013",
+   "author": "BruceBlaus . When using this image in external sources it can be cited as: Blausen.com staff. \" Medical gallery of Blausen Medical 2014 \". WikiJournal of Medicine 1 (2). DOI : 10.15347/wjm/2014.010 . ISSN 2002-4436 .",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Blausen_0446_HarringtonRods.png",
+   "file": "harringtonrod.webp"
+  }
+ ],
+ "protontherapy": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The control panel of the proton therapy machine at Orsay, France.",
+   "date": "2005",
+   "author": "David Monniaux",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Orsay_proton_therapy_dsc04460.jpg",
+   "file": "protontherapy.webp"
+  }
+ ],
+ "ventouse": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A modern hand-held vacuum cup for births.",
+   "date": "2019",
+   "author": "MinkVerbaan",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Kiwi-vacuumextractor.jpg",
+   "file": "ventouse.webp"
+  }
+ ],
+ "incubatorneo": [
+  {
+   "w": 960,
+   "h": 721,
+   "caption": "A newborn intensive care unit in Maracay, Venezuela.",
+   "date": "2009",
+   "author": "Bobjgalindo",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:UCIN_HCM.JPG",
+   "file": "incubatorneo.webp"
+  }
+ ],
+ "breastimplant": [
+  {
+   "w": 846,
+   "h": 1000,
+   "caption": "A chest X-ray showing two breast implants.",
+   "date": "",
+   "author": "James Heilman, MD",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:BreastImplant09.JPG",
+   "file": "breastimplant.webp"
+  }
+ ],
+ "ilizarov": [
+  {
+   "w": 960,
+   "h": 888,
+   "caption": "An Ilizarov frame on a broken shin.",
+   "date": "2014",
+   "author": "Pagemaker787",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ilizarov_on_right_leg.jpg",
+   "file": "ilizarov.webp"
+  }
+ ],
+ "heimlich": [
+  {
+   "w": 667,
+   "h": 1000,
+   "caption": "Cinema staff practising the Heimlich manoeuvre in South Korea.",
+   "date": "2015",
+   "author": "최광모",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:%ED%95%98%EC%9E%84%EB%A6%AC%ED%9E%88%EB%B2%95_20150724_%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88_%EC%A7%81%EC%9B%90_%EC%8B%9C%EB%AF%BC%EC%95%88%EC%A0%84%ED%8C%8C%EC%88%98%EA%BE%BC_%EA%B5%90%EC%9C%A1_DSC00696.jpg",
+   "file": "heimlich.webp"
+  }
+ ],
+ "liposuction": [
+  {
+   "w": 863,
+   "h": 1000,
+   "caption": "A surgeon performing liposuction.",
+   "date": "2010",
+   "author": "BestInPlastics",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Dr_Vishal_Kapoor_Performing_Liposuction_Surgery_01.jpg",
+   "file": "liposuction.webp"
+  }
+ ],
+ "condomf": [
+  {
+   "w": 960,
+   "h": 432,
+   "caption": "A female condom.",
+   "date": "2006",
+   "author": "Ceridwen",
+   "licence": "CC BY-SA 2.0 fr",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/",
+   "page": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9servatif_f%C3%A9minin.jpg",
+   "file": "condomf.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,

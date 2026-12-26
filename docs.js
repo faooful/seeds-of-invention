@@ -63136,6 +63136,150 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"hyperbaric": [
+[
+"Wikidata record Q731615",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q731615",
+"Wikidata"
+]
+],
+"tractionsplint": [
+[
+"Wikidata record Q7831639",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7831639",
+"Wikidata"
+]
+],
+"luer": [
+[
+"Wikidata record Q365074",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q365074",
+"Wikidata"
+]
+],
+"facelift": [
+[
+"Wikidata record Q1423937",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1423937",
+"Wikidata"
+]
+],
+"plasmapheresis": [
+[
+"Wikidata record Q603502",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q603502",
+"Wikidata"
+]
+],
+"epidural": [
+[
+"Wikidata record Q68751874",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q68751874",
+"Wikidata"
+]
+],
+"artificiallarynx": [
+[
+"Wikidata record Q5358049",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5358049",
+"Wikidata"
+]
+],
+"intramednail": [
+[
+"Wikidata record Q655955",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q655955",
+"Wikidata"
+]
+],
+"vacutainer": [
+[
+"Wikidata record Q886543",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q886543",
+"Wikidata"
+]
+],
+"harringtonrod": [
+[
+"Wikidata record Q5664658",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5664658",
+"Wikidata"
+]
+],
+"protontherapy": [
+[
+"Wikidata record Q507667",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q507667",
+"Wikidata"
+]
+],
+"ventouse": [
+[
+"Wikidata record Q1252883",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1252883",
+"Wikidata"
+]
+],
+"incubatorneo": [
+[
+"Wikidata record Q9008292",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q9008292",
+"Wikidata"
+]
+],
+"breastimplant": [
+[
+"Wikidata record Q749053",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q749053",
+"Wikidata"
+]
+],
+"ilizarov": [
+[
+"Wikidata record Q1188542",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1188542",
+"Wikidata"
+]
+],
+"heimlich": [
+[
+"Wikidata record Q857300",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q857300",
+"Wikidata"
+]
+],
+"liposuction": [
+[
+"Wikidata record Q825490",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q825490",
+"Wikidata"
+]
+],
+"condomf": [
+[
+"Wikidata record Q864088",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q864088",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
