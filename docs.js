@@ -53694,6 +53694,254 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"icetrade": [
+[
+"Wikidata record Q2986233",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2986233",
+"Wikidata"
+]
+],
+"icebreakerq": [
+[
+"Wikidata record Q14978",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q14978",
+"Wikidata"
+]
+],
+"survivalsuit": [
+[
+"Wikidata record Q262845",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q262845",
+"Wikidata"
+]
+],
+"scrimshaw": [
+[
+"Wikidata record Q2261659",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2261659",
+"Wikidata"
+]
+],
+"mailship": [
+[
+"Wikidata record Q2065452",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2065452",
+"Wikidata"
+]
+],
+"fishknife": [
+[
+"Wikidata record Q3001592",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3001592",
+"Wikidata"
+]
+],
+"cupholder": [
+[
+"Wikidata record Q3398862",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3398862",
+"Wikidata"
+]
+],
+"bannertow": [
+[
+"Wikidata record Q1419399",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1419399",
+"Wikidata"
+]
+],
+"americascup": [
+[
+"Wikidata record Q467557",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q467557",
+"Wikidata"
+]
+],
+"sailorsuit": [
+[
+"Wikidata record Q1324243",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1324243",
+"Wikidata"
+]
+],
+"bellbottoms": [
+[
+"Wikidata record Q1568360",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1568360",
+"Wikidata"
+]
+],
+"peacoat": [
+[
+"Wikidata record Q1024710",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1024710",
+"Wikidata"
+]
+],
+"ticketinsp": [
+[
+"Wikidata record Q657345",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q657345",
+"Wikidata"
+]
+],
+"stationclock": [
+[
+"Wikidata record Q801739",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q801739",
+"Wikidata"
+]
+],
+"skijor": [
+[
+"Wikidata record Q1501600",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1501600",
+"Wikidata"
+]
+],
+"caravanserai": [
+[
+"Wikidata record Q186347",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q186347",
+"Wikidata"
+]
+],
+"bumpersticker": [
+[
+"Wikidata record Q2296351",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2296351",
+"Wikidata"
+]
+],
+"demolition": [
+[
+"Wikidata record Q3023661",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3023661",
+"Wikidata"
+]
+],
+"jetlag": [
+[
+"Wikidata record Q192579",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q192579",
+"Wikidata"
+]
+],
+"bookplate": [
+[
+"Wikidata record Q188456",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q188456",
+"Wikidata"
+]
+],
+"detective": [
+[
+"Wikidata record Q186424",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q186424",
+"Wikidata"
+]
+],
+"sawing": [
+[
+"Wikidata record Q196750",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q196750",
+"Wikidata"
+]
+],
+"rabbithat": [
+[
+"Wikidata record Q2892457",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2892457",
+"Wikidata"
+]
+],
+"humancannon": [
+[
+"Wikidata record Q1920860",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1920860",
+"Wikidata"
+]
+],
+"picturebook": [
+[
+"Wikidata record Q254554",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q254554",
+"Wikidata"
+]
+],
+"politicalc": [
+[
+"Wikidata record Q2916094",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2916094",
+"Wikidata"
+]
+],
+"caricature": [
+[
+"Wikidata record Q482919",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q482919",
+"Wikidata"
+]
+],
+"speechballoon": [
+[
+"Wikidata record Q827198",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q827198",
+"Wikidata"
+]
+],
+"countdown": [
+[
+"Wikidata record Q775594",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q775594",
+"Wikidata"
+]
+],
+"missionpatch": [
+[
+"Wikidata record Q6878835",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6878835",
+"Wikidata"
+]
+],
+"spacefood": [
+[
+"Wikidata record Q751718",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q751718",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

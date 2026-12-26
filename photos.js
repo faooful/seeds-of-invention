@@ -92285,6 +92285,383 @@ window.PHOTOS={
 "file": "messagebottle.webp"
 }
 ],
+"icetrade": [
+{
+"w": 677,
+"h": 1000,
+"caption": "The ice trade in New York, from cutting the ice to selling it.",
+"date": "1884",
+"author": "F. Ray",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:New_York_Ice_trade_colour.jpg",
+"file": "icetrade.webp"
+}
+],
+"icebreakerq": [
+{
+"w": 960,
+"h": 640,
+"caption": "The Finnish icebreaker Otso leads a cargo ship through the ice.",
+"date": "2011",
+"author": "Kalle Inkinen",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Otso_escorting_Mirva.jpg",
+"file": "icebreakerq.webp"
+}
+],
+"survivalsuit": [
+{
+"w": 960,
+"h": 720,
+"caption": "A rescue suit on show in the Russian submarine B-396.",
+"date": "",
+"author": "Mike1979 Russia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Immersion_Suite.JPG",
+"file": "survivalsuit.webp"
+}
+],
+"scrimshaw": [
+{
+"w": 960,
+"h": 720,
+"caption": "Scrimshaw at the Hull Maritime Museum.",
+"date": "2026",
+"author": "SDGB1217",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Scrimshaw_Hull_Maritime_Museum.jpg",
+"file": "scrimshaw.webp"
+}
+],
+"mailship": [
+{
+"w": 960,
+"h": 744,
+"caption": "The arrival of a packet boat at Cologne, painted by J. M. W. Turner.",
+"date": "1826",
+"author": "J. M. W. Turner",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Cologne%2C_the_Arrival_of_a_Packet_Boat_in_the_Evening_-_c_1826_-_The_Frick_Collection.jpg",
+"file": "mailship.webp"
+}
+],
+"fishknife": [
+{
+"w": 739,
+"h": 1000,
+"caption": "Fish knives and a fish fork from an ocean liner of 1931.",
+"date": "2022",
+"author": "Chiswick Chap",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Four_kinds_of_fish-knife_for_First_Class_Lloyd_Triestino_passengers.jpg",
+"file": "fishknife.webp"
+}
+],
+"cupholder": [
+{
+"w": 960,
+"h": 720,
+"caption": "A cup holder that folds out in a Saab 9-5.",
+"date": "",
+"author": "User Ballista on en.wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cupholder.JPG",
+"file": "cupholder.webp"
+}
+],
+"bannertow": [
+{
+"w": 960,
+"h": 540,
+"caption": "A small plane pulls a banner for a circus over Germany.",
+"date": "2016",
+"author": "Raimond Spekking",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Aviat_A-1_Husky_-_D-ECPB_-_%C3%BCber_Rheinbreitbach-0272.jpg",
+"file": "bannertow.webp"
+}
+],
+"sailorsuit": [
+{
+"w": 699,
+"h": 1000,
+"caption": "A Royal Navy sailor on lookout, painted by Henry Stacy Marks.",
+"date": "about 1855",
+"author": "Henry Stacy Marks",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sailor_on_look_out%2C_ca.1855_RMG_BHC1275.tiff",
+"file": "sailorsuit.webp"
+}
+],
+"bellbottoms": [
+{
+"w": 775,
+"h": 1000,
+"caption": "British sailors drawn from life by George Thomas.",
+"date": "1854",
+"author": "en:George Thomas",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sailors1854.jpg",
+"file": "bellbottoms.webp"
+}
+],
+"peacoat": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A pea coat.",
+"date": "2005",
+"author": "Sirimiri at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:US_Navy_p_coat_wiki.jpg",
+"file": "peacoat.webp"
+}
+],
+"ticketinsp": [
+{
+"w": 960,
+"h": 957,
+"caption": "Ticket machines at a German railway station.",
+"date": "2005",
+"author": "Flominator",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bahnautomat.jpg",
+"file": "ticketinsp.webp"
+}
+],
+"stationclock": [
+{
+"w": 960,
+"h": 960,
+"caption": "Hans Hilfiker's clock in the main station of Zürich.",
+"date": "2006",
+"author": "JuergenG , modified by Rainer Z",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:BahnhofsuhrZuerich_RZ.jpg",
+"file": "stationclock.webp"
+}
+],
+"caravanserai": [
+{
+"w": 960,
+"h": 640,
+"caption": "Sultan Han, a caravanserai in Turkey, built from 1229.",
+"date": "2014",
+"author": "Christian1311",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sultan_Han%C4%B1_Kervansaray%3B_Nordseite.jpg",
+"file": "caravanserai.webp"
+}
+],
+"bumpersticker": [
+{
+"w": 960,
+"h": 720,
+"caption": "A car with stickers for people who lost elections in the United States.",
+"date": "2020",
+"author": "DanielPenfield",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:RIT2020PresidentialElectionLosersBumperStickersLandscapeLow.jpg",
+"file": "bumpersticker.webp"
+}
+],
+"demolition": [
+{
+"w": 960,
+"h": 976,
+"caption": "A demolition derby at a fair in Pennsylvania.",
+"date": "2007",
+"author": "Lowenburg at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:West_End_Fair_Gilbert_PA_Demolition_Derby.JPG",
+"file": "demolition.webp"
+}
+],
+"detective": [
+{
+"w": 960,
+"h": 823,
+"caption": "Sherlock Holmes at work, drawn by Sidney Paget.",
+"date": "1892",
+"author": "Sidney Paget",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sidney_Paget_-_The_Boscombe_Valley_Mystery_02.jpg",
+"file": "detective.webp"
+}
+],
+"jetlag": [
+{
+"w": 960,
+"h": 937,
+"caption": "Clocks that show the time around the world, in a park in Spain.",
+"date": "2009",
+"author": "Óscar (xindilo/fotosderianxo)",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Reloxos_no_Parque_do_Pasatempo%2C_Betanzos_edit.jpg",
+"file": "jetlag.webp"
+}
+],
+"bookplate": [
+{
+"w": 960,
+"h": 973,
+"caption": "The bookplate of the American artist Edward Penfield, drawn by Penfield. A much later one.",
+"date": "1900 to 1925",
+"author": "Edward Penfield",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Bookplate_of_Edward_Penfield.jpg",
+"file": "bookplate.webp"
+}
+],
+"sawing": [
+{
+"w": 960,
+"h": 635,
+"caption": "The magician P. T. Selbit doing the trick.",
+"date": "1937",
+"author": "Jasper Maskelyne",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:P._T._Selbit_sawing_a_woman_in_half_trick.png",
+"file": "sawing.webp"
+}
+],
+"rabbithat": [
+{
+"w": 670,
+"h": 1000,
+"caption": "A poster for the magician Zan Zig, with the rabbit and the hat.",
+"date": "1899",
+"author": "Strobridge Litho. Co., Cincinnati & New York Restoration by trialsanderrors and Morn",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Zan_Zig_performing_with_rabbit_and_roses%2C_magician_poster%2C_1899-2.jpg",
+"file": "rabbithat.webp"
+}
+],
+"humancannon": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A human cannonball stands on the cannon before the shot.",
+"date": "2024",
+"author": "Richard Weil",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Human_cannonball_preparing_to_enter_his_gun.jpg",
+"file": "humancannon.webp"
+}
+],
+"picturebook": [
+{
+"w": 880,
+"h": 1000,
+"caption": "Peter Rabbit's family, painted by Beatrix Potter. A later picture book.",
+"date": "1902",
+"author": "Beatrix Potter",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:PeterRabbit3.jpg",
+"file": "picturebook.webp"
+}
+],
+"politicalc": [
+{
+"w": 960,
+"h": 687,
+"caption": "James Gillray's cartoon of William Pitt and Napoleon carving up the world.",
+"date": "1805",
+"author": "James Gillray",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Caricature_gillray_plumpudding.jpg",
+"file": "politicalc.webp"
+}
+],
+"caricature": [
+{
+"w": 844,
+"h": 1000,
+"caption": "A comic drawing of a soldier by Denis Dighton.",
+"date": "1812",
+"author": "Denis Dighton",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Denis_Dighton_-_Caricature_of_a_French_military_officer_-_B1977.14.6008_-_Yale_Center_for_British_Art.jpg",
+"file": "caricature.webp"
+}
+],
+"speechballoon": [
+{
+"w": 789,
+"h": 1000,
+"caption": "The Yellow Kid by Richard Outcault. The words are on the shirt here.",
+"date": "1897",
+"author": "Richard Felton Outcault",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:YellowKid.jpeg",
+"file": "speechballoon.webp"
+}
+],
+"countdown": [
+{
+"w": 960,
+"h": 640,
+"caption": "The countdown clock at Kennedy Space Center, before a Space Shuttle launch.",
+"date": "2011",
+"author": "DLR German Aerospace Center",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Countdown_clock_at_NASAs_Kennedy_Space_Center_on_28_April_2011_%285665401600%29.jpg",
+"file": "countdown.webp"
+}
+],
+"missionpatch": [
+{
+"w": 960,
+"h": 969,
+"caption": "The patch of Apollo 11, the first Moon landing.",
+"date": "1969",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Apollo_11_insignia.png",
+"file": "missionpatch.webp"
+}
+],
+"spacefood": [
+{
+"w": 960,
+"h": 823,
+"caption": "Food and cutlery for the International Space Station.",
+"date": "2003",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:ISSSpaceFoodOnATray.jpg",
+"file": "spacefood.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
