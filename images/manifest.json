@@ -83919,6 +83919,422 @@
    "file": "sugarbowl.webp"
   }
  ],
+ "bouillon": [
+  {
+   "w": 960,
+   "h": 789,
+   "caption": "Stock cubes from several makers, with a Maggi cube at the front.",
+   "date": "2008",
+   "author": "Rainer Z ...",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Br%C3%BChw%C3%BCrfel-1.jpg",
+   "file": "bouillon.webp"
+  }
+ ],
+ "oystersauce": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Oyster sauce poured from a bottle.",
+   "date": "2010",
+   "author": "Gossipguy",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:OysterSauce2.jpg",
+   "file": "oystersauce.webp"
+  }
+ ],
+ "seitan": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Roasted seitan, sliced and ready to eat.",
+   "date": "2009",
+   "author": "Amy Stephenson from New York, USA",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Seitan_Platter_%284139727246%29.jpg",
+   "file": "seitan.webp"
+  }
+ ],
+ "pesto": [
+  {
+   "w": 960,
+   "h": 639,
+   "caption": "Homemade pesto in a mortar.",
+   "date": "2008",
+   "author": "Flusel",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:BasilkumPesto.jpg",
+   "file": "pesto.webp"
+  }
+ ],
+ "candycane": [
+  {
+   "w": 608,
+   "h": 1000,
+   "caption": "A red and white candy cane.",
+   "date": "2011",
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Candy-Cane-Classic.jpg",
+   "file": "candycane.webp"
+  }
+ ],
+ "turkishdelight": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Turkish delight in a shop in Istanbul.",
+   "date": "2006",
+   "author": "Quick fix",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:TurkishDelightDisplay.jpg",
+   "file": "turkishdelight.webp"
+  }
+ ],
+ "eclair": [
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "Éclairs in the Fauchon shop in Paris.",
+   "date": "2009",
+   "author": "Meg Zimbeck",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Eclairs_at_Fauchon_in_Paris.jpg",
+   "file": "eclair.webp"
+  }
+ ],
+ "muffin": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A split and toasted English muffin with butter.",
+   "date": "2024",
+   "author": "Missvain",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Harborview_Bistro_%26_Bar_-_January_2024_-_Sarah_Stierch_08.jpg",
+   "file": "muffin.webp"
+  }
+ ],
+ "shortbread": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Shortbread fingers and triangles.",
+   "date": "2012",
+   "author": "Peter Craven",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Malcolms_Scottish_shortbread_%287519979640%29.jpg",
+   "file": "shortbread.webp"
+  }
+ ],
+ "spongecake": [
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "A Victoria sponge, filled with jam.",
+   "date": "2010",
+   "author": "euphro",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Victoria_Sponges.jpg",
+   "file": "spongecake.webp"
+  }
+ ],
+ "angelfood": [
+  {
+   "w": 960,
+   "h": 653,
+   "caption": "An angel food cake, showing its airy texture.",
+   "date": "2009",
+   "author": "boviate from Buffalo, NY, USA",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Angel_food_cake_texture.jpg",
+   "file": "angelfood.webp"
+  }
+ ],
+ "blackforest": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A Black Forest cake with a slice taken out.",
+   "date": "2006",
+   "author": "Mikelo",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Black_Forest_gateau.jpg",
+   "file": "blackforest.webp"
+  }
+ ],
+ "christmaspudding": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A homemade Christmas pudding.",
+   "date": "2014",
+   "author": "James Petts from London, England",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Christmas_pudding_%2811927643275%29.jpg",
+   "file": "christmaspudding.webp"
+  }
+ ],
+ "applepie": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A slice of apple pie with a lattice top.",
+   "date": "2020",
+   "author": "Shisma",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Apple_pie_14.jpg",
+   "file": "applepie.webp"
+  }
+ ],
+ "quiche": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A homemade quiche.",
+   "date": "2004",
+   "author": "Ghouston",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Quiche.jpg",
+   "file": "quiche.webp"
+  }
+ ],
+ "souffle": [
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "Cheese soufflés in their baking dishes.",
+   "date": "2013",
+   "author": "Pierre-alain dorange",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Souffl%C3%A9.JPG",
+   "file": "souffle.webp"
+  }
+ ],
+ "eggsbenedict": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Eggs Benedict on an English muffin with hollandaise sauce.",
+   "date": "2021",
+   "author": "Mark Miller",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Traditional_Eggs_Benedict.jpg",
+   "file": "eggsbenedict.webp"
+  }
+ ],
+ "frenchtoast": [
+  {
+   "w": 960,
+   "h": 686,
+   "caption": "French toast served in a restaurant in Rochester, Minnesota.",
+   "date": "2009",
+   "author": "Jonathunder",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:FrenchToast.JPG",
+   "file": "frenchtoast.webp"
+  }
+ ],
+ "ramen": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Tokyo-style ramen flavoured with soy sauce.",
+   "date": "2025",
+   "author": "Quercus acuta",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Shoyu_Ramen%EF%BC%88Tokyo_Ramen%EF%BC%89_-_01.jpg",
+   "file": "ramen.webp"
+  }
+ ],
+ "pho": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A bowl of pho in Vietnam.",
+   "date": "2007",
+   "author": "androog",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Pho_in_Saigon.jpg",
+   "file": "pho.webp"
+  }
+ ],
+ "padthai": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "Pad thai with prawns from a street stall in Chiang Mai.",
+   "date": "2013",
+   "author": "Takeaway",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Phat_Thai_kung_Chang_Khien_street_stall.jpg",
+   "file": "padthai.webp"
+  }
+ ],
+ "dumpling": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Dumplings in a restaurant in Hong Kong.",
+   "date": "2020",
+   "author": "Honmustak Chooica",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:HK_SYP_%E8%A5%BF%E7%87%9F%E7%9B%A4_Sai_Ying_Pun_Kwan_Yick_Building_%E5%90%8D%E6%98%9F%E6%B5%B7%E9%AE%AE%E9%85%92%E5%AE%B6_Star_Seafood_Restaurant_food_%E5%90%9E%E9%BA%B5_Wonton_dim_sum_October_2020_SS2_01.jpg",
+   "file": "dumpling.webp"
+  }
+ ],
+ "fortunecookie": [
+  {
+   "w": 960,
+   "h": 643,
+   "caption": "Unopened fortune cookies.",
+   "date": "2011",
+   "author": "Ksayer1",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Fortune_cookies.jpg",
+   "file": "fortunecookie.webp"
+  }
+ ],
+ "vinegarq": [
+  {
+   "w": 859,
+   "h": 1000,
+   "caption": "Traditional balsamic vinegars from Reggio Emilia, left, and Modena, right.",
+   "date": "2011",
+   "author": "1hnmr",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Traditional_Balsamic_Vinegars_of_Modena_%28right%29_and_Reggio_Emilia_%28left%29.jpg",
+   "file": "vinegarq.webp"
+  }
+ ],
+ "currywurst": [
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "Currywurst with fries in Wuppertal, Germany.",
+   "date": "2022",
+   "author": "Ziko van Dijk",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:20220430_currywurst.jpg",
+   "file": "currywurst.webp"
+  }
+ ],
+ "caesarsalad": [
+  {
+   "w": 960,
+   "h": 647,
+   "caption": "A modern Caesar salad with chicken.",
+   "date": "2006",
+   "author": "Novellina",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:CaesarSalad3.jpg",
+   "file": "caesarsalad.webp"
+  }
+ ],
+ "coleslaw": [
+  {
+   "w": 960,
+   "h": 750,
+   "caption": "Coleslaw with cabbage and carrots.",
+   "date": "2015",
+   "author": "Anagoria",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:2015-12-20_Spitzkohlsalat_mit_M%C3%B6hren_anagoria.JPG",
+   "file": "coleslaw.webp"
+  }
+ ],
+ "carbonara": [
+  {
+   "w": 960,
+   "h": 780,
+   "caption": "Spaghetti alla carbonara.",
+   "date": "2008",
+   "author": "Mattes Boch",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Spaghetti_alla_Carbonara_%28cropped%29.jpg",
+   "file": "carbonara.webp"
+  }
+ ],
+ "bolognese": [
+  {
+   "w": 960,
+   "h": 754,
+   "caption": "Tagliatelle with Bolognese sauce.",
+   "date": "2006",
+   "author": "Ivan Vighetto",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Tagliatelle_al_rag%C3%B9_%28image_modified%29.jpg",
+   "file": "bolognese.webp"
+  }
+ ],
+ "stroganoff": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Beef Stroganoff with fried potatoes in Moscow.",
+   "date": "2012",
+   "author": "jimmyweee",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Moscow_%288351271825%29.jpg",
+   "file": "stroganoff.webp"
+  }
+ ],
+ "potatosalad": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A cold potato salad served in a restaurant.",
+   "date": "2013",
+   "author": "SajjadF",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Potato_salad_%281%29.jpg",
+   "file": "potatosalad.webp"
+  }
+ ],
+ "crumpet": [
+  {
+   "w": 960,
+   "h": 655,
+   "caption": "Hot buttered crumpets.",
+   "date": "2004",
+   "author": "Rls",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Crumpets%2C_hot.jpg",
+   "file": "crumpet.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,
