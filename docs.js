@@ -63484,6 +63484,564 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"grapenuts": [
+[
+"C. W. Post",
+"Battle Creek and the first cereal of 1897. Wikipedia",
+"https://en.wikipedia.org/wiki/C._W._Post",
+"Wikipedia"
+],
+[
+"Wikidata record Q5596987",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5596987",
+"Wikidata"
+]
+],
+"lstm": [
+[
+"Wikidata record Q6673524",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6673524",
+"Wikidata"
+]
+],
+"lifesavers": [
+[
+"Wikidata record Q3238376",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3238376",
+"Wikidata"
+]
+],
+"gaswaterheater": [
+[
+"Wikidata record Q27098513",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q27098513",
+"Wikidata"
+]
+],
+"hotsauce": [
+[
+"Wikidata record Q522171",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q522171",
+"Wikidata"
+]
+],
+"pithhelmet": [
+[
+"Wikidata record Q15488250",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q15488250",
+"Wikidata"
+]
+],
+"revbookcase": [
+[
+"Wikidata record Q215857",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q215857",
+"Wikidata"
+]
+],
+"brillo": [
+[
+"Wikidata record Q4968075",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4968075",
+"Wikidata"
+]
+],
+"sachertorte": [
+[
+"Wikidata record Q131442",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q131442",
+"Wikidata"
+]
+],
+"sectorrule": [
+[
+"Wikidata record Q2346003",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2346003",
+"Wikidata"
+]
+],
+"tubularbells": [
+[
+"Wikidata record Q178812",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q178812",
+"Wikidata"
+]
+],
+"primaquine": [
+[
+"Wikidata record Q419834",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q419834",
+"Wikidata"
+]
+],
+"ouija": [
+[
+"Wikidata record Q672107",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q672107",
+"Wikidata"
+]
+],
+"tutu": [
+[
+"Wikidata record Q1359804",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1359804",
+"Wikidata"
+]
+],
+"cargopants": [
+[
+"Wikidata record Q1036057",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1036057",
+"Wikidata"
+]
+],
+"weetabix": [
+[
+"Wikidata record Q1456721",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1456721",
+"Wikidata"
+]
+],
+"liebigextract": [
+[
+"Wikidata record Q700517",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q700517",
+"Wikidata"
+]
+],
+"futura": [
+[
+"Wikidata record Q247686",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q247686",
+"Wikidata"
+]
+],
+"bathingmachine": [
+[
+"Wikidata record Q644886",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q644886",
+"Wikidata"
+]
+],
+"mudgeinhaler": [
+[
+"John Mudge",
+"His work in Plymouth and the inhaler of 1778. Wikipedia",
+"https://en.wikipedia.org/wiki/John_Mudge",
+"Wikipedia"
+],
+[
+"Wikidata record Q1394363",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1394363",
+"Wikidata"
+]
+],
+"quadraphonic": [
+[
+"Wikidata record Q782526",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q782526",
+"Wikidata"
+]
+],
+"cpucacheq": [
+[
+"Wikidata record Q352090",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q352090",
+"Wikidata"
+]
+],
+"cornishstamps": [
+[
+"Wikidata record Q364000",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q364000",
+"Wikidata"
+]
+],
+"arrastra": [
+[
+"Wikidata record Q4795862",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4795862",
+"Wikidata"
+]
+],
+"jawcrusher": [
+[
+"Eli Whitney Blake",
+"Why and where the crusher was invented. Wikipedia",
+"https://en.wikipedia.org/wiki/Eli_Whitney_Blake",
+"Wikipedia"
+],
+[
+"Wikidata record Q904170",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q904170",
+"Wikidata"
+]
+],
+"blastingcap": [
+[
+"Wikidata record Q1088842",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1088842",
+"Wikidata"
+]
+],
+"shapedcharge": [
+[
+"Wikidata record Q284813",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q284813",
+"Wikidata"
+]
+],
+"rockbolt": [
+[
+"Wikidata record Q4066470",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4066470",
+"Wikidata"
+]
+],
+"bangaloretorpedo": [
+[
+"Wikidata record Q806460",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q806460",
+"Wikidata"
+]
+],
+"canistershot": [
+[
+"Wikidata record Q1427237",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1427237",
+"Wikidata"
+]
+],
+"shrapnelshell": [
+[
+"Henry Shrapnel",
+"The first tests and Gibraltar. Wikipedia",
+"https://en.wikipedia.org/wiki/Henry_Shrapnel",
+"Wikipedia"
+],
+[
+"Wikidata record Q750604",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q750604",
+"Wikidata"
+]
+],
+"tracerround": [
+[
+"Wikidata record Q518184",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q518184",
+"Wikidata"
+]
+],
+"brodiehelmet": [
+[
+"Wikidata record Q924574",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q924574",
+"Wikidata"
+]
+],
+"flakjacket": [
+[
+"Wikidata record Q4592590",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4592590",
+"Wikidata"
+]
+],
+"pasgt": [
+[
+"Wikidata record Q2710675",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2710675",
+"Wikidata"
+]
+],
+"czechhedgehog": [
+[
+"Wikidata record Q517432",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q517432",
+"Wikidata"
+]
+],
+"claymoremine": [
+[
+"Wikidata record Q261152",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q261152",
+"Wikidata"
+]
+],
+"stungrenade": [
+[
+"Wikidata record Q153544",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q153544",
+"Wikidata"
+]
+],
+"entrenchingtool": [
+[
+"Wikidata record Q2231101",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2231101",
+"Wikidata"
+]
+],
+"messtin": [
+[
+"Wikidata record Q121034009",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q121034009",
+"Wikidata"
+]
+],
+"ghilliesuit": [
+[
+"Wikidata record Q517495",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q517495",
+"Wikidata"
+]
+],
+"mre": [
+[
+"Wikidata record Q586615",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q586615",
+"Wikidata"
+]
+],
+"camelbak": [
+[
+"Wikidata record Q16851032",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q16851032",
+"Wikidata"
+]
+],
+"reddotsight": [
+[
+"Wikidata record Q5134306",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5134306",
+"Wikidata"
+]
+],
+"hescobastion": [
+[
+"Jimi Heselden",
+"Heselden in Leeds. Wikipedia",
+"https://en.wikipedia.org/wiki/Jimi_Heselden",
+"Wikipedia"
+],
+[
+"Wikidata record Q610439",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q610439",
+"Wikidata"
+]
+],
+"splayd": [
+[
+"Wikidata record Q7578441",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7578441",
+"Wikidata"
+]
+],
+"lamington": [
+[
+"Wikidata record Q341707",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q341707",
+"Wikidata"
+]
+],
+"anzacbiscuit": [
+[
+"Wikidata record Q2560689",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2560689",
+"Wikidata"
+]
+],
+"rootbeerfloat": [
+[
+"Wikidata record Q387405",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q387405",
+"Wikidata"
+]
+],
+"ramosginfizz": [
+[
+"Wikidata record Q1046827",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1046827",
+"Wikidata"
+]
+],
+"bellini": [
+[
+"Wikidata record Q815994",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q815994",
+"Wikidata"
+]
+],
+"pimms": [
+[
+"Wikidata record Q1761185",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1761185",
+"Wikidata"
+]
+],
+"baileys": [
+[
+"Wikidata record Q285480",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q285480",
+"Wikidata"
+]
+],
+"campari": [
+[
+"Wikidata record Q899150",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q899150",
+"Wikidata"
+]
+],
+"cobbsalad": [
+[
+"Wikidata record Q1104585",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1104585",
+"Wikidata"
+]
+],
+"waldorfsalad": [
+[
+"Wikidata record Q209464",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q209464",
+"Wikidata"
+]
+],
+"chimichanga": [
+[
+"Wikidata record Q2666603",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2666603",
+"Wikidata"
+]
+],
+"poutine": [
+[
+"Wikidata record Q396184",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q396184",
+"Wikidata"
+]
+],
+"hawaiianpizza": [
+[
+"Wikidata record Q590076",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q590076",
+"Wikidata"
+]
+],
+"frozenpizza": [
+[
+"Wikidata record Q125167827",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q125167827",
+"Wikidata"
+]
+],
+"fettuccinealfredo": [
+[
+"Wikidata record Q2915859",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2915859",
+"Wikidata"
+]
+],
+"coronationchicken": [
+[
+"Wikidata record Q531184",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q531184",
+"Wikidata"
+]
+],
+"baltiq": [
+[
+"Wikidata record Q1083840",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1083840",
+"Wikidata"
+]
+],
+"pbj": [
+[
+"Wikidata record Q1369093",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1369093",
+"Wikidata"
+]
+],
+"frappuccino": [
+[
+"Wikidata record Q766148",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q766148",
+"Wikidata"
+]
+],
+"flatwhite": [
+[
+"Wikidata record Q62449",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q62449",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
