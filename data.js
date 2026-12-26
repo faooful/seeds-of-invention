@@ -4333,7 +4333,25 @@ window.NODES=[
 ["beesmoker","Bee smoker",1873,"1873","Moses Quinby","A small can with bellows that puffs smoke to calm bees."],
 ["honeyextractor","Honey extractor",1865,"summer of 1865","Franz Hruschka","A drum that spins honey out of the comb."],
 ["incubatoregg","Egg incubator",-400,"About 400 BC","Not known","A warm oven or box that hatches eggs without a hen."],
-["wardiancase","Wardian case",1833,"first tested in July 1833","Nathaniel Bagshaw Ward","A sealed glass case that keeps plants alive on long sea trips."]
+["wardiancase","Wardian case",1833,"first tested in July 1833","Nathaniel Bagshaw Ward","A sealed glass case that keeps plants alive on long sea trips."],
+["oldowan","Oldowan stone tools",-2600000,"From about 2.6 million years ago, perhaps 2.9","Early humans","Sharp flakes knocked off a stone, the oldest widely used tools."],
+["knife","Knife",-2500000,"At least 2.5 million years ago","Not known","A sharp edge on a handle, for cutting."],
+["painttube","Paint tube",1841,"1841","John Goffe Rand","A soft metal tube that squeezes out paint and closes again."],
+["paintroller","Paint roller",1940,"1940","Norman James Breakey; also Richard Croxton Adams","A soft roller that spreads paint quickly over a wall."],
+["paintbrush","Paintbrush",-2000,"Ancient Egypt, or earlier","Not known","Hairs clamped to a handle, for spreading paint."],
+["screwcap","Screw cap",1810,"Since the 1500s, patented in 1810","Peter Durand filed the patent","A lid that twists onto the neck of a bottle or jar."],
+["whistle","Police whistle",1883,"1883","Joseph Hudson","A small whistle loud enough to be heard more than a mile away."],
+["swimmingpool","Swimming pool",-2500,"3000s to 2000s BC","Not known","A tank of water made for bathing or swimming."],
+["utilityknife","Snap-off knife",1956,"1956","OLFA","A cutter whose dull tip snaps off to leave a sharp new one."],
+["handtruck","Sack truck",1750,"1700s","Not known","A tall frame on two wheels for moving heavy boxes."],
+["washboardlaundry","Metal washboard",1833,"patented in 1833","Stephen Rust","A ridged board for scrubbing clothes clean."],
+["thimble","Thimble",950,"900s, the oldest in England","Not known","A small cup that shields a fingertip from the needle."],
+["hoe","Hoe",-9000,"Before the plough","Not known","A blade set across a long handle, for breaking up soil."],
+["granary","Granary",-9500,"About 9500 BC","Not known","A dry storehouse that keeps grain from rotting."],
+["candleclock","Candle clock",520,"AD 520 or earlier","Not known","A candle with evenly spaced marks that shows time as it burns."],
+["chessclock","Chess clock",1883,"1883","Thomas Bright Wilson","Two joined clocks, so each player's thinking time is counted."],
+["bed","Bed",-198000,"At least 200,000 years ago","Not known","A soft place made for sleeping."],
+["rake","Rake",-1100,"1100 BC or earlier","Not known","A toothed bar on a long handle, for gathering leaves and hay."]
 ].map(([id,name,year,date,who,line])=>({id,name,year,date,who,line}));
 // from, to, kind, what happened, Wikipedia page checked in Dec 2026
 window.EDGES=[
@@ -10643,7 +10661,35 @@ window.EDGES=[
 ["langstroth","honeyextractor","need","The extractor spins the frames that lift out of the hive.","Honey extractor"],
 ["brick","incubatoregg","part","Egyptian egg ovens were built of brick.","Incubator (egg)"],
 ["incubatoregg","incubator","grew","The first baby incubators were based on those used for chicken eggs.","Neonatal intensive care unit#Incubator"],
-["glass","wardiancase","part","The case has glass sides.","Wardian case"]
+["glass","wardiancase","part","The case has glass sides.","Wardian case"],
+["oldowan","knife","grew","Oldowan stone tools were the first knives.","Knife"],
+["oldowan","handaxe","grew","Hand axes took over from simpler Oldowan tools.","Hand axe"],
+["knife","pocketknife","grew","A pocketknife is a knife whose blade folds into the handle.","Pocketknife"],
+["knife","utilityknife","grew","The utility knife is a knife for everyday cutting jobs.","Utility knife"],
+["paint","paintbrush","need","A paintbrush is made for spreading paint.","Paintbrush"],
+["paintbrush","oilpaint","need","Oil painters use long brushes made for the job.","Paintbrush"],
+["oilpaint","painttube","need","Rand's tube replaced the pig bladders that held oil paint.","Oil paint"],
+["painttube","toothpaste","part","Toothpaste was soon sold in the same kind of tube.","Tube (container)"],
+["paint","paintroller","need","The roller spreads paint on big flat surfaces.","Paint roller"],
+["canning","screwcap","need","The 1810 patent was filed for Appert, who first kept food in jars.","Screw cap"],
+["screwcap","masonjar","grew","The Mason jar closes with a screw-on lid.","Screw cap"],
+["screwcap","plasticbottle","part","Plastic bottles are closed with a screw cap.","Plastic bottle"],
+["brass","whistle","made","Hudson's Acme City whistle was made of brass.","Whistle"],
+["flute","whistle","grew","The police whistle is a kind of closed-ended flute.","Flute"],
+["swimmingpool","hottub","grew","A public hot tub can be seen as a type of swimming pool.","Hot tub"],
+["wheel","handtruck","part","A sack truck has wheels at its base.","Hand truck"],
+["leverm","handtruck","idea","A sack truck works as a lever.","Hand truck"],
+["soap","washboardlaundry","need","Clothes were soaked in soapy water, then rubbed on the board.","Washboard (laundry)"],
+["brass","thimble","made","Most metal thimbles were made of brass.","Thimble"],
+["thimble","monopoly","part","A thimble was one of the playing pieces.","Thimble"],
+["hoe","plough","grew","People broke up soil with hoes before the plough.","Plough"],
+["granary","grainelevator","grew","Very large mechanised grain stores are called grain elevators.","Granary"],
+["candle","candleclock","part","Marks on a candle show how long it has burned.","Candle clock"],
+["chess","chessclock","need","It was made to time players in chess tournaments.","Chess clock"],
+["mechclock","chessclock","part","A chess clock is two clocks joined together.","Chess clock"],
+["bed","waterbed","grew","A waterbed is a bed filled with water.","Waterbed"],
+["rake","threshing","part","Threshing machines can have rakes inside them.","Rake (tool)"],
+["bed","hospitalbed","grew","A hospital bed is a bed designed for patients.","Hospital bed"]
 ].map(([from,to,kind,text,page])=>({from,to,kind,text,src:"https://en.wikipedia.org/wiki/"+page}));
 // the same kinds worded for the page of one invention ("this"), looking back or forward ("it")
 window.KIND_TEXT={

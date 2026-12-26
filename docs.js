@@ -44048,6 +44048,150 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"oldowan": [
+[
+"Wikidata record Q746287",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q746287",
+"Wikidata"
+]
+],
+"knife": [
+[
+"Wikidata record Q32489",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q32489",
+"Wikidata"
+]
+],
+"painttube": [
+[
+"Wikidata record Q2093072",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2093072",
+"Wikidata"
+]
+],
+"paintroller": [
+[
+"Wikidata record Q1396432",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1396432",
+"Wikidata"
+]
+],
+"paintbrush": [
+[
+"Wikidata record Q193897",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q193897",
+"Wikidata"
+]
+],
+"screwcap": [
+[
+"Wikidata record Q607619",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q607619",
+"Wikidata"
+]
+],
+"whistle": [
+[
+"Wikidata record Q204917",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q204917",
+"Wikidata"
+]
+],
+"swimmingpool": [
+[
+"Wikidata record Q1501",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1501",
+"Wikidata"
+]
+],
+"utilityknife": [
+[
+"Wikidata record Q23769",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q23769",
+"Wikidata"
+]
+],
+"handtruck": [
+[
+"Wikidata record Q384580",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q384580",
+"Wikidata"
+]
+],
+"washboardlaundry": [
+[
+"Wikidata record Q1123029",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1123029",
+"Wikidata"
+]
+],
+"thimble": [
+[
+"Wikidata record Q322483",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q322483",
+"Wikidata"
+]
+],
+"hoe": [
+[
+"Wikidata record Q131154",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q131154",
+"Wikidata"
+]
+],
+"granary": [
+[
+"Wikidata record Q114768",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q114768",
+"Wikidata"
+]
+],
+"candleclock": [
+[
+"Wikidata record Q1896979",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1896979",
+"Wikidata"
+]
+],
+"chessclock": [
+[
+"Wikidata record Q831765",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q831765",
+"Wikidata"
+]
+],
+"bed": [
+[
+"Wikidata record Q42177",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q42177",
+"Wikidata"
+]
+],
+"rake": [
+[
+"Wikidata record Q200822",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q200822",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

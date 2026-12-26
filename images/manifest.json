@@ -73018,6 +73018,517 @@
    "file": "wardiancase-2.webp"
   }
  ],
+ "rugbyball": [
+  {
+   "w": 960,
+   "h": 622,
+   "caption": "A ball for rugby league, one of the two kinds of rugby.",
+   "date": "2008",
+   "author": "Angry mob mulls options",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Steedenfootball.jpg",
+   "file": "rugbyball.webp"
+  }
+ ],
+ "knife": [
+  {
+   "w": 960,
+   "h": 804,
+   "caption": "A modern knife with a long pointed blade, called a Bowie knife.",
+   "date": "2008",
+   "author": "Carter Cutlery",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Damascus_Bowie.jpg",
+   "file": "knife.webp"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A modern Swedish knife with a fixed blade.",
+   "date": "2021",
+   "author": "Lixeiden",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Morakniv_Basic_511_Carbon_Steel_5.jpg",
+   "file": "knife-2.webp"
+  }
+ ],
+ "painttube": [
+  {
+   "w": 960,
+   "h": 718,
+   "caption": "Tubes of oil paint.",
+   "date": "2010",
+   "author": "Дар Ветер",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Maslo_maslo.jpg",
+   "file": "painttube.webp"
+  },
+  {
+   "w": 960,
+   "h": 991,
+   "caption": "An old advertisement for toothpaste in a tube.",
+   "date": "about 1900",
+   "author": "Johnson & Johnson (advertisement)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Zonweiss-tube-ad.jpg",
+   "file": "painttube-2.webp"
+  },
+  {
+   "w": 751,
+   "h": 1000,
+   "caption": "An 1890s advertisement for Dr. Sheffield's toothpaste in a tube.",
+   "date": "1892",
+   "author": "Dr. Sheffield (advertisement)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Sheffield-toothpaste-ad.jpg",
+   "file": "painttube-3.webp"
+  }
+ ],
+ "paintroller": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A paint roller and brush in a paint tray.",
+   "date": "2007",
+   "author": "Photocapy",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Farbroller.jpg",
+   "file": "paintroller.webp"
+  }
+ ],
+ "paintbrush": [
+  {
+   "w": 737,
+   "h": 1000,
+   "caption": "Artists' paintbrushes.",
+   "date": "2006",
+   "author": "Krestavilis at English Wikipedia",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Paintbrushes.jpg",
+   "file": "paintbrush.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Brushes for painting walls and doors.",
+   "date": "2015",
+   "author": "SimonTrew",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Decorators%27_paintbrushes.jpg",
+   "file": "paintbrush-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 382,
+   "caption": "Artists' brushes with different tips.",
+   "date": "2006",
+   "author": "Vinegartom at English Wikipedia",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Brushtypes.jpg",
+   "file": "paintbrush-3.webp"
+  }
+ ],
+ "screwcap": [
+  {
+   "w": 960,
+   "h": 282,
+   "caption": "Common kinds of screw cap.",
+   "date": "2008",
+   "author": "Rlsheehan",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Screw_closures.jpg",
+   "file": "screwcap.webp"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A modern cap that stays joined to the bottle.",
+   "date": "2024",
+   "author": "MKFI",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Pulloon_kiinnitetty_pullonkorkki_4.JPG",
+   "file": "screwcap-2.webp"
+  }
+ ],
+ "whistle": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A metal whistle with a pea inside.",
+   "date": "2007",
+   "author": "Zephyris at English Wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Pea_Whistle.jpg",
+   "file": "whistle.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A clay whistle made in South America between 1250 and 1500, long before Hudson's.",
+   "date": "2021",
+   "author": "Aaron dp",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Quillacinga_clay_whistle.jpg",
+   "file": "whistle-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 395,
+   "caption": "An older whistle carved from whalebone, dated 1821.",
+   "date": "2014",
+   "author": "John Hill",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Carved_whalebone_whistle_dated_1821._London._8_cm_long.jpg",
+   "file": "whistle-3.webp"
+  }
+ ],
+ "swimmingpool": [
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "A modern racing pool with starting blocks.",
+   "date": "2009",
+   "author": "www.localfitness.com.au",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Olympic_Swimming_Pool_-_Fast_Lane.JPG",
+   "file": "swimmingpool.webp"
+  },
+  {
+   "w": 960,
+   "h": 614,
+   "caption": "Opening day at a public pool in Helsinki.",
+   "date": "1928",
+   "author": "Helsingin Sanomat",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Yrjonkadun-uimahalli-1928.jpg",
+   "file": "swimmingpool-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 632,
+   "caption": "The huge outdoor Moscow Pool.",
+   "date": "1980",
+   "author": "Fmaschek",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Schwimmbad_Moskwa.jpg",
+   "file": "swimmingpool-3.webp"
+  }
+ ],
+ "utilityknife": [
+  {
+   "w": 960,
+   "h": 571,
+   "caption": "OLFA knives with blades that snap off.",
+   "date": "2015",
+   "author": "LuciaHernandez18",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Cutter_olfa.jpg",
+   "file": "utilityknife.webp"
+  },
+  {
+   "w": 960,
+   "h": 866,
+   "caption": "Another kind of utility knife, a cheap metal box cutter.",
+   "date": "2009",
+   "author": "BlueH2O",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:BoxCutter.jpg",
+   "file": "utilityknife-2.webp"
+  }
+ ],
+ "handtruck": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A two-wheeled truck made for carrying gas bottles.",
+   "date": "2013",
+   "author": "Fernost",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Gasflasche_auf_Transportwagen_P4410273.JPG",
+   "file": "handtruck.webp"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Sets of three wheels that climb steps.",
+   "date": "2017",
+   "author": "Erinhensley3",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Example_of_Stair_Climber_Wheels.jpg",
+   "file": "handtruck-2.webp"
+  }
+ ],
+ "washboardlaundry": [
+  {
+   "w": 960,
+   "h": 718,
+   "caption": "A glass washboard from the early 1900s.",
+   "date": "2005",
+   "author": "en:User:Ytrottier",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Glass_washboard.jpg",
+   "file": "washboardlaundry.webp"
+  }
+ ],
+ "thimble": [
+  {
+   "w": 960,
+   "h": 917,
+   "caption": "A cast brass thimble from the 1300s.",
+   "date": "2004",
+   "author": "Llangefni",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:14c_Nurnberg_thimble.jpg",
+   "file": "thimble.webp"
+  },
+  {
+   "w": 820,
+   "h": 1000,
+   "caption": "A porcelain thimble made at Meissen in the 1700s.",
+   "date": "2009",
+   "author": "Llangefni",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Meissen_thimble.jpg",
+   "file": "thimble-2.webp"
+  }
+ ],
+ "hoe": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A push hoe, also called a Dutch hoe.",
+   "date": "2014",
+   "author": "The Banner",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Dutch_hoe.JPG",
+   "file": "hoe.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A farmer using a hoe in a vegetable garden.",
+   "date": "2009",
+   "author": "Dinkum",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Peasant_in_the_vegetable_garden.JPG",
+   "file": "hoe-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 952,
+   "caption": "Hoe blades of many shapes in a museum in Galicia, Spain.",
+   "date": "2007",
+   "author": "Lameiro Original uploader was Lameiro at gl.wikipedia",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Sachos_e_picara%C3%B1as.jpg",
+   "file": "hoe-3.webp"
+  }
+ ],
+ "oldowan": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "An Oldowan stone tool about 1.8 million years old, in the British Museum.",
+   "date": "2011",
+   "author": "Archaeomoonwalker",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Olduvai_Chopper.JPG",
+   "file": "oldowan.webp"
+  },
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A chopping stone made in the Oldowan way.",
+   "date": "2007",
+   "author": "José-Manuel Benito Álvarez",
+   "licence": "CC BY-SA 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Oldowan_tradition_chopper.jpg",
+   "file": "oldowan-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A chopping stone made in the Oldowan way, found in the Sahara.",
+   "date": "2007",
+   "author": "José-Manuel Benito Álvarez",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Canto_tallado_2-Guelmim-Es_Semara.jpg",
+   "file": "oldowan-3.webp"
+  }
+ ],
+ "granary": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A granary in Somerset, raised on mushroom-shaped stones.",
+   "date": "2009",
+   "author": "NotFromUtrecht",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Staddle_stones%2C_Somerset_Rural_Life_Museum.jpg",
+   "file": "granary.webp"
+  },
+  {
+   "w": 960,
+   "h": 365,
+   "caption": "The ruin of a large Han dynasty granary near Dunhuang in China.",
+   "date": "2011",
+   "author": "John Hill",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Han_Dynasty_Granary_west_of_Dunhuang.jpg",
+   "file": "granary-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Old wooden granaries at a museum in Finland.",
+   "date": "2010",
+   "author": "Sotaherra (Jarmo Korhonen)",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Kotiseutumuseo_aitat.jpg",
+   "file": "granary-3.webp"
+  }
+ ],
+ "candleclock": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A candle clock.",
+   "date": "2004",
+   "author": "de:Benutzer:Flyout",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Kerzenuhr.jpg",
+   "file": "candleclock.webp"
+  },
+  {
+   "w": 721,
+   "h": 1000,
+   "caption": "A candle clock by al-Jazari, in a copy of his book.",
+   "date": "early 1300s",
+   "author": "Farruk ibn Abd al-Latif (CB)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Al-Jazari_-_A_Candle_Clock.jpg",
+   "file": "candleclock-2.webp"
+  }
+ ],
+ "chessclock": [
+  {
+   "w": 960,
+   "h": 633,
+   "caption": "A mechanical chess clock.",
+   "date": "2004",
+   "author": "Michael Hofmann, Kitzingen.",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Schachuhr_mechanisch.jpg",
+   "file": "chessclock.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A digital chess clock.",
+   "date": "2013",
+   "author": "Ajepbah",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:DGT_2010_digital_chess_clock.ajb.jpg",
+   "file": "chessclock-2.webp"
+  }
+ ],
+ "bed": [
+  {
+   "w": 960,
+   "h": 465,
+   "caption": "A golden bed from the tomb of Tutankhamun. His coffins rested on it.",
+   "date": "2004",
+   "author": "Hans Ollermann",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Tutankhamun%27s_bed_%28Cairo_Museum%29.jpg",
+   "file": "bed.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A stone house at Skara Brae in Scotland, with stone beds at the sides.",
+   "date": "2010",
+   "author": "Daniel Bordeleau",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Skara_Brae-maison.jpg",
+   "file": "bed-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 712,
+   "caption": "The Great Bed of Ware, made in England in the 1590s.",
+   "date": "2008",
+   "author": "The original uploader was VAwebteam at English Wikipedia .",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bed_of_Ware.jpg",
+   "file": "bed-3.webp"
+  }
+ ],
+ "rake": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A wooden rake.",
+   "date": "2007",
+   "author": "Chmee2",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Wooden_rake.jpg",
+   "file": "rake.webp"
+  },
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A steel rake for farm work.",
+   "date": "2025",
+   "author": "Sufe",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Hand_Rakes_made_of_Steel.jpg",
+   "file": "rake-2.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,
