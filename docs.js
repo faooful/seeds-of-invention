@@ -45408,6 +45408,350 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"sword": [
+[
+"Wikidata record Q12791",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12791",
+"Wikidata"
+]
+],
+"dagger": [
+[
+"Wikidata record Q182780",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q182780",
+"Wikidata"
+]
+],
+"platearmour": [
+[
+"Wikidata record Q3391846",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3391846",
+"Wikidata"
+]
+],
+"chainmail": [
+[
+"Wikidata record Q659631",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q659631",
+"Wikidata"
+]
+],
+"catapult": [
+[
+"Wikidata record Q184393",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q184393",
+"Wikidata"
+]
+],
+"halberd": [
+[
+"Wikidata record Q185623",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q185623",
+"Wikidata"
+]
+],
+"musket": [
+[
+"Wikidata record Q178243",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q178243",
+"Wikidata"
+]
+],
+"bayonet": [
+[
+"Wikidata record Q173366",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q173366",
+"Wikidata"
+]
+],
+"map": [
+[
+"Wikidata record Q4006",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4006",
+"Wikidata"
+]
+],
+"chair": [
+[
+"Wikidata record Q15026",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q15026",
+"Wikidata"
+]
+],
+"table": [
+[
+"Wikidata record Q14748",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q14748",
+"Wikidata"
+]
+],
+"flag": [
+[
+"Wikidata record Q14660",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q14660",
+"Wikidata"
+]
+],
+"bank": [
+[
+"Wikidata record Q22687",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q22687",
+"Wikidata"
+]
+],
+"column": [
+[
+"Wikidata record Q4817",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4817",
+"Wikidata"
+]
+],
+"galley": [
+[
+"Wikidata record Q188924",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q188924",
+"Wikidata"
+]
+],
+"castle": [
+[
+"Wikidata record Q23413",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q23413",
+"Wikidata"
+]
+],
+"moat": [
+[
+"Wikidata record Q88480",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q88480",
+"Wikidata"
+]
+],
+"quernstone": [
+[
+"Wikidata record Q1543947",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1543947",
+"Wikidata"
+]
+],
+"millstone": [
+[
+"Wikidata record Q670985",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q670985",
+"Wikidata"
+]
+],
+"filigree": [
+[
+"Wikidata record Q1001313",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1001313",
+"Wikidata"
+]
+],
+"gilding": [
+[
+"Wikidata record Q1334300",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1334300",
+"Wikidata"
+]
+],
+"cameo": [
+[
+"Wikidata record Q28512",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q28512",
+"Wikidata"
+]
+],
+"puppet": [
+[
+"Wikidata record Q1913135",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1913135",
+"Wikidata"
+]
+],
+"animaltrap": [
+[
+"Wikidata record Q34168",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q34168",
+"Wikidata"
+]
+],
+"oud": [
+[
+"Wikidata record Q191000",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q191000",
+"Wikidata"
+]
+],
+"bugle": [
+[
+"Wikidata record Q1628293",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1628293",
+"Wikidata"
+]
+],
+"bassguitar": [
+[
+"Wikidata record Q46185",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q46185",
+"Wikidata"
+]
+],
+"lantern": [
+[
+"Wikidata record Q862454",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q862454",
+"Wikidata"
+]
+],
+"coke": [
+[
+"Wikidata record Q192795",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q192795",
+"Wikidata"
+]
+],
+"door": [
+[
+"Wikidata record Q36794",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q36794",
+"Wikidata"
+]
+],
+"razorq": [
+[
+"Wikidata record Q13422881",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13422881",
+"Wikidata"
+]
+],
+"amphitheatre": [
+[
+"Wikidata record Q54831",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q54831",
+"Wikidata"
+]
+],
+"circus": [
+[
+"Wikidata record Q47928",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q47928",
+"Wikidata"
+]
+],
+"stadium": [
+[
+"Wikidata record Q483110",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q483110",
+"Wikidata"
+]
+],
+"butter": [
+[
+"Wikidata record Q34172",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q34172",
+"Wikidata"
+]
+],
+"pitchfork": [
+[
+"Wikidata record Q107293",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q107293",
+"Wikidata"
+]
+],
+"rooftile": [
+[
+"Wikidata record Q268547",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q268547",
+"Wikidata"
+]
+],
+"keel": [
+[
+"Wikidata record Q582062",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q582062",
+"Wikidata"
+]
+],
+"bongos": [
+[
+"Wikidata record Q243998",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q243998",
+"Wikidata"
+]
+],
+"tugboat": [
+[
+"Wikidata record Q191826",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q191826",
+"Wikidata"
+]
+],
+"croissant": [
+[
+"Wikidata record Q207832",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q207832",
+"Wikidata"
+]
+],
+"pharmacy": [
+[
+"Wikidata record Q614304",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q614304",
+"Wikidata"
+]
+],
+"jellybean": [
+[
+"Wikidata record Q1207626",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1207626",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

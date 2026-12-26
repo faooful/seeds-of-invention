@@ -77680,6 +77680,1291 @@ window.PHOTOS={
 "file": "cockpit-3.webp"
 }
 ],
+"sword": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Chinese iron sword from the Western Han dynasty, in the museum at Xinxiang.",
+"date": "2nd to 1st century BC",
+"author": "Gary Todd",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Western_Han_Iron_Sword.jpg",
+"file": "sword.webp"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "Two early Iron Age swords of the Hallstatt culture, in a museum in Wels, Austria.",
+"date": "Iron Age",
+"author": "Tyssul",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hallstatt_%27C%27_Swords_in_Wels_Museum%2C_Upper_Austria.jpg",
+"file": "sword-2.webp"
+}
+],
+"dagger": [
+{
+"w": 960,
+"h": 720,
+"caption": "A bronze dagger from Luristan in Iran.",
+"date": "2600 to 2350 BC",
+"author": "Mary Harrsch",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Dagger_Iran_Luristan_2600-2350_BCE_Bronze.jpg",
+"file": "dagger.webp"
+}
+],
+"platearmour": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A full suit of plate armour in the Royal Armoury in Stockholm.",
+"date": "1540",
+"author": "Göran Schmidt",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Rustning%2C_Gustav_Vasa_-_Livrustkammaren_-_32921.tif",
+"file": "platearmour.webp"
+},
+{
+"w": 692,
+"h": 1000,
+"caption": "Jousting armour of John, Elector of Saxony, in Vienna.",
+"date": "About 1500",
+"author": "Sandstein",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:KHM_Wien_S_XVI_-_Jousting_armour_of_John_the_Constant%2C_c._1497-1505%2C_front.jpg",
+"file": "platearmour-2.webp"
+}
+],
+"chainmail": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A mail shirt and hood from El Bayadh in Algeria.",
+"date": "17th century",
+"author": "Riad Salih",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cotte_de_Maille%2C_El_Bayadh%2C_Alg%C3%A9rie%2C_17%C3%A8me_si%C3%A8cle.jpg",
+"file": "chainmail.webp"
+},
+{
+"w": 720,
+"h": 1000,
+"caption": "A statue of a Gaulish warrior in mail, found at Vachères in France.",
+"date": "Roman era",
+"author": "original picture : Fabrice Philibert-Caillat ( Fphilibert ) of the modification : Eric Gaba ( Sting )",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Gaul_warrior_Vacheres_2.jpg",
+"file": "chainmail-2.webp"
+}
+],
+"catapult": [
+{
+"w": 960,
+"h": 721,
+"caption": "A later kind of catapult: a seaplane about to be launched from the British ship HMS Slinger.",
+"date": "1918",
+"author": "BRITISH AIR MINISTRY",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Fairey_Campania_on_HMS_Slinger%27s_catapult.jpg",
+"file": "catapult.webp"
+},
+{
+"w": 562,
+"h": 1000,
+"caption": "A medieval kind of catapult, on show in Mercato San Severino, Italy.",
+"date": "2012 photo",
+"author": "Clarinetlover",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Catapult_1_Mercato_San_Severino.jpg",
+"file": "catapult-2.webp"
+}
+],
+"halberd": [
+{
+"w": 562,
+"h": 1000,
+"caption": "The head of an early Swiss halberd from Fribourg.",
+"date": "About 1375 to 1400",
+"author": "Metropolitan Museum of Art",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Halberd_MET_14.25.35_003dec2014.jpg",
+"file": "halberd.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Swiss halberds of many shapes, side by side.",
+"date": "Museum display",
+"author": "Rama",
+"licence": "CC BY-SA 2.0 fr",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/",
+"page": "https://commons.wikimedia.org/wiki/File:Hallebardes-p1000544.jpg",
+"file": "halberd-2.webp"
+},
+{
+"w": 720,
+"h": 1000,
+"caption": "A Swiss Guard at the Vatican still carries a halberd.",
+"date": "2005",
+"author": "Dnalor 01",
+"licence": "CC BY-SA 3.0 at",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/",
+"page": "https://commons.wikimedia.org/wiki/File:Rom%2C_Vatikan%2C_Soldat_der_Schweizer_Garde_3.jpg",
+"file": "halberd-3.webp"
+}
+],
+"musket": [
+{
+"w": 749,
+"h": 1000,
+"caption": "A Dutch musketeer's shoulder belt, with small powder boxes and a bag for bullets.",
+"date": "17th century",
+"author": "Rijksmuseum",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bandelier_met_kruitmaatjes_en_kogelzakje%2C_NG-1149.jpg",
+"file": "musket.webp"
+},
+{
+"w": 551,
+"h": 1000,
+"caption": "A man with a flintlock musket, on an American cigarette card.",
+"date": "1887",
+"author": "Allen & Ginter",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Flint-Lock_Musket%2C_from_the_Arms_of_All_Nations_series_%28N3%29_for_Allen_%26_Ginter_Cigarettes_Brands_MET_DP828710.jpg",
+"file": "musket-2.webp"
+}
+],
+"bayonet": [
+{
+"w": 664,
+"h": 1000,
+"caption": "A Chinese book page showing a musket with a bayonet.",
+"date": "1630",
+"author": "何仲升",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:%E5%AD%90%E6%AF%8D%E9%B3%A5%E9%8A%83.png",
+"file": "bayonet.webp"
+},
+{
+"w": 960,
+"h": 486,
+"caption": "A saw-backed British bayonet with its scabbard.",
+"date": "1875 pattern",
+"author": "WR Kirschbaum & Cie",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bayonet%2C_sawback_%28AM_1983.150-5%29.jpg",
+"file": "bayonet-2.webp"
+},
+{
+"w": 874,
+"h": 1000,
+"caption": "A French Chassepot rifle with its long sword bayonet.",
+"date": "19th century",
+"author": "Rama",
+"licence": "CC BY-SA 2.0 fr",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/",
+"page": "https://commons.wikimedia.org/wiki/File:Chassepot-diag.jpg",
+"file": "bayonet-3.webp"
+}
+],
+"map": [
+{
+"w": 960,
+"h": 657,
+"caption": "A world map made in Florence from Ptolemy's ancient directions.",
+"date": "1450 to 1475",
+"author": "Credited to Francesco di Antonio del Chierico",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:PtolemyWorldMap.jpg",
+"file": "map.webp"
+},
+{
+"w": 960,
+"h": 451,
+"caption": "The Cantino map, a Portuguese chart of the known world.",
+"date": "1502",
+"author": "Biblioteca Estense, Modena",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Cantino_planisphere_%281502%29.jpg",
+"file": "map-2.webp"
+},
+{
+"w": 960,
+"h": 440,
+"caption": "A modern copy of al-Idrisi's world map. South is at the top.",
+"date": "Copy from the 1920s",
+"author": "Konrad Miller",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Tabula_Rogeriana_1929_copy_by_Konrad_Miller.jpg",
+"file": "map-3.webp"
+}
+],
+"chair": [
+{
+"w": 960,
+"h": 993,
+"caption": "A side chair by Thomas Chippendale.",
+"date": "About 1772",
+"author": "Thomas Chippendale",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Set_of_fourteen_side_chairs_MET_DP110780.jpg",
+"file": "chair.webp"
+},
+{
+"w": 960,
+"h": 654,
+"caption": "Green garden chairs in the Tuileries in Paris.",
+"date": "2014",
+"author": "JLPC",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Paris_Chaises_jardin_des_Tuileries_2014.jpg",
+"file": "chair-2.webp"
+},
+{
+"w": 670,
+"h": 1000,
+"caption": "A rocking chair.",
+"date": "2015",
+"author": "Sheila Sund from Salem, United States",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Rocking_Chair_%2832443140351%29.jpg",
+"file": "chair-3.webp"
+}
+],
+"table": [
+{
+"w": 960,
+"h": 744,
+"caption": "A French writing table made by Gilles Joubert.",
+"date": "1759",
+"author": "Gilles Joubert",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Writing_table_%28bureau_plat%29_MET_DP105403.jpg",
+"file": "table.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A Roman half-round marble table in Split, Croatia.",
+"date": "Roman era",
+"author": "Gaius Cornelius",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Diocletian%27s_Mensa%2C_City_Museum%2C_Split.jpg",
+"file": "table-2.webp"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "A wooden picnic table.",
+"date": "2006",
+"author": "Benjamin D. Esham ( bdesham )",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Picnic_table.jpg",
+"file": "table-3.webp"
+}
+],
+"flag": [
+{
+"w": 960,
+"h": 640,
+"caption": "Flags of many nations outside the United Nations office in Geneva.",
+"date": "2012",
+"author": "Tom Page",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:United_Nations_Flags_-_cropped.jpg",
+"file": "flag.webp"
+},
+{
+"w": 960,
+"h": 960,
+"caption": "The Danish flag flying on the island of Samsø.",
+"date": "2015",
+"author": "OYDK",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Dannebrog_isams%C3%B8.jpg",
+"file": "flag-2.webp"
+}
+],
+"bank": [
+{
+"w": 960,
+"h": 750,
+"caption": "The Bank of England gets its charter in 1694, as painted by Lady Jane Lindsay.",
+"date": "Painted 1905",
+"author": "Lady Jane Lindsay",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Bank_of_England_Charter_sealing_1694.jpg",
+"file": "bank.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The round banking hall of a bank in Liverpool.",
+"date": "2009",
+"author": "John Bradley",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:NatWest_Castle_Street.jpg",
+"file": "bank-2.webp"
+},
+{
+"w": 960,
+"h": 783,
+"caption": "The Bank of England in Threadneedle Street, London.",
+"date": "2004",
+"author": "Adrian Pingstone",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:London.bankofengland.arp.jpg",
+"file": "bank-3.webp"
+}
+],
+"column": [
+{
+"w": 960,
+"h": 638,
+"caption": "Columns shaped like bundles of papyrus, at Luxor Temple in Egypt.",
+"date": "Ancient Egypt",
+"author": "Jorge Láscar from Melbourne, Australia",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:The_double_row_of_columns_with_papyrus_bundle_capitals_-_The_Court_of_Amonhotep_III_-_Luxor_Temple_%2814075179947%29.jpg",
+"file": "column.webp"
+},
+{
+"w": 767,
+"h": 1000,
+"caption": "Painted tops of Egyptian columns, drawn by Karl Richard Lepsius.",
+"date": "1849 to 1859",
+"author": "Karl Richard Lepsius",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Lepsius-Projekt_tw_1-2-108.jpg",
+"file": "column-2.webp"
+},
+{
+"w": 960,
+"h": 733,
+"caption": "Old columns of the United States Capitol, now standing alone in a park.",
+"date": "2008",
+"author": "APK",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:National_Capitol_Columns_-_Washington%2C_D.C..jpg",
+"file": "column-3.webp"
+}
+],
+"galley": [
+{
+"w": 960,
+"h": 739,
+"caption": "A Roman war galley with two rows of oars, carved in stone.",
+"date": "Ancient Rome",
+"author": "Élisée Reclus",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:D473-bir%C3%A8me_romaine-Liv2-ch10.png",
+"file": "galley.webp"
+},
+{
+"w": 960,
+"h": 636,
+"caption": "A sultan's galley in the naval museum in Istanbul.",
+"date": "2014",
+"author": "CeeGee",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:IstanbulNavalMuseum38.JPG",
+"file": "galley-2.webp"
+},
+{
+"w": 960,
+"h": 729,
+"caption": "A French galley under sail, in an engraving.",
+"date": "1690",
+"author": "Henri Sbonski de Passebon",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sbonski_de_Passabon-Galere_a_la_voille.jpeg",
+"file": "galley-3.webp"
+}
+],
+"castle": [
+{
+"w": 960,
+"h": 640,
+"caption": "Bodiam Castle in England, with its wide moat.",
+"date": "Built 1385",
+"author": "Antony McCallum",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bodiam-castle-10My8-1197.jpg",
+"file": "castle.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The Alcázar of Segovia in Spain.",
+"date": "2013",
+"author": "Ángel Sanz de Andrés",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_Oto%C3%B1o_Alc%C3%A1zar_de_Segovia.jpg",
+"file": "castle-2.webp"
+},
+{
+"w": 960,
+"h": 665,
+"caption": "The keep of the castle of Vincennes, near Paris.",
+"date": "2010",
+"author": "Edal Anton Lefterov",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Chateau-de-Vincennes-donjon.jpg",
+"file": "castle-3.webp"
+}
+],
+"moat": [
+{
+"w": 960,
+"h": 711,
+"caption": "A computer drawing of the fortress at Buhen and its walls.",
+"date": "Made in 2006",
+"author": "Franck Monnier ( Bakha )",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Buhen3.jpg",
+"file": "moat.webp"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "Muiderslot, a Dutch castle ringed by water.",
+"date": "2007",
+"author": "Pbrundel at Dutch Wikipedia ( Original text: P. Brundel )",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Muiderslot_september_2007.JPG",
+"file": "moat-2.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Matsumoto Castle in Japan, seen across its moat.",
+"date": "2005",
+"author": "みらい at Japanese Wikipedia (Mirai~commonswiki)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Keep_of_Matsumoto_Castle.JPG",
+"file": "moat-3.webp"
+}
+],
+"quernstone": [
+{
+"w": 960,
+"h": 640,
+"caption": "A small stone hand mill. The knob on top turns the upper stone.",
+"date": "Basalt",
+"author": "Davidbena",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Basalt_quern.jpg",
+"file": "quernstone.webp"
+},
+{
+"w": 960,
+"h": 718,
+"caption": "The upper stone of a quern, in a Scottish museum.",
+"date": "2007 photo",
+"author": "Rosser",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Quernupper.jpg",
+"file": "quernstone-2.webp"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "New stone hand mills for sale in a market in Haikou, China.",
+"date": "2010",
+"author": "User:Anna Frodesiak",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Quern-stones_in_China_small.jpg",
+"file": "quernstone-3.webp"
+}
+],
+"millstone": [
+{
+"w": 960,
+"h": 720,
+"caption": "The millstones of Holgate Windmill in York, inside their wooden case.",
+"date": "2011",
+"author": "Voice of Clam",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Holgate_Windmill_millstones_-_2011-12-26.jpg",
+"file": "millstone.webp"
+},
+{
+"w": 960,
+"h": 678,
+"caption": "A Stone Age grinding slab and hand stone from the south of France.",
+"date": "Neolithic",
+"author": "Yelkrokoyade",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Meule_et_broyeur_-_Orgnac.JPG",
+"file": "millstone-2.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A millstone bound with iron hoops, at Bear's Mill in Ohio.",
+"date": "2009",
+"author": "Greg Hume",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:BuhrStone.JPG",
+"file": "millstone-3.webp"
+}
+],
+"filigree": [
+{
+"w": 960,
+"h": 639,
+"caption": "Close view of Portuguese filigree.",
+"date": "2016",
+"author": "Ss.analuisa",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Portuguese_filigree_intricate_work.jpg",
+"file": "filigree.webp"
+},
+{
+"w": 960,
+"h": 836,
+"caption": "Filigree pendant and earrings from Cuttack, India.",
+"date": "2011",
+"author": "ଆଶୁତୋଷ କର",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cuttack_Tarkasi_%28silver_filigree%29_pendant_%26_ear_rings.jpg",
+"file": "filigree-2.webp"
+},
+{
+"w": 960,
+"h": 300,
+"caption": "Silver filigree from Cuttack, India.",
+"date": "2018",
+"author": "en:Government of Odisha",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Silver_Filigree_Work.jpg",
+"file": "filigree-3.webp"
+}
+],
+"gilding": [
+{
+"w": 960,
+"h": 567,
+"caption": "A gilded belt buckle from north China.",
+"date": "3rd to 2nd century BC",
+"author": "Metropolitan Museum of Art",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Belt_Buckle_with_Zoomorphic_Design%2C_North_China%2C_3rd-2nd_century_BCE.jpg",
+"file": "gilding.webp"
+},
+{
+"w": 960,
+"h": 812,
+"caption": "Laying gold leaf on a picture frame.",
+"date": "2006",
+"author": "Juangonzalez64 at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Goldleaf.jpg",
+"file": "gilding-2.webp"
+},
+{
+"w": 960,
+"h": 691,
+"caption": "Rubbing a newly gilded frame with a polished agate to make it shine.",
+"date": "2006",
+"author": "Juangonzalez64 at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Gilded_frame_being_burnished_with_agate_tool.jpg",
+"file": "gilding-3.webp"
+}
+],
+"cameo": [
+{
+"w": 960,
+"h": 920,
+"caption": "The Eagle Cameo in Vienna, cut from layered stone.",
+"date": "Ancient Rome",
+"author": "Photo: Andreas Praefcke",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Adlerkameo_KHM.jpg",
+"file": "cameo.webp"
+},
+{
+"w": 788,
+"h": 1000,
+"caption": "The Gonzaga Cameo, with the heads of a king and queen.",
+"date": "Ancient world",
+"author": "Sailko",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cammeo_gonzaga_con_doppio_ritratto_di_tolomeo_II_e_arsinoe_II%2C_III_sec._ac._%28alessandria%29%2C_da_hermitage.jpg",
+"file": "cameo-2.webp"
+}
+],
+"puppet": [
+{
+"w": 625,
+"h": 1000,
+"caption": "Clay dolls with jointed arms and legs from ancient Greece, in Athens.",
+"date": "Ancient Greece",
+"author": "Giovanni Dall'Orto .",
+"licence": "Free to use with credit",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:5016_-_Archaeological_Museum%2C_Athens_-_Dolls_-_Photo_by_Giovanni_Dall%27Orto%2C_Nov_13_2009.jpg",
+"file": "puppet.webp"
+},
+{
+"w": 960,
+"h": 859,
+"caption": "A Punch and Judy booth by the sea in Swanage, England.",
+"date": "2006",
+"author": "ALoan at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Swanage_Punch_%26_Judy.JPG",
+"file": "puppet-2.webp"
+},
+{
+"w": 604,
+"h": 1000,
+"caption": "A Punch puppet of painted wood and cloth.",
+"date": "Late 19th century",
+"author": "Cooper Hewitt, Smithsonian Design Museum",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Punch_Puppet%2C_late_19th_century_%28CH_18715435%29.jpg",
+"file": "puppet-3.webp"
+}
+],
+"animaltrap": [
+{
+"w": 716,
+"h": 1000,
+"caption": "A design for a wolf trap in a German workshop book.",
+"date": "About 1505",
+"author": "Martin Löffelholz von Kolberg [?]",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:L%C3%B6ffelholz-Codex_Ms-Berol-Germ-Qu-132_Fol_039r.png",
+"file": "animaltrap.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A rat trap and a mousetrap, both with springs.",
+"date": "2009",
+"author": "Capt. Phœbus",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Rattrap_and_mousetrap.JPG",
+"file": "animaltrap-2.webp"
+},
+{
+"w": 960,
+"h": 651,
+"caption": "A steel bear trap made by the Oneida Community in New York.",
+"date": "19th century",
+"author": "Minnesota Historical Society",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bear_trap.jpg",
+"file": "animaltrap-3.webp"
+}
+],
+"oud": [
+{
+"w": 738,
+"h": 1000,
+"caption": "An oud by the Istanbul maker Manol.",
+"date": "1916",
+"author": "Metropolitan Museum of Art",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:%C5%AAd_MET_DP340079.jpg",
+"file": "oud.webp"
+},
+{
+"w": 413,
+"h": 1000,
+"caption": "A modern barbat, the Persian lute that came before the oud.",
+"date": "2014",
+"author": "Iranian Oud Player",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Persian_Barbat.jpg",
+"file": "oud-2.webp"
+}
+],
+"bugle": [
+{
+"w": 960,
+"h": 606,
+"caption": "A British bugle by Thomas Key.",
+"date": "1811",
+"author": "Metropolitan Museum of Art",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bugle_in_C_MET_DP-12679-123.jpg",
+"file": "bugle.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A clay horn from Numantia in Spain.",
+"date": "2nd to 1st century BC",
+"author": "Ecelan",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Museo_Numantino_-_Trompa.jpg",
+"file": "bugle-2.webp"
+},
+{
+"w": 642,
+"h": 1000,
+"caption": "A Chinese army bugler, photographed by Sha Fei.",
+"date": "1942",
+"author": "Sha Fei",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Eighth_Route_Army_bugler.jpg",
+"file": "bugle-3.webp"
+}
+],
+"bassguitar": [
+{
+"w": 351,
+"h": 1000,
+"caption": "A later and more famous electric bass, the Fender Precision, in Fender's museum.",
+"date": "1951",
+"author": "Mr. Littlehand",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fender_%2751_Precision_Bass%2C_FGF_museum.jpg",
+"file": "bassguitar.webp"
+},
+{
+"w": 380,
+"h": 1000,
+"caption": "A Gibson EB-3 bass guitar.",
+"date": "About 1967",
+"author": "Jpkotta",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Gibson_eb3_67.jpg",
+"file": "bassguitar-2.webp"
+}
+],
+"lantern": [
+{
+"w": 852,
+"h": 1000,
+"caption": "A clay lantern from Susa in Iran.",
+"date": "8th to 9th century",
+"author": "Marie-Lan Nguyen",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Lantern_Susa_Louvre_MAO_S778.jpg",
+"file": "lantern.webp"
+},
+{
+"w": 960,
+"h": 639,
+"caption": "Oil lanterns for sale in Rishikesh, India.",
+"date": "2017",
+"author": "Satdeep Gill",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Lanterns_in_Rishikesh.jpg",
+"file": "lantern-2.webp"
+}
+],
+"coke": [
+{
+"w": 960,
+"h": 719,
+"caption": "Lumps of coke.",
+"date": "2006",
+"author": "Stahlkocher",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Koks_Brennstoff.jpg",
+"file": "coke.webp"
+},
+{
+"w": 960,
+"h": 675,
+"caption": "Red-hot coke being pushed from an oven at Abercwmboi in Wales.",
+"date": "1976",
+"author": "User:Velela",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Coke_Ovens_Abercwmboi.jpg",
+"file": "coke-2.webp"
+},
+{
+"w": 960,
+"h": 451,
+"caption": "Workers and a long row of coke ovens, in an American book.",
+"date": "1879",
+"author": "Albert Sidney Bolles (author of book)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Coke_burning.jpg",
+"file": "coke-3.webp"
+}
+],
+"door": [
+{
+"w": 681,
+"h": 1000,
+"caption": "A piece of a wooden door from an Egyptian tomb.",
+"date": "About 2150 to 1981 BC",
+"author": "Metropolitan Museum of Art",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fragment_from_a_tomb_door_MET_23.3.174f-emf.jpg",
+"file": "door.webp"
+},
+{
+"w": 822,
+"h": 1000,
+"caption": "Roman folding doors from the Villa of the Mysteries in Pompeii, seen as a cast.",
+"date": "1st century",
+"author": "Barbara McManus",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Plaster_cast_of_folding_doors%2C_Pompeii.jpg",
+"file": "door-2.webp"
+},
+{
+"w": 960,
+"h": 744,
+"caption": "A stone door at Hampi in India.",
+"date": "2006",
+"author": "The original uploader was Pratheepps at English Wikipedia .",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Stone_door.jpg",
+"file": "door-3.webp"
+}
+],
+"razorq": [
+{
+"w": 960,
+"h": 595,
+"caption": "An Egyptian bronze razor from a tomb.",
+"date": "15th to 14th century BC",
+"author": "Museo Egizio, Turin",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Due_rasoi_custoditi_entro_steli_di_papiro_legati_DSC4340-HDR.tif",
+"file": "razorq.webp"
+},
+{
+"w": 960,
+"h": 768,
+"caption": "A Durham-Duplex razor, a cut-throat with a changeable blade.",
+"date": "20th century",
+"author": "Joe Haupt from USA",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Vintage_Durham-Duplex_Straight_Razor%2C_The_Blades_Men_Swear_By--Not_At%2C_Made_In_USA_%2826268173968%29.jpg",
+"file": "razorq-2.webp"
+},
+{
+"w": 960,
+"h": 767,
+"caption": "A crescent-shaped razor, top left, from a Hallstatt grave.",
+"date": "Iron Age",
+"author": "Flominator",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Magdalenenberg_cut_and_shave.jpg",
+"file": "razorq-3.webp"
+}
+],
+"amphitheatre": [
+{
+"w": 960,
+"h": 540,
+"caption": "The Roman amphitheatre at Arles in France.",
+"date": "2017",
+"author": "PierreSelim",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Arles_-_2017-05-24_-_Roman_Amphitheatre_-_3804.jpg",
+"file": "amphitheatre.webp"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "The Roman amphitheatre at Pula in Croatia, set up for a show.",
+"date": "2015",
+"author": "Jeroen Komen from Utrecht, Netherlands",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:The_new_old_amphitheater_in_Pula_Istria_%2819629095974%29.jpg",
+"file": "amphitheatre-2.webp"
+},
+{
+"w": 960,
+"h": 450,
+"caption": "The Colosseum in Rome, the largest of them all.",
+"date": "2019",
+"author": "Nicholas Hartmann",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Rome_Colosseum_exterior_panorama.jpg",
+"file": "amphitheatre-3.webp"
+}
+],
+"circus": [
+{
+"w": 960,
+"h": 696,
+"caption": "Astley's Amphitheatre in London, with a rider in the ring.",
+"date": "About 1808",
+"author": "Thomas Rowlandson and Augustus Pugin",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Astley%27s_Amphitheatre_Microcosm_edited.jpg",
+"file": "circus.webp"
+},
+{
+"w": 960,
+"h": 623,
+"caption": "An American circus poster for Barnum and Bailey.",
+"date": "1908",
+"author": "Strobridge Litho. Co.",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:The_Barnum_Bailey_Greatest_Show_on_Earth_circus_poster_NYPL.jpg",
+"file": "circus-2.webp"
+},
+{
+"w": 960,
+"h": 655,
+"caption": "Trapeze artists on an American circus poster.",
+"date": "1890",
+"author": "Calvert Litho. Co.",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Trapeze_Artists_in_Circus.jpg",
+"file": "circus-3.webp"
+}
+],
+"stadium": [
+{
+"w": 960,
+"h": 720,
+"caption": "The ancient stadium at Olympia in Greece.",
+"date": "2007",
+"author": "Klone123",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Stadio_Olimpia_2007.JPG",
+"file": "stadium.webp"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "What is left of a Phoenician stadium near Amrit in Syria.",
+"date": "2005",
+"author": "Loris",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Stadio_Amrit_1-2.jpg",
+"file": "stadium-2.webp"
+}
+],
+"butter": [
+{
+"w": 960,
+"h": 719,
+"caption": "A big powered churn in an American butter factory.",
+"date": "1923",
+"author": "Ward, Artemas - photo credited to Brown Bros",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Early_20th_century_industrial_butter_churning.png",
+"file": "butter.webp"
+},
+{
+"w": 960,
+"h": 960,
+"caption": "Clarified butter, still warm and liquid.",
+"date": "2009",
+"author": "Rainer Z ...",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Butterschmalz-2.jpg",
+"file": "butter-2.webp"
+}
+],
+"pitchfork": [
+{
+"w": 960,
+"h": 770,
+"caption": "Two men load hay with pitchforks.",
+"date": "Mid 20th century",
+"author": "BiblioArchives / LibraryArchives from Canada",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Two_men_loading_hay_onto_a_rack_drawn_by_tractor_%2820886793451%29.jpg",
+"file": "pitchfork.webp"
+},
+{
+"w": 829,
+"h": 1000,
+"caption": "American Gothic, the painting by Grant Wood.",
+"date": "1930",
+"author": "Grant Wood",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Grant_Wood_-_American_Gothic_-_Google_Art_Project.jpg",
+"file": "pitchfork-2.webp"
+}
+],
+"rooftile": [
+{
+"w": 960,
+"h": 616,
+"caption": "Old clay tiles on a small house in Sweden.",
+"date": "2019",
+"author": "W.carter",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Old_tiled_roof_in_Lah%C3%A4lla.jpg",
+"file": "rooftile.webp"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "Glazed roof tiles with small figures, on the palace at Shenyang in China.",
+"date": "2014",
+"author": "Gary Lee Todd, Ph.D.",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Manchu_Forbidden_City_Roof_Figures.jpg",
+"file": "rooftile-2.webp"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "Curved roof tiles in several colours.",
+"date": "2016",
+"author": "Tony Hisgett from Birmingham, UK",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Roof_Tiles_3_%2829910828253%29.jpg",
+"file": "rooftile-3.webp"
+}
+],
+"keel": [
+{
+"w": 960,
+"h": 763,
+"caption": "The keel plate of an American aircraft carrier being laid in a dry dock.",
+"date": "1949",
+"author": "U.S. Navy",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:The_keel_plate_of_USS_United_States_%28CVA-58%29_being_laid_in_a_construction_dry_dock_on_18_April_1948.jpg",
+"file": "keel.webp"
+},
+{
+"w": 759,
+"h": 1000,
+"caption": "A sailing boat lifted out of the water, with its keel in view.",
+"date": "2004",
+"author": "Paul Schultz from Kenmore, USA",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:MariahQuarterView.jpg",
+"file": "keel-2.webp"
+}
+],
+"bongos": [
+{
+"w": 960,
+"h": 497,
+"caption": "A pair of modern bongos.",
+"date": "Modern pair",
+"author": "http://muzyczny.pl",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bongos_Meinl_HB100-NT.jpg",
+"file": "bongos.webp"
+},
+{
+"w": 746,
+"h": 1000,
+"caption": "The bandleader Machito with José Mangual, a bongo player, and another drummer.",
+"date": "1947",
+"author": "William P. Gottlieb, Library of Congress",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:%28Portrait_of_Machito%2C_Jose_Mangual%2C_and_Carlos_Vidal%28%3F%29%2C_Glen_Island_Casino%2C_New_York%2C_N.Y.%2C_ca._July_1947%29_%28LOC%29_%285062512234%29.jpg",
+"file": "bongos-2.webp"
+}
+],
+"tugboat": [
+{
+"w": 960,
+"h": 596,
+"caption": "The tug Justine McAllister in New York Harbor.",
+"date": "2008",
+"author": "Fcb981",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tug_Boat_NY_1.jpg",
+"file": "tugboat.webp"
+},
+{
+"w": 960,
+"h": 444,
+"caption": "A tug pushing a barge in New York Harbor.",
+"date": "2010s",
+"author": "Ron Cogswell from Arlington, Virginia, USA",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tug_and_Barge_--_New_York_Harbor_%28NY%29_April_2016_%2826621401834%29.jpg",
+"file": "tugboat-2.webp"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "A tug pushing a raft of logs near Vancouver.",
+"date": "2012",
+"author": "Gordon",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tug_boat_pushing_log_raft_near_Vancouver.jpg",
+"file": "tugboat-3.webp"
+}
+],
+"croissant": [
+{
+"w": 960,
+"h": 636,
+"caption": "A pile of croissants.",
+"date": "2015",
+"author": "Raysonho @ Open Grid Scheduler / Grid Engine",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:APileOfCroissants.jpg",
+"file": "croissant.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A croissant cut open to show its layers.",
+"date": "2014",
+"author": "SKopp",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Croissant%2C_cross_section.jpg",
+"file": "croissant-2.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Kifli from Hungary, a relative of the kipferl that gave the croissant its shape.",
+"date": "2007",
+"author": "Hu Totya",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Kifli.jpg",
+"file": "croissant-3.webp"
+}
+],
+"pharmacy": [
+{
+"w": 847,
+"h": 1000,
+"caption": "A Dutch apothecary, painted by Gabriël Metsu.",
+"date": "1651 to 1667",
+"author": "Gabriel Metsu",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Metsu%2C_Gabri%C3%ABl_-_L%27Apothicaire_-_c._1651-1667.jpg",
+"file": "pharmacy.webp"
+}
+],
+"jellybean": [
+{
+"w": 960,
+"h": 720,
+"caption": "Jelly beans in many flavours.",
+"date": "2006",
+"author": "The original uploader was Brandon Dilbeck at English Wikipedia .",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:JellyBellyPile.JPG",
+"file": "jellybean.webp"
+},
+{
+"w": 728,
+"h": 1000,
+"caption": "The cover of a song called Jellybean.",
+"date": "1920",
+"author": "Dupre, Rosen & Verges",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:JellyBean1920.jpg",
+"file": "jellybean-2.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
