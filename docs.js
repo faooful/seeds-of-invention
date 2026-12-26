@@ -50998,6 +50998,206 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"hanbok": [
+[
+"Wikidata record Q701069",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q701069",
+"Wikidata"
+]
+],
+"fezq": [
+[
+"Wikidata record Q189862",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q189862",
+"Wikidata"
+]
+],
+"cowboyboot": [
+[
+"Wikidata record Q1138187",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1138187",
+"Wikidata"
+]
+],
+"chelsea": [
+[
+"Wikidata record Q1069098",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1069098",
+"Wikidata"
+]
+],
+"tapdance": [
+[
+"Wikidata record Q244475",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q244475",
+"Wikidata"
+]
+],
+"tracksuit": [
+[
+"Wikidata record Q608441",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q608441",
+"Wikidata"
+]
+],
+"aranq": [
+[
+"Wikidata record Q2093993",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2093993",
+"Wikidata"
+]
+],
+"houndstooth": [
+[
+"Wikidata record Q911389",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q911389",
+"Wikidata"
+]
+],
+"parkride": [
+[
+"Wikidata record Q738031",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q738031",
+"Wikidata"
+]
+],
+"parkingdisc": [
+[
+"Wikidata record Q1612436",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1612436",
+"Wikidata"
+]
+],
+"congestion": [
+[
+"Wikidata record Q371759",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q371759",
+"Wikidata"
+]
+],
+"muscle": [
+[
+"Wikidata record Q1072763",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1072763",
+"Wikidata"
+]
+],
+"hotrod": [
+[
+"Wikidata record Q1630727",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1630727",
+"Wikidata"
+]
+],
+"railcar": [
+[
+"Wikidata record Q752392",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q752392",
+"Wikidata"
+]
+],
+"dmu": [
+[
+"Wikidata record Q1567915",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1567915",
+"Wikidata"
+]
+],
+"pushpull": [
+[
+"Wikidata record Q935330",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q935330",
+"Wikidata"
+]
+],
+"timetable": [
+[
+"Wikidata record Q221725",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q221725",
+"Wikidata"
+]
+],
+"cableferry": [
+[
+"Wikidata record Q1287097",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1287097",
+"Wikidata"
+]
+],
+"aqueductn": [
+[
+"Wikidata record Q1030403",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1030403",
+"Wikidata"
+]
+],
+"airshow": [
+[
+"Wikidata record Q1070669",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1070669",
+"Wikidata"
+]
+],
+"airrace": [
+[
+"Wikidata record Q1875777",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1875777",
+"Wikidata"
+]
+],
+"triplane": [
+[
+"Wikidata record Q118240",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q118240",
+"Wikidata"
+]
+],
+"wingwalk": [
+[
+"Wikidata record Q2584445",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2584445",
+"Wikidata"
+]
+],
+"barnstorm": [
+[
+"Wikidata record Q4861992",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4861992",
+"Wikidata"
+]
+],
+"basejump": [
+[
+"Wikidata record Q809831",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q809831",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
