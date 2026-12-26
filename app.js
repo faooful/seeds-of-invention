@@ -115,7 +115,10 @@ const HATCH=`<defs>${stroke("hatch",["#eceae2","#f6f4ee","#bdbab0"])}${CRAYON.ma
 const listen=svg=>{
  const hub=()=>go({sel:at.root==="all"?null:at.root});
  cam?.off();cam=camera(svg,$("cam"),{min:.06,max:5,onZoom:k=>{fan?.zoomed?.(k);cull(svg);Past.follow()}});
- svg.addEventListener("click",e=>{const w=e.target.closest("[data-i]");if(w)return pick(fan.list[w.dataset.i]);if(e.target.closest(".hub"))return hub();if(at.sel)go({sel:null})});
+ // a finger is wider than most slices: a tap that just misses, with nothing selected, picks the nearest slice within 9 px
+ let touch=false;svg.addEventListener("pointerdown",e=>{touch=e.pointerType==="touch"});
+ const near=(x,y)=>{for(const r of [2,4,6,9])for(let a=0;a<8;a++){const w=document.elementFromPoint(x+r*Math.cos(a*Math.PI/4),y+r*Math.sin(a*Math.PI/4))?.closest("#fan [data-i]");if(w)return w}};
+ svg.addEventListener("click",e=>{const w=e.target.closest("[data-i]")||(touch&&e.detail&&!at.sel&&!e.target.closest(".hub")?near(e.clientX,e.clientY):null);if(w)return pick(fan.list[w.dataset.i]);if(e.target.closest(".hub"))return hub();if(at.sel)go({sel:null})});
  svg.addEventListener("keydown",e=>{if(e.key!=="Enter"&&e.key!==" ")return;const w=e.target.closest("[data-i]");if(w){e.preventDefault();pick(fan.list[w.dataset.i])}else if(e.target.closest(".hub")){e.preventDefault();hub()}});
 };
 

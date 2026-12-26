@@ -86956,6 +86956,832 @@ window.PHOTOS={
 "file": "bmi.webp"
 }
 ],
+"perspectiveq": [
+{
+"w": 750,
+"h": 1000,
+"caption": "Railway tracks that seem to meet far away, the effect perspective drawing copies.",
+"date": "2006",
+"author": "User:MikKBDFJKGeMalak",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Railroad-Tracks-Perspective.jpg",
+"file": "perspectiveq.webp"
+}
+],
+"linechart": [
+{
+"w": 960,
+"h": 996,
+"caption": "A joke line chart by William Addison Dwiggins, showing book quality falling off the page.",
+"date": "1919",
+"author": "William Addison Dwiggins, 1919",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Dwiggins_graph.jpg",
+"file": "linechart.webp"
+}
+],
+"piechart": [
+{
+"w": 866,
+"h": 1000,
+"caption": "One of William Playfair's first pie charts, showing the Turkish Empire.",
+"date": "1801",
+"author": "William Playfair",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Playfair-piechart.jpg",
+"file": "piechart.webp"
+}
+],
+"histogram": [
+{
+"w": 960,
+"h": 917,
+"caption": "A histogram of the brightness in a photograph of a flower.",
+"date": "2008",
+"author": "Alvesgaspar",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Daisy_histogram.jpg",
+"file": "histogram.webp"
+}
+],
+"venndiagram": [
+{
+"w": 516,
+"h": 1000,
+"caption": "A stained glass window in Cambridge, that shows a Venn diagram.",
+"date": "2006",
+"author": "Schutz; window by Maria McClafferty",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Venn-stainedglass-gonville-caius.jpg",
+"file": "venndiagram.webp"
+}
+],
+"ganttq": [
+{
+"w": 799,
+"h": 1000,
+"caption": "Henry Gantt.",
+"date": "1916",
+"author": "John R. Dunlap ed.",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Henry_L._Gantt.jpg",
+"file": "ganttq.webp"
+}
+],
+"flowchart": [
+{
+"w": 773,
+"h": 1000,
+"caption": "An IBM plastic template for drawing the shapes in a flowchart.",
+"date": "",
+"author": "Bubba73 (Jud McCranie)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:IBM_flowchart_template.jpg",
+"file": "flowchart.webp"
+}
+],
+"algorithmq": [
+{
+"w": 960,
+"h": 672,
+"caption": "Ada Lovelace's table of steps for the Analytical Engine.",
+"date": "1842",
+"author": "Ada Lovelace",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Diagram_for_the_computation_of_Bernoulli_numbers.jpg",
+"file": "algorithmq.webp"
+}
+],
+"negativenumber": [
+{
+"w": 960,
+"h": 672,
+"caption": "Lift buttons in Dublin with minus numbers for the floors below ground.",
+"date": "2013",
+"author": "Tony Webster from Minneapolis, Minnesota, United States",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Elevator_Negative_Floor_Numbers_in_Ireland_%2816785350923%29.jpg",
+"file": "negativenumber.webp"
+}
+],
+"romannumerals": [
+{
+"w": 667,
+"h": 1000,
+"caption": "Roman numerals on the ship Cutty Sark, showing how deep it sits in the water.",
+"date": "2006",
+"author": "Alex1011",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:CuttySarkRomNum.jpg",
+"file": "romannumerals.webp"
+}
+],
+"ampersand": [
+{
+"w": 960,
+"h": 607,
+"caption": "A sample of the Albertus typeface, with ampersands at the end of the second and last lines.",
+"date": "1936",
+"author": "tarrytown",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Albertus_481_100_1936_%285637417032%29.jpg",
+"file": "ampersand.webp"
+}
+],
+"hangul": [
+{
+"w": 882,
+"h": 1000,
+"caption": "The book that explained Hangul when it was published.",
+"date": "1446",
+"author": "Sejong the Great of Joseon",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Hunminjeongum.jpg",
+"file": "hangul.webp"
+}
+],
+"cyrillic": [
+{
+"w": 679,
+"h": 1000,
+"caption": "The alphabet in a reading book printed by Ivan Fyodorov.",
+"date": "1574",
+"author": "en:Ivan Fyodorov (printer) (born around 1510 - died 1583)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Azbuka_1574_by_Ivan_Fyodorov_v3.png",
+"file": "cyrillic.webp"
+}
+],
+"runes": [
+{
+"w": 750,
+"h": 1000,
+"caption": "The Rök runestone in Sweden.",
+"date": "2009",
+"author": "Bengt Olof ÅRADSSON",
+"licence": "CC BY 1.0",
+"licence_url": "https://creativecommons.org/licenses/by/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:R%C3%B6kstenen_1.JPG",
+"file": "runes.webp"
+}
+],
+"pictogram": [
+{
+"w": 960,
+"h": 839,
+"caption": "The swimming pictogram at the Olympic pool in Munich.",
+"date": "2012",
+"author": "Usien",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Piktogramm_Schwimmer_an_der_Muenchner_Olympia_Schwimmhalle.JPG",
+"file": "pictogram.webp"
+}
+],
+"bookindex": [
+{
+"w": 596,
+"h": 1000,
+"caption": "The first page of the index of an atlas of China by Martino Martini.",
+"date": "",
+"author": "Martino Martini",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Novus_Atlas_Sinensis_-_First_page_of_the_index.jpg",
+"file": "bookindex.webp"
+}
+],
+"publiclibrary": [
+{
+"w": 960,
+"h": 377,
+"caption": "Inside the city library in Tampere, Finland.",
+"date": "2017",
+"author": "Tiia Monto",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tampere_City_Library_interior_3.jpg",
+"file": "publiclibrary.webp"
+}
+],
+"logoq": [
+{
+"w": 744,
+"h": 1000,
+"caption": "The first Michelin Man, on a poster by O'Galop.",
+"date": "1898",
+"author": "O'Galop",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Michelin_Poster_1898.jpg",
+"file": "logoq.webp"
+}
+],
+"morsesos": [
+{
+"w": 960,
+"h": 960,
+"caption": "A ship's radio room clock. In the red parts of each hour, radio operators kept silent to listen for calls for help.",
+"date": "2007",
+"author": "LuckyLouie",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Radioroom.png",
+"file": "morsesos.webp"
+}
+],
+"topographicmap": [
+{
+"w": 960,
+"h": 688,
+"caption": "A topographic map of part of Spain.",
+"date": "2013",
+"author": "Centro Nacional de Información Geográfica",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:MTN50-0535-2013-cns_Algete.jpg",
+"file": "topographicmap.webp"
+}
+],
+"gametheory": [
+{
+"w": 793,
+"h": 1000,
+"caption": "John Nash, who won the Nobel economics prize for game theory.",
+"date": "2006",
+"author": "Elke Wetzig ( Elya )",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:John_f_nash_20061102_3.jpg",
+"file": "gametheory.webp"
+}
+],
+"rowing": [
+{
+"w": 960,
+"h": 582,
+"caption": "The end of the Doggett's Coat and Badge race, painted by Thomas Rowlandson.",
+"date": "",
+"author": "en:User:Johnteslade",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Doggett_Coat_Badge_-_Thomas_Rowlands.jpg",
+"file": "rowing.webp"
+}
+],
+"billiards": [
+{
+"w": 960,
+"h": 720,
+"caption": "A billiard table in a Paris café.",
+"date": "2007",
+"author": "David Monniaux",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:A_carom_table_in_Caf%C3%A9_Z%C3%A9phyr%2C_Paris%2C_France%2C_14_January_2007.jpg",
+"file": "billiards.webp"
+}
+],
+"lasertag": [
+{
+"w": 960,
+"h": 889,
+"caption": "A laser tag gun.",
+"date": "2014",
+"author": "Lasertagger",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Delta_Strike_Laser_tag_equipment_laser_tag_gun.jpg",
+"file": "lasertag.webp"
+}
+],
+"escaperoom": [
+{
+"w": 960,
+"h": 640,
+"caption": "Two players working on a puzzle in an escape room.",
+"date": "2018",
+"author": "ORpretom",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tulleys_Farm_Outfitter_Escape_Room.jpg",
+"file": "escaperoom.webp"
+}
+],
+"pawnbroker": [
+{
+"w": 750,
+"h": 1000,
+"caption": "The three golden balls of a pawn shop in London.",
+"date": "2013",
+"author": "Kim Traynor",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pawnbroker%27s_sign%2C_Camden_High_Street%2C_London.JPG",
+"file": "pawnbroker.webp"
+}
+],
+"leapyear": [
+{
+"w": 960,
+"h": 720,
+"caption": "A church book that explains the extra day in a leap year.",
+"date": "",
+"author": "Xpicto",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:MissaleLeapYear.jpg",
+"file": "leapyear.webp"
+}
+],
+"marionette": [
+{
+"w": 960,
+"h": 960,
+"caption": "A clown marionette from the Tiller family's puppet company.",
+"date": "1870s to 1890s",
+"author": "VAwebteam at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tillerclowes.jpg",
+"file": "marionette.webp"
+}
+],
+"doubledecker": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Milnes-Daimler double-decker motor bus in a Dutch museum.",
+"date": "1904",
+"author": "AlfvanBeem",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1904_Milnes-Daimler_Double-Decker_Omnibus.JPG",
+"file": "doubledecker.webp"
+}
+],
+"lightrail": [
+{
+"w": 960,
+"h": 541,
+"caption": "A light rail car near Philadelphia.",
+"date": "2012",
+"author": "Yesums",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:SEPTA_Light_Rail.jpg",
+"file": "lightrail.webp"
+}
+],
+"overalls": [
+{
+"w": 697,
+"h": 1000,
+"caption": "An advert for Blue Buckle overalls, showing railway workers.",
+"date": "1920",
+"author": "Jobbers Overall Company, Inc., Lynchburg, VA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Railway_workers_in_1920_overalls_advertisement.jpg",
+"file": "overalls.webp"
+}
+],
+"handwashing": [
+{
+"w": 811,
+"h": 1000,
+"caption": "A poster about when to wash your hands.",
+"date": "2011",
+"author": "SusanA Secretariat",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Poster_%22Stop_microbes_wash_your_hands%22.jpg",
+"file": "handwashing.webp"
+}
+],
+"vitaminq": [
+{
+"w": 960,
+"h": 766,
+"caption": "Vitamin B tablets.",
+"date": "2008",
+"author": "Ragesoss",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:B_vitamin_supplement_tablets.jpg",
+"file": "vitaminq.webp"
+}
+],
+"cookbook": [
+{
+"w": 650,
+"h": 1000,
+"caption": "A printed copy of the Roman recipe book Apicius.",
+"date": "1541",
+"author": "Kansas State University Libraries",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Apicius_1541.jpg",
+"file": "cookbook.webp"
+}
+],
+"heliocentric": [
+{
+"w": 754,
+"h": 1000,
+"caption": "Nicolaus Copernicus, in a woodcut by Christoph Murer.",
+"date": "1587",
+"author": "Christoph Murer, Tobias Stimmer",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Kopernikus%2C_Nikolaus_-_Reu%C3%9Fner_1578_Portrait1.jpg",
+"file": "heliocentric.webp"
+}
+],
+"starcatalogue": [
+{
+"w": 960,
+"h": 760,
+"caption": "The constellation Perseus in the star atlas that went with Johannes Hevelius's star catalogue.",
+"date": "1690",
+"author": "Jan Heweliusz",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Perseus_-_Prodromus_astronomiae_1690_%285590393%29.jpg",
+"file": "starcatalogue.webp"
+}
+],
+"geologicmap": [
+{
+"w": 678,
+"h": 1000,
+"caption": "William Smith's geological map of England and Wales.",
+"date": "1815",
+"author": "William Smith",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Geological_map_Britain_William_Smith_1815.jpg",
+"file": "geologicmap.webp"
+}
+],
+"binomial": [
+{
+"w": 828,
+"h": 1000,
+"caption": "Carl Linnaeus, painted by Alexander Roslin.",
+"date": "1775",
+"author": "Alexander Roslin",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Carl_von_Linn%C3%A9.jpg",
+"file": "binomial.webp"
+}
+],
+"rorschach": [
+{
+"w": 960,
+"h": 629,
+"caption": "The first of Hermann Rorschach's ten ink blots.",
+"date": "1921",
+"author": "Hermann Rorschach (died 1922)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Rorschach_blot_01.jpg",
+"file": "rorschach.webp"
+}
+],
+"hospiceq": [
+{
+"w": 960,
+"h": 853,
+"caption": "St Christopher's Hospice in London, founded by Cicely Saunders.",
+"date": "2005",
+"author": "Stephen Craven",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:St._Christopher%27s_Hospice.jpg",
+"file": "hospiceq.webp"
+}
+],
+"drivingtest": [
+{
+"w": 935,
+"h": 1000,
+"caption": "A bus with a learner plate, used for driving tests in Mumbai.",
+"date": "2012",
+"author": "AroundTheGlobe",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Chalak_Prateekshan_Vahan.JPG",
+"file": "drivingtest.webp"
+}
+],
+"speedlimit": [
+{
+"w": 960,
+"h": 720,
+"caption": "An old speed limit sign from New Hampshire.",
+"date": "",
+"author": "Jayron32",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Antique_New_Hampshire_speed_limit_sign.jpg",
+"file": "speedlimit.webp"
+}
+],
+"buslane": [
+{
+"w": 960,
+"h": 720,
+"caption": "A bus lane in Tallinn.",
+"date": "2025",
+"author": "HartOve",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bus_lane_in_Tallinn.jpg",
+"file": "buslane.webp"
+}
+],
+"airlineq": [
+{
+"w": 960,
+"h": 720,
+"caption": "A TWA airliner being made ready in Columbus, Ohio.",
+"date": "1940",
+"author": "Relative of User:Postdlf",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:TWA_1940.jpg",
+"file": "airlineq.webp"
+},
+{
+"w": 960,
+"h": 753,
+"caption": "A timetable map from Tata Airlines in India.",
+"date": "1935",
+"author": "Tata Airlines",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Tata_Sons%27_Airline_Timetable_Image%2C_Summer_1935_%28interior%29.jpg",
+"file": "airlineq-2.webp"
+}
+],
+"frequentflyer": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A guide to TWA's points scheme.",
+"date": "1988",
+"author": "Jonathan Schilling",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:TWA_Frequent_Flight_Bonus_Program_Membership_Guide_1988.jpg",
+"file": "frequentflyer.webp"
+}
+],
+"travelagency": [
+{
+"w": 960,
+"h": 720,
+"caption": "A travel agency in Taiwan.",
+"date": "2013",
+"author": "Solomon203",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tao_Ko_Travel_Service_HQ_20131103.jpg",
+"file": "travelagency.webp"
+}
+],
+"themepark": [
+{
+"w": 960,
+"h": 624,
+"caption": "Vauxhall Gardens in London, the kind of pleasure garden that amusement parks grew from.",
+"date": "1751",
+"author": "Samuel Wale",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Vauxhall_Gardens_by_Samuel_Wale_c1751.jpg",
+"file": "themepark.webp"
+}
+],
+"waterpark": [
+{
+"w": 960,
+"h": 641,
+"caption": "Slides in an indoor water park.",
+"date": "2015",
+"author": "Sb2s3",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Modern_indoor_waterpark.JPG",
+"file": "waterpark.webp"
+}
+],
+"circusq": [
+{
+"w": 841,
+"h": 1000,
+"caption": "Joseph Grimaldi as Joey the clown, drawn by George Cruikshank.",
+"date": "about 1820",
+"author": "George Cruikshank (27 September 1792 – 1 February 1878)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Joseph_Grimaldi.jpg",
+"file": "circusq.webp"
+},
+{
+"w": 843,
+"h": 1000,
+"caption": "A clown photographed by Charles DeForest Fredricks.",
+"date": "about 1860",
+"author": "Charles DeForest Fredricks",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:-Clown-_MET_DP325372.jpg",
+"file": "circusq-2.webp"
+}
+],
+"rodeoq": [
+{
+"w": 960,
+"h": 640,
+"caption": "A bull throws its rider at a rodeo in Minnesota.",
+"date": "2018",
+"author": "Lorie Shaull",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:40th_Annual_Park_Rapids_PRCA%2C_Park_Rapids_Minnesota_rider_thrown.jpg",
+"file": "rodeoq.webp"
+}
+],
+"wrestlingq": [
+{
+"w": 960,
+"h": 664,
+"caption": "A wrestling show in Sikeston, Missouri.",
+"date": "1938",
+"author": "Russell Lee",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Wrestling_-_Sikeston%2C_MO_1938_-_1.jpg",
+"file": "wrestlingq.webp"
+}
+],
+"rugbyleague": [
+{
+"w": 960,
+"h": 670,
+"caption": "France play Australia at rugby league in Toulouse.",
+"date": "2004",
+"author": "ScArf",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fraus04rugby13.jpg",
+"file": "rugbyleague.webp"
+}
+],
+"synchronised": [
+{
+"w": 960,
+"h": 664,
+"caption": "The Brazilian team at the Rio Olympic Games.",
+"date": "2016",
+"author": "Rafael Brais/brasil2016.gov.br",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Synchronized_swimming_at_the_2016_Summer_Olympics_-Presentation_of_the_Brazilian_team_02.jpg",
+"file": "synchronised.webp"
+}
+],
+"speedskating": [
+{
+"w": 960,
+"h": 739,
+"caption": "A women's skating race in Leeuwarden, in the Netherlands.",
+"date": "1805",
+"author": "J.E. Marcus kort na 1805",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Luisterrijke_Vrouwen_Schaatschen_Rijdparty.jpg",
+"file": "speedskating.webp"
+}
+],
+"skijumping": [
+{
+"w": 960,
+"h": 689,
+"caption": "Herman Paus jumping at Hyttlibakken in Norway.",
+"date": "1919",
+"author": "Narve Skarpmoen",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Herman_Paus.jpg",
+"file": "skijumping.webp"
+}
+],
+"bowlsq": [
+{
+"w": 952,
+"h": 1000,
+"caption": "The Canadian bowls player Tim Mason.",
+"date": "2008",
+"author": "Mase55",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Lawn_Bowling_-_Tim_Mason1.jpg",
+"file": "bowlsq.webp"
+}
+],
+"geocaching": [
+{
+"w": 960,
+"h": 720,
+"caption": "The can of beans from the first geocache, now shown in a case.",
+"date": "2012",
+"author": "Mark Hilton",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:%22Original_Can_of_Beans%22_from_first_geocache.jpg",
+"file": "geocaching.webp"
+},
+{
+"w": 960,
+"h": 850,
+"caption": "A geocache in a metal ammunition box.",
+"date": "",
+"author": "i_am_jim",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Classic_Geocache.jpg",
+"file": "geocaching-2.webp"
+}
+],
+"esportsq": [
+{
+"w": 960,
+"h": 437,
+"caption": "The final of the League of Legends World Championship in a Beijing stadium.",
+"date": "2017",
+"author": "Richard Ye",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:League_of_Legends_World_Championship_2017_Finals.jpg",
+"file": "esportsq.webp"
+}
+],
+"speedrun": [
+{
+"w": 960,
+"h": 720,
+"caption": "Two players racing through a Zelda game in front of an audience.",
+"date": "2013",
+"author": "Yves Tennevin",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Speedrun_Ocarina_of_Time_-_Team_Superplay_-_Mang%27Azur_2013_-_P1590514.jpg",
+"file": "speedrun.webp"
+}
+],
+"libraryclass": [
+{
+"w": 960,
+"h": 640,
+"caption": "Card catalogue drawers at the Library of Congress.",
+"date": "2004",
+"author": "rochelle hartman from somewhere in the midwest",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Library_Of_Congress_Card_Catalog.jpg",
+"file": "libraryclass.webp"
+}
+],
+"dietpyramid": [
+{
+"w": 960,
+"h": 960,
+"caption": "A food pyramid drawn from World Health Organization advice.",
+"date": "2011",
+"author": "Dorade",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:WHOFoodGuidelinesSummaryPyramid.png",
+"file": "dietpyramid.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
