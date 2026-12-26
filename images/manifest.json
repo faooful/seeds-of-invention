@@ -90802,6 +90802,474 @@
    "file": "breadline.webp"
   }
  ],
+ "abseil": [
+  {
+   "w": 915,
+   "h": 1000,
+   "caption": "A climber comes down a rope in the Swiss mountains.",
+   "date": "2011",
+   "author": "Bertrand Semelet",
+   "licence": "CC BY-SA 2.0 fr",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/",
+   "page": "https://commons.wikimedia.org/wiki/File:Abseilen_jumelle_%28cropped%29.jpg",
+   "file": "abseil.webp"
+  }
+ ],
+ "climbingrope": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "Inside a stretchy nylon climbing rope: white core and woven cover.",
+   "date": "2009",
+   "author": "David J. Fred",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Kernmantle_climbing_rope_dynamic_Sterling_10.7mm_sheath_opened.jpg",
+   "file": "climbingrope.webp"
+  }
+ ],
+ "figureskate": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Yuna Kim of South Korea spins at a contest in 2008.",
+   "date": "2008",
+   "author": "Top on ice",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Camel_yuna1.jpg",
+   "file": "figureskate.webp"
+  }
+ ],
+ "discus": [
+  {
+   "w": 960,
+   "h": 950,
+   "caption": "A discus thrower on an ancient Greek cup in the Louvre.",
+   "date": "",
+   "author": "Marie-Lan Nguyen",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Discobolus_Kleomelos_Louvre_G111.jpg",
+   "file": "discus.webp"
+  }
+ ],
+ "sumoq": [
+  {
+   "w": 960,
+   "h": 471,
+   "caption": "A sumo contest in a print by Utagawa Kunisada.",
+   "date": "1840s",
+   "author": "Utagawa Kunisada",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Grand-Kanjin-Sumo-Tournament-by-Utagawa-Kunisada-1846.png",
+   "file": "sumoq.webp"
+  }
+ ],
+ "kungfu": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A painting at the Shaolin Temple in China shows monks at practice.",
+   "date": "",
+   "author": "Gary Todd from Xinzheng, China",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Shaolin_Temple_1830s_Painting_in_Baiyi_Hall_%2810198879445%29.jpg",
+   "file": "kungfu.webp"
+  }
+ ],
+ "aerobics": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "An aerobics class in Atlanta.",
+   "date": "",
+   "author": "U.S. Centers for Disease Control and Prevention",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Exercices_d%27a%C3%A9robic.jpg",
+   "file": "aerobics.webp"
+  }
+ ],
+ "mascot": [
+  {
+   "w": 960,
+   "h": 642,
+   "caption": "President Ronald Reagan meets a team mascot, the Chicken, in 1988.",
+   "date": "1988",
+   "author": "White House Photographic Office",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:President_Ronald_Reagan_and_The_The_Chicken_at_The_San_Diego_Convention_Center_California_-_DPLA_-_200013b577f760e8b3b2699f8504f1e3.jpg",
+   "file": "mascot.webp"
+  }
+ ],
+ "fanzine": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "British punk fanzines from the late 1970s.",
+   "date": "1970s",
+   "author": "Jake from Manchester, UK",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:1970s_fanzines_%2821224199545%29.jpg",
+   "file": "fanzine.webp"
+  }
+ ],
+ "greyhound": [
+  {
+   "w": 960,
+   "h": 538,
+   "caption": "A greyhound at full speed in a race.",
+   "date": "2008",
+   "author": "AngMoKio",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Greyhound_Racing_2_amk.jpg",
+   "file": "greyhound.webp"
+  }
+ ],
+ "dressage": [
+  {
+   "w": 960,
+   "h": 985,
+   "caption": "Charlotte Dujardin rides Valegro at the London Olympics in 2012.",
+   "date": "2012",
+   "author": "Nordlicht8",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Charlotte_Dujardin_2012_Olympic_Dressage-1.JPG",
+   "file": "dressage.webp"
+  }
+ ],
+ "stockcar": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A Ford of 1934 turned into a stock car.",
+   "date": "1934",
+   "author": "Liftarn",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:1934FordStock-CarRacer.jpg",
+   "file": "stockcar.webp"
+  }
+ ],
+ "bmxq": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Riders in a BMX race in France in 2005.",
+   "date": "2005",
+   "author": "Fabrizio Tarizzo",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:BMX_racing_action_photo.jpg",
+   "file": "bmxq.webp"
+  }
+ ],
+ "parkour": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A person jumps over an obstacle in a park.",
+   "date": "2016",
+   "author": "Gwangrung",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Julien_Do_parkour_in_park.jpg",
+   "file": "parkour.webp"
+  }
+ ],
+ "multiplex": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A cinema with 30 screens in Ontario, California.",
+   "date": "2021",
+   "author": "Coolcaesar",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:AMC_Ontario_Mills_30.jpg",
+   "file": "multiplex.webp"
+  }
+ ],
+ "improv": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Actors of an improvised theatre league in Montreal.",
+   "date": "2011",
+   "author": "Aude Vanlathem",
+   "licence": "CC BY-SA 2.5 ca",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/ca/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ligue_d%27improvisation_montr%C3%A9alaise_%28LIM%29_20110306.jpg",
+   "file": "improv.webp"
+  }
+ ],
+ "tightrope": [
+  {
+   "w": 960,
+   "h": 970,
+   "caption": "Maria Spelterini crosses the Niagara Gorge on a rope in 1876, with her feet in baskets.",
+   "date": "1876",
+   "author": "George E. Curtis",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Maria_Spelterini_at_Suspension_Bridge.jpg",
+   "file": "tightrope.webp"
+  }
+ ],
+ "cosplay": [
+  {
+   "w": 960,
+   "h": 636,
+   "caption": "Fans in costume at the San Diego Comic-Con in 1982.",
+   "date": "1982",
+   "author": "Alan Light",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Costumes_%281118158480%29.jpg",
+   "file": "cosplay.webp"
+  }
+ ],
+ "birdwatch": [
+  {
+   "w": 960,
+   "h": 587,
+   "caption": "Birdwatchers look at a rare lapwing at Caerlaverock in Scotland.",
+   "date": "2007",
+   "author": "MPF",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Birders_at_Caerlaverock.jpg",
+   "file": "birdwatch.webp"
+  }
+ ],
+ "stargazing": [
+  {
+   "w": 960,
+   "h": 721,
+   "caption": "Hans Oberndorfer watches the Sun through a telescope in 1966.",
+   "date": "1966",
+   "author": "Hans Bernhard",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Hans_Oberndorfer_2.JPG",
+   "file": "stargazing.webp"
+  }
+ ],
+ "highjump": [
+  {
+   "w": 960,
+   "h": 679,
+   "caption": "Platt Adams in the standing high jump at the 1912 Olympic Games.",
+   "date": "1912",
+   "author": "IOC photographer",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:1912_Platt_Adams5.JPG",
+   "file": "highjump.webp"
+  }
+ ],
+ "slideshow": [
+  {
+   "w": 731,
+   "h": 1000,
+   "caption": "A talk with projected slides in Hilden, Germany, in 2007.",
+   "date": "2007",
+   "author": "Frank Schulenburg",
+   "licence": "CC BY-SA 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Schulprojekt_Hilden-001.jpg",
+   "file": "slideshow.webp"
+  }
+ ],
+ "storyboard": [
+  {
+   "w": 960,
+   "h": 742,
+   "caption": "A storyboard for an episode of The Radio Adventures of Dr. Floyd.",
+   "date": "2013",
+   "author": "Tom Ray",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Storyboard_for_The_Radio_Adventures_of_Dr._Floyd.jpg",
+   "file": "storyboard.webp"
+  }
+ ],
+ "split": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Two pictures in one frame in Life of an American Fireman, a film of 1903.",
+   "date": "1903",
+   "author": "Thomas Edison/Edwin S. Porter",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:LifeOfAnAmericanFiremanqq01_12_56qq00013.jpg",
+   "file": "split.webp"
+  }
+ ],
+ "moviecamera": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The camera gun of Étienne-Jules Marey, which took 12 pictures a second.",
+   "date": "1882",
+   "author": "Rama",
+   "licence": "CC BY-SA 3.0 fr",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/fr/",
+   "page": "https://commons.wikimedia.org/wiki/File:Chronophotographic_gun-CnAM_16955-IMG_5275-white.jpg",
+   "file": "moviecamera.webp"
+  }
+ ],
+ "boomop": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A film crew with a microphone on a pole in Paris.",
+   "date": "2007",
+   "author": "PRA",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Tournage_de_film.JPG",
+   "file": "boomop.webp"
+  }
+ ],
+ "stuntman": [
+  {
+   "w": 728,
+   "h": 1000,
+   "caption": "Harold Lloyd hangs from a clock above Los Angeles in the film Safety Last.",
+   "date": "1923",
+   "author": "Harold Lloyd and Wesley Stout",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Safetylast-1.jpg",
+   "file": "stuntman.webp"
+  }
+ ],
+ "redcarpet": [
+  {
+   "w": 960,
+   "h": 655,
+   "caption": "A red carpet for the President of Chile on a visit to Paris in 2010.",
+   "date": "2010",
+   "author": "Gobierno de Chile",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Pi%C3%B1era_Paris_arrival_2010.jpg",
+   "file": "redcarpet.webp"
+  }
+ ],
+ "orchestrapit": [
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "The space for the orchestra below the stage at Lincoln Center in New York.",
+   "date": "2007",
+   "author": "David Shankbone",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:New_York_State_Theater_by_David_Shankbone.jpg",
+   "file": "orchestrapit.webp"
+  }
+ ],
+ "greenroom": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The green room at the Teatro Real in Madrid.",
+   "date": "2005",
+   "author": "losmininos",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Teatro_Real_%28Madrid%29_05.jpg",
+   "file": "greenroom.webp"
+  }
+ ],
+ "mimeq": [
+  {
+   "w": 960,
+   "h": 657,
+   "caption": "A street mime in Boston in 1980.",
+   "date": "1980",
+   "author": "Bill Golladay",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mimes_in_Boston.jpg",
+   "file": "mimeq.webp"
+  }
+ ],
+ "strongman": [
+  {
+   "w": 814,
+   "h": 1000,
+   "caption": "Fred Winters lifts a dumbbell at the 1904 Olympic Games.",
+   "date": "1904",
+   "author": "Jessie Tarbox Beals",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Fred_Winters%2C_New_York%2C_winner_of_the_dumbbell_competition_at_the_1904_Olympics.jpg",
+   "file": "strongman.webp"
+  }
+ ],
+ "fireeater": [
+  {
+   "w": 818,
+   "h": 1000,
+   "caption": "A fire eater at a show in New York.",
+   "date": "2012",
+   "author": "Firegypsy",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Fire_Gypsy_performing_Fire_Eating.jpg",
+   "file": "fireeater.webp"
+  }
+ ],
+ "judoq": [
+  {
+   "w": 774,
+   "h": 1000,
+   "caption": "Kanō Jigorō, who founded judo, on the right, with Kyuzo Mifune.",
+   "date": "before 1938",
+   "author": "Baseball Magazine Sha",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Jigoro_Kano_and_Kyuzo_Mifune_%28restoration%29.jpg",
+   "file": "judoq.webp"
+  }
+ ],
+ "diving": [
+  {
+   "w": 960,
+   "h": 520,
+   "caption": "The painting in the Tomb of the Diver at Paestum in Italy, about 2,500 years old.",
+   "date": "about 475 BC",
+   "author": "Heinz-Josef Lücking",
+   "licence": "CC BY-SA 3.0 de",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Tomb_of_the_Diver_-_Paestum_-_Italy.JPG",
+   "file": "diving.webp"
+  }
+ ],
+ "showjump": [
+  {
+   "w": 960,
+   "h": 544,
+   "caption": "A show jumping contest in Toronto.",
+   "date": "2008",
+   "author": "bowler1996p",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Toronto_Royal_Horse_Show.jpg",
+   "file": "showjump.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,

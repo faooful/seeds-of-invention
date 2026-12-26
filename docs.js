@@ -52710,6 +52710,310 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"abseil": [
+[
+"Wikidata record Q332231",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q332231",
+"Wikidata"
+]
+],
+"climbingrope": [
+[
+"Wikidata record Q135273497",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q135273497",
+"Wikidata"
+]
+],
+"figureskate": [
+[
+"Wikidata record Q38108",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q38108",
+"Wikidata"
+]
+],
+"discus": [
+[
+"Wikidata record Q182570",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q182570",
+"Wikidata"
+]
+],
+"sumoq": [
+[
+"Wikidata record Q40561",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q40561",
+"Wikidata"
+]
+],
+"kungfu": [
+[
+"Wikidata record Q3705105",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3705105",
+"Wikidata"
+]
+],
+"aerobics": [
+[
+"Wikidata record Q215641",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q215641",
+"Wikidata"
+]
+],
+"jogging": [
+[
+"Wikidata record Q816261",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q816261",
+"Wikidata"
+]
+],
+"mascot": [
+[
+"Wikidata record Q18670161",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q18670161",
+"Wikidata"
+]
+],
+"fanzine": [
+[
+"Wikidata record Q181298",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q181298",
+"Wikidata"
+]
+],
+"greyhound": [
+[
+"Wikidata record Q1345388",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1345388",
+"Wikidata"
+]
+],
+"dressage": [
+[
+"Wikidata record Q216033",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q216033",
+"Wikidata"
+]
+],
+"stockcar": [
+[
+"Wikidata record Q1758324",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1758324",
+"Wikidata"
+]
+],
+"bmxq": [
+[
+"Wikidata record Q215184",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q215184",
+"Wikidata"
+]
+],
+"parkour": [
+[
+"Wikidata record Q483693",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q483693",
+"Wikidata"
+]
+],
+"multiplex": [
+[
+"Wikidata record Q1153108",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1153108",
+"Wikidata"
+]
+],
+"improv": [
+[
+"Wikidata record Q1140700",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1140700",
+"Wikidata"
+]
+],
+"tightrope": [
+[
+"Wikidata record Q219616",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q219616",
+"Wikidata"
+]
+],
+"cosplay": [
+[
+"Wikidata record Q142554",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q142554",
+"Wikidata"
+]
+],
+"birdwatch": [
+[
+"Wikidata record Q685629",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q685629",
+"Wikidata"
+]
+],
+"stargazing": [
+[
+"Wikidata record Q560575",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q560575",
+"Wikidata"
+]
+],
+"highjump": [
+[
+"Wikidata record Q165704",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q165704",
+"Wikidata"
+]
+],
+"slideshow": [
+[
+"Wikidata record Q904997",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q904997",
+"Wikidata"
+]
+],
+"timelapse": [
+[
+"Wikidata record Q186563",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q186563",
+"Wikidata"
+]
+],
+"split": [
+[
+"Wikidata record Q20819854",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q20819854",
+"Wikidata"
+]
+],
+"storyboard": [
+[
+"Wikidata record Q334667",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q334667",
+"Wikidata"
+]
+],
+"moviecamera": [
+[
+"Wikidata record Q335095",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q335095",
+"Wikidata"
+]
+],
+"boomop": [
+[
+"Wikidata record Q373709",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q373709",
+"Wikidata"
+]
+],
+"stuntman": [
+[
+"Wikidata record Q465501",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q465501",
+"Wikidata"
+]
+],
+"redcarpet": [
+[
+"Wikidata record Q288862",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q288862",
+"Wikidata"
+]
+],
+"orchestrapit": [
+[
+"Wikidata record Q1893407",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1893407",
+"Wikidata"
+]
+],
+"greenroom": [
+[
+"Wikidata record Q1544656",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1544656",
+"Wikidata"
+]
+],
+"mimeq": [
+[
+"Wikidata record Q674067",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q674067",
+"Wikidata"
+]
+],
+"strongman": [
+[
+"Wikidata record Q1852228",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1852228",
+"Wikidata"
+]
+],
+"fireeater": [
+[
+"Wikidata record Q493624",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q493624",
+"Wikidata"
+]
+],
+"judoq": [
+[
+"Wikidata record Q11420",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11420",
+"Wikidata"
+]
+],
+"diving": [
+[
+"Wikidata record Q7735",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7735",
+"Wikidata"
+]
+],
+"showjump": [
+[
+"Wikidata record Q211773",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q211773",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
