@@ -39146,6 +39146,270 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"instantreplay": [
+[
+"Wikidata record Q1366179",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1366179",
+"Wikidata"
+]
+],
+"photofinish": [
+[
+"Wikidata record Q198972",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q198972",
+"Wikidata"
+]
+],
+"videoassistantrefe": [
+[
+"Wikidata record Q28406836",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q28406836",
+"Wikidata"
+]
+],
+"hawkeye": [
+[
+"Wikidata record Q1136821",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1136821",
+"Wikidata"
+]
+],
+"pedometer": [
+[
+"Wikidata record Q648434",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q648434",
+"Wikidata"
+]
+],
+"fitbit": [
+[
+"Wikidata record Q5455414",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5455414",
+"Wikidata"
+]
+],
+"scrabble": [
+[
+"Wikidata record Q170436",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q170436",
+"Wikidata"
+]
+],
+"bottleopener": [
+[
+"Wikidata record Q12360",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12360",
+"Wikidata"
+]
+],
+"icecubetray": [
+[
+"Wikidata record Q488463",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q488463",
+"Wikidata"
+]
+],
+"icemaker": [
+[
+"Wikidata record Q4271166",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4271166",
+"Wikidata"
+]
+],
+"zipperstoragebag": [
+[
+"Wikidata record Q4188287",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4188287",
+"Wikidata"
+]
+],
+"saladspinner": [
+[
+"Wikidata record Q382753",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q382753",
+"Wikidata"
+]
+],
+"breadmachine": [
+[
+"Wikidata record Q990772",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q990772",
+"Wikidata"
+]
+],
+"bundtcake": [
+[
+"Wikidata record Q2291684",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2291684",
+"Wikidata"
+]
+],
+"cakemix": [
+[
+"Wikidata record Q798465",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q798465",
+"Wikidata"
+]
+],
+"airfryer": [
+[
+"Wikidata record Q951722",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q951722",
+"Wikidata"
+]
+],
+"popcornmaker": [
+[
+"Wikidata record Q3509140",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3509140",
+"Wikidata"
+]
+],
+"pizzabox": [
+[
+"Wikidata record Q2097650",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2097650",
+"Wikidata"
+]
+],
+"lunchbox": [
+[
+"Wikidata record Q694311",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q694311",
+"Wikidata"
+]
+],
+"teapot": [
+[
+"Wikidata record Q245005",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q245005",
+"Wikidata"
+]
+],
+"aeropress": [
+[
+"Wikidata record Q381188",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q381188",
+"Wikidata"
+]
+],
+"chemex": [
+[
+"Wikidata record Q5090371",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5090371",
+"Wikidata"
+]
+],
+"dripcoffee": [
+[
+"Wikidata record Q1155703",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1155703",
+"Wikidata"
+]
+],
+"frappcoffee": [
+[
+"Wikidata record Q750291",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q750291",
+"Wikidata"
+]
+],
+"coffeegrinder": [
+[
+"Wikidata record Q96966430",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q96966430",
+"Wikidata"
+]
+],
+"icedtea": [
+[
+"Wikidata record Q348958",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q348958",
+"Wikidata"
+]
+],
+"lemonade": [
+[
+"Wikidata record Q893",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q893",
+"Wikidata"
+]
+],
+"irnbru": [
+[
+"Wikidata record Q938806",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q938806",
+"Wikidata"
+]
+],
+"lucozade": [
+[
+"Wikidata record Q1110171",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1110171",
+"Wikidata"
+]
+],
+"sprite": [
+[
+"Wikidata record Q206978",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q206978",
+"Wikidata"
+]
+],
+"mountaindew": [
+[
+"Wikidata record Q896",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q896",
+"Wikidata"
+]
+],
+"ribena": [
+[
+"Wikidata record Q3092323",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3092323",
+"Wikidata"
+]
+],
+"creamsoda": [
+[
+"Wikidata record Q2304229",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2304229",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

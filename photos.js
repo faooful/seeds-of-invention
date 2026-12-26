@@ -59040,6 +59040,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Photobooth_in_Bicester_2001.JPG",
 "file": "photobooth.webp"
+},
+{
+"w": 877,
+"h": 1000,
+"caption": "Anatol Josepho with the workings of the photo booth.",
+"date": "Before June 1927",
+"author": "Unknown (Bain News Service, publisher)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Anatol_Josepho.jpg",
+"file": "photobooth-2.webp"
 }
 ],
 "flipbook": [
@@ -59867,6 +59878,403 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Shuttlecocks_Yonex_Aerosensa_20.jpg",
 "file": "badminton.webp"
+}
+],
+"scrabble": [
+{
+"w": 960,
+"h": 636,
+"caption": "A game of Scrabble.",
+"date": "13 July 2011",
+"author": "thebarrowboy",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Scrabble_game_in_progress.jpg",
+"file": "scrabble.webp"
+}
+],
+"waterskiing": [
+{
+"w": 753,
+"h": 1000,
+"caption": "A water skier on one ski on Kirk Lake, New York.",
+"date": "1 August 2025",
+"author": "Sheahunter1",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Kirk_Lake_Slalom_Water_Skiing.jpg",
+"file": "waterskiing.webp"
+}
+],
+"enlarger": [
+{
+"w": 960,
+"h": 561,
+"caption": "An early enlarger made by Désiré van Monckhoven, projecting a picture onto a screen.",
+"date": "1869",
+"author": "Louis Figuier",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:T3-_d127_-_Fig._79._%E2%80%94_Effet_de_l%E2%80%99appareil_de_M._Monckhoven.png",
+"file": "enlarger.webp"
+}
+],
+"instantreplay": [
+{
+"w": 960,
+"h": 720,
+"caption": "Referees discuss a replay at an American college football game.",
+"date": "13 October 2007",
+"author": "Brian Cantoni",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:StanfordOfficialReview2007.jpg",
+"file": "instantreplay.webp"
+}
+],
+"videoassistantrefe": [
+{
+"w": 960,
+"h": 720,
+"caption": "A decision by video referee shown on the screen in Manchester, England.",
+"date": "4 January 2020",
+"author": "Rlwjones",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:VAR_decision.jpg",
+"file": "videoassistantrefe.webp"
+}
+],
+"hawkeye": [
+{
+"w": 747,
+"h": 1000,
+"caption": "A Hawk-Eye camera at a tennis tournament in Moscow.",
+"date": "20 October 2012",
+"author": "JukoFF",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Kremlin_Cup_2012_-_Hawk-Eye_cam.JPG",
+"file": "hawkeye.webp"
+}
+],
+"pedometer": [
+{
+"w": 945,
+"h": 1000,
+"caption": "A step counter made in southern Germany in 1590.",
+"date": "1 May 2013",
+"author": "Anagoria",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1590_Schrittz%C3%A4hler_anagoria.JPG",
+"file": "pedometer.webp"
+},
+{
+"w": 820,
+"h": 1000,
+"caption": "A modern mechanical step counter.",
+"date": "29 May 2012",
+"author": "Gmhofmann",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pedometer-eschenbach.jpg",
+"file": "pedometer-2.webp"
+}
+],
+"fitbit": [
+{
+"w": 960,
+"h": 687,
+"caption": "A Fitbit Flex beside its wristband.",
+"date": "30 March 2014",
+"author": "MorePix",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fitibit_Flex.jpg",
+"file": "fitbit.webp"
+}
+],
+"bottleopener": [
+{
+"w": 960,
+"h": 720,
+"caption": "A hand-held bottle opener.",
+"date": "19 December 2005",
+"author": "Ich",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Bottle_Opener.jpg",
+"file": "bottleopener.webp"
+}
+],
+"icemaker": [
+{
+"w": 960,
+"h": 960,
+"caption": "A small ice maker that stands on a table.",
+"date": "5 February 2011",
+"author": "Air and Water, Inc.",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:AI-120S_Portable-Ice-Maker.jpg",
+"file": "icemaker.webp"
+}
+],
+"zipperstoragebag": [
+{
+"w": 960,
+"h": 526,
+"caption": "A Ziploc bag.",
+"date": "2005",
+"author": "User:Mattes",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ziplock.jpg",
+"file": "zipperstoragebag.webp"
+}
+],
+"saladspinner": [
+{
+"w": 960,
+"h": 960,
+"caption": "Lettuce in a salad spinner.",
+"date": "24 March 2010",
+"author": "Robert Couse-Baker from Sacramento, California",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Lettuce_in_salad_spinner.jpg",
+"file": "saladspinner.webp"
+},
+{
+"w": 960,
+"h": 794,
+"caption": "Jean Mantelet's salad dryer, from the patent.",
+"date": "23 December 1971",
+"author": "Jean Mantelet",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Patent_228222_Mantelet_Salad_Dryer_Figs_Page1_Crop.jpg",
+"file": "saladspinner-2.webp"
+}
+],
+"breadmachine": [
+{
+"w": 960,
+"h": 720,
+"caption": "A bread machine with a loaf just baked.",
+"date": "April 2007",
+"author": "WikiCantona",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Breadmachine_open.jpg",
+"file": "breadmachine.webp"
+}
+],
+"bundtcake": [
+{
+"w": 960,
+"h": 641,
+"caption": "A cake baked in a ring-shaped tin.",
+"date": "24 April 2010",
+"author": "Katrin Morenz",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bundt_Cake_with_Grapes_001.jpg",
+"file": "bundtcake.webp"
+}
+],
+"airfryer": [
+{
+"w": 944,
+"h": 1000,
+"caption": "An air fryer.",
+"date": "25 December 2024",
+"author": "Ashley Pomeroy",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Air_Fryer_5458.jpg",
+"file": "airfryer.webp"
+}
+],
+"popcornmaker": [
+{
+"w": 833,
+"h": 1000,
+"caption": "A popcorn wagon made by Charles Cretors's company.",
+"date": "1917",
+"author": "C. Cretors & Co.",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Improved_no2_Wagon.jpg",
+"file": "popcornmaker.webp"
+}
+],
+"pizzabox": [
+{
+"w": 960,
+"h": 724,
+"caption": "A pizza in its box.",
+"date": "13 December 2004",
+"author": "Kbh3rd",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Imos_Pizza_in_the_box_1.jpg",
+"file": "pizzabox.webp"
+}
+],
+"lunchbox": [
+{
+"w": 960,
+"h": 767,
+"caption": "Metal food carriers for workers, in a German museum.",
+"date": "Date unknown",
+"author": "Claus Ableiter",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Henkelm%C3%A4nner.jpg",
+"file": "lunchbox.webp"
+}
+],
+"teapot": [
+{
+"w": 960,
+"h": 702,
+"caption": "A Chinese porcelain teapot of the 18th century.",
+"date": "5 May 2010",
+"author": "Theroadislong",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Chinese_teapot.JPG",
+"file": "teapot.webp"
+},
+{
+"w": 960,
+"h": 693,
+"caption": "Shapes of 18th century European teapots.",
+"date": "1935",
+"author": "Ukers, William Harrison",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Shapes_of_18th_century_European_teapots.png",
+"file": "teapot-2.webp"
+}
+],
+"photofinish": [
+{
+"w": 960,
+"h": 559,
+"caption": "A photo finish of a running race.",
+"date": "22 August 1987",
+"author": "Bundesarchiv, Bild 183-1987-0822-034",
+"licence": "CC BY-SA 3.0 de",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+"page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1987-0822-034%2C_Sabine_Busch%2C_Cornelia_Ulrich.jpg",
+"file": "photofinish.webp"
+}
+],
+"aeropress": [
+{
+"w": 960,
+"h": 720,
+"caption": "An AeroPress and the smaller AeroPress Go.",
+"date": "2 April 2020",
+"author": "Bex Walton",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2015_AeroPress_and_2020_AeroPress_Go.jpg",
+"file": "aeropress.webp"
+}
+],
+"chemex": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A Chemex coffee maker with its paper filter.",
+"date": "18 May 2020",
+"author": "Hay Kranen",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Chemex_coffeemaker_with_filter.jpg",
+"file": "chemex.webp"
+}
+],
+"dripcoffee": [
+{
+"w": 960,
+"h": 720,
+"caption": "Drip coffee made by hand, the job the electric machine took over.",
+"date": "25 November 2011",
+"author": "Vera de Kok",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:TEDxAMS2011_044.JPG",
+"file": "dripcoffee.webp"
+}
+],
+"frappcoffee": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A home-made frappé.",
+"date": "2 January 2012",
+"author": "philleb",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cafe-frape-glas-holztisch-unscharf.jpg",
+"file": "frappcoffee.webp"
+}
+],
+"coffeegrinder": [
+{
+"w": 960,
+"h": 720,
+"caption": "An old Peugeot coffee grinder.",
+"date": "29 April 2016",
+"author": "Alf van Beem",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Peugeot_moulin_%C3%A0_caf%C3%A9%2C_photo_1.JPG",
+"file": "coffeegrinder.webp"
+}
+],
+"icedtea": [
+{
+"w": 667,
+"h": 1000,
+"caption": "Iced tea with lemon.",
+"date": "6 March 2010",
+"author": "Melissa Doroquez",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Iced_Tea_from_flickr.jpg",
+"file": "icedtea.webp"
+}
+],
+"lemonade": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A bottle of R. White's fizzy lemonade.",
+"date": "18 April 2021",
+"author": "Storye book",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:R_Whites_lemonade_%282%29.JPG",
+"file": "lemonade.webp"
+}
+],
+"irnbru": [
+{
+"w": 960,
+"h": 432,
+"caption": "Bottles of Irn-Bru.",
+"date": "8 October 2023",
+"author": "Nizzan Cohen",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Irn-Bru_Bottles.jpg",
+"file": "irnbru.webp"
 }
 ],
 "flyingboat": [
