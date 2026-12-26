@@ -102809,6 +102809,240 @@ window.PHOTOS={
 "file": "correctionpaper.webp"
 }
 ],
+"gestetner": [
+{
+"w": 562,
+"h": 1000,
+"caption": "A later Gestetner printer, the model 320.",
+"date": "2017",
+"author": "חזרתי",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Gestetner_320.jpg",
+"file": "gestetner.webp"
+}
+],
+"mortisetenon": [
+{
+"w": 960,
+"h": 721,
+"caption": "Tenons pushed through mortises at the foot of a wooden building in France.",
+"date": "2009",
+"author": "Nico88-62",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Chalot_tenons_mortaises.jpg",
+"file": "mortisetenon.webp"
+}
+],
+"particleboard": [
+{
+"w": 960,
+"h": 718,
+"caption": "Two pieces of particle board covered with veneer.",
+"date": "2007",
+"author": "en:User:Rotor DB",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Particleboard.jpg",
+"file": "particleboard.webp"
+}
+],
+"mollybolt": [
+{
+"w": 960,
+"h": 499,
+"caption": "A molly bolt before it is tightened.",
+"date": "2006",
+"author": "Nikolskoy Yury",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Bolt_molly.jpg",
+"file": "mollybolt.webp"
+}
+],
+"hoseclamp": [
+{
+"w": 960,
+"h": 860,
+"caption": "Hose clamps in several sizes.",
+"date": "2005",
+"author": "ArnoldReinhold",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hoseclamps.screw.agr.jpg",
+"file": "hoseclamp.webp"
+}
+],
+"crickethelmet": [
+{
+"w": 960,
+"h": 960,
+"caption": "A cricket helmet at Cockfosters Cricket Club, England.",
+"date": "2019",
+"author": "Acabashi",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cockfosters_Cricket_Club_blue_cricket_helmet_at_Cockfosters%2C_London%2C_England.jpg",
+"file": "crickethelmet.webp"
+}
+],
+"boxingring": [
+{
+"w": 960,
+"h": 543,
+"caption": "A modern boxing ring.",
+"date": "2009",
+"author": "Slr722x",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Boxing_ring.jpg",
+"file": "boxingring.webp"
+}
+],
+"startinggate": [
+{
+"w": 960,
+"h": 720,
+"caption": "A starting gate on wheels at Hastings Racecourse in Vancouver, Canada.",
+"date": "2009",
+"author": "user:（あ） ( jawp / talk )",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Hastings_starting_gate.jpg",
+"file": "startinggate.webp"
+}
+],
+"sandwedge": [
+{
+"w": 648,
+"h": 1000,
+"caption": "A golfer hitting the ball out of sand.",
+"date": "2008",
+"author": "Fcb981",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Golf_Bunker_shot_1.jpg",
+"file": "sandwedge.webp"
+}
+],
+"drivingrange": [
+{
+"w": 803,
+"h": 1000,
+"caption": "A caddie in wire armour made to stop golf balls.",
+"date": "1920",
+"author": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Mouse-trap_armor_for_caddies_-_here_is_the_newest_safety_device_seen_on_California_links_LCCN2011649820.jpg",
+"file": "drivingrange.webp"
+}
+],
+"vanishingspray": [
+{
+"w": 960,
+"h": 671,
+"caption": "A can of vanishing spray on a referee's belt.",
+"date": "2018",
+"author": "Balkan Photos",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Vanishing_spray_on_belt.jpg",
+"file": "vanishingspray.webp"
+}
+],
+"breakawayrim": [
+{
+"w": 821,
+"h": 1000,
+"caption": "Dwight Howard dunks at the Beijing Olympics. The rim has to take the weight.",
+"date": "August 10, 2008",
+"author": "White House (Eric Draper)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Dwight_Howard_Olympics_2008_vs_China.jpg",
+"file": "breakawayrim.webp"
+}
+],
+"clapskate": [
+{
+"w": 960,
+"h": 720,
+"caption": "A modern clap skate, with the blade hinged at the toe.",
+"date": "2008",
+"author": "Ardo191 at English Wikipedia )",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Maple_Klap_Skates_VH_Boot.jpg",
+"file": "clapskate.webp"
+}
+],
+"climbingnut": [
+{
+"w": 850,
+"h": 1000,
+"caption": "Climbing nuts in many sizes, with a tool for getting them out.",
+"date": "2010",
+"author": "Zakabog",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Assorted_Nuts_and_Nut_Tool.jpg",
+"file": "climbingnut.webp"
+}
+],
+"boulderingmat": [
+{
+"w": 960,
+"h": 720,
+"caption": "Bouldering at the Buttermilk Boulders in Bishop, California.",
+"date": "2007",
+"author": "MarkDoliner",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:The_Buttermilk_Boulders_-_15126993529.jpg",
+"file": "boulderingmat.webp"
+}
+],
+"prusikknot": [
+{
+"w": 960,
+"h": 757,
+"caption": "A Prusik knot tied around a rope.",
+"date": "2005",
+"author": "de:Benutzer:Agneta",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Prusik.jpg",
+"file": "prusikknot.webp"
+}
+],
+"billiardcue": [
+{
+"w": 960,
+"h": 630,
+"caption": "A man plays with a cue and a woman with the older mace, from a book by Michael Phelan.",
+"date": "1859",
+"author": "Michael Phelan",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Cue_and_mace.jpg",
+"file": "billiardcue.webp"
+}
+],
+"artificialfly": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Classic Triumph bass fly.",
+"date": "2008",
+"author": "Mike Cline",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:ClassicTriumphBassFly.jpg",
+"file": "artificialfly.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,

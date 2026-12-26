@@ -61676,6 +61676,190 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"gestetner": [
+[
+"Wikidata record Q3495733",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3495733",
+"Wikidata"
+]
+],
+"mortisetenon": [
+[
+"Wikidata record Q147314",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q147314",
+"Wikidata"
+]
+],
+"particleboard": [
+[
+"Wikidata record Q898776",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q898776",
+"Wikidata"
+]
+],
+"mollybolt": [
+[
+"Wikidata record Q4091016",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4091016",
+"Wikidata"
+]
+],
+"hoseclamp": [
+[
+"Wikidata record Q1758340",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1758340",
+"Wikidata"
+]
+],
+"crickethelmet": [
+[
+"Wikidata record Q5709296",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5709296",
+"Wikidata"
+]
+],
+"boxingring": [
+[
+"Wikidata record Q2290113",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2290113",
+"Wikidata"
+]
+],
+"startinggate": [
+[
+"Wikidata record Q1748673",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1748673",
+"Wikidata"
+]
+],
+"smithmachine": [
+[
+"Wikidata record Q3543817",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3543817",
+"Wikidata"
+]
+],
+"sandwedge": [
+[
+"Wikidata record Q3268349",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3268349",
+"Wikidata"
+]
+],
+"stimpmeter": [
+[
+"Wikidata record Q940990",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q940990",
+"Wikidata"
+]
+],
+"snickometer": [
+[
+"Wikidata record Q7547742",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7547742",
+"Wikidata"
+]
+],
+"pitchingmachine": [
+[
+"Wikidata record Q1130691",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1130691",
+"Wikidata"
+]
+],
+"drivingrange": [
+[
+"Wikidata record Q3177122",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3177122",
+"Wikidata"
+]
+],
+"vanishingspray": [
+[
+"Wikidata record Q5659201",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5659201",
+"Wikidata"
+]
+],
+"breakawayrim": [
+[
+"Wikidata record Q4959396",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4959396",
+"Wikidata"
+]
+],
+"clapskate": [
+[
+"Wikidata record Q1744388",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1744388",
+"Wikidata"
+]
+],
+"climbingnut": [
+[
+"Wikidata record Q1774102",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1774102",
+"Wikidata"
+]
+],
+"boulderingmat": [
+[
+"Wikidata record Q687775",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q687775",
+"Wikidata"
+]
+],
+"prusikknot": [
+[
+"Wikidata record Q1348740",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1348740",
+"Wikidata"
+]
+],
+"billiardcue": [
+[
+"Wikidata record Q593707",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q593707",
+"Wikidata"
+]
+],
+"artificialfly": [
+[
+"Wikidata record Q1817235",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1817235",
+"Wikidata"
+]
+],
+"footballhelmet": [
+[
+"Wikidata record Q1245430",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1245430",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
