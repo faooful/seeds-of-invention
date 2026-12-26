@@ -38058,6 +38058,182 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"signallamp": [
+[
+"Wikidata record Q2006782",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2006782",
+"Wikidata"
+]
+],
+"flagsemaphore": [
+[
+"Wikidata record Q250796",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q250796",
+"Wikidata"
+]
+],
+"carbonpaper": [
+[
+"Wikidata record Q1748670",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1748670",
+"Wikidata"
+]
+],
+"rubberstamp": [
+[
+"Wikidata record Q644099",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q644099",
+"Wikidata"
+]
+],
+"christmascard": [
+[
+"Wikidata record Q622508",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q622508",
+"Wikidata"
+]
+],
+"postcard": [
+[
+"Wikidata record Q192425",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q192425",
+"Wikidata"
+]
+],
+"ringbinder": [
+[
+"Wikidata record Q421904",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q421904",
+"Wikidata"
+]
+],
+"papershredder": [
+[
+"Wikidata record Q421922",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q421922",
+"Wikidata"
+]
+],
+"metaldetector": [
+[
+"Wikidata record Q211959",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q211959",
+"Wikidata"
+]
+],
+"foghorn": [
+[
+"Wikidata record Q1320847",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1320847",
+"Wikidata"
+]
+],
+"siren": [
+[
+"Wikidata record Q205234",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q205234",
+"Wikidata"
+]
+],
+"polygraph": [
+[
+"Wikidata record Q190767",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q190767",
+"Wikidata"
+]
+],
+"bulletproofvest": [
+[
+"Wikidata record Q391752",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q391752",
+"Wikidata"
+]
+],
+"lifebuoy": [
+[
+"Wikidata record Q587334",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q587334",
+"Wikidata"
+]
+],
+"fullbodyscanner": [
+[
+"Wikidata record Q154055",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q154055",
+"Wikidata"
+]
+],
+"tachometer": [
+[
+"Wikidata record Q206976",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q206976",
+"Wikidata"
+]
+],
+"directionfinding": [
+[
+"Wikidata record Q1367488",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1367488",
+"Wikidata"
+]
+],
+"chiplog": [
+[
+"Wikidata record Q638004",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q638004",
+"Wikidata"
+]
+],
+"backstaff": [
+[
+"Wikidata record Q3298443",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3298443",
+"Wikidata"
+]
+],
+"electronicstabilit": [
+[
+"Wikidata record Q595839",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q595839",
+"Wikidata"
+]
+],
+"adaptivecruisecont": [
+[
+"Wikidata record Q333124",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q333124",
+"Wikidata"
+]
+],
+"backupcamera": [
+[
+"Wikidata record Q1351535",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1351535",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
