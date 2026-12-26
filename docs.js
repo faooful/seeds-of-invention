@@ -60316,6 +60316,174 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"jerrycan": [
+[
+"Wikidata record Q48753447",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q48753447",
+"Wikidata"
+]
+],
+"petrock": [
+[
+"Wikidata record Q475456",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q475456",
+"Wikidata"
+]
+],
+"tramtrain": [
+[
+"Wikidata record Q844054",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q844054",
+"Wikidata"
+]
+],
+"concretesleeper": [
+[
+"Wikidata record Q1402123",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1402123",
+"Wikidata"
+]
+],
+"armouredtrain": [
+[
+"Wikidata record Q722795",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q722795",
+"Wikidata"
+]
+],
+"railwaygun": [
+[
+"Wikidata record Q1049358",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1049358",
+"Wikidata"
+]
+],
+"hospitaltrain": [
+[
+"Wikidata record Q2394194",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2394194",
+"Wikidata"
+]
+],
+"rotorship": [
+[
+"Wikidata record Q1428192",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1428192",
+"Wikidata"
+]
+],
+"climbingcam": [
+[
+"Wikidata record Q1716315",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1716315",
+"Wikidata"
+]
+],
+"ascender": [
+[
+"Wikidata record Q942145",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q942145",
+"Wikidata"
+]
+],
+"portaledge": [
+[
+"Wikidata record Q2104963",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2104963",
+"Wikidata"
+]
+],
+"fueltablet": [
+[
+"Wikidata record Q1366738",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1366738",
+"Wikidata"
+]
+],
+"downjacket": [
+[
+"Wikidata record Q10477564",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q10477564",
+"Wikidata"
+]
+],
+"skitow": [
+[
+"Wikidata record Q17136481",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q17136481",
+"Wikidata"
+]
+],
+"crabpot": [
+[
+"Wikidata record Q5180249",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5180249",
+"Wikidata"
+]
+],
+"lashship": [
+[
+"Wikidata record Q1824710",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1824710",
+"Wikidata"
+]
+],
+"genoasail": [
+[
+"Wikidata record Q547649",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q547649",
+"Wikidata"
+]
+],
+"kernmantlerope": [
+[
+"Wikidata record Q17148580",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q17148580",
+"Wikidata"
+]
+],
+"craneship": [
+[
+"Wikidata record Q970092",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q970092",
+"Wikidata"
+]
+],
+"heavyliftship": [
+[
+"Wikidata record Q1151009",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1151009",
+"Wikidata"
+]
+],
+"manilafolder": [
+[
+"Wikidata record Q968419",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q968419",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

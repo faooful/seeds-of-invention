@@ -100767,6 +100767,279 @@
    "file": "gyromonorail.webp"
   }
  ],
+ "jerrycan": [
+  {
+   "w": 960,
+   "h": 662,
+   "caption": "An older fuel can, left, and a German jerrycan, right.",
+   "date": "2012",
+   "author": "Arche-foto , Burkhart Rüchel",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Wehrmacht-einheitskanister.jpg",
+   "file": "jerrycan.webp"
+  }
+ ],
+ "petrock": [
+  {
+   "w": 960,
+   "h": 709,
+   "caption": "The box a Pet Rock came in.",
+   "date": "2007",
+   "author": "Hempdiddy",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:PetRock_Box.jpg",
+   "file": "petrock.webp"
+  }
+ ],
+ "tramtrain": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A Karlsruhe tram-train in a street in Heilbronn.",
+   "date": "2002",
+   "author": "Klaus with K",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Heilbronn_Bahnhofsvorplatz_Stadtbahn01_2002-09-08.jpg",
+   "file": "tramtrain.webp"
+  }
+ ],
+ "concretesleeper": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Track on concrete sleepers in the United States.",
+   "date": "2010",
+   "author": "Walter Siegmund",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Concrete_sleeper_1638.JPG",
+   "file": "concretesleeper.webp"
+  }
+ ],
+ "armouredtrain": [
+  {
+   "w": 960,
+   "h": 606,
+   "caption": "An armoured railway battery of the American Civil War.",
+   "date": "1861",
+   "author": "Sketch by William C. Russell, engraver unknown, for Frank Leslie's Illustrated Newspaper",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Frank_Leslie%27s_Illustrated_Newspaper_-_18610518_-_p1_-_Railroad_Battery.png",
+   "file": "armouredtrain.webp"
+  }
+ ],
+ "railwaygun": [
+  {
+   "w": 727,
+   "h": 1000,
+   "caption": "French soldiers with a 370 mm railway howitzer.",
+   "date": "1917",
+   "author": "Jules Gervais-Courtellemont",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:French370mmRailwayHowitzer1917.jpg",
+   "file": "railwaygun.webp"
+  }
+ ],
+ "hospitaltrain": [
+  {
+   "w": 960,
+   "h": 735,
+   "caption": "Inside a US Army hospital train.",
+   "date": "1944",
+   "author": "US Army",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:USarmyHospitaltrain1944.jpg",
+   "file": "hospitaltrain.webp"
+  }
+ ],
+ "rotorship": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The E-Ship 1, a cargo ship with four rotors.",
+   "date": "2015",
+   "author": "Alan Jamieson from Aberdeen, Scotland",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:E-Ship_1_%2820037221244%29.jpg",
+   "file": "rotorship.webp"
+  }
+ ],
+ "climbingcam": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A climbing cam holding in a crack.",
+   "date": "2008",
+   "author": "P Burton",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Camalot_number_6.JPG",
+   "file": "climbingcam.webp"
+  }
+ ],
+ "ascender": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Two Petzl ascenders on a rope.",
+   "date": "2020",
+   "author": "Climber.Ben.Johnson",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Petzl_Ascenders_%28On_Rope%29.jpg",
+   "file": "ascender.webp"
+  }
+ ],
+ "portaledge": [
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "A climber lying on a portaledge.",
+   "date": "2008",
+   "author": "https://secure.flickr.com/photos/mariachily/",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Lying_on_the_portaledge.jpg",
+   "file": "portaledge.webp"
+  }
+ ],
+ "fueltablet": [
+  {
+   "w": 960,
+   "h": 473,
+   "caption": "Esbit solid fuel tablets.",
+   "date": "2015",
+   "author": "Roly Williams",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Esbit_brand_Hexamine_tablets.JPG",
+   "file": "fueltablet.webp"
+  }
+ ],
+ "downjacket": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A modern down jacket.",
+   "date": "2022",
+   "author": "Adenosine Triphosphate",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Adidas_Helionic_Down_Jacket.jpg",
+   "file": "downjacket.webp"
+  }
+ ],
+ "skitow": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Skiers riding a T-bar lift.",
+   "date": "2007",
+   "author": "Jag, cropped by Ludmiła Pilecka",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:T-bar_lift.JPG",
+   "file": "skitow.webp"
+  }
+ ],
+ "crabpot": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Emptying a crab pot full of blue crabs.",
+   "date": "2016",
+   "author": "Bckcd",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Blue_Crab_Pot%2C_Trap_.jpg",
+   "file": "crabpot.webp"
+  }
+ ],
+ "genoasail": [
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "A racing yacht with a large overlapping front sail.",
+   "date": "2013",
+   "author": "Don Ramey Logan",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:SC70_RETRO_Photo_Don_Ramey_Logan.jpg",
+   "file": "genoasail.webp"
+  }
+ ],
+ "kernmantlerope": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "The core and cover of a climbing rope, pulled apart.",
+   "date": "2009",
+   "author": "David J. Fred",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Kernmantle_climbing_rope_dynamic_Sterling_10.7mm_internal_yarns.jpg",
+   "file": "kernmantlerope.webp"
+  }
+ ],
+ "craneship": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The crane ship Lodbrok in Ystad, Sweden.",
+   "date": "2020",
+   "author": "Jonn Leffmann",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Lodbrok_i_Ystads_hamn_5_nov_2020.jpg",
+   "file": "craneship.webp"
+  }
+ ],
+ "heavyliftship": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The Blue Marlin carrying the damaged USS Cole.",
+   "date": "2000",
+   "author": "U.S. Navy photo by PH2 Leland Comer.",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:MV_Blue_Marlin_carrying_USS_Cole.jpg",
+   "file": "heavyliftship.webp"
+  }
+ ],
+ "manilafolder": [
+  {
+   "w": 960,
+   "h": 655,
+   "caption": "A manila folder.",
+   "date": "2009",
+   "author": "allispossible.org.uk",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Manila_folder.jpg",
+   "file": "manilafolder.webp"
+  }
+ ],
+ "lashship": [
+  {
+   "w": 960,
+   "h": 633,
+   "caption": "The first LASH ship, the Acadia Forest, unloading barges.",
+   "date": "1969",
+   "author": "Herbert Behrens / Anefo",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Eerste_Kangoeroeschip_Acadia_Forest_wordt_gelost_in_Rotterdam%2C_Bestanddeelnr_923-0441.jpg",
+   "file": "lashship.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,
