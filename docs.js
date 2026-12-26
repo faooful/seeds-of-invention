@@ -38458,6 +38458,174 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"boatlift": [
+[
+"Wikidata record Q14908",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q14908",
+"Wikidata"
+]
+],
+"peterboroughliftlo": [
+[
+"Wikidata record Q99455",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q99455",
+"Wikidata"
+]
+],
+"strpythieuboatlift": [
+[
+"Wikidata record Q99495",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q99495",
+"Wikidata"
+]
+],
+"rollonrolloff": [
+[
+"Wikidata record Q473932",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q473932",
+"Wikidata"
+]
+],
+"cablelayer": [
+[
+"Wikidata record Q348741",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q348741",
+"Wikidata"
+]
+],
+"drillship": [
+[
+"Wikidata record Q509222",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q509222",
+"Wikidata"
+]
+],
+"semisubmersiblepla": [
+[
+"Wikidata record Q1430652",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1430652",
+"Wikidata"
+]
+],
+"floatingproduction": [
+[
+"Wikidata record Q15252",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q15252",
+"Wikidata"
+]
+],
+"floatingwindturbin": [
+[
+"Wikidata record Q597501",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q597501",
+"Wikidata"
+]
+],
+"hywindscotland": [
+[
+"Wikidata record Q6989526",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6989526",
+"Wikidata"
+]
+],
+"savoniuswindturbin": [
+[
+"Wikidata record Q629126",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q629126",
+"Wikidata"
+]
+],
+"darrieuswindturbin": [
+[
+"Wikidata record Q1570035",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1570035",
+"Wikidata"
+]
+],
+"solarupdrafttower": [
+[
+"Wikidata record Q13403028",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13403028",
+"Wikidata"
+]
+],
+"solarcooker": [
+[
+"Wikidata record Q903682",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q903682",
+"Wikidata"
+]
+],
+"solarwaterheating": [
+[
+"Wikidata record Q1136659",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1136659",
+"Wikidata"
+]
+],
+"ceilingfan": [
+[
+"Wikidata record Q1181944",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1181944",
+"Wikidata"
+]
+],
+"colemanlantern": [
+[
+"Wikidata record Q5143014",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5143014",
+"Wikidata"
+]
+],
+"heatpipe": [
+[
+"Wikidata record Q600568",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q600568",
+"Wikidata"
+]
+],
+"rocketstove": [
+[
+"Wikidata record Q1254139",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1254139",
+"Wikidata"
+]
+],
+"primusstove": [
+[
+"Wikidata record Q935415",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q935415",
+"Wikidata"
+]
+],
+"plasmaglobe": [
+[
+"Wikidata record Q844736",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q844736",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

@@ -58588,6 +58588,345 @@ window.PHOTOS={
 "file": "gondola-2.webp"
 }
 ],
+"boatlift": [
+{
+"w": 960,
+"h": 682,
+"caption": "The Falkirk Wheel in Scotland, a boat lift that turns.",
+"date": "2004",
+"author": "Sean Mack",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:FalkirkWheelSide_2004_SeanMcClean.jpg",
+"file": "boatlift.webp"
+}
+],
+"peterboroughliftlo": [
+{
+"w": 500,
+"h": 375,
+"caption": "The Peterborough Lift Lock from the air.",
+"date": "2025",
+"author": "Canmenwalker",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Peterborough_Lift_Lock_Aerial_view_2025.jpg",
+"file": "peterboroughliftlo.webp"
+}
+],
+"strpythieuboatlift": [
+{
+"w": 960,
+"h": 691,
+"caption": "The Strépy-Thieu boat lift in Belgium.",
+"date": "7 September 2018",
+"author": "Trougnouf (Benoit Brummer)",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Str%C3%A9py-Thieu_boat_lift_%28DSCF7987%29.jpg",
+"file": "strpythieuboatlift.webp"
+}
+],
+"rollonrolloff": [
+{
+"w": 792,
+"h": 1000,
+"caption": "The ferry Nils Holgersson with its bow open for cars and lorries.",
+"date": "Date unknown",
+"author": "Wolfgang Hägele",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Roro_faehre.jpg",
+"file": "rollonrolloff.webp"
+}
+],
+"cablelayer": [
+{
+"w": 960,
+"h": 576,
+"caption": "The cable-laying ship Silvertown.",
+"date": "1901",
+"author": "Cable-laying_ship_‘Silvertown’.jpg : National Maritime Museum derivative work: Motacilla",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:SS_Silvertown_1873_1901.JPG",
+"file": "cablelayer.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "CS Cable Innovator, a modern cable-laying ship.",
+"date": "29 May 2022",
+"author": "DeVos Max",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Port_Side_of_CS_Cable_Innovator.jpg",
+"file": "cablelayer-2.webp"
+}
+],
+"drillship": [
+{
+"w": 667,
+"h": 1000,
+"caption": "The drilling tower of the ship Deep Value Driller.",
+"date": "2 September 2023",
+"author": "Christoffer Hjeltnes Støle",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tower_of_Deep_Value_Driller.jpg",
+"file": "drillship.webp"
+}
+],
+"semisubmersiblepla": [
+{
+"w": 853,
+"h": 1000,
+"caption": "The semi-submersible drilling rig Scarabeo 7 in Cape Town, South Africa.",
+"date": "2 January 2009",
+"author": "Derek Keats",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Eni_saipem_scarabeo_7.jpg",
+"file": "semisubmersiblepla.webp"
+}
+],
+"floatingproduction": [
+{
+"w": 960,
+"h": 677,
+"caption": "The production ship Crystal Ocean at the Port of Melbourne, Australia.",
+"date": "22 May 2010",
+"author": "Marcus Wong Wongm",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Crystal_Ocean_FPSO.jpg",
+"file": "floatingproduction.webp"
+}
+],
+"floatingwindturbin": [
+{
+"w": 960,
+"h": 725,
+"caption": "An early floating wind turbine by the firm Blue H Technologies.",
+"date": "18 September 2008",
+"author": "Green Storm 7",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Blue_H_Technologies_-_World%27s_First_Floating_Wind_Turbine.jpg",
+"file": "floatingwindturbin.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The WindFloat turbine about 5 km off the coast of Portugal.",
+"date": "9 March 2012",
+"author": "Untrakdrover",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Agucadoura_WindFloat_Prototype.jpg",
+"file": "floatingwindturbin-2.webp"
+}
+],
+"hywindscotland": [
+{
+"w": 960,
+"h": 640,
+"caption": "Hywind turbines off Peterhead, Scotland.",
+"date": "22 June 2022",
+"author": "Mike Pennington",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hywind_Wind_Farm%2C_off_Peterhead_-_geograph.org.uk_-_7226685.jpg",
+"file": "hywindscotland.webp"
+}
+],
+"savoniuswindturbin": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A set of Savonius turbines stacked in a tower.",
+"date": "21 March 2006",
+"author": "Toshihiro Oimatsu",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Savonius_wind_turbine.jpg",
+"file": "savoniuswindturbin.webp"
+}
+],
+"darrieuswindturbin": [
+{
+"w": 960,
+"h": 720,
+"caption": "Éole, a giant Darrieus wind turbine in Quebec, Canada.",
+"date": "Date unknown",
+"author": "guillom",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Eoliennes_Gaspesie.jpg",
+"file": "darrieuswindturbin.webp"
+}
+],
+"solarupdrafttower": [
+{
+"w": 960,
+"h": 609,
+"caption": "The solar updraft tower at Manzanares, Spain, seen from 8 km away.",
+"date": "15 June 1982",
+"author": "Widakora",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:SolarChimneyManzanares_view_from_8km_south_direction.JPG",
+"file": "solarupdrafttower.webp"
+},
+{
+"w": 669,
+"h": 1000,
+"caption": "The Manzanares tower seen through the clear roof that traps the warm air.",
+"date": "12 June 1982",
+"author": "Widakora",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Solar_Chimney_Manzanares_view_through_the_polyester_collector_roof.jpg",
+"file": "solarupdrafttower-2.webp"
+}
+],
+"solarcooker": [
+{
+"w": 960,
+"h": 900,
+"caption": "A dish-shaped solar cooker.",
+"date": "8 June 2024",
+"author": "Solarbroman",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Parabolic_Solar_Cooker.jpg",
+"file": "solarcooker.webp"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "A home-made solar oven of cardboard and foil.",
+"date": "18 March 2016",
+"author": "Hunter McNenny",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cardboard_Box_and_Duct_Tape_Solar_Oven.jpeg",
+"file": "solarcooker-2.webp"
+}
+],
+"solarwaterheating": [
+{
+"w": 960,
+"h": 744,
+"caption": "An advert for the Climax solar water heater.",
+"date": "1902",
+"author": "Solar Motor Co",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Out_west_%281902%29_-_Solar_water_heater_advert.jpg",
+"file": "solarwaterheating.webp"
+},
+{
+"w": 960,
+"h": 620,
+"caption": "Modern solar water collectors.",
+"date": "14 July 2019",
+"author": "PeterVauhn",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Water_collectors.jpg",
+"file": "solarwaterheating-2.webp"
+}
+],
+"ceilingfan": [
+{
+"w": 960,
+"h": 640,
+"caption": "A ceiling fan from Perry's Camp that was turned by a water wheel.",
+"date": "3 November 2012",
+"author": "Mack Marshall",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Perry%27s_Camp_ceiling_fan.JPG",
+"file": "ceilingfan.webp"
+}
+],
+"colemanlantern": [
+{
+"w": 574,
+"h": 1000,
+"caption": "A Coleman lantern, model 220F, alight.",
+"date": "27 August 2012",
+"author": "Eddie Willers",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Coleman_220F_Lantern.JPG",
+"file": "colemanlantern.webp"
+}
+],
+"heatpipe": [
+{
+"w": 960,
+"h": 640,
+"caption": "Heat pipes in a laptop computer.",
+"date": "14 June 2010",
+"author": "Kristoferb",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Laptop_Heat_Pipe.JPG",
+"file": "heatpipe.webp"
+}
+],
+"rocketstove": [
+{
+"w": 687,
+"h": 1000,
+"caption": "A rocket stove for camping.",
+"date": "10 August 2009",
+"author": "A2012g",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Grover_Rocket_Stove.JPG",
+"file": "rocketstove.webp"
+}
+],
+"primusstove": [
+{
+"w": 960,
+"h": 964,
+"caption": "A Primus stove with its parts named.",
+"date": "7 May 2009",
+"author": "John Fogarty",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Primus_Stove.jpg",
+"file": "primusstove.webp"
+},
+{
+"w": 602,
+"h": 1000,
+"caption": "A poster for the Primus stove.",
+"date": "1921",
+"author": "B.A. Hjorth & Co. (Sweden)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:1921_Primus_poster.JPG",
+"file": "primusstove-2.webp"
+}
+],
+"plasmaglobe": [
+{
+"w": 960,
+"h": 720,
+"caption": "A plasma globe switched on.",
+"date": "12 May 2008",
+"author": "Sarang",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Plasma-lamp_3.jpg",
+"file": "plasmaglobe.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
