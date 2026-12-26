@@ -6220,7 +6220,23 @@ window.NODES=[
 ["fannypack","Bum bag",1962,"1962","Melba Stone (often credited)","A small bag on a belt, also called a fanny pack"],
 ["discgolf","Disc golf",1976,"1976","Ed Headrick","Golf played with a flying disc"],
 ["crossovercar","Crossover car",1979,"1979","AMC","A car as tall as an SUV but built like an ordinary car"],
-["tallboy","Tallboy bomb",1944,"8 June 1944","Barnes Wallis","A five-ton bomb that went deep into the ground before it exploded"]
+["tallboy","Tallboy bomb",1944,"8 June 1944","Barnes Wallis","A five-ton bomb that went deep into the ground before it exploded"],
+["acousticcoupler","Acoustic coupler",1963,"1963","Robert Weitbrecht","A cradle that lets a machine talk down an ordinary phone"],
+["biodiesel","Biodiesel",1937,"31 August 1937","Georges Chavanne","Fuel for diesel engines made from plant oil"],
+["cigarettefilter","Cigarette filter",1925,"1925","Boris Aivaz","A plug at the end of a cigarette meant to catch some of the smoke"],
+["bucketwheel","Bucket-wheel excavator",1920,"1920s","Not known","A giant digger with buckets around a turning wheel"],
+["landyacht","Land yacht",550,"By 554","Gaocang Wushu","A carriage with wheels and a sail"],
+["clayshooting","Clay pigeon",1875,"About 1875","Not known","A flying disc of clay for shooting practice"],
+["caissonlock","Caisson lock",1792,"1792","Robert Weldon","A sealed box that carried canal boats up and down under water"],
+["trainferry","Train ferry",1833,"1833","Monkland and Kirkintilloch Railway","A boat with rails on deck that trains can roll onto"],
+["medicalert","Medical alert bracelet",1956,"1956","MedicAlert Foundation","A bracelet that tells doctors what is wrong when you can't"],
+["whitewall","Whitewall tyre",1914,"1914","Vogue Tyre and Rubber Co","A black tyre with a white stripe round the side"],
+["oxygenmask","Pilot's oxygen mask",1941,"1941","Arthur Bulbulian","A mask that lets people breathe where the air is thin"],
+["slipcoach","Slip coach",1858,"February 1858","London, Brighton and South Coast Railway","A carriage dropped off a moving train so the rest need not stop"],
+["autorack","Car-carrying railway wagon",1954,"About 1954","Volkswagen and German railways","A two-storey railway wagon loaded with new cars"],
+["papi","Runway approach lights (PAPI)",1974,"1974","Tony Smith and David Johnson","Four lights that tell a pilot if the plane is too high or too low"],
+["runflat","Run-flat tyre",1934,"1934","Michelin","A tyre that keeps going after a puncture"],
+["grandslam","Grand Slam bomb",1945,"14 March 1945","Barnes Wallis","A ten-ton bomb, the biggest ordinary bomb of its war"]
 ].map(([id,name,year,date,who,line])=>({id,name,year,date,who,line}));
 // from, to, kind, what happened, Wikipedia page checked in Dec 2026
 window.EDGES=[
@@ -16378,7 +16394,36 @@ window.EDGES=[
 ["golfq","discgolf","idea","The rules are close to those of golf.","Disc golf"],
 ["suv","crossovercar","grew","It has the height of an SUV without the truck frame.","Crossover SUV"],
 ["bouncingbomb","tallboy","idea","Both were ideas of Barnes Wallis for hitting what other bombs could not.","Tallboy (bomb)"],
-["lancaster","tallboy","part","A Lancaster bomber carried it.","Tallboy (bomb)"]
+["lancaster","tallboy","part","A Lancaster bomber carried it.","Tallboy (bomb)"],
+["teleprinter","acousticcoupler","need","It let teletypewriters talk over the phone.","Acoustic coupler"],
+["modem","acousticcoupler","part","A modem turned the computer's signals into sound for it.","Acoustic coupler"],
+["diesel","biodiesel","need","It is made to burn in a diesel engine.","Biodiesel"],
+["cigaretteq","cigarettefilter","need","It is a plug for the end of a cigarette.","Cigarette filter"],
+["acetate","cigarettefilter","made","Most filters today are cellulose acetate fibre.","Cigarette filter"],
+["steamshovel","bucketwheel","idea","It does the work once done by big shovels.","Bucket-wheel excavator"],
+["conveyor","bucketwheel","part","Conveyor belts take the earth away.","Bucket-wheel excavator"],
+["sail","landyacht","part","The wind pushes it by a sail.","Land sailing"],
+["landyacht","kitebuggy","idea","Kite buggies race under land yachting rules.","Kite buggy"],
+["catapult","clayshooting","part","A small catapult called a trap throws the clay into the air.","Catapult"],
+["poundlock","caissonlock","idea","It was meant to replace a long flight of canal locks.","Caisson lock"],
+["narrowboat","caissonlock","need","A narrowboat floated into the box.","Caisson lock"],
+["trainferry","rollonrolloff","grew","Trains rolled on and off before cars did.","Roll-on/roll-off"],
+["trainferry","forthbridge","need","The ferry filled the gap until a bridge could be built.","Train ferry"],
+["trainferry","taybridge","need","A bridge took the place of the train ferry over the Tay.","Tay Bridge"],
+["dogtag","medicalert","idea","Both are worn to say who you are when you cannot.","Dog tag"],
+["tyre","whitewall","grew","It is a tyre with a layer of white rubber.","Whitewall tire"],
+["whitewall","lowrider","part","Lowriders often have them.","Lowrider"],
+["beetle","autorack","need","Volkswagen was building Beetles faster than trucks could move them.","Autorack"],
+["bogie","autorack","part","Two wagons can share one set of wheels in the middle.","Autorack"],
+["pavedrunway","papi","need","The lights stand beside a runway.","Precision approach path indicator"],
+["instrumentlanding","papi","idea","It shows the way down by eye as radio beams do on a dial.","Precision approach path indicator"],
+["papi","shuttle","part","The Space Shuttle used them to land.","Precision approach path indicator"],
+["tyre","runflat","grew","It is an air-filled tyre with a lining to run on.","Run-flat tire"],
+["tallboy","grandslam","grew","It is a bigger Tallboy.","Grand Slam (bomb)"],
+["lancaster","grandslam","part","Only specially built Lancasters could carry it.","Grand Slam (bomb)"],
+["cabinpress","oxygenmask","need","Airliners carry masks in case the cabin loses its pressure.","Oxygen mask"],
+["gwr","slipcoach","need","The Great Western took up slipping in November 1858 to save time.","Slip coach"],
+["sparetire","runflat","need","A car with run-flat tyres can do without a spare.","Spare tire"]
 ].map(([from,to,kind,text,page])=>({from,to,kind,text,src:"https://en.wikipedia.org/wiki/"+page}));
 // the same kinds worded for the page of one invention ("this"), looking back or forward ("it")
 window.KIND_TEXT={

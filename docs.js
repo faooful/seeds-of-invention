@@ -59820,6 +59820,134 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"acousticcoupler": [
+[
+"Wikidata record Q1361224",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1361224",
+"Wikidata"
+]
+],
+"biodiesel": [
+[
+"Wikidata record Q167947",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q167947",
+"Wikidata"
+]
+],
+"cigarettefilter": [
+[
+"Wikidata record Q2361201",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2361201",
+"Wikidata"
+]
+],
+"bucketwheel": [
+[
+"Wikidata record Q278222",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q278222",
+"Wikidata"
+]
+],
+"landyacht": [
+[
+"Wikidata record Q977003",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q977003",
+"Wikidata"
+]
+],
+"clayshooting": [
+[
+"Wikidata record Q5130059",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5130059",
+"Wikidata"
+]
+],
+"caissonlock": [
+[
+"Wikidata record Q99483",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q99483",
+"Wikidata"
+]
+],
+"trainferry": [
+[
+"Wikidata record Q15262",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q15262",
+"Wikidata"
+]
+],
+"medicalert": [
+[
+"Wikidata record Q17103499",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q17103499",
+"Wikidata"
+]
+],
+"whitewall": [
+[
+"Wikidata record Q1134240",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1134240",
+"Wikidata"
+]
+],
+"oxygenmask": [
+[
+"Wikidata record Q1890958",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1890958",
+"Wikidata"
+]
+],
+"slipcoach": [
+[
+"Wikidata record Q1459825",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1459825",
+"Wikidata"
+]
+],
+"autorack": [
+[
+"Wikidata record Q789219",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q789219",
+"Wikidata"
+]
+],
+"papi": [
+[
+"Wikidata record Q333144",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q333144",
+"Wikidata"
+]
+],
+"runflat": [
+[
+"Wikidata record Q2385409",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2385409",
+"Wikidata"
+]
+],
+"grandslam": [
+[
+"Wikidata record Q1366888",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1366888",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
