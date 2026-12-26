@@ -60116,6 +60116,206 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"exerciseball": [
+[
+"Wikidata record Q1463093",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1463093",
+"Wikidata"
+]
+],
+"heartmonitor": [
+[
+"Wikidata record Q925303",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q925303",
+"Wikidata"
+]
+],
+"kinesiotape": [
+[
+"Wikidata record Q917517",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q917517",
+"Wikidata"
+]
+],
+"rumblestrip": [
+[
+"Wikidata record Q1275574",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1275574",
+"Wikidata"
+]
+],
+"hovlane": [
+[
+"Wikidata record Q285496",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q285496",
+"Wikidata"
+]
+],
+"blutack": [
+[
+"Wikidata record Q632702",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q632702",
+"Wikidata"
+]
+],
+"trapper": [
+[
+"Wikidata record Q7835648",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7835648",
+"Wikidata"
+]
+],
+"gelpen": [
+[
+"Wikidata record Q1499793",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1499793",
+"Wikidata"
+]
+],
+"opaqueprojector": [
+[
+"Wikidata record Q520676",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q520676",
+"Wikidata"
+]
+],
+"risograph": [
+[
+"Wikidata record Q1932429",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1932429",
+"Wikidata"
+]
+],
+"addressograph": [
+[
+"Wikidata record Q367097",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q367097",
+"Wikidata"
+]
+],
+"postagemeter": [
+[
+"Wikidata record Q387295",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q387295",
+"Wikidata"
+]
+],
+"parcellocker": [
+[
+"Wikidata record Q2046594",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2046594",
+"Wikidata"
+]
+],
+"falsenails": [
+[
+"Wikidata record Q1147671",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1147671",
+"Wikidata"
+]
+],
+"emeryboard": [
+[
+"Wikidata record Q1042266",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1042266",
+"Wikidata"
+]
+],
+"epilator": [
+[
+"Wikidata record Q1347168",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1347168",
+"Wikidata"
+]
+],
+"handwarmer": [
+[
+"Wikidata record Q345179",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q345179",
+"Wikidata"
+]
+],
+"massagechair": [
+[
+"Wikidata record Q82390",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q82390",
+"Wikidata"
+]
+],
+"domecar": [
+[
+"Wikidata record Q780451",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q780451",
+"Wikidata"
+]
+],
+"watertrough": [
+[
+"Wikidata record Q2454891",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2454891",
+"Wikidata"
+]
+],
+"scharfenberg": [
+[
+"Wikidata record Q431525",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q431525",
+"Wikidata"
+]
+],
+"variablegauge": [
+[
+"Wikidata record Q1133339",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1133339",
+"Wikidata"
+]
+],
+"gyromonorail": [
+[
+"Wikidata record Q1308920",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1308920",
+"Wikidata"
+]
+],
+"railzeppelin": [
+[
+"Wikidata record Q678156",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q678156",
+"Wikidata"
+]
+],
+"detergentpod": [
+[
+"Wikidata record Q25111144",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q25111144",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
