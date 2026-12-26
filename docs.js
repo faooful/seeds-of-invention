@@ -53942,6 +53942,262 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"martialmma": [
+[
+"Wikidata record Q114466",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q114466",
+"Wikidata"
+]
+],
+"airraidshelter": [
+[
+"Wikidata record Q389959",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q389959",
+"Wikidata"
+]
+],
+"landmine": [
+[
+"Wikidata record Q178795",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q178795",
+"Wikidata"
+]
+],
+"fortress": [
+[
+"Wikidata record Q12797",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12797",
+"Wikidata"
+]
+],
+"shinguard": [
+[
+"Wikidata record Q640704",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q640704",
+"Wikidata"
+]
+],
+"nightclub": [
+[
+"Wikidata record Q622425",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q622425",
+"Wikidata"
+]
+],
+"garamond": [
+[
+"Wikidata record Q246110",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q246110",
+"Wikidata"
+]
+],
+"filmnoir": [
+[
+"Wikidata record Q185867",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q185867",
+"Wikidata"
+]
+],
+"timesnr": [
+[
+"Wikidata record Q213048",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q213048",
+"Wikidata"
+]
+],
+"mouthguard": [
+[
+"Wikidata record Q11179",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11179",
+"Wikidata"
+]
+],
+"spur": [
+[
+"Wikidata record Q740732",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q740732",
+"Wikidata"
+]
+],
+"wrestling": [
+[
+"Wikidata record Q42486",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q42486",
+"Wikidata"
+]
+],
+"nesquik": [
+[
+"Wikidata record Q1150326",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1150326",
+"Wikidata"
+]
+],
+"lifeguard": [
+[
+"Wikidata record Q259327",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q259327",
+"Wikidata"
+]
+],
+"novel": [
+[
+"Wikidata record Q8261",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q8261",
+"Wikidata"
+]
+],
+"shortstory": [
+[
+"Wikidata record Q49084",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q49084",
+"Wikidata"
+]
+],
+"massageq": [
+[
+"Wikidata record Q179415",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q179415",
+"Wikidata"
+]
+],
+"kettlebell": [
+[
+"Wikidata record Q376762",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q376762",
+"Wikidata"
+]
+],
+"katakana": [
+[
+"Wikidata record Q82946",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q82946",
+"Wikidata"
+]
+],
+"helveticaq": [
+[
+"Wikidata record Q504745",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q504745",
+"Wikidata"
+]
+],
+"democracy": [
+[
+"Wikidata record Q7174",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7174",
+"Wikidata"
+]
+],
+"constitutionq": [
+[
+"Wikidata record Q7755",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7755",
+"Wikidata"
+]
+],
+"barbell": [
+[
+"Wikidata record Q1043897",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1043897",
+"Wikidata"
+]
+],
+"zumba": [
+[
+"Wikidata record Q229680",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q229680",
+"Wikidata"
+]
+],
+"ybriefs": [
+[
+"Wikidata record Q6582103",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6582103",
+"Wikidata"
+]
+],
+"wallet": [
+[
+"Wikidata record Q131740",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q131740",
+"Wikidata"
+]
+],
+"veganism": [
+[
+"Wikidata record Q181138",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q181138",
+"Wikidata"
+]
+],
+"toysoldier": [
+[
+"Wikidata record Q929923",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q929923",
+"Wikidata"
+]
+],
+"thriller": [
+[
+"Wikidata record Q1855666",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1855666",
+"Wikidata"
+]
+],
+"taichi": [
+[
+"Wikidata record Q167987",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q167987",
+"Wikidata"
+]
+],
+"summercamp": [
+[
+"Wikidata record Q876852",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q876852",
+"Wikidata"
+]
+],
+"caltrop": [
+[
+"Wikidata record Q736050",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q736050",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

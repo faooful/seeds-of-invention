@@ -92662,6 +92662,383 @@ window.PHOTOS={
 "file": "spacefood.webp"
 }
 ],
+"martialmma": [
+{
+"w": 960,
+"h": 776,
+"caption": "Shane Carwin and Junior dos Santos fight in Vancouver.",
+"date": "2011",
+"author": "Bad intentionz",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:UFC_131_Carwin_vs._JDS.jpg",
+"file": "martialmma.webp"
+}
+],
+"airraidshelter": [
+{
+"w": 960,
+"h": 647,
+"caption": "Inside a deep shelter from the Second World War in London, now used as a store.",
+"date": "2004",
+"author": "Secretlondon",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Belsize_Park_deep_level_shelter_1.jpg",
+"file": "airraidshelter.webp"
+}
+],
+"landmine": [
+{
+"w": 669,
+"h": 1000,
+"caption": "A drawing of mines in a Chinese book of weapons by Mao Yuanyi.",
+"date": "",
+"author": "Mao Yuanyi",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:%E6%AD%A6%E5%82%99%E5%BF%97_%E8%8C%85%E5%85%83%E5%84%80_%E6%98%8E%E6%9C%9D_%E7%81%AB%E5%99%A8%E4%BA%94_34.jpg",
+"file": "landmine.webp"
+}
+],
+"fortress": [
+{
+"w": 960,
+"h": 867,
+"caption": "A plan of the star-shaped town of Coevorden in the Netherlands.",
+"date": "2004",
+"author": "Markus Schweiss",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Coevorden.jpg",
+"file": "fortress.webp"
+}
+],
+"shinguard": [
+{
+"w": 457,
+"h": 1000,
+"caption": "A modern shin guard.",
+"date": "2006",
+"author": "Luxo",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Schienbeinsch%C3%BCtzer_adidas.png",
+"file": "shinguard.webp"
+}
+],
+"nightclub": [
+{
+"w": 960,
+"h": 640,
+"caption": "A nightclub in Munich.",
+"date": "2014",
+"author": "Arnold Jaeger Werner",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bob_Beaman_Nightclub_Munich_1.jpg",
+"file": "nightclub.webp"
+}
+],
+"garamond": [
+{
+"w": 960,
+"h": 467,
+"caption": "A page printed with Claude Garamond's letters.",
+"date": "",
+"author": "Arminiuzz",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:GaramondEstienne.jpg",
+"file": "garamond.webp"
+}
+],
+"filmnoir": [
+{
+"w": 960,
+"h": 540,
+"caption": "A scene from The Big Combo.",
+"date": "1955",
+"author": "Allied Artists",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:BigComboTrailer.jpg",
+"file": "filmnoir.webp"
+}
+],
+"timesnr": [
+{
+"w": 960,
+"h": 533,
+"caption": "Times New Roman and its bold form.",
+"date": "2017",
+"author": "Blythwood",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Times_and_bold.png",
+"file": "timesnr.webp"
+}
+],
+"mouthguard": [
+{
+"w": 960,
+"h": 720,
+"caption": "A mouthguard for American football.",
+"date": "2016",
+"author": "Flazaza",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Football_mouthguard.jpg",
+"file": "mouthguard.webp"
+}
+],
+"spur": [
+{
+"w": 960,
+"h": 466,
+"caption": "A spur with a wheel, from France or Spain.",
+"date": "about 1400",
+"author": "Metropolitan Museum of Art",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Rowel_Spur_MET_DT760.jpg",
+"file": "spur.webp"
+}
+],
+"nesquik": [
+{
+"w": 960,
+"h": 500,
+"caption": "Nesquik powder in its tin.",
+"date": "2021",
+"author": "Fernando Martello",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Nesquik_granulado_lata.jpg",
+"file": "nesquik.webp"
+}
+],
+"lifeguard": [
+{
+"w": 960,
+"h": 831,
+"caption": "A lifeguard jumps into action in Ocean City, Maryland.",
+"date": "2007",
+"author": "flickr user dbking",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Lifeguard_jumping_into_action%2C_Ocean_City%2C_June_27_%2C2007.jpg",
+"file": "lifeguard.webp"
+}
+],
+"novel": [
+{
+"w": 551,
+"h": 1000,
+"caption": "Robinson Crusoe by Daniel Defoe, printed in parts in a newspaper.",
+"date": "1719",
+"author": "Daniel Defoe",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:1719-heathcot-robinson-crusoe.png",
+"file": "novel.webp"
+}
+],
+"massageq": [
+{
+"w": 960,
+"h": 720,
+"caption": "Drawings on a wall at the Wat Pho temple in Bangkok show where to press.",
+"date": "2005",
+"author": "ryan harvey from Portland, OR",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Thai_massage.jpg",
+"file": "massageq.webp"
+}
+],
+"kettlebell": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A 16 kilogram kettlebell. A later one.",
+"date": "2014",
+"author": "Knuckles",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Competition_kettlebell_16_kilo.jpg",
+"file": "kettlebell.webp"
+}
+],
+"katakana": [
+{
+"w": 933,
+"h": 1000,
+"caption": "A chart of the signs and the Chinese characters that they came from.",
+"date": "2026",
+"author": "Quinlan718",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Origin_of_Katakana_from_Kanji_Chart.png",
+"file": "katakana.webp"
+}
+],
+"helveticaq": [
+{
+"w": 960,
+"h": 460,
+"caption": "Letters in Helvetica. The circles show the flat ends of the strokes.",
+"date": "",
+"author": "Pbarnola",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Final_tipo.png",
+"file": "helveticaq.webp"
+}
+],
+"democracy": [
+{
+"w": 960,
+"h": 765,
+"caption": "Pericles speaks to the people of Athens, painted by Philipp Foltz over 2,000 years later.",
+"date": "by 1877",
+"author": "Philipp Foltz",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Discurso_funebre_pericles.PNG",
+"file": "democracy.webp"
+}
+],
+"constitutionq": [
+{
+"w": 691,
+"h": 1000,
+"caption": "First page of the constitution that Pylyp Orlyk wrote for Ukraine, in Latin.",
+"date": "1710",
+"author": "National Archives of Sweden",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Filip_Orliks_konstitution_front_1-crop.tif",
+"file": "constitutionq.webp"
+}
+],
+"barbell": [
+{
+"w": 960,
+"h": 640,
+"caption": "A weightlifter with a loaded barbell.",
+"date": "2015",
+"author": "Binyamin Mellish",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Man_lifting_a_heavy_barbell.jpg",
+"file": "barbell.webp"
+}
+],
+"zumba": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A Zumba class at a college in Virginia.",
+"date": "2012",
+"author": "roanokecollege",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Zumba_%288158431916%29.jpg",
+"file": "zumba.webp"
+}
+],
+"ybriefs": [
+{
+"w": 750,
+"h": 1000,
+"caption": "White briefs with a front opening. A later pair by another maker.",
+"date": "2019",
+"author": "Mpwhitson",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:White_fly-front_Briefs.jpg",
+"file": "ybriefs.webp"
+}
+],
+"veganism": [
+{
+"w": 960,
+"h": 640,
+"caption": "Soya milk and soya beans, one of the foods used in place of cow's milk.",
+"date": "2018",
+"author": "Kjokkenutstyr",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:002-soymilk.jpg",
+"file": "veganism.webp"
+}
+],
+"toysoldier": [
+{
+"w": 960,
+"h": 718,
+"caption": "Toy soldiers of the Coldstream Guards, made in New Zealand. Modern ones in the old style.",
+"date": "2005",
+"author": "Jcbutler at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Toy_Soldiers_British_Coldstream_Guards.jpg",
+"file": "toysoldier.webp"
+}
+],
+"thriller": [
+{
+"w": 643,
+"h": 1000,
+"caption": "The jacket from the Thriller video, at the Grammy Museum.",
+"date": "2019",
+"author": "Mic JohnsonLP",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Michael_Jackson_Thriller_Jacket%2C_Grammy_Museum_2020.jpg",
+"file": "thriller.webp"
+}
+],
+"taichi": [
+{
+"w": 960,
+"h": 626,
+"caption": "A wall painting in the village of Chenjiagou shows the moves.",
+"date": "",
+"author": "Jasmine Bu",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Taijiquan_forms_-_Chenjiagou.jpg",
+"file": "taichi.webp"
+}
+],
+"caltrop": [
+{
+"w": 960,
+"h": 960,
+"caption": "A Roman caltrop made of iron.",
+"date": "2007",
+"author": "Photographed by User:Bullenwächter",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Roman_caltrop.jpg",
+"file": "caltrop.webp"
+}
+],
+"wallet": [
+{
+"w": 960,
+"h": 610,
+"caption": "A wallet from Japan, with notes, cards and coins.",
+"date": "2008",
+"author": "TTTNIS",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Japanese_Wallet.JPG",
+"file": "wallet.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
