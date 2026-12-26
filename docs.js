@@ -51198,6 +51198,230 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"leotard": [
+[
+"Wikidata record Q1820061",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1820061",
+"Wikidata"
+]
+],
+"businessjet": [
+[
+"Wikidata record Q1062135",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1062135",
+"Wikidata"
+]
+],
+"skywriting": [
+[
+"Wikidata record Q122474",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q122474",
+"Wikidata"
+]
+],
+"viaduct": [
+[
+"Wikidata record Q181348",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q181348",
+"Wikidata"
+]
+],
+"karate": [
+[
+"Wikidata record Q11419",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11419",
+"Wikidata"
+]
+],
+"taekwondo": [
+[
+"Wikidata record Q36389",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q36389",
+"Wikidata"
+]
+],
+"muaythai": [
+[
+"Wikidata record Q120931",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q120931",
+"Wikidata"
+]
+],
+"kickboxing": [
+[
+"Wikidata record Q178678",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q178678",
+"Wikidata"
+]
+],
+"capoeira": [
+[
+"Wikidata record Q159452",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q159452",
+"Wikidata"
+]
+],
+"aikido": [
+[
+"Wikidata record Q43114",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q43114",
+"Wikidata"
+]
+],
+"kendo": [
+[
+"Wikidata record Q170931",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q170931",
+"Wikidata"
+]
+],
+"samba": [
+[
+"Wikidata record Q11403",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11403",
+"Wikidata"
+]
+],
+"polkaq": [
+[
+"Wikidata record Q153071",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q153071",
+"Wikidata"
+]
+],
+"breakdance": [
+[
+"Wikidata record Q169737",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q169737",
+"Wikidata"
+]
+],
+"linedance": [
+[
+"Wikidata record Q912389",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q912389",
+"Wikidata"
+]
+],
+"squaredance": [
+[
+"Wikidata record Q1156994",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1156994",
+"Wikidata"
+]
+],
+"barbershopq": [
+[
+"Wikidata record Q807820",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q807820",
+"Wikidata"
+]
+],
+"fugue": [
+[
+"Wikidata record Q181014",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q181014",
+"Wikidata"
+]
+],
+"operetta": [
+[
+"Wikidata record Q170384",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q170384",
+"Wikidata"
+]
+],
+"gospel": [
+[
+"Wikidata record Q180268",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q180268",
+"Wikidata"
+]
+],
+"sonnet": [
+[
+"Wikidata record Q80056",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q80056",
+"Wikidata"
+]
+],
+"talkshow": [
+[
+"Wikidata record Q622812",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q622812",
+"Wikidata"
+]
+],
+"newsreel": [
+[
+"Wikidata record Q735478",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q735478",
+"Wikidata"
+]
+],
+"javelin": [
+[
+"Wikidata record Q3757641",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3757641",
+"Wikidata"
+]
+],
+"shotput": [
+[
+"Wikidata record Q180935",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q180935",
+"Wikidata"
+]
+],
+"decathlon": [
+[
+"Wikidata record Q184654",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q184654",
+"Wikidata"
+]
+],
+"racquetball": [
+[
+"Wikidata record Q754586",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q754586",
+"Wikidata"
+]
+],
+"crossfit": [
+[
+"Wikidata record Q2072840",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2072840",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

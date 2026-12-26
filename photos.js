@@ -88567,6 +88567,357 @@ window.PHOTOS={
 "file": "cowboyboot.webp"
 }
 ],
+"businessjet": [
+{
+"w": 960,
+"h": 769,
+"caption": "A Lockheed JetStar, flown by NASA.",
+"date": "1970",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:NASA_JetStar.jpg",
+"file": "businessjet.webp"
+}
+],
+"skywriting": [
+{
+"w": 750,
+"h": 1000,
+"caption": "Letters written in smoke at an air show in Oshkosh, Wisconsin.",
+"date": "2008",
+"author": "FutureUApilot",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Skywriting_over_Airventure.jpg",
+"file": "skywriting.webp"
+}
+],
+"viaduct": [
+{
+"w": 960,
+"h": 638,
+"caption": "The Ouse Valley Viaduct in England, a railway viaduct.",
+"date": "2020",
+"author": "AndyScott",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ouse_Valley_Viaduct_02.jpg",
+"file": "viaduct.webp"
+}
+],
+"karate": [
+{
+"w": 638,
+"h": 1000,
+"caption": "The Okinawan karate master Hanashiro Chomo.",
+"date": "1938",
+"author": "仲宗根源和(Nakasone Genwa)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Hanashiro_Chomo.jpg",
+"file": "karate.webp"
+}
+],
+"taekwondo": [
+{
+"w": 960,
+"h": 758,
+"caption": "A taekwondo match at the Rio Olympics.",
+"date": "2016",
+"author": "Javid Nikpour/Tasnim",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Milad_Kharchegani_at_the_2016_Summer_Olympics.jpg",
+"file": "taekwondo.webp"
+}
+],
+"muaythai": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Muay Thai fight.",
+"date": "Modern",
+"author": "Gerrit Phil Baumann",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Muay_Thai_Fight_Us_Vs_Burma_%2880668065%29.jpeg",
+"file": "muaythai.webp"
+}
+],
+"kickboxing": [
+{
+"w": 960,
+"h": 640,
+"caption": "A kickboxing match in Okinawa, Japan.",
+"date": "2005",
+"author": "Pfc. C. Warren Peace",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:USMC-050716-M-1837P-001.jpg",
+"file": "kickboxing.webp"
+}
+],
+"capoeira": [
+{
+"w": 960,
+"h": 665,
+"caption": "Capoeira in Brazil, by Johann Moritz Rugendas.",
+"date": "About 1825",
+"author": "Johann Moritz Rugendas",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Rugendasroda.jpg",
+"file": "capoeira.webp"
+}
+],
+"aikido": [
+{
+"w": 960,
+"h": 992,
+"caption": "An aikido throw.",
+"date": "2008",
+"author": "Magyar Balázs",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Shihonage.jpg",
+"file": "aikido.webp"
+}
+],
+"kendo": [
+{
+"w": 960,
+"h": 835,
+"caption": "Fencers in kendo armour, photographed by Shinichi Suzuki.",
+"date": "About 1873",
+"author": "Shinichi Suzuki",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Japanese-Kendo-1873-by-Shinichi-Suzuki.png",
+"file": "kendo.webp"
+}
+],
+"samba": [
+{
+"w": 960,
+"h": 723,
+"caption": "Batuque, an Afro-Brazilian dance whose name was once used like samba, by Johann Moritz Rugendas.",
+"date": "1820s",
+"author": "Johann Moritz Rugendas",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Batuque.jpg",
+"file": "samba.webp"
+}
+],
+"polkaq": [
+{
+"w": 936,
+"h": 1000,
+"caption": "A couple dancing the polka.",
+"date": "About 1840",
+"author": "The New York Public Library",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Polka_%28NYPL_b12147626-5094855%29.jpg",
+"file": "polkaq.webp"
+}
+],
+"breakdance": [
+{
+"w": 820,
+"h": 1000,
+"caption": "A street dancer in Cologne, Germany.",
+"date": "2017",
+"author": "Wahrmund",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:A_breakdancer_performing_in_Cologne%2C_2017_%282_of_2%29.jpg",
+"file": "breakdance.webp"
+}
+],
+"linedance": [
+{
+"w": 960,
+"h": 640,
+"caption": "Line dancers in Esino Lario, Italy.",
+"date": "2016",
+"author": "Sebastiaan ter Burg from Utrecht, The Netherlands",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Line_dancing_in_Esino_Lario_%2827858764286%29.jpg",
+"file": "linedance.webp"
+}
+],
+"squaredance": [
+{
+"w": 891,
+"h": 1000,
+"caption": "A square dance in Brasstown, North Carolina.",
+"date": "2023",
+"author": "Harrison Keely",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Square_dancing_at_the_John_C._Campbell_Folk_School_in_Brasstown%2C_North_Carolina.jpg",
+"file": "squaredance.webp"
+}
+],
+"barbershopq": [
+{
+"w": 811,
+"h": 1000,
+"caption": "A poster for a barbershop quartet contest in Central Park, New York.",
+"date": "1936",
+"author": "Federal Art Project",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Barbershop_quartet_WPA_poster.jpg",
+"file": "barbershopq.webp"
+}
+],
+"fugue": [
+{
+"w": 678,
+"h": 1000,
+"caption": "A fugue for six voices in Bach's own handwriting.",
+"date": "1747",
+"author": "Johann Sebastian Bach.",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ricercare_a_6_from_The_Musical_Offering.jpg",
+"file": "fugue.webp"
+}
+],
+"operetta": [
+{
+"w": 704,
+"h": 1000,
+"caption": "Jules Chéret's poster for Offenbach's Orpheus in the Underworld.",
+"date": "1878",
+"author": "Jules Chéret",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:1878_poster_for_Jacques_Offenbach%27s_Orph%C3%A9e_aux_enfers.jpg",
+"file": "operetta.webp"
+}
+],
+"gospel": [
+{
+"w": 960,
+"h": 548,
+"caption": "The Dartmouth College gospel choir.",
+"date": "2009",
+"author": "Ann Larie Valentine from San Francisco, CA, USA",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Dartmouth_Gospel_Choir_at_the_Gospel_Brunch_%283232282945%29.jpg",
+"file": "gospel.webp"
+}
+],
+"sonnet": [
+{
+"w": 693,
+"h": 1000,
+"caption": "The title page of Shakespeare's sonnets.",
+"date": "1609",
+"author": "William Shakespeare",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sonnets1609titlepage.jpg",
+"file": "sonnet.webp"
+}
+],
+"talkshow": [
+{
+"w": 960,
+"h": 652,
+"caption": "David Letterman talks to the actress Teri Garr on television.",
+"date": "1982",
+"author": "Gotfryd, Bernard, photographer",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Teri_Garr_with_David_Letterman.jpg",
+"file": "talkshow.webp"
+}
+],
+"newsreel": [
+{
+"w": 960,
+"h": 788,
+"caption": "Newsreel cameramen in Washington.",
+"date": "1938",
+"author": "Harris & Ewing, photographer",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:News_cameramen_LOC_hec_24719.jpg",
+"file": "newsreel.webp"
+}
+],
+"shotput": [
+{
+"w": 960,
+"h": 638,
+"caption": "The Polish champion Tomasz Majewski puts the shot.",
+"date": "2011",
+"author": "Kastom",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tomasz_Majewski_-_2._Memoria%C5%82_Kamili_Skolimowskiej_-_Warszawa%2C_2011-09-20.jpg",
+"file": "shotput.webp"
+}
+],
+"racquetball": [
+{
+"w": 960,
+"h": 511,
+"caption": "A racquetball racket and ball.",
+"date": "2004",
+"author": "Original uploader was user:Jalessio at en.wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Racquetball-racquet-and-bal.jpg",
+"file": "racquetball.webp"
+}
+],
+"crossfit": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A kettlebell swing.",
+"date": "2017",
+"author": "Anthony Rogers of Anthony Rogers Photography",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Maurice_Kettle_Bell_Swings.jpg",
+"file": "crossfit.webp"
+}
+],
+"decathlon": [
+{
+"w": 500,
+"h": 1000,
+"caption": "Michael Smith runs the 400 metres in a decathlon.",
+"date": "1997",
+"author": "Micasm",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:MichaelSmithDecathlon400meters.jpg",
+"file": "decathlon.webp"
+}
+],
+"hotrod": [
+{
+"w": 960,
+"h": 718,
+"caption": "A Ford Popular made into a hot rod.",
+"date": "2007",
+"author": "Helena",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hotrod.jpg",
+"file": "hotrod.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
