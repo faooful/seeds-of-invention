@@ -47464,6 +47464,262 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"rockingchair": [
+[
+"Wikidata record Q14963",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q14963",
+"Wikidata"
+]
+],
+"bookend": [
+[
+"Wikidata record Q998891",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q998891",
+"Wikidata"
+]
+],
+"chamberpot": [
+[
+"Wikidata record Q152475",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q152475",
+"Wikidata"
+]
+],
+"spittoon": [
+[
+"Wikidata record Q552446",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q552446",
+"Wikidata"
+]
+],
+"floodlight": [
+[
+"Wikidata record Q381704",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q381704",
+"Wikidata"
+]
+],
+"christmascracker": [
+[
+"Wikidata record Q1776859",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1776859",
+"Wikidata"
+]
+],
+"giftwrap": [
+[
+"Wikidata record Q1516291",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1516291",
+"Wikidata"
+]
+],
+"topiary": [
+[
+"Wikidata record Q1437791",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1437791",
+"Wikidata"
+]
+],
+"bonsai": [
+[
+"Wikidata record Q64365",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q64365",
+"Wikidata"
+]
+],
+"lawn": [
+[
+"Wikidata record Q207766",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q207766",
+"Wikidata"
+]
+],
+"candlesnuffer": [
+[
+"Wikidata record Q19978881",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q19978881",
+"Wikidata"
+]
+],
+"cheeseknife": [
+[
+"Wikidata record Q2295077",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2295077",
+"Wikidata"
+]
+],
+"saltcellar": [
+[
+"Wikidata record Q5771190",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5771190",
+"Wikidata"
+]
+],
+"gravyboat": [
+[
+"Wikidata record Q535067",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q535067",
+"Wikidata"
+]
+],
+"sandwichtoaster": [
+[
+"Wikidata record Q717314",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q717314",
+"Wikidata"
+]
+],
+"scouringpad": [
+[
+"Wikidata record Q925477",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q925477",
+"Wikidata"
+]
+],
+"starchq": [
+[
+"Wikidata record Q905976",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q905976",
+"Wikidata"
+]
+],
+"airpurifier": [
+[
+"Wikidata record Q1196206",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1196206",
+"Wikidata"
+]
+],
+"bicyclestand": [
+[
+"Wikidata record Q1528703",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1528703",
+"Wikidata"
+]
+],
+"pannier": [
+[
+"Wikidata record Q1524253",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1524253",
+"Wikidata"
+]
+],
+"torchlight": [
+[
+"Wikidata record Q2060538",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2060538",
+"Wikidata"
+]
+],
+"aviary": [
+[
+"Wikidata record Q1363025",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1363025",
+"Wikidata"
+]
+],
+"portcullis": [
+[
+"Wikidata record Q23391",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q23391",
+"Wikidata"
+]
+],
+"hayrake": [
+[
+"Wikidata record Q1937285",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1937285",
+"Wikidata"
+]
+],
+"batteringram": [
+[
+"Wikidata record Q208129",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q208129",
+"Wikidata"
+]
+],
+"siegetower": [
+[
+"Wikidata record Q622666",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q622666",
+"Wikidata"
+]
+],
+"shipyard": [
+[
+"Wikidata record Q190928",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q190928",
+"Wikidata"
+]
+],
+"fireboat": [
+[
+"Wikidata record Q1190275",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1190275",
+"Wikidata"
+]
+],
+"paddywagon": [
+[
+"Wikidata record Q1023646",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1023646",
+"Wikidata"
+]
+],
+"icecreamvan": [
+[
+"Wikidata record Q2770802",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2770802",
+"Wikidata"
+]
+],
+"pictureframe": [
+[
+"Wikidata record Q860792",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q860792",
+"Wikidata"
+]
+],
+"scrapbook": [
+[
+"Wikidata record Q266177",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q266177",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

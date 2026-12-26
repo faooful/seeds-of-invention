@@ -82631,6 +82631,477 @@
    "file": "rotisserie.webp"
   }
  ],
+ "rockingchair": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A bentwood rocking chair by Thonet-Mundus, in the Moravian Gallery in Brno.",
+   "date": "",
+   "author": "Dominik Matus",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Moravsk%C3%A1_galerie_02_-_Thonet-Mundus_k%C5%99eslo.jpg",
+   "file": "rockingchair.webp"
+  }
+ ],
+ "bookend": [
+  {
+   "w": 935,
+   "h": 1000,
+   "caption": "One of a pair of French bookends, about 1780, from before the metal bookend.",
+   "date": "about 1780",
+   "author": "Cooper Hewitt, Smithsonian Design Museum",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Bookends_%28France%29%2C_ca._1780_%28CH_18167443%29.jpg",
+   "file": "bookend.webp"
+  },
+  {
+   "w": 960,
+   "h": 541,
+   "caption": "Bookends in the shape of dogs.",
+   "date": "2020",
+   "author": "Mabit1",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:BuchstuetzenHunde.jpg",
+   "file": "bookend-2.webp"
+  }
+ ],
+ "chamberpot": [
+  {
+   "w": 960,
+   "h": 966,
+   "caption": "A Japanese chamber pot from the Edo period.",
+   "date": "",
+   "author": "Chris 73",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Edo_period_chamber_pot_2.jpg",
+   "file": "chamberpot.webp"
+  }
+ ],
+ "spittoon": [
+  {
+   "w": 960,
+   "h": 346,
+   "caption": "A spittoon seen from the side and from above.",
+   "date": "2018",
+   "author": "AKS.9955",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Spittoon_%28top_and_side%29.jpg",
+   "file": "spittoon.webp"
+  }
+ ],
+ "floodlight": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Floodlights over a sports field in Chicago.",
+   "date": "2010",
+   "author": "Joe Ravi",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Floodlights.jpg",
+   "file": "floodlight.webp"
+  }
+ ],
+ "christmascracker": [
+  {
+   "w": 960,
+   "h": 674,
+   "caption": "Christmas crackers waiting to be pulled.",
+   "date": "",
+   "author": "Cgros841",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:ChristmasCrackers_2.jpg",
+   "file": "christmascracker.webp"
+  }
+ ],
+ "giftwrap": [
+  {
+   "w": 960,
+   "h": 678,
+   "caption": "Wrapped Christmas presents.",
+   "date": "2003",
+   "author": "Kelvin Kay, en:user:kkmd",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Gifts_xmas.jpg",
+   "file": "giftwrap.webp"
+  }
+ ],
+ "topiary": [
+  {
+   "w": 960,
+   "h": 759,
+   "caption": "The topiary garden at Beckley Park in Oxfordshire.",
+   "date": "2006",
+   "author": "Vivian Garrido",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Beckley_Park_topiary_garden.jpg",
+   "file": "topiary.webp"
+  },
+  {
+   "w": 766,
+   "h": 1000,
+   "caption": "A gardener trims a figure in Tulcán, Ecuador.",
+   "date": "2015",
+   "author": "Diego Delso",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Cementerio%2C_Tulc%C3%A1n%2C_Ecuador%2C_2015-07-21%2C_DD_60.JPG",
+   "file": "topiary-2.webp"
+  }
+ ],
+ "bonsai": [
+  {
+   "w": 960,
+   "h": 664,
+   "caption": "An old bonsai pine given to the Imperial Palace in Tokyo, photographed in 1938.",
+   "date": "1938",
+   "author": "晨亭会 (Shintei Kai)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Bonsai%2C_%22Sandai_Shogun%22.jpg",
+   "file": "bonsai.webp"
+  }
+ ],
+ "lawn": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The garden at Vaux-le-Vicomte in France.",
+   "date": "2005",
+   "author": "Thomas Henz Sadeness",
+   "licence": "CC BY-SA 2.0 de",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/de/",
+   "page": "https://commons.wikimedia.org/wiki/File:Vaux-le-Vicomte_Garten.jpg",
+   "file": "lawn.webp"
+  }
+ ],
+ "candlesnuffer": [
+  {
+   "w": 960,
+   "h": 803,
+   "caption": "A long-handled candle snuffer resting on a candlestick.",
+   "date": "2006",
+   "author": "Andreas Praefcke",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:L%C3%B6schh%C3%BCtchen.jpg",
+   "file": "candlesnuffer.webp"
+  }
+ ],
+ "cheeseknife": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A collection of cheese slicers.",
+   "date": "2012",
+   "author": "ChrisPsi",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Cheese_planes.jpg",
+   "file": "cheeseknife.webp"
+  }
+ ],
+ "saltcellar": [
+  {
+   "w": 960,
+   "h": 862,
+   "caption": "A glass salt cellar on lion-headed feet, about 1720.",
+   "date": "about 1720",
+   "author": "Nick Michael",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Glass_salt_cellar_1720.jpg",
+   "file": "saltcellar.webp"
+  }
+ ],
+ "gravyboat": [
+  {
+   "w": 960,
+   "h": 642,
+   "caption": "A Bow porcelain sauce boat, about 1750.",
+   "date": "about 1750",
+   "author": "Sauceboatman",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bow_sauceboat.jpg",
+   "file": "gravyboat.webp"
+  }
+ ],
+ "sandwichtoaster": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A pie iron, an older kind of sandwich toaster, over an open fire.",
+   "date": "2006",
+   "author": "J Wynia",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sealed_pie_iron.jpg",
+   "file": "sandwichtoaster.webp"
+  }
+ ],
+ "scouringpad": [
+  {
+   "w": 960,
+   "h": 759,
+   "caption": "A roll of steel wool.",
+   "date": "2006",
+   "author": "Johan",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Steel-wool.jpg",
+   "file": "scouringpad.webp"
+  }
+ ],
+ "starchq": [
+  {
+   "w": 960,
+   "h": 666,
+   "caption": "An advertisement for Pacific laundry and cooking starch, 1904.",
+   "date": "1904",
+   "author": "Pacific Starch Company",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Pacific_Laundry_and_Cooking_Starch_%281904%29_%28ADVERT_72%29.jpeg",
+   "file": "starchq.webp"
+  }
+ ],
+ "airpurifier": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A modern air purifier by Sharp.",
+   "date": "2006",
+   "author": "SpLoT",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sharp_FU-888SV_20061017.jpg",
+   "file": "airpurifier.webp"
+  }
+ ],
+ "bicyclestand": [
+  {
+   "w": 960,
+   "h": 800,
+   "caption": "A kickstand on a Dutch bicycle.",
+   "date": "2004",
+   "author": "Brosen",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Utility_bicycle_kickstand.jpg",
+   "file": "bicyclestand.webp"
+  }
+ ],
+ "pannier": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A touring bicycle loaded with panniers.",
+   "date": "2010",
+   "author": "Keithonearth",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Loaded_touring_bicycle.JPG",
+   "file": "pannier.webp"
+  }
+ ],
+ "torchlight": [
+  {
+   "w": 960,
+   "h": 769,
+   "caption": "Coal miners with lamps on their caps check in at the lamp house in Kopperston, West Virginia, in 1946.",
+   "date": "1946",
+   "author": "Russell Lee",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Miners_checking_in_at_the_lamp_house_at_completion_of_morning_shift._Koppers_Coal_Division%2C_Kopperston_Mines..._-_NARA_-_540920.tif",
+   "file": "torchlight.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A modern headlamp strapped to a climbing helmet.",
+   "date": "2012",
+   "author": "Eric T Gunther",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Black_Diamond_Spot_on_Half_Dome_Helmet.JPG",
+   "file": "torchlight-2.webp"
+  }
+ ],
+ "aviary": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The Snowdon Aviary at London Zoo.",
+   "date": "2005",
+   "author": "Bluemoose",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Snowdon_Aviary_at_London_Zoo-30April2005.jpg",
+   "file": "aviary.webp"
+  }
+ ],
+ "portcullis": [
+  {
+   "w": 960,
+   "h": 627,
+   "caption": "The portcullis at Cahir Castle in Ireland.",
+   "date": "2009",
+   "author": "Kevin King from Pensacola, FL, US of A",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Cahir_Castle_Portcullis_by_Kevin_King.jpg",
+   "file": "portcullis.webp"
+  }
+ ],
+ "hayrake": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A modern wheel rake pulled by a tractor.",
+   "date": "2024",
+   "author": "Wikideas1",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Wheeled_hay_rake.jpg",
+   "file": "hayrake.webp"
+  }
+ ],
+ "batteringram": [
+  {
+   "w": 562,
+   "h": 1000,
+   "caption": "A battering ram of the medieval kind in the town hall at Mercato San Severino, Italy.",
+   "date": "2012",
+   "author": "Clarinetlover",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Medieval_battering_ram.JPG",
+   "file": "batteringram.webp"
+  }
+ ],
+ "siegetower": [
+  {
+   "w": 960,
+   "h": 639,
+   "caption": "A siege tower at the siege of Lisbon in 1147, painted by Roque Gameiro in 1917.",
+   "date": "1917",
+   "author": "Roque Gameiro",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Conquista_de_Lisboa_%28Roque_Gameiro%2C_Quadros_da_Hist%C3%B3ria_de_Portugal%2C_1917%29.png",
+   "file": "siegetower.webp"
+  }
+ ],
+ "shipyard": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The shipyard at Constanța in Romania.",
+   "date": "2005",
+   "author": "Acaro",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Constanta_shipyard.JPG",
+   "file": "shipyard.webp"
+  }
+ ],
+ "fireboat": [
+  {
+   "w": 960,
+   "h": 834,
+   "caption": "The fireboat John J. Harvey shows off its pumps in New York.",
+   "date": "2018",
+   "author": "Dhaluza",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Fireboat_John_J._Harvey_at_Oyster_Bay_NY_Oyster_Festival_2018.jpg",
+   "file": "fireboat.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The Excellence, a fireboat in Hong Kong.",
+   "date": "2007",
+   "author": "Negi",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Excellence_Fire_Boat_No.6.JPG",
+   "file": "fireboat-2.webp"
+  }
+ ],
+ "paddywagon": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A Studebaker police patrol wagon from 1925.",
+   "date": "2017",
+   "author": "DigbyDalton",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Patrolwagon1925Stude.jpg",
+   "file": "paddywagon.webp"
+  }
+ ],
+ "icecreamvan": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A painted ice cream truck in Toronto.",
+   "date": "2013",
+   "author": "Joekelsey",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Hollywood_Cone_Ice_Cream_Truck_1.jpg",
+   "file": "icecreamvan.webp"
+  }
+ ],
+ "pictureframe": [
+  {
+   "w": 876,
+   "h": 1000,
+   "caption": "A painting in a carved and gilded frame, about 1500.",
+   "date": "about 1500",
+   "author": "Andreas Praefcke",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Annunciation_Lucca_c1500.jpg",
+   "file": "pictureframe.webp"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A corner of an ornate gilded frame.",
+   "date": "2018",
+   "author": "Tim Evanson from Cleveland Heights, Ohio, USA",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Carved_frame_01_%2827133614537%29.jpg",
+   "file": "pictureframe-2.webp"
+  }
+ ],
+ "scrapbook": [
+  {
+   "w": 960,
+   "h": 626,
+   "caption": "An old scrapbook with pasted pictures and cards.",
+   "date": "2002",
+   "author": "Tulane Public Relations",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Vintage_Scrapbook.jpg",
+   "file": "scrapbook.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,
