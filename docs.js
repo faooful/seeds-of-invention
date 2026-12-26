@@ -42688,6 +42688,166 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"sausage": [
+[
+"Wikidata record Q131419",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q131419",
+"Wikidata"
+]
+],
+"matcha": [
+[
+"Wikidata record Q822331",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q822331",
+"Wikidata"
+]
+],
+"hummus": [
+[
+"Wikidata record Q241987",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q241987",
+"Wikidata"
+]
+],
+"ravioli": [
+[
+"Wikidata record Q20053",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q20053",
+"Wikidata"
+]
+],
+"tempura": [
+[
+"Wikidata record Q328709",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q328709",
+"Wikidata"
+]
+],
+"guacamole": [
+[
+"Wikidata record Q207968",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q207968",
+"Wikidata"
+]
+],
+"salsa": [
+[
+"Wikidata record Q249114",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q249114",
+"Wikidata"
+]
+],
+"meringue": [
+[
+"Wikidata record Q276276",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q276276",
+"Wikidata"
+]
+],
+"macaroni": [
+[
+"Wikidata record Q378341",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q378341",
+"Wikidata"
+]
+],
+"cocktail": [
+[
+"Wikidata record Q134768",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q134768",
+"Wikidata"
+]
+],
+"martini": [
+[
+"Wikidata record Q273027",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q273027",
+"Wikidata"
+]
+],
+"burrito": [
+[
+"Wikidata record Q390823",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q390823",
+"Wikidata"
+]
+],
+"cheesecake": [
+[
+"Wikidata record Q215348",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q215348",
+"Wikidata"
+]
+],
+"cappuccino": [
+[
+"Wikidata record Q159774",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q159774",
+"Wikidata"
+]
+],
+"pavlova": [
+[
+"Wikidata record Q1419824",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1419824",
+"Wikidata"
+]
+],
+"smoothie": [
+[
+"Wikidata record Q13290",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13290",
+"Wikidata"
+]
+],
+"irishcoffee": [
+[
+"Wikidata record Q622954",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q622954",
+"Wikidata"
+]
+],
+"tiramisu": [
+[
+"Wikidata record Q131582",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q131582",
+"Wikidata"
+]
+],
+"bubbletea": [
+[
+"Wikidata record Q715858",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q715858",
+"Wikidata"
+]
+],
+"dimsum": [
+[
+"Wikidata record Q339836",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q339836",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

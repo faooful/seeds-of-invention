@@ -68940,6 +68940,442 @@
    "file": "lasagne.webp"
   }
  ],
+ "sausage": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Raw Italian pork sausages.",
+   "date": "2012",
+   "author": "Conan",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Salsiccia_Italian_pork_sausage.jpg",
+   "file": "sausage.webp"
+  },
+  {
+   "w": 960,
+   "h": 607,
+   "caption": "Smoked sausages from Harbin, China.",
+   "date": "",
+   "author": "Cecikierk",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Smoked_Chinese_sausage.jpg",
+   "file": "sausage-2.webp"
+  }
+ ],
+ "matcha": [
+  {
+   "w": 960,
+   "h": 926,
+   "caption": "A scoop of matcha powder.",
+   "date": "2019",
+   "author": "Evanhoever",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Matcha_Scoop.jpg",
+   "file": "matcha.webp"
+  }
+ ],
+ "hummus": [
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "Lebanese-style hummus with olive oil and whole chickpeas.",
+   "date": "2008",
+   "author": "Beyrouthhh at English Wikipedia",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Lebanese_style_hummus.jpg",
+   "file": "hummus.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Hummus with pine nuts, oil and paprika in Haifa, Israel.",
+   "date": "2006",
+   "author": "Reutc",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Hummuswithpinenuts.jpg",
+   "file": "hummus-2.webp"
+  }
+ ],
+ "ravioli": [
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "Ravioli in a mascarpone sauce.",
+   "date": "2009",
+   "author": "cyclonebill",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_cyclonebill_-_Ravioli_med_skinke_og_asparges_i_mascarponecreme.jpg",
+   "file": "ravioli.webp"
+  },
+  {
+   "w": 960,
+   "h": 718,
+   "caption": "Homemade ravioli with ricotta, ready to cook.",
+   "date": "2006",
+   "author": "G. Melfi",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ravioli-casalinghi-con-la-ricotta.JPG",
+   "file": "ravioli-2.webp"
+  }
+ ],
+ "tempura": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "Prawn and vegetable tempura.",
+   "date": "2012",
+   "author": "Yaco*",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Tempura_01.jpg",
+   "file": "tempura.webp"
+  },
+  {
+   "w": 960,
+   "h": 685,
+   "caption": "Pumpkin tempura frying in hot oil.",
+   "date": "2014",
+   "author": "Kentin",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Frying_tempura_2014.jpg",
+   "file": "tempura-2.webp"
+  }
+ ],
+ "guacamole": [
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "A bowl of guacamole.",
+   "date": "2011",
+   "author": "Nikodem Nijaki",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Guacamole_IMGP1271.jpg",
+   "file": "guacamole.webp"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Guacamole with tortilla chips. Some people say the avocado stone helps keep it green.",
+   "date": "2016",
+   "author": "Popo le Chien",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Guacomole.jpg",
+   "file": "guacamole-2.webp"
+  }
+ ],
+ "salsa": [
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "Three sauces, with habanero and chipotle salsa among them.",
+   "date": "2016",
+   "author": "Popo le Chien",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Various_salsas.jpg",
+   "file": "salsa.webp"
+  }
+ ],
+ "meringue": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Meringues with whipped cream.",
+   "date": "2007",
+   "author": "Mike Lehmann, Mike Switzerland 12:44, 27 January 2007 (UTC)",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Meringues_9027.jpg",
+   "file": "meringue.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Homemade meringues.",
+   "date": "2015",
+   "author": "Ruth Hartnup from Vancouver, Canada",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Homemade_meringues_%2816961016019%29.jpg",
+   "file": "meringue-2.webp"
+  }
+ ],
+ "macaroni": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "Macaroni cheese at a restaurant.",
+   "date": "2015",
+   "author": "Texasfoodgawker",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Original_Mac_n_Cheese_.jpg",
+   "file": "macaroni.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Kraft Dinner, made from a box, with extra cheddar and slices of vegetarian hot dog.",
+   "date": "2006",
+   "author": "Matt MacGillivray from Toronto, Ontario, Canada",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Flickr_qmnonic_123431456--Kraft_Dinner_and_veggie_dogs.jpg",
+   "file": "macaroni-2.webp"
+  }
+ ],
+ "cocktail": [
+  {
+   "w": 960,
+   "h": 958,
+   "caption": "The first definition of a cocktail, in a New York newspaper of 13 May 1806.",
+   "date": "1806",
+   "author": "Harry Croswell",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:The_first_definition_of_Cocktail.jpg",
+   "file": "cocktail.webp"
+  },
+  {
+   "w": 814,
+   "h": 1000,
+   "caption": "A Queen Mary, a Canadian cocktail made with beer.",
+   "date": "2021",
+   "author": "Gillespk",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Official_Queen_Mary_Cocktail.jpg",
+   "file": "cocktail-2.webp"
+  }
+ ],
+ "martini": [
+  {
+   "w": 901,
+   "h": 1000,
+   "caption": "A martini with an olive.",
+   "date": "2015",
+   "author": "Ralf Roletschek",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:15-09-26-RalfR-WLC-0084.jpg",
+   "file": "martini.webp"
+  }
+ ],
+ "burrito": [
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "A burrito with lime.",
+   "date": "2005",
+   "author": "samuelfernandezrivera",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Burrito.JPG",
+   "file": "burrito.webp"
+  },
+  {
+   "w": 960,
+   "h": 517,
+   "caption": "A burrito with grilled beef in Poway, California.",
+   "date": "2011",
+   "author": "Dougk49",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Carne-asada-burrito.jpg",
+   "file": "burrito-2.webp"
+  }
+ ],
+ "cheesecake": [
+  {
+   "w": 960,
+   "h": 758,
+   "caption": "A slice of baked cheesecake with berries.",
+   "date": "2009",
+   "author": "zingyyellow",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Baked_cheesecake_with_raspberries_and_blueberries.jpg",
+   "file": "cheesecake.webp"
+  },
+  {
+   "w": 960,
+   "h": 777,
+   "caption": "A Basque cheesecake with a burnt top, served in Nagoya, Japan.",
+   "date": "2020",
+   "author": "Asturio Cantabrio",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Nagoya_Bar_Basque_cheese_cake_2020-06_ac_%281%29.jpg",
+   "file": "cheesecake-2.webp"
+  }
+ ],
+ "cappuccino": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A cappuccino in a wide cup.",
+   "date": "2018",
+   "author": "Vee Satayamas",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Cappuccino_in_original.jpg",
+   "file": "cappuccino.webp"
+  },
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A barista spooning milk foam onto a cappuccino.",
+   "date": "2018",
+   "author": "Christos Andrews",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Cappuccino_milk_froth.jpg",
+   "file": "cappuccino-2.webp"
+  }
+ ],
+ "pavlova": [
+  {
+   "w": 960,
+   "h": 715,
+   "caption": "A pavlova topped with kiwi fruit, strawberries and passion fruit.",
+   "date": "2008",
+   "author": "Hazel Fowler",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Pavlova_dessert.JPG",
+   "file": "pavlova.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A pavlova at Christmas in Australia.",
+   "date": "2005",
+   "author": "Yabby",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Australian_Pavlova_Christmas_Desserts.jpg",
+   "file": "pavlova-2.webp"
+  }
+ ],
+ "smoothie": [
+  {
+   "w": 960,
+   "h": 914,
+   "caption": "A kiwi fruit smoothie.",
+   "date": "2018",
+   "author": "rawpixel.com",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Kiwi_Smoothie.jpg",
+   "file": "smoothie.webp"
+  },
+  {
+   "w": 609,
+   "h": 1000,
+   "caption": "A fruit smoothie.",
+   "date": "2013",
+   "author": "Mike65444",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Fruit_smoothie_%288475314736%29.png",
+   "file": "smoothie-2.webp"
+  }
+ ],
+ "irishcoffee": [
+  {
+   "w": 665,
+   "h": 1000,
+   "caption": "A glass of Irish coffee.",
+   "date": "2010",
+   "author": "jules / stone soup",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Irish_coffee_glass.jpg",
+   "file": "irishcoffee.webp"
+  },
+  {
+   "w": 667,
+   "h": 1000,
+   "caption": "Pouring the cream over a spoon so it floats on top.",
+   "date": "2022",
+   "author": "Anke Klitzing",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Preparing_Irish_Coffee.jpg",
+   "file": "irishcoffee-2.webp"
+  }
+ ],
+ "tiramisu": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A piece of tiramisu.",
+   "date": "2009",
+   "author": "Raffaele Diomede from Pordenone, ITALIA",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Tiramisu_-_Raffaele_Diomede.jpg",
+   "file": "tiramisu.webp"
+  }
+ ],
+ "bubbletea": [
+  {
+   "w": 535,
+   "h": 1000,
+   "caption": "Bubble tea from a tea house in San Francisco.",
+   "date": "2011",
+   "author": "Howief",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bubble_Tea.png",
+   "file": "bubbletea.webp"
+  },
+  {
+   "w": 726,
+   "h": 1000,
+   "caption": "Tapioca balls, also called boba.",
+   "date": "2017",
+   "author": "Lars Plougmann from United States",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Tapioca%2C_aka_boba.jpg",
+   "file": "bubbletea-2.webp"
+  }
+ ],
+ "dimsum": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Baskets of dim sum.",
+   "date": "2013",
+   "author": "LeonardKong",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Chinese_DimSum_%289023590541%29.jpg",
+   "file": "dimsum.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Ha gow, Cantonese prawn dumplings.",
+   "date": "",
+   "author": "ZhengZhou",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ha_Gow_%28Cantonese_Shrimp_Dumplings%29.jpeg",
+   "file": "dimsum-2.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,
