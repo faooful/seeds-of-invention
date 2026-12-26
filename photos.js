@@ -59587,6 +59587,288 @@ window.PHOTOS={
 "file": "tricyclex.webp"
 }
 ],
+"bullettime": [
+{
+"w": 960,
+"h": 495,
+"caption": "A row of small cameras set up to film a \"bullet time\" shot.",
+"date": "5 June 2008",
+"author": "Jaymis Loveday from Brisbane, Australia",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Camera_setup_for_bullet_time.jpg",
+"file": "bullettime.webp"
+}
+],
+"mrpotatohead": [
+{
+"w": 960,
+"h": 531,
+"caption": "Mr. Potato Head as sold in 1952, when children used a real potato.",
+"date": "1952",
+"author": "w:National Institutes of Health",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Mr_Potato_Head_1952.jpg",
+"file": "mrpotatohead.webp"
+}
+],
+"magic8ball": [
+{
+"w": 960,
+"h": 960,
+"caption": "A Magic 8 Ball.",
+"date": "20 April 2007",
+"author": "ChristianHeldt",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Magic8ball.jpg",
+"file": "magic8ball.webp"
+}
+],
+"spirograph": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Spirograph set.",
+"date": "17 October 2006",
+"author": "James Petts from London, England",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Spirograph_plus_%288417026572%29.jpg",
+"file": "spirograph.webp"
+}
+],
+"matchbox": [
+{
+"w": 960,
+"h": 898,
+"caption": "A Matchbox model of a Ford tow truck.",
+"date": "Date unknown",
+"author": "Matchboxler",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Esso_Wreck_Truck_Matchbox.jpg",
+"file": "matchbox.webp"
+},
+{
+"w": 960,
+"h": 718,
+"caption": "A Matchbox model of the SR.N6 hovercraft, sold from 1972.",
+"date": "21 December 2018",
+"author": "Frank Behnsen",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Matchbox_No._72_1972_Hovercraft_SRN6.jpg",
+"file": "matchbox-2.webp"
+}
+],
+"hotwheels": [
+{
+"w": 960,
+"h": 720,
+"caption": "A box of Hot Wheels cars.",
+"date": "28 December 2020",
+"author": "Hot wheels",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hot_wheels.jpg",
+"file": "hotwheels.webp"
+}
+],
+"nerf": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Nerf blaster, which fires foam darts.",
+"date": "19 April 2021",
+"author": "Ich, Gabriel",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Nerf_Shockwave.jpg",
+"file": "nerf.webp"
+}
+],
+"tinkertoy": [
+{
+"w": 960,
+"h": 658,
+"caption": "A Tinkertoy set.",
+"date": "Date unknown",
+"author": "susiq5555",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tinkertoy_120137669430.JPG",
+"file": "tinkertoy.webp"
+}
+],
+"lincolnlogs": [
+{
+"w": 960,
+"h": 675,
+"caption": "American Logs, a very similar toy by the firm Halsam.",
+"date": "Between 1950 and 1970",
+"author": "Halsam",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:American_Logs%2C_bouwdoos_voor_blokhut_van_houten_balkjes%2C_in_kartonnen_doos%2C_44_delen%2C_objectnr_32182.JPG",
+"file": "lincolnlogs.webp"
+}
+],
+"playmobil": [
+{
+"w": 960,
+"h": 729,
+"caption": "A Playmobil pirate ship big enough to climb on, at the park in Zirndorf, Germany.",
+"date": "2005",
+"author": "Manuela2",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Playmobil-funpark-zirndorf-piratenschiff.jpg",
+"file": "playmobil.webp"
+}
+],
+"knex": [
+{
+"w": 960,
+"h": 866,
+"caption": "A bridge built from K'Nex.",
+"date": "6 November 2004",
+"author": "User:Eurleif Original uploader was JB at fr.wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Knex-bridge.jpg",
+"file": "knex.webp"
+}
+],
+"beaniebabies": [
+{
+"w": 750,
+"h": 1000,
+"caption": "Part of a collection of Beanie Babies.",
+"date": "16 June 2013",
+"author": "daryl_mitchell from Saskatoon, Saskatchewan, Canada",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mom%27s_Beanies_%289120344523%29.jpg",
+"file": "beaniebabies.webp"
+}
+],
+"transformers": [
+{
+"w": 800,
+"h": 1000,
+"caption": "Optimus Prime and Bumblebee at a theme park in Hollywood.",
+"date": "20 May 2012",
+"author": "prayitno from Los Angeles, USA",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Transformers_costume_characters_at_Universal_Studios_Hollywood.jpg",
+"file": "transformers.webp"
+}
+],
+"pinball": [
+{
+"w": 903,
+"h": 1000,
+"caption": "Montague Redgrave's patent model of 1871, an early kind of pinball.",
+"date": "6 November 2023",
+"author": "Votpuske",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Patent_model_for_the_Montague_Redgrave%27s_bagatelle.jpg",
+"file": "pinball.webp"
+},
+{
+"w": 892,
+"h": 1000,
+"caption": "A pinball machine of 1948.",
+"date": "5 February 2006",
+"author": "Huhu at German Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Flipper1948.jpg",
+"file": "pinball-2.webp"
+}
+],
+"erectorset": [
+{
+"w": 960,
+"h": 754,
+"caption": "An early Erector Set in a museum in California.",
+"date": "13 January 2019",
+"author": "Cullen328",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Early_Erector_set.jpg",
+"file": "erectorset.webp"
+}
+],
+"golfcart": [
+{
+"w": 960,
+"h": 989,
+"caption": "A modern golf cart in Florida.",
+"date": "19 January 2026",
+"author": "Eveningbeach",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Yamaha_Drive_2_golf_car.jpg",
+"file": "golfcart.webp"
+}
+],
+"airhockey": [
+{
+"w": 960,
+"h": 671,
+"caption": "An air hockey table.",
+"date": "27 January 2012",
+"author": "Tbuckley89",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Air_Hockey_Table.JPG",
+"file": "airhockey.webp"
+}
+],
+"pinsetter": [
+{
+"w": 960,
+"h": 720,
+"caption": "A machine sets up the pins for five-pin bowling in Toronto, Canada.",
+"date": "24 May 2009",
+"author": "Loozrboy from Toronto, Canada",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pin_setter_%283558092633%29.jpg",
+"file": "pinsetter.webp"
+}
+],
+"tabletennis": [
+{
+"w": 960,
+"h": 701,
+"caption": "A Ping-Pong set sold by Parker Brothers.",
+"date": "5 November 2010",
+"author": "Daniel Schwen",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ping-Pong_2.jpg",
+"file": "tabletennis.webp"
+}
+],
+"badminton": [
+{
+"w": 750,
+"h": 1000,
+"caption": "Badminton shuttlecocks made with goose feathers.",
+"date": "2005",
+"author": "Arne Nordmann ( user:norro ), Germany",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Shuttlecocks_Yonex_Aerosensa_20.jpg",
+"file": "badminton.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,

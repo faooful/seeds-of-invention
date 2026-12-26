@@ -38946,6 +38946,206 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"mrpotatohead": [
+[
+"Wikidata record Q549344",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q549344",
+"Wikidata"
+]
+],
+"magic8ball": [
+[
+"Wikidata record Q1368825",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1368825",
+"Wikidata"
+]
+],
+"spirograph": [
+[
+"Wikidata record Q1485203",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1485203",
+"Wikidata"
+]
+],
+"matchbox": [
+[
+"Wikidata record Q1050690",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1050690",
+"Wikidata"
+]
+],
+"hotwheels": [
+[
+"Wikidata record Q585537",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q585537",
+"Wikidata"
+]
+],
+"nerf": [
+[
+"Wikidata record Q1891883",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1891883",
+"Wikidata"
+]
+],
+"gijoe": [
+[
+"Wikidata record Q1052347",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1052347",
+"Wikidata"
+]
+],
+"tinkertoy": [
+[
+"Wikidata record Q923228",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q923228",
+"Wikidata"
+]
+],
+"lincolnlogs": [
+[
+"Wikidata record Q2091541",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2091541",
+"Wikidata"
+]
+],
+"playmobil": [
+[
+"Wikidata record Q160719",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q160719",
+"Wikidata"
+]
+],
+"knex": [
+[
+"Wikidata record Q2605180",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2605180",
+"Wikidata"
+]
+],
+"beaniebabies": [
+[
+"Wikidata record Q128424",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q128424",
+"Wikidata"
+]
+],
+"transformers": [
+[
+"Wikidata record Q1323565",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1323565",
+"Wikidata"
+]
+],
+"cabbagepatchkids": [
+[
+"Wikidata record Q2394642",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2394642",
+"Wikidata"
+]
+],
+"pinball": [
+[
+"Wikidata record Q653928",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q653928",
+"Wikidata"
+]
+],
+"erectorset": [
+[
+"Wikidata record Q2189033",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2189033",
+"Wikidata"
+]
+],
+"golfcart": [
+[
+"Wikidata record Q1431095",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1431095",
+"Wikidata"
+]
+],
+"airhockey": [
+[
+"Wikidata record Q165302",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q165302",
+"Wikidata"
+]
+],
+"pinsetter": [
+[
+"Wikidata record Q100578852",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q100578852",
+"Wikidata"
+]
+],
+"tabletennis": [
+[
+"Wikidata record Q3930",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3930",
+"Wikidata"
+]
+],
+"badminton": [
+[
+"Wikidata record Q7291",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7291",
+"Wikidata"
+]
+],
+"iceresurfacer": [
+[
+"Wikidata record Q17241",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q17241",
+"Wikidata"
+]
+],
+"hockeypuck": [
+[
+"Wikidata record Q508918",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q508918",
+"Wikidata"
+]
+],
+"goaliemask": [
+[
+"Wikidata record Q1785680",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1785680",
+"Wikidata"
+]
+],
+"tennisball": [
+[
+"Wikidata record Q246514",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q246514",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
