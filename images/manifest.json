@@ -101040,6 +101040,227 @@
    "file": "lashship.webp"
   }
  ],
+ "slapbracelet": [
+  {
+   "w": 960,
+   "h": 755,
+   "caption": "A slap bracelet on a wrist, and two flat ones.",
+   "date": "2005",
+   "author": "Will Rinehart / Wrinehart at en.wikipedia",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Slapbracelet.jpg",
+   "file": "slapbracelet.webp"
+  }
+ ],
+ "rubberduck": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A crowd of yellow rubber ducks.",
+   "date": "2006",
+   "author": "gaetanlee",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Rubber_duckies_So_many_ducks.jpg",
+   "file": "rubberduck.webp"
+  }
+ ],
+ "lylegun": [
+  {
+   "w": 960,
+   "h": 337,
+   "caption": "Firing a Lyle gun, from the New International Encyclopedia.",
+   "date": "",
+   "author": "Velocicaptor at Wikipedia",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:NIEdot400LyleA.jpg",
+   "file": "lylegun.webp"
+  }
+ ],
+ "baulkroad": [
+  {
+   "w": 960,
+   "h": 552,
+   "caption": "Relaid baulk road at the Didcot Railway Centre, England.",
+   "date": "2009",
+   "author": "Geof Sheppard",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Baulk_road_crossing.jpg",
+   "file": "baulkroad.webp"
+  }
+ ],
+ "bowcollector": [
+  {
+   "w": 667,
+   "h": 1000,
+   "caption": "A bow collector on a small Japanese locomotive.",
+   "date": "2010",
+   "author": "Rs1421",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bow-Corrector-of-CDK-DeKi3.jpg",
+   "file": "bowcollector.webp"
+  }
+ ],
+ "waxpaper": [
+  {
+   "w": 960,
+   "h": 753,
+   "caption": "A roll of waxed paper.",
+   "date": "2005",
+   "author": "Kerkyra at English Wikipedia",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Waxedpaper.jpg",
+   "file": "waxpaper.webp"
+  }
+ ],
+ "washlet": [
+  {
+   "w": 960,
+   "h": 669,
+   "caption": "The buttons of a Japanese toilet, with braille.",
+   "date": "2005",
+   "author": "Armin Kübelbeck",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Modern_japanese_toilet.jpg",
+   "file": "washlet.webp"
+  }
+ ],
+ "rotorooter": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A plumber clearing a sewer with a motorised drain snake, Seattle.",
+   "date": "2006",
+   "author": "Walter Siegmund",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Plumbers_snake_24689.jpg",
+   "file": "rotorooter.webp"
+  }
+ ],
+ "lorgnette": [
+  {
+   "w": 960,
+   "h": 332,
+   "caption": "A lorgnette in Bedford Museum, England.",
+   "date": "2010",
+   "author": "Simon Speed",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Lorgnette3BedfordMuseum-mod.jpg",
+   "file": "lorgnette.webp"
+  }
+ ],
+ "braillewriter": [
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "A Perkins Brailler.",
+   "date": "2011",
+   "author": "Polo3 Fano",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Perkins_brailler_lato.jpg",
+   "file": "braillewriter.webp"
+  }
+ ],
+ "poprivet": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A large pop rivet beside a coin.",
+   "date": "2008",
+   "author": "Propshaft",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Pop_rivet_with_large_head_alloy-alloy.jpg",
+   "file": "poprivet.webp"
+  }
+ ],
+ "steakknife": [
+  {
+   "w": 960,
+   "h": 409,
+   "caption": "A set of Laguiole steak knives.",
+   "date": "2006",
+   "author": "Tim Chambers",
+   "licence": "CC BY-SA 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Laguiole_steak_knives_cropped.jpeg",
+   "file": "steakknife.webp"
+  }
+ ],
+ "cloche": [
+  {
+   "w": 664,
+   "h": 1000,
+   "caption": "A lettuce growing under a glass cloche.",
+   "date": "2012",
+   "author": "Myrabella",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Culture_sous_cloche_laitue.jpg",
+   "file": "cloche.webp"
+  }
+ ],
+ "sippycup": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "An Anywayup Cup, designed by Mandy Haberman.",
+   "date": "2021",
+   "author": "Lizf tribal",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Anywayup-Cup.jpg",
+   "file": "sippycup.webp"
+  }
+ ],
+ "cornsheller": [
+  {
+   "w": 960,
+   "h": 809,
+   "caption": "A hand-turned corn sheller in Aquitaine, France.",
+   "date": "2013",
+   "author": "Asp.",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%89graineuse_%C3%A0_ma%C3%AFs.jpg",
+   "file": "cornsheller.webp"
+  }
+ ],
+ "beetharvester": [
+  {
+   "w": 960,
+   "h": 645,
+   "caption": "A nine-row beet harvester at work.",
+   "date": "2012",
+   "author": "Snurb3010",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Holmer_T3_2012_uTV_vl.JPG",
+   "file": "beetharvester.webp"
+  }
+ ],
+ "raclette": [
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "Raclette cheese melting by a fire in Valais, Switzerland.",
+   "date": "2019",
+   "author": "Ka23 13",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Raclette_20190720_1256.jpg",
+   "file": "raclette.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,

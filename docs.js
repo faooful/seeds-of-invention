@@ -60484,6 +60484,158 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"slapbracelet": [
+[
+"Wikidata record Q7538697",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7538697",
+"Wikidata"
+]
+],
+"rubberduck": [
+[
+"Wikidata record Q851478",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q851478",
+"Wikidata"
+]
+],
+"lylegun": [
+[
+"Wikidata record Q6707981",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6707981",
+"Wikidata"
+]
+],
+"baulkroad": [
+[
+"Wikidata record Q4873527",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4873527",
+"Wikidata"
+]
+],
+"bowcollector": [
+[
+"Wikidata record Q2643053",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2643053",
+"Wikidata"
+]
+],
+"waxpaper": [
+[
+"Wikidata record Q297216",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q297216",
+"Wikidata"
+]
+],
+"washlet": [
+[
+"Wikidata record Q646411",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q646411",
+"Wikidata"
+]
+],
+"rotorooter": [
+[
+"Wikidata record Q2162426",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2162426",
+"Wikidata"
+]
+],
+"lorgnette": [
+[
+"Wikidata record Q138010956",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q138010956",
+"Wikidata"
+]
+],
+"braillewriter": [
+[
+"Wikidata record Q1304109",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1304109",
+"Wikidata"
+]
+],
+"screenreader": [
+[
+"Wikidata record Q1328864",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1328864",
+"Wikidata"
+]
+],
+"poprivet": [
+[
+"Wikidata record Q7338813",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7338813",
+"Wikidata"
+]
+],
+"steakknife": [
+[
+"Wikidata record Q7605246",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7605246",
+"Wikidata"
+]
+],
+"cloche": [
+[
+"Wikidata record Q112208558",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q112208558",
+"Wikidata"
+]
+],
+"sippycup": [
+[
+"Wikidata record Q7525838",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7525838",
+"Wikidata"
+]
+],
+"cornsheller": [
+[
+"Wikidata record Q16248227",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q16248227",
+"Wikidata"
+]
+],
+"beetharvester": [
+[
+"Wikidata record Q474150",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q474150",
+"Wikidata"
+]
+],
+"raclette": [
+[
+"Wikidata record Q20748",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q20748",
+"Wikidata"
+]
+],
+"sheepdip": [
+[
+"Wikidata record Q7492432",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7492432",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
