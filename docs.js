@@ -61860,6 +61860,230 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"automaticdoor": [
+[
+"Wikidata record Q11612630",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11612630",
+"Wikidata"
+]
+],
+"asphaltshingle": [
+[
+"Wikidata record Q2108753",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2108753",
+"Wikidata"
+]
+],
+"levertumblerlock": [
+[
+"Wikidata record Q31883493",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q31883493",
+"Wikidata"
+]
+],
+"jackinbox": [
+[
+"Wikidata record Q139479",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q139479",
+"Wikidata"
+]
+],
+"scratchcard": [
+[
+"Wikidata record Q611465",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q611465",
+"Wikidata"
+]
+],
+"catchersmask": [
+[
+"Wikidata record Q1050571",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1050571",
+"Wikidata"
+]
+],
+"waterpumppliers": [
+[
+"Wikidata record Q1976305",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1976305",
+"Wikidata"
+]
+],
+"ballcock": [
+[
+"Wikidata record Q694481",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q694481",
+"Wikidata"
+]
+],
+"ubend": [
+[
+"Wikidata record Q665580",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q665580",
+"Wikidata"
+]
+],
+"liftslab": [
+[
+"Wikidata record Q6545652",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6545652",
+"Wikidata"
+]
+],
+"slipform": [
+[
+"Wikidata record Q7540838",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7540838",
+"Wikidata"
+]
+],
+"gunndiode": [
+[
+"Wikidata record Q859602",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q859602",
+"Wikidata"
+]
+],
+"impatt": [
+[
+"Wikidata record Q1411932",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1411932",
+"Wikidata"
+]
+],
+"pindiode": [
+[
+"Wikidata record Q2628074",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2628074",
+"Wikidata"
+]
+],
+"solidrelay": [
+[
+"Wikidata record Q260662",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q260662",
+"Wikidata"
+]
+],
+"veroboard": [
+[
+"Wikidata record Q2718735",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2718735",
+"Wikidata"
+]
+],
+"flipchip": [
+[
+"Wikidata record Q432439",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q432439",
+"Wikidata"
+]
+],
+"ceramiccap": [
+[
+"Wikidata record Q337701",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q337701",
+"Wikidata"
+]
+],
+"magiceye": [
+[
+"Wikidata record Q1369071",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1369071",
+"Wikidata"
+]
+],
+"ignitron": [
+[
+"Wikidata record Q182851",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q182851",
+"Wikidata"
+]
+],
+"metalrectifier": [
+[
+"Wikidata record Q283789",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q283789",
+"Wikidata"
+]
+],
+"seleniumrect": [
+[
+"Wikidata record Q1456489",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1456489",
+"Wikidata"
+]
+],
+"twt": [
+[
+"Wikidata record Q1164091",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1164091",
+"Wikidata"
+]
+],
+"backwardwave": [
+[
+"Wikidata record Q798548",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q798548",
+"Wikidata"
+]
+],
+"bananaplug": [
+[
+"Wikidata record Q117266",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q117266",
+"Wikidata"
+]
+],
+"paintbynum": [
+[
+"Wikidata record Q1887135",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1887135",
+"Wikidata"
+]
+],
+"pincenez": [
+[
+"Wikidata record Q244570",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q244570",
+"Wikidata"
+]
+],
+"signalgen": [
+[
+"Wikidata record Q1259123",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1259123",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

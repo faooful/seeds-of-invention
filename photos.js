@@ -103043,6 +103043,318 @@ window.PHOTOS={
 "file": "artificialfly.webp"
 }
 ],
+"automaticdoor": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A replica of Heron's fire-powered temple doors, Kotsanas Museum, Athens.",
+"date": "2025",
+"author": "Aga39memnon",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Heron%27s_automated_temple_doors%2C_Kotsanas_Museum_of_Ancient_Greek_Technology.jpg",
+"file": "automaticdoor.webp"
+}
+],
+"asphaltshingle": [
+{
+"w": 960,
+"h": 897,
+"caption": "A junco on a roof of asphalt shingles in Seattle.",
+"date": "2009",
+"author": "TriviaKing",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Song_bird_perched_on_asphalt_shingle_roof.JPG",
+"file": "asphaltshingle.webp"
+}
+],
+"levertumblerlock": [
+{
+"w": 811,
+"h": 1000,
+"caption": "A British lever lock and its key.",
+"date": "2016",
+"author": "Willh26",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Lever_Lock_and_Key.jpg",
+"file": "levertumblerlock.webp"
+}
+],
+"jackinbox": [
+{
+"w": 960,
+"h": 676,
+"caption": "Two boys with a jack-in-the-box, drawn by Thomas Nast.",
+"date": "January 3, 1863",
+"author": "Thomas Nast",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Jack-in-the-box_1863_Harpers.png",
+"file": "jackinbox.webp"
+}
+],
+"scratchcard": [
+{
+"w": 960,
+"h": 720,
+"caption": "California Lottery scratchcards bought in 1991.",
+"date": "2009",
+"author": "Bdviets",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:5_Year_Anniversary_California_Lottery_Tickets.jpg",
+"file": "scratchcard.webp"
+}
+],
+"catchersmask": [
+{
+"w": 764,
+"h": 1000,
+"caption": "Baseball player Vic Willis in a catcher's mask.",
+"date": "About 1900",
+"author": "William van der Weyde",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Vic_Willis_Catcher%27s_Mask.jpg",
+"file": "catchersmask.webp"
+}
+],
+"waterpumppliers": [
+{
+"w": 960,
+"h": 540,
+"caption": "Two pairs of water pump pliers. The joint slides to fit different sizes.",
+"date": "2017",
+"author": "Chianti",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:WaPuZa_Rothenberger_03.jpg",
+"file": "waterpumppliers.webp"
+}
+],
+"liftslab": [
+{
+"w": 960,
+"h": 478,
+"caption": "How it works: the floors are cast in a stack, then lifted up the columns.",
+"date": "2017",
+"author": "Amanda044",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Lift_Slab_Diagram.jpg",
+"file": "liftslab.webp"
+}
+],
+"slipform": [
+{
+"w": 960,
+"h": 692,
+"caption": "Star-shaped flats going up by slip forming in Västertorp, Sweden.",
+"date": "About 1950",
+"author": "Sune Sundahl",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:V%C3%A4stertorp%2C_bebyggelse_med_glidform_1950.jpg",
+"file": "slipform.webp"
+}
+],
+"gunndiode": [
+{
+"w": 960,
+"h": 765,
+"caption": "A Russian Gunn diode, a few millimetres across.",
+"date": "2009",
+"author": "ScAvenger",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ganna_diode_3A703B.jpg",
+"file": "gunndiode.webp"
+}
+],
+"pindiode": [
+{
+"w": 960,
+"h": 803,
+"caption": "A microwave switch. PIN diodes inside do the switching.",
+"date": "",
+"author": "en:Herley Industries",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Microwave_Switch.png",
+"file": "pindiode.webp"
+}
+],
+"solidrelay": [
+{
+"w": 775,
+"h": 1000,
+"caption": "A solid-state relay. The green light shows it is on.",
+"date": "2022",
+"author": "W2000",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:SSR_solid_state_relay.jpg",
+"file": "solidrelay.webp"
+}
+],
+"veroboard": [
+{
+"w": 960,
+"h": 676,
+"caption": "A piece of Veroboard, with its rows of holes and copper strips.",
+"date": "2013",
+"author": "Tfitzp",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:VEROBOARD_sample.jpg",
+"file": "veroboard.webp"
+}
+],
+"flipchip": [
+{
+"w": 960,
+"h": 629,
+"caption": "A Celeron laptop processor, mounted face down.",
+"date": "",
+"author": "Alecv",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Celeron_mobile.jpg",
+"file": "flipchip.webp"
+}
+],
+"ceramiccap": [
+{
+"w": 960,
+"h": 960,
+"caption": "A small ceramic disc capacitor.",
+"date": "2019",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Electronic-Component-Ceramic-Capacitor.jpg",
+"file": "ceramiccap.webp"
+}
+],
+"magiceye": [
+{
+"w": 960,
+"h": 981,
+"caption": "Two magic eye tubes glowing. The gap closes as the signal gets stronger.",
+"date": "2002",
+"author": "Poc",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:EM84-Betrieb.jpg",
+"file": "magiceye.webp"
+}
+],
+"ignitron": [
+{
+"w": 960,
+"h": 583,
+"caption": "A bank of high-power ignitrons.",
+"date": "June 1945",
+"author": "Glenn Bradford",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ignitrons.jpg",
+"file": "ignitron.webp"
+}
+],
+"metalrectifier": [
+{
+"w": 851,
+"h": 1000,
+"caption": "A copper-oxide rectifier made of stacked plates.",
+"date": "2008",
+"author": "Ulfbastel",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Koxydul2.jpg",
+"file": "metalrectifier.webp"
+}
+],
+"seleniumrect": [
+{
+"w": 960,
+"h": 639,
+"caption": "A selenium rectifier from the 1960s. Each plate is 1 inch square.",
+"date": "2008",
+"author": "ArnoldReinhold",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Selenium_rectifier.agr.jpg",
+"file": "seleniumrect.webp"
+}
+],
+"twt": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Russian travelling-wave tube from the 1980s, with a ruler for scale.",
+"date": "2009",
+"author": "Fry-09",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:TWT_Shtormovka.jpg",
+"file": "twt.webp"
+}
+],
+"backwardwave": [
+{
+"w": 960,
+"h": 985,
+"caption": "A high-power backward-wave oscillator in a laboratory in Stockholm.",
+"date": "2010",
+"author": "Holger Motzkau",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Backward-wave_Oszillator-Stockholm.jpg",
+"file": "backwardwave.webp"
+}
+],
+"bananaplug": [
+{
+"w": 960,
+"h": 725,
+"caption": "Two kinds of banana plug.",
+"date": "2007",
+"author": "Jan Kandziora",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bananenstecker2.jpg",
+"file": "bananaplug.webp"
+}
+],
+"paintbynum": [
+{
+"w": 960,
+"h": 721,
+"caption": "A paint-by-numbers kit with its canvas, numbered paints and brushes.",
+"date": "2016",
+"author": "Aleksander Fedyanin",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D1%8B_%D0%BF%D0%BE_%D0%BD%D0%BE%D0%BC%D0%B5%D1%80%D0%B0%D0%BC.jpg",
+"file": "paintbynum.webp"
+}
+],
+"signalgen": [
+{
+"w": 960,
+"h": 626,
+"caption": "A Leader LSG-15 signal generator, a later model.",
+"date": "2006",
+"author": "User Kallemax on en.wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Leader_LSG-15_signal_generator.jpg",
+"file": "signalgen.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
