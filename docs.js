@@ -47720,6 +47720,262 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"picnictable": [
+[
+"Wikidata record Q2466395",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2466395",
+"Wikidata"
+]
+],
+"foldingchair": [
+[
+"Wikidata record Q1744391",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1744391",
+"Wikidata"
+]
+],
+"popgun": [
+[
+"Wikidata record Q3389290",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3389290",
+"Wikidata"
+]
+],
+"pickleball": [
+[
+"Wikidata record Q866224",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q866224",
+"Wikidata"
+]
+],
+"ventriloquism": [
+[
+"Wikidata record Q661045",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q661045",
+"Wikidata"
+]
+],
+"helterskelter": [
+[
+"Wikidata record Q735100",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q735100",
+"Wikidata"
+]
+],
+"trapeze": [
+[
+"Wikidata record Q1200918",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1200918",
+"Wikidata"
+]
+],
+"christmastree": [
+[
+"Wikidata record Q47128",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q47128",
+"Wikidata"
+]
+],
+"bunting": [
+[
+"Wikidata record Q3774971",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3774971",
+"Wikidata"
+]
+],
+"cookiecutter": [
+[
+"Wikidata record Q2916202",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2916202",
+"Wikidata"
+]
+],
+"cheesepress": [
+[
+"Wikidata record Q65064210",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q65064210",
+"Wikidata"
+]
+],
+"glassblowingpipe": [
+[
+"Wikidata record Q1520198",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1520198",
+"Wikidata"
+]
+],
+"shoulderpads": [
+[
+"Wikidata record Q7502722",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7502722",
+"Wikidata"
+]
+],
+"bowlingalley": [
+[
+"Wikidata record Q27106471",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q27106471",
+"Wikidata"
+]
+],
+"greenwall": [
+[
+"Wikidata record Q2562744",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2562744",
+"Wikidata"
+]
+],
+"iceaxe": [
+[
+"Wikidata record Q816762",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q816762",
+"Wikidata"
+]
+],
+"compassq": [
+[
+"Wikidata record Q29358",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q29358",
+"Wikidata"
+]
+],
+"sling2": [
+[
+"Wikidata record Q1992685",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1992685",
+"Wikidata"
+]
+],
+"tweezers": [
+[
+"Wikidata record Q192504",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q192504",
+"Wikidata"
+]
+],
+"signalbox": [
+[
+"Wikidata record Q910597",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q910597",
+"Wikidata"
+]
+],
+"trainstation": [
+[
+"Wikidata record Q55488",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q55488",
+"Wikidata"
+]
+],
+"snowplough": [
+[
+"Wikidata record Q2693051",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2693051",
+"Wikidata"
+]
+],
+"mailcoach": [
+[
+"Wikidata record Q912357",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q912357",
+"Wikidata"
+]
+],
+"landau": [
+[
+"Wikidata record Q2144333",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2144333",
+"Wikidata"
+]
+],
+"interchange": [
+[
+"Wikidata record Q2376564",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2376564",
+"Wikidata"
+]
+],
+"carsatnav": [
+[
+"Wikidata record Q27731",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q27731",
+"Wikidata"
+]
+],
+"fanbelt": [
+[
+"Wikidata record Q623755",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q623755",
+"Wikidata"
+]
+],
+"bookmobile": [
+[
+"Wikidata record Q720920",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q720920",
+"Wikidata"
+]
+],
+"foodtruck": [
+[
+"Wikidata record Q3303463",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3303463",
+"Wikidata"
+]
+],
+"tiltingtrain": [
+[
+"Wikidata record Q671188",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q671188",
+"Wikidata"
+]
+],
+"airlinemeal": [
+[
+"Wikidata record Q980035",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q980035",
+"Wikidata"
+]
+],
+"flightattendant": [
+[
+"Wikidata record Q101539",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q101539",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

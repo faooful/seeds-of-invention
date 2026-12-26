@@ -83102,6 +83102,587 @@
    "file": "scrapbook.webp"
   }
  ],
+ "picnictable": [
+  {
+   "w": 960,
+   "h": 523,
+   "caption": "A drawing from Charles H. Nielsen's patent application of 1903.",
+   "date": "1903",
+   "author": "C.H. Nielsen",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Nielsen_table_1903.jpg",
+   "file": "picnictable.webp"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A picnic table in the familiar park style.",
+   "date": "2006",
+   "author": "Benjamin D. Esham",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Picnic_table.jpg",
+   "file": "picnictable-2.webp"
+  }
+ ],
+ "foldingchair": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The remains of a Bronze Age folding chair, found at Guldhøj in Denmark in 1891.",
+   "date": "",
+   "author": "Bullenwächter",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Vamdrup_folding_chair.jpg",
+   "file": "foldingchair.webp"
+  }
+ ],
+ "popgun": [
+  {
+   "w": 960,
+   "h": 687,
+   "caption": "A modern wooden popgun with its cork on a string.",
+   "date": "2004",
+   "author": "Jerrid322",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Toy_popgun.jpg",
+   "file": "popgun.webp"
+  }
+ ],
+ "pickleball": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Pickleball courts in La Crosse, Wisconsin.",
+   "date": "2023",
+   "author": "Wikideas1",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Pickleball_court_in_La_Crosse%2C_Wisconsin_02.jpg",
+   "file": "pickleball.webp"
+  },
+  {
+   "w": 650,
+   "h": 1000,
+   "caption": "A pickleball paddle with an indoor ball and an outdoor ball.",
+   "date": "2022",
+   "author": "OvertAnalyzer",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:A_pickleball_paddle_with_two_pickleballs.jpg",
+   "file": "pickleball-2.webp"
+  }
+ ],
+ "ventriloquism": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "An old American ventriloquist's dummy.",
+   "date": "",
+   "author": "Yitzilitt",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Antique_male_ventriloquial_figure.jpg",
+   "file": "ventriloquism.webp"
+  }
+ ],
+ "helterskelter": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A helter skelter at a fair.",
+   "date": "2010",
+   "author": "Dave Catchpole",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Helter_skelter.jpg",
+   "file": "helterskelter.webp"
+  }
+ ],
+ "trapeze": [
+  {
+   "w": 960,
+   "h": 655,
+   "caption": "Trapeze artists on a circus poster of about 1890.",
+   "date": "about 1890",
+   "author": "Calvert Litho. Co., Detroit",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Trapeze_Artists_in_Circus.jpg",
+   "file": "trapeze.webp"
+  }
+ ],
+ "christmastree": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "The Christmas tree at the market in Tallinn, Estonia.",
+   "date": "2014",
+   "author": "Ypsilon",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Tallinn_Christmas_market_2014_1.JPG",
+   "file": "christmastree.webp"
+  },
+  {
+   "w": 637,
+   "h": 1000,
+   "caption": "A decorated Christmas tree indoors.",
+   "date": "2016",
+   "author": "William Warby",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:A1_Christmas_Tree_photo.jpg",
+   "file": "christmastree-2.webp"
+  }
+ ],
+ "bunting": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Bunting on a fence in Wilmette, Illinois.",
+   "date": "2013",
+   "author": "Msasso139",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Buntingprofessionals.JPG",
+   "file": "bunting.webp"
+  }
+ ],
+ "cookiecutter": [
+  {
+   "w": 960,
+   "h": 997,
+   "caption": "A set of simple modern biscuit cutters.",
+   "date": "2013",
+   "author": "NoX",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Backform_Pl%C3%A4tzchen.jpg",
+   "file": "cookiecutter.webp"
+  }
+ ],
+ "cheesepress": [
+  {
+   "w": 667,
+   "h": 1000,
+   "caption": "An old cheese press in the Hadley Farm Museum, Massachusetts.",
+   "date": "2013",
+   "author": "Daderot",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Cheese_press_-_Hadley_Farm_Museum_-_DSC07689.JPG",
+   "file": "cheesepress.webp"
+  }
+ ],
+ "glassblowingpipe": [
+  {
+   "w": 667,
+   "h": 1000,
+   "caption": "A blowpipe kit made by Carl Osterland in Freiberg, about 1870.",
+   "date": "about 1870",
+   "author": "Gregory Tobias",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Kit_for_blowpipe_analysis_Carl_Osterland%2C_Freiberg%2C_c._1870_I.jpg",
+   "file": "glassblowingpipe.webp"
+  },
+  {
+   "w": 960,
+   "h": 693,
+   "caption": "A drawing of a table blowpipe, about 1827.",
+   "date": "about 1827",
+   "author": "John Griffen",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Blowpipe_-_circa_1827.jpg",
+   "file": "glassblowingpipe-2.webp"
+  }
+ ],
+ "shoulderpads": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Modern shoulder pads for American football.",
+   "date": "2017",
+   "author": "Willyp15",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Shoulder_Pads.jpg",
+   "file": "shoulderpads.webp"
+  }
+ ],
+ "bowlingalley": [
+  {
+   "w": 960,
+   "h": 644,
+   "caption": "A bowling alley drawn in 1892.",
+   "date": "1892",
+   "author": "Spalding's Athletic Library",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:1892_Bowling_scene_-_Spalding%27s_Athletic_Library.jpg",
+   "file": "bowlingalley.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A modern bowling alley in Georgia, United States.",
+   "date": "2024",
+   "author": "BullDawg2021",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Modern_Day_Bowling_Alley.jpg",
+   "file": "bowlingalley-2.webp"
+  }
+ ],
+ "greenwall": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The indoor green wall at Longwood Gardens in Pennsylvania.",
+   "date": "2013",
+   "author": "Daderot",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Green_wall_-_Longwood_Gardens_-_DSC01042.JPG",
+   "file": "greenwall.webp"
+  },
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A living wall with more than a dozen kinds of plants.",
+   "date": "2021",
+   "author": "Harry Princethorpe",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:St_Edmund_Hall_Living_Wall.jpg",
+   "file": "greenwall-2.webp"
+  }
+ ],
+ "iceaxe": [
+  {
+   "w": 435,
+   "h": 1000,
+   "caption": "A modern ice axe with its parts numbered.",
+   "date": "2006",
+   "author": "Lacen",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ice_axe.png",
+   "file": "iceaxe.webp"
+  }
+ ],
+ "compassq": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Compasses made for orienteering.",
+   "date": "2006",
+   "author": "Leinad",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Compasses_orienteering.jpg",
+   "file": "compassq.webp"
+  }
+ ],
+ "sling2": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A metal frame from the 17th century for correcting the body, in the Thackray Museum of Medicine.",
+   "date": "",
+   "author": "Museumjack",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:17th_century_correction_frame.jpg",
+   "file": "sling2.webp"
+  },
+  {
+   "w": 903,
+   "h": 1000,
+   "caption": "A modern splint for an injured finger.",
+   "date": "2022",
+   "author": "Salil Kumar Mukherjee",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Finger_splint.jpg",
+   "file": "sling2-2.webp"
+  }
+ ],
+ "tweezers": [
+  {
+   "w": 960,
+   "h": 535,
+   "caption": "Modern steel tweezers.",
+   "date": "2007",
+   "author": "Zephyris",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Tweezers.jpg",
+   "file": "tweezers.webp"
+  },
+  {
+   "w": 960,
+   "h": 414,
+   "caption": "Minoan bronze tweezers from the ancient Greek world.",
+   "date": "",
+   "author": "The Metropolitan Museum of Art",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bronze_tweezers_MET_DP20413.jpg",
+   "file": "tweezers-2.webp"
+  }
+ ],
+ "signalbox": [
+  {
+   "w": 960,
+   "h": 636,
+   "caption": "A signal box beside the line at Bardon Hill in England.",
+   "date": "2009",
+   "author": "MaltaGC",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:LeicesterAndSwannington02A.jpg",
+   "file": "signalbox.webp"
+  },
+  {
+   "w": 960,
+   "h": 734,
+   "caption": "Levers inside a signal box.",
+   "date": "",
+   "author": "Signalhead",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Leverframe.jpg",
+   "file": "signalbox-2.webp"
+  }
+ ],
+ "trainstation": [
+  {
+   "w": 960,
+   "h": 494,
+   "caption": "Inside the Gare du Nord in Paris.",
+   "date": "2014",
+   "author": "Diliff",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Gare_Du_Nord_Interior%2C_Paris%2C_France_-_Diliff_%28cropped%29.jpg",
+   "file": "trainstation.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "One of the two oldest platforms at Baker Street station in London.",
+   "date": "2011",
+   "author": "CJMoss",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:BakerStreetOriginalPlatforms1863.jpg",
+   "file": "trainstation-2.webp"
+  }
+ ],
+ "snowplough": [
+  {
+   "w": 960,
+   "h": 593,
+   "caption": "A rotary snowplough at work on the Bernina line in Switzerland.",
+   "date": "",
+   "author": "Kabelleger / David Gubler",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:RhB_Xrotd_9213_am_Lago_Bianco_4.jpg",
+   "file": "snowplough.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A rotary snowplough on show in Breckenridge, Colorado.",
+   "date": "2013",
+   "author": "John Peeken",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Breckenridge_Rotary_Snowplow.JPG",
+   "file": "snowplough-2.webp"
+  }
+ ],
+ "mailcoach": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A mail coach of about 1820 in the Science Museum, London.",
+   "date": "about 1820",
+   "author": "Daderot",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mail_coach%2C_York-London%2C_c._1820_-_Science_Museum%2C_London_-_DSC05710.jpg",
+   "file": "mailcoach.webp"
+  },
+  {
+   "w": 960,
+   "h": 536,
+   "caption": "The Edinburgh and London Royal Mail, painted by John Frederick Herring in 1838.",
+   "date": "1838",
+   "author": "John Frederick Herring, Sr.",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Edinburgh_and_London_Royal_Mail_by_John_Frederick_Herring%2C_Sr.jpg",
+   "file": "mailcoach-2.webp"
+  }
+ ],
+ "landau": [
+  {
+   "w": 960,
+   "h": 660,
+   "caption": "A 19th-century landau with its leather top closed.",
+   "date": "19th century",
+   "author": "Sailko",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Carrozza_landau%2C_xix_secolo.jpg",
+   "file": "landau.webp"
+  }
+ ],
+ "interchange": [
+  {
+   "w": 960,
+   "h": 702,
+   "caption": "A cloverleaf seen from the air in Cleveland, Tennessee.",
+   "date": "2014",
+   "author": "Bmag32",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:APD-40cloverleaf.jpg",
+   "file": "interchange.webp"
+  },
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "The High Five interchange in Dallas, a much bigger kind of crossing.",
+   "date": "2008",
+   "author": "austrini",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:High_Five.jpg",
+   "file": "interchange-2.webp"
+  }
+ ],
+ "carsatnav": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A car navigation screen from the 1990s in an Opel.",
+   "date": "",
+   "author": "Ecogarf",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:1995_GPS_System.jpg",
+   "file": "carsatnav.webp"
+  }
+ ],
+ "fanbelt": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Belts driving machines in a workshop at the Hagley Museum.",
+   "date": "2004",
+   "author": "Ukexpat",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:HagleyBeltDrive01.jpg",
+   "file": "fanbelt.webp"
+  }
+ ],
+ "bookmobile": [
+  {
+   "w": 960,
+   "h": 648,
+   "caption": "The mobile library of Ottawa, Canada.",
+   "date": "2005",
+   "author": "SimonP",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bookmobile.jpg",
+   "file": "bookmobile.webp"
+  }
+ ],
+ "foodtruck": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A modern food truck in Seattle, a descendant of the chuckwagon.",
+   "date": "2010",
+   "author": "MarmadukePercy",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Maximus_Minimus_food_truck_Seattle_Washington.JPG",
+   "file": "foodtruck.webp"
+  }
+ ],
+ "tiltingtrain": [
+  {
+   "w": 960,
+   "h": 639,
+   "caption": "A German ICE T leans as it leaves a bend.",
+   "date": "2007",
+   "author": "Sebastian Terfloth",
+   "licence": "CC BY-SA 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:ICE-T_Neigung.jpg",
+   "file": "tiltingtrain.webp"
+  }
+ ],
+ "airlinemeal": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A business class meal on a Turkish Airlines flight.",
+   "date": "2010",
+   "author": "Sebastian White",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Turkish_Airlines_Business_Class_meal%2C_Istanbul%E2%80%94Cairo.jpg",
+   "file": "airlinemeal.webp"
+  },
+  {
+   "w": 960,
+   "h": 825,
+   "caption": "The Maxson Sky Plate, a frozen airline meal of the 1940s.",
+   "date": "1945",
+   "author": "Yank Magazine",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Maxson%27s_Sky_Plate.png",
+   "file": "airlinemeal-2.webp"
+  }
+ ],
+ "flightattendant": [
+  {
+   "w": 960,
+   "h": 709,
+   "caption": "Nelly Diener, the first air stewardess in Europe, in 1934.",
+   "date": "1934",
+   "author": "Swissair",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Nelly_Diener_cropped.jpg",
+   "file": "flightattendant.webp"
+  },
+  {
+   "w": 668,
+   "h": 1000,
+   "caption": "Cabin crew of Austrian Airlines.",
+   "date": "2013",
+   "author": "Austrian Airlines",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Austrian_Crew_-_8961564592.jpg",
+   "file": "flightattendant-2.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,
