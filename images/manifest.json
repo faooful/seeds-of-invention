@@ -104199,6 +104199,227 @@
    "file": "ambisonics.webp"
   }
  ],
+ "omnichord": [
+  {
+   "w": 960,
+   "h": 447,
+   "caption": "A brown Omnichord OM-27, the first model.",
+   "date": "2006",
+   "author": "tico_24 from Hampshire, United Kingdom",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Omnichord_OM27_brown_%282006-01-11_20.38.10_by_tico_24%29.jpg",
+   "file": "omnichord.webp"
+  }
+ ],
+ "fidelipac": [
+  {
+   "w": 775,
+   "h": 1000,
+   "caption": "A Fidelipac cartridge for radio use, with its single loop of tape.",
+   "date": "",
+   "author": "RPflug",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:NAB-cartridge.jpg",
+   "file": "fidelipac.webp"
+  }
+ ],
+ "tapeecho": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The tape loop inside a Maestro Echoplex.",
+   "date": "2006",
+   "author": "evan p. cordes",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Maestro_Echoplex_EP-2.jpg",
+   "file": "tapeecho.webp"
+  }
+ ],
+ "subwoofer": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Velodyne subwoofers at a hi-fi show in Munich.",
+   "date": "2009",
+   "author": "Christian Herzog",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Velodyne_subwoofers_at_HighEnd-2009_%283557086404%29.jpg",
+   "file": "subwoofer.webp"
+  }
+ ],
+ "soundbar": [
+  {
+   "w": 960,
+   "h": 497,
+   "caption": "An LG soundbar in front of a television.",
+   "date": "2017",
+   "author": "Santeri Viinamäki",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:LG_LAS260B_Soundbar.jpg",
+   "file": "soundbar.webp"
+  }
+ ],
+ "elcaset": [
+  {
+   "w": 960,
+   "h": 480,
+   "caption": "An Elcaset beside an ordinary cassette.",
+   "date": "2009",
+   "author": "Akakage1962 (for ELCASET-TAPE.jpg ) and Retired electrician (for Sony Duad (Japanese market Ferri Chrome) cassette 05.jpg )",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Elcaset_and_Compact_Cassette_size_comparison.jpg",
+   "file": "elcaset.webp"
+  }
+ ],
+ "lasershow": [
+  {
+   "w": 960,
+   "h": 609,
+   "caption": "Lasers at a concert by Muse in San Francisco.",
+   "date": "2011",
+   "author": "Edward Betts",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Muse_at_Outside_Lands_Music_and_Arts_Festival_03.jpg",
+   "file": "lasershow.webp"
+  }
+ ],
+ "angiography": [
+  {
+   "w": 927,
+   "h": 1000,
+   "caption": "Arteries of the head shown by angiography after an injection in the left vertebral artery.",
+   "date": "",
+   "author": "Lipothymia",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Cerebral_angiography%2C_arteria_vertebralis_sinister_injection.JPG",
+   "file": "angiography.webp"
+  }
+ ],
+ "bifurcated": [
+  {
+   "w": 960,
+   "h": 626,
+   "caption": "A bifurcated needle held against the skin.",
+   "date": "2002",
+   "author": "Photo Credit: James Gathany Content Providers(s): CDC",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Smallpox_vaccine_injection.jpg",
+   "file": "bifurcated.webp"
+  }
+ ],
+ "campusboard": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A climber training on a board in a bouldering hall.",
+   "date": "2023",
+   "author": "Alpenhexe",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Trainingsboard_Boulderhalle.jpg",
+   "file": "campusboard.webp"
+  }
+ ],
+ "heliumneon": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A helium laser running in the dark.",
+   "date": "2009",
+   "author": "Tommy Markstein",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Henelaser.jpg",
+   "file": "heliumneon.webp"
+  }
+ ],
+ "promchip": [
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "A Texas Instruments PROM chip that stores 256 bits.",
+   "date": "2017",
+   "author": "Raimond Spekking",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:ANT_Nachrichtentechnik_DBT-03_-_Texas_Instruments_TBP18SA030N-0019.jpg",
+   "file": "promchip.webp"
+  }
+ ],
+ "rackrail": [
+  {
+   "w": 960,
+   "h": 222,
+   "caption": "Four kinds of rack, from left to right: Riggenbach, Strub, Abt and Locher.",
+   "date": "1972",
+   "author": "Rynacher",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Rack_railway.jpg",
+   "file": "rackrail.webp"
+  }
+ ],
+ "boxedwine": [
+  {
+   "w": 960,
+   "h": 719,
+   "caption": "An Australian wine cask with a glass of its wine.",
+   "date": "2008",
+   "author": "MichaelGG at English Wikipedia",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:A_4_Litre_Cask_of_Australian_White_Wine.jpg",
+   "file": "boxedwine.webp"
+  }
+ ],
+ "vacuumcoffee": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Coffee being stirred in the top of a vacuum brewer as the water rises.",
+   "date": "2009",
+   "author": "bcjordan",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Vacuumcoffeestep4.jpg",
+   "file": "vacuumcoffee.webp"
+  }
+ ],
+ "terrainradar": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A TSR-2, an early jet planned around terrain-following radar.",
+   "date": "2002",
+   "author": "taken and originally uploaded by en:user:Paulmaz , rettached by en:User:Ian Dunster",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:BAC_TSR2_Cosford-01.jpg",
+   "file": "terrainradar.webp"
+  }
+ ],
+ "bowlingball": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A polyester bowling ball made for general use at a bowling alley.",
+   "date": "2019",
+   "author": "RCraig09",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:20190118A_Plastic_house_bowling_ball_conventional_grip.jpg",
+   "file": "bowlingball.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,

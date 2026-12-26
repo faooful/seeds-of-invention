@@ -62740,6 +62740,166 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"omnichord": [
+[
+"Wikidata record Q604813",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q604813",
+"Wikidata"
+]
+],
+"fidelipac": [
+[
+"Wikidata record Q2340980",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2340980",
+"Wikidata"
+]
+],
+"tapeecho": [
+[
+"Wikidata record Q3021489",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3021489",
+"Wikidata"
+]
+],
+"subwoofer": [
+[
+"Wikidata record Q770289",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q770289",
+"Wikidata"
+]
+],
+"soundbar": [
+[
+"Wikidata record Q2900397",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2900397",
+"Wikidata"
+]
+],
+"elcaset": [
+[
+"Wikidata record Q138764",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q138764",
+"Wikidata"
+]
+],
+"hdcd": [
+[
+"Wikidata record Q1429314",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1429314",
+"Wikidata"
+]
+],
+"lasershow": [
+[
+"Wikidata record Q380051",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q380051",
+"Wikidata"
+]
+],
+"angiography": [
+[
+"Wikidata record Q468414",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q468414",
+"Wikidata"
+]
+],
+"bifurcated": [
+[
+"Wikidata record Q4904822",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4904822",
+"Wikidata"
+]
+],
+"campusboard": [
+[
+"Wikidata record Q1031723",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1031723",
+"Wikidata"
+]
+],
+"heliumneon": [
+[
+"Wikidata record Q663088",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q663088",
+"Wikidata"
+]
+],
+"promchip": [
+[
+"Wikidata record Q381364",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q381364",
+"Wikidata"
+]
+],
+"rackrail": [
+[
+"Wikidata record Q378445",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q378445",
+"Wikidata"
+]
+],
+"boxedwine": [
+[
+"Wikidata record Q9300353",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q9300353",
+"Wikidata"
+]
+],
+"vacuumcoffee": [
+[
+"Wikidata record Q1704731",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1704731",
+"Wikidata"
+]
+],
+"instanttea": [
+[
+"Wikidata record Q11287400",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11287400",
+"Wikidata"
+]
+],
+"sanforize": [
+[
+"Wikidata record Q1754663",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1754663",
+"Wikidata"
+]
+],
+"terrainradar": [
+[
+"Wikidata record Q1265545",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1265545",
+"Wikidata"
+]
+],
+"bowlingball": [
+[
+"Wikidata record Q635982",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q635982",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
