@@ -56679,6 +56679,262 @@ window.PHOTOS={
 "file": "bypass-2.webp"
 }
 ],
+"puma560": [
+{
+"w": 786,
+"h": 1000,
+"caption": "A Puma arm at NASA's Ames Research Center, used in virtual reality research.",
+"date": "2 April 1990",
+"author": "NASA / Dominic Hart",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Puma_Robotic_Arm_-_GPN-2000-001817.jpg",
+"file": "puma560.webp"
+}
+],
+"potatochip": [
+{
+"w": 960,
+"h": 720,
+"caption": "A pile of kettle-cooked crisps.",
+"date": "30 October 2010",
+"author": "Evan-Amos for those who dont know, this guy wrote this",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Potato-Chips.jpg",
+"file": "potatochip.webp"
+}
+],
+"pringles": [
+{
+"w": 960,
+"h": 720,
+"caption": "An open can of Pringles.",
+"date": "6 September 2020",
+"author": "Famartin",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2020-09-06_16_12_15_An_open_can_of_Original_Pringles_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg",
+"file": "pringles.webp"
+}
+],
+"playdoh": [
+{
+"w": 674,
+"h": 1000,
+"caption": "A pot of orange Play-Doh.",
+"date": "27 December 2025",
+"author": "OliviaRigby",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Orange_Play-Doh_%282025%29.jpg",
+"file": "playdoh.webp"
+}
+],
+"slowcooker": [
+{
+"w": 960,
+"h": 643,
+"caption": "A Crock-Pot slow cooker.",
+"date": "28 January 2010",
+"author": "Janine from Mililani, Hawaii, United States",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Crock_pot.jpg",
+"file": "slowcooker.webp"
+}
+],
+"gluckauf": [
+{
+"w": 960,
+"h": 592,
+"caption": "Glückauf aground on Fire Island after losing its way in fog.",
+"date": "March 1893",
+"author": "Benjamin T. West",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Gl%C3%BCckauf.jpg",
+"file": "gluckauf.webp"
+}
+],
+"pertussisvac": [
+{
+"w": 960,
+"h": 720,
+"caption": "A modern Japanese vaccine that covers whooping cough and three other diseases.",
+"date": "3 August 2016",
+"author": "メルビル",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:DPT-IPV-japan_Quattro_back.jpg",
+"file": "pertussisvac.webp"
+}
+],
+"swimfin": [
+{
+"w": 960,
+"h": 658,
+"caption": "A pair of modern swim fins.",
+"date": "22 April 2006",
+"author": "Alexander Z.",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:SwimFins_02.jpg",
+"file": "swimfin.webp"
+}
+],
+"ivorysoap": [
+{
+"w": 960,
+"h": 674,
+"caption": "An old wrapper for Ivory Soap.",
+"date": "22 July 2016",
+"author": "Procter and Gamble Heritage Center",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1800s_Blue_Ivory.jpg",
+"file": "ivorysoap.webp"
+},
+{
+"w": 960,
+"h": 707,
+"caption": "A bar of Ivory Soap from about 1954.",
+"date": "22 July 2016",
+"author": "Procter and Gamble Heritage Center",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ivory_old_1954.jpg",
+"file": "ivorysoap-2.webp"
+}
+],
+"spaceblanket": [
+{
+"w": 960,
+"h": 720,
+"caption": "A foil emergency blanket.",
+"date": "11 November 2005",
+"author": "Markus Brunner",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:RescueFoil.jpg",
+"file": "spaceblanket.webp"
+}
+],
+"dounreay": [
+{
+"w": 960,
+"h": 720,
+"caption": "Dounreay, with the round shell of its first fast reactor.",
+"date": "17 February 2006",
+"author": "John at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:DounreayJM.jpg",
+"file": "dounreay.webp"
+}
+],
+"erlenmeyerflask": [
+{
+"w": 928,
+"h": 1000,
+"caption": "Erlenmeyer's own drawing of the flask.",
+"date": "1861",
+"author": "Emil Erlenemeyer († 1909)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Matraz_de_Erlenmeyer_-_Dise%C3%B1o_original.png",
+"file": "erlenmeyerflask.webp"
+},
+{
+"w": 960,
+"h": 598,
+"caption": "Flasks of different sizes, filled with food colouring.",
+"date": "10 June 2016",
+"author": "Maytouch L.",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Erlenmeyer_flask_ben.jpg",
+"file": "erlenmeyerflask-2.webp"
+}
+],
+"novavax": [
+{
+"w": 918,
+"h": 1000,
+"caption": "A vial of the vaccine from the last stage of its trials.",
+"date": "November 2021",
+"author": "Museumjack",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Novavax_vaccine_for_COVID-19.jpg",
+"file": "novavax.webp"
+}
+],
+"ditherington": [
+{
+"w": 960,
+"h": 569,
+"caption": "The Main Mill at Ditherington, after its repair.",
+"date": "23 September 2022",
+"author": "Tk420",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:DSC00406_%28cropped%29.jpg",
+"file": "ditherington.webp"
+}
+],
+"bakerelectric": [
+{
+"w": 899,
+"h": 1000,
+"caption": "The first Baker Electric runabout.",
+"date": "1913",
+"author": "Motor truck; the national authority of power haulage v. 4",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Baker_Runabout.jpg",
+"file": "bakerelectric.webp"
+}
+],
+"jigsaw": [
+{
+"w": 960,
+"h": 898,
+"caption": "John Spilsbury's puzzle map of Europe, thought to be the first jigsaw.",
+"date": "1766",
+"author": "Creator:John Spilsbury",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Spilsbury_jigsaw_-_John_Spilsbury%2C_1766_-_BL.jpg",
+"file": "jigsaw.webp"
+}
+],
+"widget": [
+{
+"w": 960,
+"h": 720,
+"caption": "A floating widget cut out of a Guinness can.",
+"date": "20 October 2004",
+"author": "The original uploader was Duk at English Wikipedia .",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Widget_Guinness.jpg",
+"file": "widget.webp"
+}
+],
+"droitwich": [
+{
+"w": 940,
+"h": 1000,
+"caption": "The masts of the Droitwich transmitter.",
+"date": "20 October 2006",
+"author": "Bob Nienhuis, original photograph of the Droitwich transmitting aerials at Wychbold, uploaded to the Commons by Furfur",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Droitwichtransmitter.jpg",
+"file": "droitwich.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,

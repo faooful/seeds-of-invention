@@ -37250,6 +37250,182 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"puma560": [
+[
+"Wikidata record Q955240",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q955240",
+"Wikidata"
+]
+],
+"potatochip": [
+[
+"Wikidata record Q173265",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q173265",
+"Wikidata"
+]
+],
+"pringles": [
+[
+"Wikidata record Q528187",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q528187",
+"Wikidata"
+]
+],
+"playdoh": [
+[
+"Wikidata record Q1346099",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1346099",
+"Wikidata"
+]
+],
+"slowcooker": [
+[
+"Wikidata record Q642345",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q642345",
+"Wikidata"
+]
+],
+"wacom": [
+[
+"Wikidata record Q1044773",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1044773",
+"Wikidata"
+]
+],
+"gluckauf": [
+[
+"Wikidata record Q828584",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q828584",
+"Wikidata"
+]
+],
+"pertussisvac": [
+[
+"Wikidata record Q7170955",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7170955",
+"Wikidata"
+]
+],
+"swimfin": [
+[
+"Wikidata record Q752296",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q752296",
+"Wikidata"
+]
+],
+"ivorysoap": [
+[
+"Wikidata record Q1890539",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1890539",
+"Wikidata"
+]
+],
+"spaceblanket": [
+[
+"Wikidata record Q1891884",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1891884",
+"Wikidata"
+]
+],
+"dounreay": [
+[
+"Wikidata record Q1739397",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1739397",
+"Wikidata"
+]
+],
+"ilyamuromets": [
+[
+"Wikidata record Q280488",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q280488",
+"Wikidata"
+]
+],
+"erlenmeyerflask": [
+[
+"Wikidata record Q207490",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q207490",
+"Wikidata"
+]
+],
+"novavax": [
+[
+"Wikidata record Q97154235",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q97154235",
+"Wikidata"
+]
+],
+"ditherington": [
+[
+"Wikidata record Q1839955",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1839955",
+"Wikidata"
+]
+],
+"bakerelectric": [
+[
+"Wikidata record Q804351",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q804351",
+"Wikidata"
+]
+],
+"pullman": [
+[
+"Wikidata record Q1779516",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1779516",
+"Wikidata"
+]
+],
+"jigsaw": [
+[
+"Wikidata record Q181008",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q181008",
+"Wikidata"
+]
+],
+"widget": [
+[
+"Wikidata record Q360625",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q360625",
+"Wikidata"
+]
+],
+"mllang": [
+[
+"Wikidata record Q860654",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q860654",
+"Wikidata"
+]
+],
+"droitwich": [
+[
+"Wikidata record Q1740207",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1740207",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
