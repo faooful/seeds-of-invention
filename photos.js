@@ -68416,6 +68416,531 @@ window.PHOTOS={
 "file": "xiangqi-2.webp"
 }
 ],
+"lute": [
+{
+"w": 960,
+"h": 747,
+"caption": "The Lute Player, painted by Caravaggio in about 1596.",
+"date": "1596",
+"author": "Caravaggio",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:The_Lute_Player-Caravaggio_%28Metropolitan_Museum_of_Art%29.jpg",
+"file": "lute.webp"
+},
+{
+"w": 640,
+"h": 1000,
+"caption": "A modern copy of a Renaissance lute.",
+"date": "2013",
+"author": "Ching",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Lute_%28by_Princess_Ruto%2C_2013-02-11%29.jpg",
+"file": "lute-2.webp"
+}
+],
+"theorbo": [
+{
+"w": 805,
+"h": 1000,
+"caption": "The Theorbo Player, painted by Antiveduto Grammatica in about 1615.",
+"date": "1615",
+"author": "Antiveduto Grammatica",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Antiveduto_Gramatica_-_The_Theorbo_Player_-_WGA10353.jpg",
+"file": "theorbo.webp"
+},
+{
+"w": 960,
+"h": 960,
+"caption": "A modern theorbo, showing its very long neck.",
+"date": "",
+"author": "Cezar Mateus",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Theorbo-ref-white.jpg",
+"file": "theorbo-2.webp"
+}
+],
+"mandolin": [
+{
+"w": 873,
+"h": 1000,
+"caption": "A richly decorated Neapolitan-style mandolin made by Angelo Mannello in about 1900.",
+"date": "1900",
+"author": "Angelo Mannello",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mandolin_MET_DP169023_%282%29.jpg",
+"file": "mandolin.webp"
+}
+],
+"bouzouki": [
+{
+"w": 960,
+"h": 263,
+"caption": "A bouzouki with three pairs of strings, the older kind.",
+"date": "2006",
+"author": "Original uploader and author was The Real Walrus at en.wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Trichordobouzouki.jpg",
+"file": "bouzouki.webp"
+}
+],
+"harmonium": [
+{
+"w": 654,
+"h": 1000,
+"caption": "A walnut reed organ by John Church and Co. of Cincinnati, late 1800s.",
+"date": "1800s",
+"author": "Boygold",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:John_Church_and_Co._reed_organ.jpg",
+"file": "harmonium.webp"
+}
+],
+"leslie": [
+{
+"w": 767,
+"h": 1000,
+"caption": "A Leslie speaker in a clear case, showing the spinning horn at the top.",
+"date": "2007",
+"author": "Hustvedt",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Leslie_Speaker.jpg",
+"file": "leslie.webp"
+},
+{
+"w": 634,
+"h": 1000,
+"caption": "A Leslie 122 in its usual wooden cabinet.",
+"date": "2013",
+"author": "Salli",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Leslie_122.jpg",
+"file": "leslie-2.webp"
+}
+],
+"clavinet": [
+{
+"w": 889,
+"h": 1000,
+"caption": "A Hohner Clavinet D6, a later model.",
+"date": "2010",
+"author": "Original uploader was Docrobbie at en.wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hohner_Clavinet_D6.jpg",
+"file": "clavinet.webp"
+}
+],
+"wurlitzer": [
+{
+"w": 960,
+"h": 960,
+"caption": "A restored Wurlitzer Model 110, one of the early ones.",
+"date": "2012",
+"author": "JonnyKeys",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Wurly110.jpg",
+"file": "wurlitzer.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A Wurlitzer 200A, the best-selling model.",
+"date": "2012",
+"author": "doryfour",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Wurlitzer_Electronic_Piano_200A%2C_Museum_of_Making_Music.jpg",
+"file": "wurlitzer-2.webp"
+}
+],
+"bandoneon": [
+{
+"w": 731,
+"h": 1000,
+"caption": "A tango player with a bandoneon in Buenos Aires.",
+"date": "2006",
+"author": "Jorge Royan",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Buenos_Aires_-_Bandoneon_tango_player_-_7435.jpg",
+"file": "bandoneon.webp"
+}
+],
+"euphonium": [
+{
+"w": 624,
+"h": 1000,
+"caption": "A modern euphonium by Besson, with four valves.",
+"date": "2025",
+"author": "Besson / Buffet Crampon",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:BC_Euphonium_ed1.jpg",
+"file": "euphonium.webp"
+},
+{
+"w": 597,
+"h": 1000,
+"caption": "Ferdinand Sommer playing his Sommerophone in London in 1851, in an engraving.",
+"date": "1851",
+"author": "Jonathanischoice",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ferdinand_Sommer_playing_Sommerophone_at_the_1851_Great_Exhibition.jpg",
+"file": "euphonium-2.webp"
+}
+],
+"piccolo": [
+{
+"w": 960,
+"h": 418,
+"caption": "A modern Yamaha piccolo with a plastic body and a silver-plated head.",
+"date": "2005",
+"author": "User:Caesura",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Piccolo.jpg",
+"file": "piccolo.webp"
+},
+{
+"w": 960,
+"h": 140,
+"caption": "A modern Yamaha piccolo made of grenadilla wood.",
+"date": "2017",
+"author": "Yamaha Corporation",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Yamaha_Piccolo_YPC-81.png",
+"file": "piccolo-2.webp"
+}
+],
+"congadrum": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A pair of wooden congas, with bongos behind.",
+"date": "2006",
+"author": "Edwin1971 at Dutch Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Conga%27s_01.jpg",
+"file": "congadrum.webp"
+}
+],
+"djembe": [
+{
+"w": 666,
+"h": 1000,
+"caption": "A djembe carved from lenke wood, from Mali.",
+"date": "2005",
+"author": "Djembe Art",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Lenke_djembe_from_Mali.jpeg",
+"file": "djembe.webp"
+},
+{
+"w": 814,
+"h": 1000,
+"caption": "An older djembe from the Nzérékoré region of Guinea, with a sewn skin. It joined a Paris museum in 1938.",
+"date": "1938",
+"author": "Ponsard",
+"licence": "CC BY 1.0",
+"licence_url": "https://creativecommons.org/licenses/by/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Historical_djembe.jpg",
+"file": "djembe-2.webp"
+}
+],
+"wahwah": [
+{
+"w": 464,
+"h": 1000,
+"caption": "A King Vox Wah pedal from 1968.",
+"date": "1968",
+"author": "GabeMc",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1968_King_Vox_Wah_pedal.JPG",
+"file": "wahwah.webp"
+},
+{
+"w": 960,
+"h": 781,
+"caption": "A Cry Baby pedal made by the Thomas Organ Company in 1970.",
+"date": "1970",
+"author": "Jason Reinhardt",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Thomas_Organ_Crybaby.jpg",
+"file": "wahwah-2.webp"
+}
+],
+"fuzzbox": [
+{
+"w": 960,
+"h": 684,
+"caption": "Two Big Muff pedals by Electro-Harmonix, a later fuzz pedal.",
+"date": "2006",
+"author": "NIRVANA2764 at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:TwoBigMuffsoriginal.jpg",
+"file": "fuzzbox.webp"
+},
+{
+"w": 588,
+"h": 1000,
+"caption": "An Ibanez TS9 pedal, a later and smoother kind of distortion.",
+"date": "2011",
+"author": "Ts9-stompbox-2.jpg : * File:Ts9-stompbox.jpg : User:Jafro derivative work: Atlantictire",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ts9-stompbox-2-2.jpg",
+"file": "fuzzbox-2.webp"
+}
+],
+"reverbunit": [
+{
+"w": 960,
+"h": 552,
+"caption": "A spring reverb tank, with the springs stretched inside.",
+"date": "2021",
+"author": "Ashley Pomeroy",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Spring_Reverb_8325.jpg",
+"file": "reverbunit.webp"
+},
+{
+"w": 960,
+"h": 976,
+"caption": "An EMT 140 plate reverb, a later kind that shakes a sheet of metal.",
+"date": "",
+"author": "EMT-Archiv-Lahr",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:EMT_140.jpg",
+"file": "reverbunit-2.webp"
+}
+],
+"equalizer": [
+{
+"w": 960,
+"h": 720,
+"caption": "A graphic equaliser with 15 sliders for each channel, a later design.",
+"date": "",
+"author": "Rodrigo César",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Graphic_equalizer.jpg",
+"file": "equalizer.webp"
+},
+{
+"w": 362,
+"h": 1000,
+"caption": "The equaliser knobs on a modern mixing desk.",
+"date": "2006",
+"author": "Iainf 21:23, 25 July 2006 (UTC)",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Equaliser-section.jpg",
+"file": "equalizer-2.webp"
+}
+],
+"turntablism": [
+{
+"w": 960,
+"h": 776,
+"caption": "DJ Stylewarz scratching a record live in 2000.",
+"date": "2000",
+"author": "Mbdortmund",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Stylewarz5_Kopie.jpg",
+"file": "turntablism.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Grand Wizzard Theodore, on the right, in 2004.",
+"date": "2004",
+"author": "Flintmichigan",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:DJ_Grand_Wizzard_Theodore_%28right%29%2C_inventor_of_vinyl_record_scratching_technique.jpg",
+"file": "turntablism-2.webp"
+}
+],
+"beatbox": [
+{
+"w": 960,
+"h": 686,
+"caption": "Biz Markie performing in Copenhagen in 2007.",
+"date": "2007",
+"author": "Bo Borbye Pedersen from Copenhagen, Denmark",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Biz_Markie_at_Amager_Bio_1.jpg",
+"file": "beatbox.webp"
+}
+],
+"carillon": [
+{
+"w": 960,
+"h": 720,
+"caption": "The keyboard of a carillon in Cholet, France.",
+"date": "2011",
+"author": "Pascal Ménard",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Clavier_du_carillon.jpg",
+"file": "carillon.webp"
+},
+{
+"w": 960,
+"h": 665,
+"caption": "The palace at Mafra, Portugal, which has carillons in both towers.",
+"date": "2013",
+"author": "Alvesgaspar",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mafra_May_2013-2.jpg",
+"file": "carillon-2.webp"
+}
+],
+"megaphone": [
+{
+"w": 960,
+"h": 328,
+"caption": "A firefighter's speaking trumpet from the 1880s.",
+"date": "1880s",
+"author": "Photo by Joe Mabel",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:MOHAI_-_firefighter%27s_speaking_trumpet_01A.jpg",
+"file": "megaphone.webp"
+},
+{
+"w": 960,
+"h": 960,
+"caption": "A modern electric megaphone.",
+"date": "2022",
+"author": "SBudiMasdar",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Megaphone_toa.jpg",
+"file": "megaphone-2.webp"
+}
+],
+"hearingloop": [
+{
+"w": 960,
+"h": 720,
+"caption": "A sign at a train station saying that a hearing loop is in use.",
+"date": "2012",
+"author": "avlxyz",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hearing_induction_loop_hearing_aid.jpg",
+"file": "hearingloop.webp"
+}
+],
+"bicyclebell": [
+{
+"w": 960,
+"h": 720,
+"caption": "A silver bicycle bell on a bike in Hong Kong.",
+"date": "2020",
+"author": "Peachyeung316",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Silver_Bicycle_bell_on_bicycle.jpg",
+"file": "bicyclebell.webp"
+},
+{
+"w": 960,
+"h": 929,
+"caption": "A bicycle bell with its thumb lever.",
+"date": "2004",
+"author": "KMJ at German Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Klingel_01_KMJ.jpg",
+"file": "bicyclebell-2.webp"
+}
+],
+"baguette": [
+{
+"w": 960,
+"h": 720,
+"caption": "A basket of baguettes in Paris.",
+"date": "2012",
+"author": "Nick Thweatt",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Baguettes%2C_Paris%2C_France_-_panoramio.jpg",
+"file": "baguette.webp"
+},
+{
+"w": 960,
+"h": 466,
+"caption": "A single baguette.",
+"date": "2016",
+"author": "Yann Forget",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Baguette_de_pain%2C_WikiCheese_Lausanne.jpg",
+"file": "baguette-2.webp"
+}
+],
+"naan": [
+{
+"w": 960,
+"h": 637,
+"caption": "Naan with herbs.",
+"date": "2010",
+"author": "snowpea&bokchoi",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Annapurna_Naan.jpg",
+"file": "naan.webp"
+},
+{
+"w": 960,
+"h": 638,
+"caption": "Flatbreads baked in a tandoor in Karachi, Pakistan.",
+"date": "2007",
+"author": "Umair Mohsin from Karachi, Pakistan",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Peshawari_Roti%2C_Pakistan.jpg",
+"file": "naan-2.webp"
+}
+],
+"lasagne": [
+{
+"w": 960,
+"h": 720,
+"caption": "Lasagne from Bologna, with green pasta, meat sauce and white sauce.",
+"date": "2012",
+"author": "Sambawamba",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Lasagna_bolognese.jpg",
+"file": "lasagne.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,

@@ -42480,6 +42480,214 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"lute": [
+[
+"Wikidata record Q180733",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q180733",
+"Wikidata"
+]
+],
+"theorbo": [
+[
+"Wikidata record Q840920",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q840920",
+"Wikidata"
+]
+],
+"mandolin": [
+[
+"Wikidata record Q302497",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q302497",
+"Wikidata"
+]
+],
+"bouzouki": [
+[
+"Wikidata record Q322675",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q322675",
+"Wikidata"
+]
+],
+"harmonium": [
+[
+"Wikidata record Q12460259",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12460259",
+"Wikidata"
+]
+],
+"leslie": [
+[
+"Wikidata record Q1820781",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1820781",
+"Wikidata"
+]
+],
+"clavinet": [
+[
+"Wikidata record Q1099153",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1099153",
+"Wikidata"
+]
+],
+"wurlitzer": [
+[
+"Wikidata record Q1759986",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1759986",
+"Wikidata"
+]
+],
+"bandoneon": [
+[
+"Wikidata record Q215032",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q215032",
+"Wikidata"
+]
+],
+"euphonium": [
+[
+"Wikidata record Q495529",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q495529",
+"Wikidata"
+]
+],
+"piccolo": [
+[
+"Wikidata record Q83509",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q83509",
+"Wikidata"
+]
+],
+"congadrum": [
+[
+"Wikidata record Q270200",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q270200",
+"Wikidata"
+]
+],
+"djembe": [
+[
+"Wikidata record Q537750",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q537750",
+"Wikidata"
+]
+],
+"wahwah": [
+[
+"Wikidata record Q264300",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q264300",
+"Wikidata"
+]
+],
+"fuzzbox": [
+[
+"Wikidata record Q899871",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q899871",
+"Wikidata"
+]
+],
+"reverbunit": [
+[
+"Wikidata record Q107410546",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q107410546",
+"Wikidata"
+]
+],
+"equalizer": [
+[
+"Wikidata record Q104531076",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q104531076",
+"Wikidata"
+]
+],
+"turntablism": [
+[
+"Wikidata record Q1413166",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1413166",
+"Wikidata"
+]
+],
+"beatbox": [
+[
+"Wikidata record Q213608",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q213608",
+"Wikidata"
+]
+],
+"carillon": [
+[
+"Wikidata record Q505174",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q505174",
+"Wikidata"
+]
+],
+"megaphone": [
+[
+"Wikidata record Q216217",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q216217",
+"Wikidata"
+]
+],
+"hearingloop": [
+[
+"Wikidata record Q2603863",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2603863",
+"Wikidata"
+]
+],
+"bicyclebell": [
+[
+"Wikidata record Q508113",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q508113",
+"Wikidata"
+]
+],
+"baguette": [
+[
+"Wikidata record Q208172",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q208172",
+"Wikidata"
+]
+],
+"naan": [
+[
+"Wikidata record Q689950",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q689950",
+"Wikidata"
+]
+],
+"lasagne": [
+[
+"Wikidata record Q20034",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q20034",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
