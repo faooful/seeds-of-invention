@@ -59432,6 +59432,238 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"selfcheckout": [
+[
+"Wikidata record Q1568124",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1568124",
+"Wikidata"
+]
+],
+"straitjacket": [
+[
+"Wikidata record Q231647",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q231647",
+"Wikidata"
+]
+],
+"smokebomb": [
+[
+"Wikidata record Q967352",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q967352",
+"Wikidata"
+]
+],
+"wetwipe": [
+[
+"Wikidata record Q2916237",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2916237",
+"Wikidata"
+]
+],
+"whoopee": [
+[
+"Wikidata record Q17215",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q17215",
+"Wikidata"
+]
+],
+"zorb": [
+[
+"Wikidata record Q838653",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q838653",
+"Wikidata"
+]
+],
+"pachinko": [
+[
+"Wikidata record Q836661",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q836661",
+"Wikidata"
+]
+],
+"shuffleboard": [
+[
+"Wikidata record Q1975513",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1975513",
+"Wikidata"
+]
+],
+"fidget": [
+[
+"Wikidata record Q29279406",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q29279406",
+"Wikidata"
+]
+],
+"cameoglass": [
+[
+"Wikidata record Q5025972",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5025972",
+"Wikidata"
+]
+],
+"bilevelcar": [
+[
+"Wikidata record Q1243337",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1243337",
+"Wikidata"
+]
+],
+"vacuumbrake": [
+[
+"Wikidata record Q1459886",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1459886",
+"Wikidata"
+]
+],
+"suctioncup": [
+[
+"Wikidata record Q635971",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q635971",
+"Wikidata"
+]
+],
+"bilgekeel": [
+[
+"Wikidata record Q1441927",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1441927",
+"Wikidata"
+]
+],
+"chafingdish": [
+[
+"Wikidata record Q1058776",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1058776",
+"Wikidata"
+]
+],
+"totalisator": [
+[
+"Wikidata record Q17118760",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q17118760",
+"Wikidata"
+]
+],
+"anaglyph": [
+[
+"Wikidata record Q484031",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q484031",
+"Wikidata"
+]
+],
+"antivenom": [
+[
+"Wikidata record Q424427",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q424427",
+"Wikidata"
+]
+],
+"autopen": [
+[
+"Wikidata record Q1472389",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1472389",
+"Wikidata"
+]
+],
+"biometricpassport": [
+[
+"Wikidata record Q623045",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q623045",
+"Wikidata"
+]
+],
+"breastpump": [
+[
+"Wikidata record Q427017",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q427017",
+"Wikidata"
+]
+],
+"wavepool": [
+[
+"Wikidata record Q827349",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q827349",
+"Wikidata"
+]
+],
+"pocketcube": [
+[
+"Wikidata record Q1166083",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1166083",
+"Wikidata"
+]
+],
+"kitebuggy": [
+[
+"Wikidata record Q1002529",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1002529",
+"Wikidata"
+]
+],
+"droptower": [
+[
+"Wikidata record Q1454206",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1454206",
+"Wikidata"
+]
+],
+"weatherhouse": [
+[
+"Wikidata record Q206542",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q206542",
+"Wikidata"
+]
+],
+"pulltab": [
+[
+"Wikidata record Q29378377",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q29378377",
+"Wikidata"
+]
+],
+"dogwhistle": [
+[
+"Wikidata record Q1423051",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1423051",
+"Wikidata"
+]
+],
+"remotecar": [
+[
+"Wikidata record Q1419833",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1419833",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
