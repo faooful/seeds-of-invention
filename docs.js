@@ -60924,6 +60924,246 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"superheater": [
+[
+"Wikidata record Q332512",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q332512",
+"Wikidata"
+]
+],
+"injector": [
+[
+"Wikidata record Q425705",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q425705",
+"Wikidata"
+]
+],
+"steamwhistle": [
+[
+"Wikidata record Q1765082",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1765082",
+"Wikidata"
+]
+],
+"railtoken": [
+[
+"Wikidata record Q2506193",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2506193",
+"Wikidata"
+]
+],
+"interlocking": [
+[
+"Wikidata record Q630950",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q630950",
+"Wikidata"
+]
+],
+"wigwag": [
+[
+"Wikidata record Q7999740",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7999740",
+"Wikidata"
+]
+],
+"wellcar": [
+[
+"Wikidata record Q45842533",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q45842533",
+"Wikidata"
+]
+],
+"fireless": [
+[
+"Wikidata record Q1158874",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1158874",
+"Wikidata"
+]
+],
+"tanklocomotive": [
+[
+"Wikidata record Q785745",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q785745",
+"Wikidata"
+]
+],
+"cabforward": [
+[
+"Wikidata record Q15432780",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q15432780",
+"Wikidata"
+]
+],
+"steamtram": [
+[
+"Wikidata record Q1974601",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1974601",
+"Wikidata"
+]
+],
+"escortcarrier": [
+[
+"Wikidata record Q253555",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q253555",
+"Wikidata"
+]
+],
+"hospitalship": [
+[
+"Wikidata record Q15888",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q15888",
+"Wikidata"
+]
+],
+"lakefreighter": [
+[
+"Wikidata record Q1165999",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1165999",
+"Wikidata"
+]
+],
+"minesweeper": [
+[
+"Wikidata record Q202527",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q202527",
+"Wikidata"
+]
+],
+"missilesubmarine": [
+[
+"Wikidata record Q683570",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q683570",
+"Wikidata"
+]
+],
+"qship": [
+[
+"Wikidata record Q1550883",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1550883",
+"Wikidata"
+]
+],
+"axlecounter": [
+[
+"Wikidata record Q340774",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q340774",
+"Wikidata"
+]
+],
+"conduit": [
+[
+"Wikidata record Q3303951",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3303951",
+"Wikidata"
+]
+],
+"gyrobus": [
+[
+"Wikidata record Q1458136",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1458136",
+"Wikidata"
+]
+],
+"fifthwheel": [
+[
+"Wikidata record Q2291617",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2291617",
+"Wikidata"
+]
+],
+"popemobile": [
+[
+"Wikidata record Q739445",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q739445",
+"Wikidata"
+]
+],
+"halftrack": [
+[
+"Wikidata record Q941081",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q941081",
+"Wikidata"
+]
+],
+"amphibvehicle": [
+[
+"Wikidata record Q474698",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q474698",
+"Wikidata"
+]
+],
+"brougham": [
+[
+"Wikidata record Q6438606",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6438606",
+"Wikidata"
+]
+],
+"sidesaddle": [
+[
+"Wikidata record Q2092049",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2092049",
+"Wikidata"
+]
+],
+"luminol": [
+[
+"Wikidata record Q408061",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q408061",
+"Wikidata"
+]
+],
+"riotshield": [
+[
+"Wikidata record Q829674",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q829674",
+"Wikidata"
+]
+],
+"curbcut": [
+[
+"Wikidata record Q2891126",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2891126",
+"Wikidata"
+]
+],
+"tactilepaving": [
+[
+"Wikidata record Q884259",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q884259",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

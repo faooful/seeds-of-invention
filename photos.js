@@ -101691,6 +101691,383 @@ window.PHOTOS={
 "file": "batonr.webp"
 }
 ],
+"superheater": [
+{
+"w": 960,
+"h": 825,
+"caption": "A Russian steam locomotive with a Schmidt superheater, in an early colour photograph.",
+"date": "1910",
+"author": "Sergei Prokudin-Gorskii",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Prokudin-Gorskii-26.jpg",
+"file": "superheater.webp"
+}
+],
+"injector": [
+{
+"w": 960,
+"h": 570,
+"caption": "A section through Giffard's injector.",
+"date": "1890s",
+"author": "Robert Routledge",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Injector_Giffard-02.jpg",
+"file": "injector.webp"
+}
+],
+"railtoken": [
+{
+"w": 960,
+"h": 820,
+"caption": "Handing the token to a train driver on the Keighley and Worth Valley Railway.",
+"date": "2010",
+"author": "Chemical Engineer",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:TokenRingSanta.jpg",
+"file": "railtoken.webp"
+}
+],
+"interlocking": [
+{
+"w": 789,
+"h": 1000,
+"caption": "The locking bed under a set of railway levers in Des Plaines, Illinois.",
+"date": "1994",
+"author": "JonRoma",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Interlocking_machine_locking_bed.jpg",
+"file": "interlocking.webp"
+}
+],
+"wigwag": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A wigwag guarding a crossing in the American West.",
+"date": "2007",
+"author": "Deloreanman14 at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:RoundPrairieWigwag.jpg",
+"file": "wigwag.webp"
+}
+],
+"wellcar": [
+{
+"w": 960,
+"h": 607,
+"caption": "Containers stacked two high on a train.",
+"date": "2023",
+"author": "Wikideas1",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Intermodal_train_01.jpg",
+"file": "wellcar.webp"
+}
+],
+"fireless": [
+{
+"w": 960,
+"h": 608,
+"caption": "A Lamm and Francq fireless locomotive built near Lille.",
+"date": "Before 1914",
+"author": "Scanné par Claude_villetaneuse",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:FLEURY_CCCC_-_Locomotive_sans_foyer%2C_syst%C3%A8me_Lamm_Franck_pour_chemin_de_fer_sur_route%2C_construite_en_1888.JPG",
+"file": "fireless.webp"
+}
+],
+"tanklocomotive": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Great Western tank locomotive, No. 1450.",
+"date": "2018",
+"author": "THTRail2013",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1450_stabled_at_Bewdley.jpg",
+"file": "tanklocomotive.webp"
+}
+],
+"cabforward": [
+{
+"w": 960,
+"h": 638,
+"caption": "Southern Pacific 4294 in the California State Railroad Museum.",
+"date": "2010",
+"author": "Neil916 ( Talk ).",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Southern_Pacific_4294%2C_a_cab-forward_steam_locomotive.jpg",
+"file": "cabforward.webp"
+}
+],
+"steamtram": [
+{
+"w": 960,
+"h": 720,
+"caption": "Steam tram engine 1066 in the museum at Schepdaal, Belgium.",
+"date": "2009",
+"author": "Smiley.toerist",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Steamtram_1066_in_Schepdaal.JPG",
+"file": "steamtram.webp"
+}
+],
+"escortcarrier": [
+{
+"w": 960,
+"h": 238,
+"caption": "HMS Audacity.",
+"date": "1941",
+"author": "US Navy",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:HMS_Audacity_%28D10%29.jpg",
+"file": "escortcarrier.webp"
+}
+],
+"hospitalship": [
+{
+"w": 651,
+"h": 1000,
+"caption": "Hospital ships fitted out for China.",
+"date": "1860",
+"author": "ILN staff",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hospital_ships%2C_China%3B_sketches_showing_the_interior_includi_Wellcome_V0015324.jpg",
+"file": "hospitalship.webp"
+}
+],
+"lakefreighter": [
+{
+"w": 960,
+"h": 720,
+"caption": "The Arthur M. Anderson unloading in Huron, Ohio.",
+"date": "2008",
+"author": "Zars",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:AMAnderson.jpg",
+"file": "lakefreighter.webp"
+}
+],
+"minesweeper": [
+{
+"w": 960,
+"h": 727,
+"caption": "A Royal Navy motor minesweeper in the Second World War.",
+"date": "1939 to 1945",
+"author": "Royal Navy official photographer, Tomlin, H W (Lt)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:The_Royal_Navy_during_the_Second_World_War_A14421.jpg",
+"file": "minesweeper.webp"
+}
+],
+"missilesubmarine": [
+{
+"w": 960,
+"h": 579,
+"caption": "USS George Washington.",
+"date": "About 1970",
+"author": "U.S. Navy",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:USS_George_Washington_%28SSBN-598%29_underway_at_sea%2C_circa_in_the_1970s.jpg",
+"file": "missilesubmarine.webp"
+}
+],
+"qship": [
+{
+"w": 960,
+"h": 480,
+"caption": "HMS Tamarisk, a British Q-ship of the First World War.",
+"date": "Before 1922",
+"author": "UK Government",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:HMS_Tamarisk.jpg",
+"file": "qship.webp"
+}
+],
+"axlecounter": [
+{
+"w": 960,
+"h": 792,
+"caption": "An axle counter fixed to a rail in the UK.",
+"date": "2024",
+"author": "Carlos118",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:AxleCounter.jpg",
+"file": "axlecounter.webp"
+}
+],
+"conduit": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A Blackpool conduit tram in the tram museum at Crich.",
+"date": "2008",
+"author": "Bluegoblin7",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Blackpool_4.jpg",
+"file": "conduit.webp"
+}
+],
+"gyrobus": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Gyrobus G3 of 1955 in a museum in Antwerp.",
+"date": "2008",
+"author": "Vitaly Volkov, Волков Виталий Сергеевич (user kneiphof)",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Gyrobus_G3-1.jpg",
+"file": "gyrobus.webp"
+}
+],
+"popemobile": [
+{
+"w": 960,
+"h": 669,
+"caption": "The popemobile on Constitution Avenue, Washington, D.C.",
+"date": "2015",
+"author": "U.S. Department of the Interior",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Papal_Parade_Constitution_Ave_Washington_DC_%2821040817474%29.jpg",
+"file": "popemobile.webp"
+}
+],
+"halftrack": [
+{
+"w": 960,
+"h": 638,
+"caption": "Lenin's Rolls-Royce Silver Ghost with Kégresse tracks and skis.",
+"date": "2007",
+"author": "Maarten from Netherlands",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Silver_Ghost_K%C3%A9gresse.jpg",
+"file": "halftrack.webp"
+}
+],
+"amphibvehicle": [
+{
+"w": 960,
+"h": 720,
+"caption": "An Amphicar in the harbour at Stuttgart.",
+"date": "2005",
+"author": "user:Enslin",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Amphicar-stuttgart-2005.jpg",
+"file": "amphibvehicle.webp"
+}
+],
+"brougham": [
+{
+"w": 960,
+"h": 720,
+"caption": "A 19th-century brougham from Vienna.",
+"date": "2018",
+"author": "Wolfgang Sauber",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:KMO_-_Kutsche.jpg",
+"file": "brougham.webp"
+}
+],
+"sidesaddle": [
+{
+"w": 887,
+"h": 1000,
+"caption": "A two-pommel sidesaddle.",
+"date": "1994",
+"author": "Thyl Engelhardt",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Damensattel_%28cropped%29.jpg",
+"file": "sidesaddle.webp"
+}
+],
+"luminol": [
+{
+"w": 760,
+"h": 1000,
+"caption": "Luminol glowing in a tube.",
+"date": "2006",
+"author": "David Muelheims (David Mülheims, Germany)",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Luminol2006.jpg",
+"file": "luminol.webp"
+}
+],
+"riotshield": [
+{
+"w": 960,
+"h": 640,
+"caption": "Police with riot shields in Lewisham, London.",
+"date": "2011",
+"author": "Stuart Bannocks",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Police_with_riot_shields_in_Lewisham%2C_2011.jpg",
+"file": "riotshield.webp"
+}
+],
+"curbcut": [
+{
+"w": 960,
+"h": 720,
+"caption": "A new dropped kerb with a bumpy yellow panel.",
+"date": "2024",
+"author": "Famartin",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2024-12-08_10_47_25_A_newly-installed_pedestrian_curb_cut_at_the_corner_of_Aquetong_Lane_and_Lochatong_Road_in_the_Mountainview_section_of_Ewing_Township%2C_Mercer_County%2C_New_Jersey.jpg",
+"file": "curbcut.webp"
+}
+],
+"tactilepaving": [
+{
+"w": 960,
+"h": 720,
+"caption": "Tactile paving where a path meets a car park.",
+"date": "2007",
+"author": "The original uploader was J.smith at English Wikipedia .",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Truncated_domes.jpg",
+"file": "tactilepaving.webp"
+}
+],
+"fifthwheel": [
+{
+"w": 925,
+"h": 1000,
+"caption": "An advertisement for the Martin Rocking Fifth Wheel.",
+"date": "1920",
+"author": "Martin Rocking Fifth Wheel Company",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Martin_Rocking_Fifth_Wheel_advertisement_-_You_Must_Use_Semi-trailers.jpg",
+"file": "fifthwheel.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
