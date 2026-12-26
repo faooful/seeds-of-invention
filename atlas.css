@@ -102,3 +102,6 @@ body #tools,body.has-hist #tools{left:0;right:0;bottom:100%;height:44px;padding:
 body.has-hist #tools{bottom:calc(100% + 110px)} /* the year line starts 110 px above the footer, so they touch */
 }
 @media(min-width:760px) and (max-width:1000px){#r-axis span:first-of-type{display:none}}
+
+/* thousands of slices fading at once froze the tree for a second or two after a tap, so they dim straight away */
+#fan .w0,#fan text,#fan .stem{transition:none}

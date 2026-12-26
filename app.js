@@ -89,13 +89,14 @@ const jit=()=>0;
 const loop=(r,s)=>{const out=[];for(let j=0;j<=66;j++){const a=-1.9+j/62*2*Math.PI;out.push(pt(r+jit(s,j>>2)*2.2,a))}return"M"+out.join("L")};
 // each slice is a petal: straight sides, and an outer end rounded like a crayon-drawn petal tip
 const shaky=(r0,r1,a,b)=>{const gap=1.4,R=Math.max(r0,20),ro=r1-gap,ri=r0+gap,m=(a+b)/2;
- const a0=Math.min(a+gap/r1,m),b0=Math.max(b-gap/r1,m),a1=Math.min(a+gap/R,m),b1=Math.max(b-gap/R,m);
+ // a thin slice gets a thin gap, so it never shrinks to nothing
+ const g0=Math.min(gap/r1,(b-a)*.15),g1=Math.min(gap/R,(b-a)*.15),a0=a+g0,b0=b-g0,a1=a+g1,b1=b-g1;
  return`M${pt(ro,a0)}A${ro.toFixed(2)} ${ro.toFixed(2)} 0 ${b0-a0>Math.PI?1:0} 1 ${pt(ro,b0)}L${pt(ri,b1)}A${ri.toFixed(2)} ${ri.toFixed(2)} 0 ${b1-a1>Math.PI?1:0} 0 ${pt(ri,a1)}Z`};
 // a growth ring: a wobbly pencil circle that overshoots where it closes
 const ringLine=r=>`M${pt(r,0)}A${r} ${r} 0 1 1 ${pt(r,Math.PI)}A${r} ${r} 0 1 1 ${pt(r,2*Math.PI)}Z`;
 // labels cost the most to draw, so only the ones on screen and big enough to read are kept
 let seen={x:0,y:0,k:0};
-const parts=svg=>svg._p??=fan.list.map((k,i)=>{const[r0,r1]=radii(k),m=(k.a+k.b)/2,r=(r0+r1)/2,t=svg.querySelector(`[data-t="${i}"]`);return{w:svg.querySelector(`[data-i="${i}"]`),t,s:svg.querySelector(`[data-stem="${i}"]`),x:r*Math.cos(m),y:r*Math.sin(m),half:(r1-r0)/2+r*(k.b-k.a)/2,fs:+t.getAttribute("font-size"),on:true}});
+const parts=svg=>{if(svg._p)return svg._p;const el=a=>{const m={};for(const e of svg.querySelectorAll(`[data-${a}]`))m[e.dataset[a]]??=e;return i=>m[i]||null},T=el("t"),I=el("i"),S=el("stem");return svg._p=fan.list.map((k,i)=>{const[r0,r1]=radii(k),m=(k.a+k.b)/2,r=(r0+r1)/2,t=T(i);return{w:I(i),t,s:S(i),x:r*Math.cos(m),y:r*Math.sin(m),half:(r1-r0)/2+r*(k.b-k.a)/2,fs:+t.getAttribute("font-size"),on:true}})};
 const cull=(svg,force)=>{if(!fan||!cam)return;const c=cam;if(!force&&svg._p&&Math.abs(c.k/seen.k-1)<.04&&Math.abs(c.x-seen.x)<90&&Math.abs(c.y-seen.y)<90)return;seen={x:c.x,y:c.y,k:c.k};
  const W=innerWidth,H=innerHeight,pad=140;for(const p of parts(svg)){const X=c.x+p.x*c.k,Y=c.y+p.y*c.k,e=p.half*c.k+pad,on=p.fs*c.k>=3.2&&X>-e&&X<W+e&&Y>-e&&Y<H+e;if(on!==p.on){p.on=on;p.t.style.display=on?"":"none"}}};
 const wedge=(k,i)=>{
@@ -127,7 +128,8 @@ const RINGS=[["BCE",0],["1 to 999",999],["1000 to 1599",1599],["1600s",1699],["1
 const drawAll=()=>{
  const here=NODES.filter(inFilter),ids=new Set(here.map(n=>n.id)),main={};
  for(const e of EDGES)if(e.kind!=="myth"&&ids.has(e.from)&&ids.has(e.to)&&(!main[e.to]||STRENGTH[e.kind]<STRENGTH[main[e.to].kind]))main[e.to]=e;
- const node=(id,depth,trail)=>{const t=[...trail,id];return{id,edge:main[id]||null,depth,trail:t,fill:HUES[KINDS_IN.indexOf(FIELD_OF[id])%HUES.length],kids:Object.values(main).filter(e=>e.from===id).map(e=>node(e.to,depth+1,t))}};
+ const kidsOf={};for(const e of Object.values(main))(kidsOf[e.from]??=[]).push(e);
+ const node=(id,depth,trail)=>{const t=[...trail,id];return{id,edge:main[id]||null,depth,trail:t,fill:HUES[KINDS_IN.indexOf(FIELD_OF[id])%HUES.length],kids:(kidsOf[id]||[]).map(e=>node(e.to,depth+1,t))}};
  const order=Object.keys(FIELDS),kids=here.filter(n=>!main[n.id]).sort((a,b)=>order.indexOf(FIELD_OF[a.id])-order.indexOf(FIELD_OF[b.id])||a.year-b.year).map(n=>node(n.id,1,[]));
  const total=kids.reduce((s,k)=>s+weigh(k),0),span=(2*Math.PI-GAP)*Math.min(1,total/5),list=[];
  const lay=(ks,a)=>ks.forEach(k=>{k.a=a;k.b=a+span*k.w/total;list.push(k);lay(k.kids,a);a=k.b});
@@ -137,12 +139,14 @@ const drawAll=()=>{
  const age=(k,up)=>{const y=by[k.id].year,b=bands.findIndex(b=>y<=b.to);k.band=b;k.sub=up&&up.band===b?up.sub+1:0;bands[b].deep=Math.max(bands[b].deep,k.sub+1);k.kids.forEach(q=>age(q,k))};
  kids.forEach(k=>age(k));
  let out=104;for(const b of bands){b.r0=out;out+=b.deep*ring}
- list.forEach(k=>{k.up=list.find(q=>q.kids.includes(k));k.r0=bands[k.band].r0+k.sub*ring});
+ list.forEach(k=>k.kids.forEach(q=>q.up=k));
+ list.forEach(k=>{k.r0=bands[k.band].r0+k.sub*ring});
  const shown=bands.filter(b=>b.deep),deepest=Math.max(0,...list.map(k=>k.depth));
  fan={list,deepest,all:true,r0:104,ring,fs:12,R:out};
  const am=-Math.PI/2;
  const sheet=shown.map((b,i)=>{const r0=b.r0,r1=b.r0+b.deep*ring;return`<path class="band" d="${ringLine(r1,i)}"/>`}).join("");
- const stems=list.filter(k=>k.up&&k.r0>k.up.r0+ring+1).map(k=>{const m=(k.a+k.b)/2;return`<path class="stem" data-stem="${list.indexOf(k)}" d="M${pt(k.up.r0+ring,m)}L${pt(k.r0,m)}"/>`}).join("");
+ const place=new Map(list.map((k,i)=>[k,i]));
+ const stems=list.filter(k=>k.up&&k.r0>k.up.r0+ring+1).map(k=>{const m=(k.a+k.b)/2;return`<path class="stem" data-stem="${place.get(k)}" d="M${pt(k.up.r0+ring,m)}L${pt(k.r0,m)}"/>`}).join("");
  // far out the small names would be unreadable, so a few landmarks are named at reading size instead
  const weight=new Map(list.map(k=>[k,Tree.reach(k.id).length+Tree.before(k.id).length])),marks=[...list].sort((a,b)=>weight.get(b)-weight.get(a));let last=0;
  fan.zoomed=k=>{const svg=$("fan"),g=$("names");if(!g||Math.abs(k/last-1)<.03)return;last=k;const small=k*12<6.5,u=1/k;svg.classList.toggle("far",small);
