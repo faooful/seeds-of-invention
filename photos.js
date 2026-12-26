@@ -106841,6 +106841,903 @@ window.PHOTOS={
 "file": "coadestone.webp"
 }
 ],
+"caslont": [
+{
+"w": 761,
+"h": 1000,
+"caption": "William Caslon's own specimen sheet of his types.",
+"date": "1734",
+"author": "William Caslon",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:A_Specimen_by_William_Caslon.jpg",
+"file": "caslont.webp"
+}
+],
+"taperedroller": [
+{
+"w": 894,
+"h": 1000,
+"caption": "A tapered roller bearing with its outer ring taken off.",
+"date": "2006",
+"author": "Silberwolf",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Tapered-roller-bearing_din720_ex.png",
+"file": "taperedroller.webp"
+}
+],
+"jubileeclip": [
+{
+"w": 960,
+"h": 887,
+"caption": "A worm-drive hose clip.",
+"date": "2007",
+"author": "Valinor4 at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Hose_clamp.jpg",
+"file": "jubileeclip.webp"
+}
+],
+"dolos": [
+{
+"w": 750,
+"h": 1000,
+"caption": "Dolosse stacked against the sea.",
+"date": "",
+"author": "Adam Brink at English Wikipedia Later versions were uploaded by Angr at en.wikipedia .",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Dolos.jpg",
+"file": "dolos.webp"
+}
+],
+"accropode": [
+{
+"w": 910,
+"h": 1000,
+"caption": "A drawing of a single Accropode block.",
+"date": "2007",
+"author": "Artreve at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Accropode.jpg",
+"file": "accropode.webp"
+}
+],
+"kapton": [
+{
+"w": 960,
+"h": 720,
+"caption": "Rolls of Kapton tape.",
+"date": "2013",
+"author": "Dsimic",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Kapton_tapes%2C_three_rolls_of_different_widths.jpg",
+"file": "kapton.webp"
+}
+],
+"corian": [
+{
+"w": 960,
+"h": 553,
+"caption": "Sample blocks of Corian colours.",
+"date": "2012",
+"author": "Grey Geezer",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Corian_samples.jpg",
+"file": "corian.webp"
+}
+],
+"tourbillon": [
+{
+"w": 792,
+"h": 1000,
+"caption": "A tourbillon cage, with the balance wheel inside it.",
+"date": "1991",
+"author": "Tony Baggenstos",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Remontoir_carriage_of_a_tourbillon_pocket_watch_made_by_Derek_Pratt.jpg",
+"file": "tourbillon.webp"
+}
+],
+"automaticwatch": [
+{
+"w": 600,
+"h": 1000,
+"caption": "A Harwood self-winding wristwatch.",
+"date": "",
+"author": "Museumsfoto",
+"licence": "CC BY 3.0 de",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/de/",
+"page": "https://commons.wikimedia.org/wiki/File:Automatic_Watch.jpg",
+"file": "automaticwatch.webp"
+}
+],
+"speakingclock": [
+{
+"w": 960,
+"h": 640,
+"caption": "A speaking clock machine.",
+"date": "",
+"author": "Joonas Suominen",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Machinery_of_Neiti_Aika_in_Rupriikki_Media_Museum.JPG",
+"file": "speakingclock.webp"
+}
+],
+"timeball": [
+{
+"w": 667,
+"h": 1000,
+"caption": "The time ball tower at Deal in Kent.",
+"date": "2004",
+"author": "Ron Strutt",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Deal_Timeball_Tower.jpg",
+"file": "timeball.webp"
+}
+],
+"flipclock": [
+{
+"w": 960,
+"h": 720,
+"caption": "A flip clock.",
+"date": "",
+"author": "Claudio Goi",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Orologio_Solari_Cifra_3.jpg",
+"file": "flipclock.webp"
+}
+],
+"microled": [
+{
+"w": 960,
+"h": 720,
+"caption": "A MicroLED screen at a trade show.",
+"date": "2024",
+"author": "Santasgift",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:The_Wall_%28Samsung_MicroLED_display%29.jpg",
+"file": "microled.webp"
+}
+],
+"trixfilm": [
+{
+"w": 960,
+"h": 957,
+"caption": "An old box of Kodak Tri-X roll film.",
+"date": "2016",
+"author": "Thistle33",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Kodak_Tri_X_Film_1959.jpg",
+"file": "trixfilm.webp"
+}
+],
+"apsfilm": [
+{
+"w": 960,
+"h": 724,
+"caption": "A Kodak Advantix film cartridge.",
+"date": "2014",
+"author": "Aaronyeo",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:KODAK_Advantix_APS_Film.jpg",
+"file": "apsfilm.webp"
+}
+],
+"tessarlens": [
+{
+"w": 960,
+"h": 461,
+"caption": "A pair of Tessar lenses.",
+"date": "2015",
+"author": "Dnalor 01",
+"licence": "CC BY-SA 3.0 at",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/",
+"page": "https://commons.wikimedia.org/wiki/File:Objektive_Carl_Zeiss%2C_Jena%2C_Nr._145077_und_Nr._145078%2C_Tessar_4%2C5_F_5%2C5cm_DRP_142294_%28Baujahr_vor_1910%29_1.jpg",
+"file": "tessarlens.webp"
+}
+],
+"petzval": [
+{
+"w": 935,
+"h": 1000,
+"caption": "A Petzval portrait lens, with a drawing of the glass inside.",
+"date": "",
+"author": "Szőcs Tamás Tamasflex",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Petzval.png",
+"file": "petzval.webp"
+}
+],
+"cooketriplet": [
+{
+"w": 696,
+"h": 1000,
+"caption": "An 1899 drawing of the Cooke triplet, with its measurements.",
+"date": "1899",
+"author": "Moritz von Rohr",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Cooke_triplet.JPG",
+"file": "cooketriplet.webp"
+}
+],
+"sonnarlens": [
+{
+"w": 960,
+"h": 730,
+"caption": "A Carl Zeiss Sonnar lens.",
+"date": "2006",
+"author": "Mohylek",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Carl_Zeiss_Sonnar_lens_001.jpg",
+"file": "sonnarlens.webp"
+}
+],
+"leveresc": [
+{
+"w": 913,
+"h": 1000,
+"caption": "Inside a mechanical watch: the balance wheel, lever and escape wheel.",
+"date": "",
+"author": "Hustvedt",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Chinese_movement_escapement_and_jewels.jpg",
+"file": "leveresc.webp"
+}
+],
+"japanning": [
+{
+"w": 960,
+"h": 720,
+"caption": "A japanned tea tray showing a balloon launch in Birmingham.",
+"date": "2012",
+"author": "Elliott Brown from Birmingham, United Kingdom",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Japanned_tea_tray_Birmingham_History_Galleries_%288162317815%29.jpg",
+"file": "japanning.webp"
+}
+],
+"bobbinlace": [
+{
+"w": 960,
+"h": 718,
+"caption": "Bobbin lace being made on a pillow.",
+"date": "2003",
+"author": "Photo taken by Blahedo at the museum of the Ursuline Convent in Quebec City in March 2003. Cette photo a été prise par Blahedo au Musée des Ursulines de Québec en Mars 2003. * Digitally modified version by PKM 10 May 2007 of Image:Ursuline_lace.jpg by Blahedo .",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Ursuline_lace_2.jpg",
+"file": "bobbinlace.webp"
+}
+],
+"surgicalstapler": [
+{
+"w": 960,
+"h": 456,
+"caption": "A skin stapler and a row of its staples.",
+"date": "2008",
+"author": "Steven Fruitsmaak",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Skin_stapler_closeup.jpg",
+"file": "surgicalstapler.webp"
+}
+],
+"externalfix": [
+{
+"w": 823,
+"h": 1000,
+"caption": "An X-ray of a broken wrist held by an outside frame.",
+"date": "2010",
+"author": "Ashish j29",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:External_fixator_xray.jpg",
+"file": "externalfix.webp"
+}
+],
+"pentodex": [
+{
+"w": 523,
+"h": 1000,
+"caption": "A Russian pentode from an army radio.",
+"date": "2016",
+"author": "Zalasem1",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:GU-81.jpg",
+"file": "pentodex.webp"
+}
+],
+"beamtetrode": [
+{
+"w": 757,
+"h": 1000,
+"caption": "Inside a small Soviet beam tetrode.",
+"date": "2021",
+"author": "Mister rf",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:6P1P_vacuum_tube_teardown_01.jpg",
+"file": "beamtetrode.webp"
+}
+],
+"nuvistorx": [
+{
+"w": 960,
+"h": 723,
+"caption": "A nuvistor next to a US dime.",
+"date": "2007",
+"author": "Jim Rees en:User:Rees11 jim.rees.org",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Nuvistor_530.jpg",
+"file": "nuvistorx.webp"
+}
+],
+"compactron": [
+{
+"w": 960,
+"h": 834,
+"caption": "The twelve pins under a compactron.",
+"date": "",
+"author": "OTLamp",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Duodekar.JPG",
+"file": "compactron.webp"
+}
+],
+"powermosfet": [
+{
+"w": 960,
+"h": 701,
+"caption": "Two power MOSFETs next to a match.",
+"date": "2006",
+"author": "No machine-readable author provided. CyrilB~commonswiki assumed (based on copyright claims).",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:D2PAK.JPG",
+"file": "powermosfet.webp"
+}
+],
+"dekatronx": [
+{
+"w": 637,
+"h": 1000,
+"caption": "A dekatron made by Raytheon.",
+"date": "2025",
+"author": "Bubba73",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Raytheon_dekatron_tube.jpg",
+"file": "dekatronx.webp"
+}
+],
+"selectronx": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A Selectron tube at work, with every bit lit.",
+"date": "2024",
+"author": "Professor-of-Physics&EE",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:OperatingSB256.jpg",
+"file": "selectronx.webp"
+}
+],
+"marxgen": [
+{
+"w": 704,
+"h": 1000,
+"caption": "A Marx generator at a fair in Leipzig in 1954.",
+"date": "1954",
+"author": "Roger Rössing and Renate Rössing",
+"licence": "CC BY-SA 3.0 de",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+"page": "https://commons.wikimedia.org/wiki/File:Marx_generator_Leipzig_trade_fair_1954.png",
+"file": "marxgen.webp"
+}
+],
+"shadedpole": [
+{
+"w": 960,
+"h": 806,
+"caption": "A small shaded-pole motor with its copper loops.",
+"date": "2004",
+"author": "The original uploader was Meggar at English Wikipedia .",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Shaded_pole_motor.jpg",
+"file": "shadedpole.webp"
+}
+],
+"microswitchx": [
+{
+"w": 809,
+"h": 1000,
+"caption": "Inside a microswitch, showing the bent spring.",
+"date": "2007",
+"author": "Benjamin D. Esham ( bdesham )",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Microswitch.jpg",
+"file": "microswitchx.webp"
+}
+],
+"uhfconn": [
+{
+"w": 910,
+"h": 1000,
+"caption": "A UHF plug, also called a PL-259.",
+"date": "2008",
+"author": "Appaloosa",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:UHF_PL_Connector.jpg",
+"file": "uhfconn.webp"
+}
+],
+"fconnector": [
+{
+"w": 960,
+"h": 686,
+"caption": "An F plug on the end of a television cable.",
+"date": "2005",
+"author": "Peter Trieb",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:F-Stecker_und_Kabel.jpg",
+"file": "fconnector.webp"
+}
+],
+"speakon": [
+{
+"w": 960,
+"h": 495,
+"caption": "Speakon plugs and a socket.",
+"date": "2006",
+"author": "Staycoolandbegood",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Neutrik_Speakon.jpg",
+"file": "speakon.webp"
+}
+],
+"displayportx": [
+{
+"w": 960,
+"h": 581,
+"caption": "A DisplayPort plug.",
+"date": "2008",
+"author": "Belkin",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Displayport-cable.jpg",
+"file": "displayportx.webp"
+}
+],
+"isabus": [
+{
+"w": 960,
+"h": 391,
+"caption": "Six ISA slots on a circuit board.",
+"date": "",
+"author": "Miha Ulanov",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Isa1.jpg",
+"file": "isabus.webp"
+}
+],
+"pcix": [
+{
+"w": 960,
+"h": 611,
+"caption": "Three PCI slots inside a computer.",
+"date": "2008",
+"author": "Jonathan Zander",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:PCI_Slots_Digon3.JPG",
+"file": "pcix.webp"
+}
+],
+"agpx": [
+{
+"w": 960,
+"h": 647,
+"caption": "A graphics card made for an AGP slot.",
+"date": "2010",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:AGP-Video-Card.jpg",
+"file": "agpx.webp"
+}
+],
+"smartmediax": [
+{
+"w": 960,
+"h": 807,
+"caption": "A SmartMedia card next to a much smaller microSD card.",
+"date": "2011",
+"author": "(the real)ReCreate",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Comparison_of_a_2GB_MicroSD_Card_and_an_8MB_SmartMedia_card.jpg",
+"file": "smartmediax.webp"
+}
+],
+"xdcard": [
+{
+"w": 960,
+"h": 448,
+"caption": "xD cards from Fujifilm and Olympus.",
+"date": "2025",
+"author": "Sgroey",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fujifilm_and_Olympus_XD_cards.jpg",
+"file": "xdcard.webp"
+}
+],
+"brushless": [
+{
+"w": 960,
+"h": 553,
+"caption": "A brushless motor from a computer fan, taken apart.",
+"date": "2019",
+"author": "Materialscientist",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2-coil_10-blade_DC_brushless_motor.jpg",
+"file": "brushless.webp"
+}
+],
+"liebigcond": [
+{
+"w": 960,
+"h": 569,
+"caption": "Distilling with a Liebig condenser, the sloping tube.",
+"date": "2012",
+"author": "Distillation_2.jpg : Arlen derivative work: Mario Link",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Distillation_2-3.jpg",
+"file": "liebigcond.webp"
+}
+],
+"buchnerflask": [
+{
+"w": 644,
+"h": 1000,
+"caption": "A thick-walled flask with its side arm.",
+"date": "2018",
+"author": "HaJo88",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Saugflasche.jpg",
+"file": "buchnerflask.webp"
+}
+],
+"schlenk": [
+{
+"w": 960,
+"h": 698,
+"caption": "A Schlenk line in a Polish laboratory.",
+"date": "2007",
+"author": "Polimerek",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Double_vac_line_front_view.jpg",
+"file": "schlenk.webp"
+}
+],
+"sdspage": [
+{
+"w": 858,
+"h": 1000,
+"caption": "Proteins from red blood cells, sorted by size.",
+"date": "",
+"author": "Ernst Hempelmann",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:RBC_Membrane_Proteins_SDS-PAGE_gel.jpg",
+"file": "sdspage.webp"
+}
+],
+"nvmex": [
+{
+"w": 486,
+"h": 1000,
+"caption": "An NVMe solid-state drive without its label.",
+"date": "",
+"author": "User5515",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1TB_2280_NVME_SSD.jpg",
+"file": "nvmex.webp"
+}
+],
+"jazdrive": [
+{
+"w": 960,
+"h": 392,
+"caption": "Two Jaz drives and a disk.",
+"date": "2006",
+"author": "WillMcC at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1gbjaz.jpg",
+"file": "jazdrive.webp"
+}
+],
+"superdisk": [
+{
+"w": 960,
+"h": 960,
+"caption": "SuperDisk diskettes that hold 120 MB.",
+"date": "2016",
+"author": "Unconventional2",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Imation_Super_Disk_LS-120.jpg",
+"file": "superdisk.webp"
+}
+],
+"modisk": [
+{
+"w": 919,
+"h": 1000,
+"caption": "A Sony magneto-optical disc in its case.",
+"date": "2006",
+"author": "Iainf",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:2GB-MO-disk.jpg",
+"file": "modisk.webp"
+}
+],
+"ltox": [
+{
+"w": 960,
+"h": 768,
+"caption": "An LTO tape cartridge with its cover off.",
+"date": "2008",
+"author": "Austinmurphy at English Wikipedia ( Original text: Austin Murphy",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:LTO2-cart-wo-top-shell.jpg",
+"file": "ltox.webp"
+}
+],
+"smaconn": [
+{
+"w": 960,
+"h": 704,
+"caption": "An SMA plug.",
+"date": "2013",
+"author": "Swift.Hg",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Male_50_ohm_SMA_connector.jpg",
+"file": "smaconn.webp"
+}
+],
+"hydrocolloid": [
+{
+"w": 960,
+"h": 625,
+"caption": "A hydrocolloid dressing.",
+"date": "2018",
+"author": "Enter",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hydrokolloid.JPG",
+"file": "hydrocolloid.webp"
+}
+],
+"microscopesurg": [
+{
+"w": 960,
+"h": 514,
+"caption": "A surgeon's needle through a human hair, seen under a microscope.",
+"date": "2012",
+"author": "Taylornate",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Needle_through_hair.jpg",
+"file": "microscopesurg.webp"
+}
+],
+"paperchrom": [
+{
+"w": 960,
+"h": 930,
+"caption": "How paper chromatography is set up.",
+"date": "2004",
+"author": "Theresa Knott This diagram was created with Microsoft Word .",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Chromatography_tank.png",
+"file": "paperchrom.webp"
+}
+],
+"maldi": [
+{
+"w": 960,
+"h": 720,
+"caption": "A plate that holds samples for the laser.",
+"date": "2007",
+"author": "K. Murray ( Kkmurray )",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:MALDI_Target.jpg",
+"file": "maldi.webp"
+}
+],
+"electrospray": [
+{
+"w": 960,
+"h": 919,
+"caption": "One of John Fenn's early instruments.",
+"date": "2009",
+"author": "Jeff Dahl",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fenn_ESI_Instrument.jpg",
+"file": "electrospray.webp"
+}
+],
+"qic": [
+{
+"w": 960,
+"h": 843,
+"caption": "A 3M quarter-inch cartridge.",
+"date": "2009",
+"author": "Alecv",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:QIC_DC600A.jpg",
+"file": "qic.webp"
+}
+],
+"cedisc": [
+{
+"w": 875,
+"h": 1000,
+"caption": "An RCA video disc half out of its sleeve.",
+"date": "2026",
+"author": "Nylix4488",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:CED_cartridge.png",
+"file": "cedisc.webp"
+}
+],
+"umdx": [
+{
+"w": 960,
+"h": 954,
+"caption": "A UMD in its plastic shell.",
+"date": "2005",
+"author": "ja:User:Takobou",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Universal_Media_Disc%2C_an_optical_disc_medium_developed_by_Sony_for_use_on_the_PlayStation_Portable.jpg",
+"file": "umdx.webp"
+}
+],
+"video8": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Video8 cassette.",
+"date": "2019",
+"author": "Asim18",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:8mm_video_cassette_front.jpg",
+"file": "video8.webp"
+}
+],
+"cartrivision": [
+{
+"w": 814,
+"h": 1000,
+"caption": "A Cartrivision tape.",
+"date": "2020",
+"author": "Retrosunshine2006",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cartrivision_tape.jpg",
+"file": "cartrivision.webp"
+}
+],
+"video2000": [
+{
+"w": 960,
+"h": 582,
+"caption": "A Video 2000 cassette by Grundig.",
+"date": "2012",
+"author": "Grundig-Video2000-VCC-Kassette-1983.JPG : Mrps at de.wikipedia derivative work: Ubcule",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Grundig-Video2000-VCC-Kassette-1983-Rotated.jpg",
+"file": "video2000.webp"
+}
+],
+"kinescopex": [
+{
+"w": 960,
+"h": 715,
+"caption": "A kinescope recorder in a Canadian museum.",
+"date": "",
+"author": "Peter Lindell, Canada Science and Technology Museum",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Kinescope_at_the_Canada_Museum_of_Science_%26_Technology_-Ottawa-.jpg",
+"file": "kinescopex.webp"
+}
+],
+"interlace": [
+{
+"w": 960,
+"h": 704,
+"caption": "Comb-like edges on moving birds, left by interlacing.",
+"date": "2025",
+"author": "LiamZ2r",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Birds_In_Motion_Interlacing_Example.png",
+"file": "interlace.webp"
+}
+],
+"double8": [
+{
+"w": 960,
+"h": 761,
+"caption": "A Bell & Howell 8 mm home movie camera.",
+"date": "2007",
+"author": "Holger.Ellgaard 14:19, 17 October 2007 (UTC)",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bell_Howell_Filmo_2.jpg",
+"file": "double8.webp"
+}
+],
+"bahaid": [
+{
+"w": 960,
+"h": 717,
+"caption": "The tiny skull implant for a bone-anchored hearing aid.",
+"date": "2013",
+"author": "Josabeth",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Baha_implant_in_hand.jpg",
+"file": "bahaid.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
