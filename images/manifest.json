@@ -89645,6 +89645,643 @@
    "file": "psychoan.webp"
   }
  ],
+ "warelephant": [
+  {
+   "w": 960,
+   "h": 629,
+   "caption": "Hannibal's army takes its elephants across the Rhône, by Henri-Paul Motte.",
+   "date": "1878",
+   "author": "Henri-Paul Motte",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Hannibal_traverse_le_Rh%C3%B4ne_Henri_Motte_1878.jpg",
+   "file": "warelephant.webp"
+  }
+ ],
+ "camelc": [
+  {
+   "w": 960,
+   "h": 564,
+   "caption": "A camel train carries salt across Lake Assale in Ethiopia.",
+   "date": "2017",
+   "author": "LeFnake",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Salt_transport_by_a_camel_train_on_Lake_Assale_%28Karum%29_in_Ethiopia.jpg",
+   "file": "camelc.webp"
+  }
+ ],
+ "postalorder": [
+  {
+   "w": 960,
+   "h": 666,
+   "caption": "A money order from the Duchy of Brunswick, Germany.",
+   "date": "1867",
+   "author": "Braunschweig postal service",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:PostanwBaunschw1867.jpg",
+   "file": "postalorder.webp"
+  }
+ ],
+ "infomercial": [
+  {
+   "w": 960,
+   "h": 803,
+   "caption": "A studio photograph from the making of the first Vitamix programme.",
+   "date": "1949",
+   "author": "Cinécraft Productions",
+   "licence": "CC BY-SA 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Production_photo_-_1949_filmed_for_television_infomercial_-_Papa_Bernard%2C_Vita-Mix_Blender%2C_Natural_Foods_Institute.jpg",
+   "file": "infomercial.webp"
+  }
+ ],
+ "sleddog": [
+  {
+   "w": 960,
+   "h": 784,
+   "caption": "A sled dog in harness in Siberia, photographed by Waldemar Bogoras.",
+   "date": "1901",
+   "author": "Waldemar Bogoras",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Sled_dog_wearing_harness_Siberia_1901.jpg",
+   "file": "sleddog.webp"
+  }
+ ],
+ "sandwichb": [
+  {
+   "w": 960,
+   "h": 573,
+   "caption": "A man with a sandwich board in Bloomsbury, London.",
+   "date": "2012",
+   "author": "DncnH from Melton Mowbray, UK",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Job_Satisfaction_%287928136036%29.jpg",
+   "file": "sandwichb.webp"
+  }
+ ],
+ "shopwindow": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Shop windows in Copenhagen.",
+   "date": "2020",
+   "author": "Ramblersen2",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sv%C3%A6rtegade_3_-_shop_windows_02.jpg",
+   "file": "shopwindow.webp"
+  }
+ ],
+ "hautecouture": [
+  {
+   "w": 949,
+   "h": 1000,
+   "caption": "A Chanel haute couture jacket.",
+   "date": "1961",
+   "author": "Titit",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Chanel_Haute_Couture_jacket%2C_1961.jpg",
+   "file": "hautecouture.webp"
+  }
+ ],
+ "readytowear": [
+  {
+   "w": 960,
+   "h": 610,
+   "caption": "An advert for the Dewachter brothers' clothes shops.",
+   "date": "About 1886",
+   "author": "Dewachter Frères department stores (Life time: 1919)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Post_card_ad_Dewachter_Freres_clothing_stores_pre-1886.png",
+   "file": "readytowear.webp"
+  }
+ ],
+ "paparazzi": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A bronze statue of a paparazzo in Bratislava, Slovakia.",
+   "date": "2004",
+   "author": "photo by Benmil222",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bratislava_Bronze_Paparazzo.jpg",
+   "file": "paparazzi.webp"
+  }
+ ],
+ "selfport": [
+  {
+   "w": 875,
+   "h": 1000,
+   "caption": "Judith Leyster's self-portrait at the easel.",
+   "date": "About 1630",
+   "author": "Judith Leyster",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Judith_Leyster_-_Self-Portrait_-_Google_Art_Project.jpg",
+   "file": "selfport.webp"
+  }
+ ],
+ "landscapeq": [
+  {
+   "w": 960,
+   "h": 519,
+   "caption": "Wivenhoe Park, by John Constable.",
+   "date": "1816",
+   "author": "John Constable",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:John_Constable_-_Wivenhoe_Park%2C_Essex_-_Google_Art_Project.jpg",
+   "file": "landscapeq.webp"
+  }
+ ],
+ "cavalry": [
+  {
+   "w": 960,
+   "h": 820,
+   "caption": "The 4th Hussars charge at the Battle of Friedland, painted by Édouard Detaille.",
+   "date": "1891",
+   "author": "Édouard Detaille",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Edouard_Detaille_-_Vive_L%27Empereur_-_Google_Art_Project.jpg",
+   "file": "cavalry.webp"
+  }
+ ],
+ "oneway": [
+  {
+   "w": 749,
+   "h": 1000,
+   "caption": "A one-way sign on Madison Street in Chicago.",
+   "date": "2020",
+   "author": "John M Wolfson",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:One_Way_sign_Chicago.jpg",
+   "file": "oneway.webp"
+  }
+ ],
+ "breakdown": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A road patrol van of the Dutch Wegenwacht in Hengelo.",
+   "date": "2006",
+   "author": "Pudding4brains",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Wegenwacht_VW-busje_01.jpg",
+   "file": "breakdown.webp"
+  }
+ ],
+ "carpool": [
+  {
+   "w": 760,
+   "h": 1000,
+   "caption": "A wartime American poster that asks drivers to share their cars.",
+   "date": "1943",
+   "author": "Weimer Pursell",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Ride_with_hitler.jpg",
+   "file": "carpool.webp"
+  }
+ ],
+ "beachq": [
+  {
+   "w": 960,
+   "h": 712,
+   "caption": "The promenade at Blackpool, England.",
+   "date": "1890s",
+   "author": "Detroit Publishing Co., under license from Photoglob Zürich",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:The_promenade%2C_Blackpool%2C_Lancashire%2C_England%2C_ca._1898.jpg",
+   "file": "beachq.webp"
+  }
+ ],
+ "pierq": [
+  {
+   "w": 960,
+   "h": 704,
+   "caption": "The jetty at Margate, England.",
+   "date": "1890s",
+   "author": "Detroit Publishing Co., under license from Photoglob Zürich",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:The_jetty%2C_Margate%2C_Kent%2C_England%2C_ca._1897.jpg",
+   "file": "pierq.webp"
+  }
+ ],
+ "scoutq": [
+  {
+   "w": 811,
+   "h": 1000,
+   "caption": "The stone on Brownsea Island that marks the first Scout camp.",
+   "date": "1988",
+   "author": "Adrian Pingstone",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Scout_stone_Brownsea.jpg",
+   "file": "scoutq.webp"
+  }
+ ],
+ "hangarq": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A giant airship hangar in Tustin, California.",
+   "date": "2005",
+   "author": "Robert A. Estremo",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Tustin_Blimp_Hangar_No_2.jpg",
+   "file": "hangarq.webp"
+  }
+ ],
+ "lowcost": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A Ryanair plane lands at Prestwick, Scotland, as a Wizz Air plane waits.",
+   "date": "2012",
+   "author": "Mark Harkin",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryanair_Wizz_%287141688277%29.jpg",
+   "file": "lowcost.webp"
+  }
+ ],
+ "firstclass": [
+  {
+   "w": 960,
+   "h": 759,
+   "caption": "A business class seat on a Singapore Airlines Boeing 787.",
+   "date": "2018",
+   "author": "airbus777 from Washington, DC, USA",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:SIA_787-10_regional_business_%2827191924378%29.jpg",
+   "file": "firstclass.webp"
+  }
+ ],
+ "shiplaunch": [
+  {
+   "w": 960,
+   "h": 628,
+   "caption": "The launch of the warship Friedland at Antwerp in front of Napoleon, by Mattheus Ignatius van Bree.",
+   "date": "1810",
+   "author": "Mattheus Ignatius van Bree",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Van_Bree-Le_Friedland.jpg",
+   "file": "shiplaunch.webp"
+  }
+ ],
+ "crowsnest": [
+  {
+   "w": 668,
+   "h": 1000,
+   "caption": "A modern crow's nest on a tugboat.",
+   "date": "2009",
+   "author": "Paul from United Kingdom",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Crows_nest_on_a_tug_boat_-_Flickr_-_p_a_h.jpg",
+   "file": "crowsnest.webp"
+  }
+ ],
+ "lido": [
+  {
+   "w": 960,
+   "h": 745,
+   "caption": "Saltdean Lido, near Brighton, England.",
+   "date": "2007",
+   "author": "Simon Carey",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Saltdean_Lido_-_geograph.org.uk_-_634728.jpg",
+   "file": "lido.webp"
+  }
+ ],
+ "privateer": [
+  {
+   "w": 960,
+   "h": 599,
+   "caption": "The English privateer Boscawen fights a French fleet in 1745, by Charles Brooking.",
+   "date": "About 1750",
+   "author": "Charles Brooking",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Commodore_Walker%27s_Action-_the_Privateer_%27Boscawen%27_Engaging_a_Fleet_of_French_Ships%2C_23_May_1745_RMG_BHC0362.tiff",
+   "file": "privateer.webp"
+  }
+ ],
+ "piracyflag": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A Jolly Roger at the Åland Maritime Museum in Finland.",
+   "date": "2022",
+   "author": "LPfi",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%85lands_sj%C3%B6fartsmuseum_2022_Jolly_Roger.jpg",
+   "file": "piracyflag.webp"
+  }
+ ],
+ "convoyq": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "An Allied convoy in the Atlantic near Iceland.",
+   "date": "About 1942",
+   "author": "U.S. Navy",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Allied_convoy_underway_in_the_Atlantic_Ocean_near_Iceland%2C_circa_in_1942_%2880-G-72409%29.jpg",
+   "file": "convoyq.webp"
+  }
+ ],
+ "paratroop": [
+  {
+   "w": 960,
+   "h": 958,
+   "caption": "French paratroopers of the SAS in Tunisia.",
+   "date": "1943",
+   "author": "Currey (Sgt) No 2 Army Film & Photographic Unit",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:French_sas_north_africa_1943.jpg",
+   "file": "paratroop.webp"
+  }
+ ],
+ "camouflageq": [
+  {
+   "w": 960,
+   "h": 606,
+   "caption": "The Swedish warship Helsingborg, painted in a splinter pattern.",
+   "date": "2008",
+   "author": "Xiziz",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:K32_HMS_Helsingborg_Anchored-of-Gotska-Sandoen_cropped.jpg",
+   "file": "camouflageq.webp"
+  }
+ ],
+ "dogtag": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A pair of modern dog tags on a chain.",
+   "date": "2008",
+   "author": "Kguirnela",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Dogtags.jpg",
+   "file": "dogtag.webp"
+  }
+ ],
+ "uniformq": [
+  {
+   "w": 677,
+   "h": 1000,
+   "caption": "Military uniforms from 1670 to 1865, from the Encyclopaedia Britannica.",
+   "date": "1911",
+   "author": "René le Brun L'Hôpital",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Encyclopaedia-Britannica-1911-27-0611.jpg",
+   "file": "uniformq.webp"
+  }
+ ],
+ "saluteq": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A drum major of the United States Marine Band salutes in Washington.",
+   "date": "2012",
+   "author": "Cpl. Dengrier Baez",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:USMC-120608-M-RT059-031.jpg",
+   "file": "saluteq.webp"
+  }
+ ],
+ "drumcorps": [
+  {
+   "w": 738,
+   "h": 1000,
+   "caption": "An Australian army poster of the First World War, by Norman Lindsay.",
+   "date": "1914 to 1918",
+   "author": "Norman Lindsay",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Trumpetcallsa.jpg",
+   "file": "drumcorps.webp"
+  }
+ ],
+ "cointoss": [
+  {
+   "w": 960,
+   "h": 462,
+   "caption": "A Roman coin with the head of Pompey on one side and a ship on the other.",
+   "date": "44 to 43 BC",
+   "author": "CNG",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Pompey_by_Nasidius.jpg",
+   "file": "cointoss.webp"
+  }
+ ],
+ "whist": [
+  {
+   "w": 713,
+   "h": 1000,
+   "caption": "A leather marker for keeping the score at whist.",
+   "date": "1800s",
+   "author": "Charles Goodall",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Whist_marker.jpg",
+   "file": "whist.webp"
+  }
+ ],
+ "baccarat": [
+  {
+   "w": 826,
+   "h": 1000,
+   "caption": "A game of baccarat, by Albert Guillaume.",
+   "date": "1897",
+   "author": "Albert Guillaume",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Au_bac.jpg",
+   "file": "baccarat.webp"
+  }
+ ],
+ "crapsq": [
+  {
+   "w": 960,
+   "h": 632,
+   "caption": "A pair of casino dice used for craps.",
+   "date": "2006",
+   "author": "Roland Scheicher",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Craps.jpg",
+   "file": "crapsq.webp"
+  }
+ ],
+ "asciiart": [
+  {
+   "w": 735,
+   "h": 1000,
+   "caption": "A portrait of Dag Hammarskjöld printed by a newspaper's teleprinter in Sweden.",
+   "date": "1962",
+   "author": "Jonn Leffmann",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Dag_Hammarskj%C3%B6ld_-_ASCII_-_teleprinter_art_-1962.jpg",
+   "file": "asciiart.webp"
+  }
+ ],
+ "graffitiq": [
+  {
+   "w": 960,
+   "h": 655,
+   "caption": "A New York subway train covered in tags.",
+   "date": "1973",
+   "author": "Erik Calonius",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:NYC_R36_1_subway_car.png",
+   "file": "graffitiq.webp"
+  }
+ ],
+ "muralq": [
+  {
+   "w": 960,
+   "h": 267,
+   "caption": "A copy of the wall painting from an early Egyptian tomb at Hierakonpolis.",
+   "date": "About 3500 BC",
+   "author": "Francesco Raffaele",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:T%C3%BAmulo_100.JPG",
+   "file": "muralq.webp"
+  }
+ ],
+ "bookbind": [
+  {
+   "w": 680,
+   "h": 1000,
+   "caption": "A bookbinder at work.",
+   "date": "2006",
+   "author": "Jean-Pol GRANDMONT",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Relieur_JPG01.jpg",
+   "file": "bookbind.webp"
+  }
+ ],
+ "dustjacket": [
+  {
+   "w": 960,
+   "h": 984,
+   "caption": "A dust jacket partly unfolded from its book.",
+   "date": "2009",
+   "author": "Jeff Muscato",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Dust_jacket.jpg",
+   "file": "dustjacket.webp"
+  }
+ ],
+ "tableofc": [
+  {
+   "w": 730,
+   "h": 1000,
+   "caption": "The contents page of the physics journal that printed Einstein's paper on light.",
+   "date": "1905",
+   "author": "Nerd271",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Annalen_der_Physik_ToC_June_1905.jpg",
+   "file": "tableofc.webp"
+  }
+ ],
+ "italictype": [
+  {
+   "w": 578,
+   "h": 1000,
+   "caption": "A page of the Virgil printed by Aldus Manutius, the first book set in italic type.",
+   "date": "1501",
+   "author": "Aldus Manutius",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Page_from_the_edition_of_Virgil_printed_by_Aldus_Manutius_in_1501_%28BnF%2C_R%C3%A9serve_des_livres_rares%2C_RES_P-YC-1265%29.jpg",
+   "file": "italictype.webp"
+  }
+ ],
+ "serifq": [
+  {
+   "w": 960,
+   "h": 677,
+   "caption": "Two pages of De Aetna, printed by Aldus Manutius in Venice.",
+   "date": "1496",
+   "author": "Aldus Manutius, Pietro Bembo",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:De_Aetna_1495.jpg",
+   "file": "serifq.webp"
+  }
+ ],
+ "sansserif": [
+  {
+   "w": 960,
+   "h": 603,
+   "caption": "William Caslon IV's type without serifs.",
+   "date": "About 1816",
+   "author": "William Caslon IV",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Caslon_Two_Lines_English_Egyptian.jpg",
+   "file": "sansserif.webp"
+  }
+ ],
+ "blackletter": [
+  {
+   "w": 960,
+   "h": 647,
+   "caption": "A Bible written by hand in blackletter.",
+   "date": "1407",
+   "author": "Gerard Brils",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Calligraphy.malmesbury.bible.arp.jpg",
+   "file": "blackletter.webp"
+  }
+ ],
+ "morselamp": [
+  {
+   "w": 532,
+   "h": 1000,
+   "caption": "A chart of the flags of the International Code of Signals.",
+   "date": "2009",
+   "author": "J. Johnson",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Commercial_Code_flags.png",
+   "file": "morselamp.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,

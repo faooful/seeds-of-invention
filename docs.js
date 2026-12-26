@@ -51942,6 +51942,446 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"warelephant": [
+[
+"Wikidata record Q223694",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q223694",
+"Wikidata"
+]
+],
+"cavalry": [
+[
+"Wikidata record Q47315",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q47315",
+"Wikidata"
+]
+],
+"camelc": [
+[
+"Wikidata record Q4149527",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4149527",
+"Wikidata"
+]
+],
+"postalorder": [
+[
+"Wikidata record Q11776449",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11776449",
+"Wikidata"
+]
+],
+"tradingstamp": [
+[
+"Wikidata record Q2124881",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2124881",
+"Wikidata"
+]
+],
+"infomercial": [
+[
+"Wikidata record Q1662452",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1662452",
+"Wikidata"
+]
+],
+"physio": [
+[
+"Wikidata record Q186005",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q186005",
+"Wikidata"
+]
+],
+"sleddog": [
+[
+"Wikidata record Q28997",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q28997",
+"Wikidata"
+]
+],
+"jingle": [
+[
+"Wikidata record Q264922",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q264922",
+"Wikidata"
+]
+],
+"sandwichb": [
+[
+"Wikidata record Q690700",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q690700",
+"Wikidata"
+]
+],
+"shopwindow": [
+[
+"Wikidata record Q337553",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q337553",
+"Wikidata"
+]
+],
+"hautecouture": [
+[
+"Wikidata record Q216053",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q216053",
+"Wikidata"
+]
+],
+"readytowear": [
+[
+"Wikidata record Q2912428",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2912428",
+"Wikidata"
+]
+],
+"paparazzi": [
+[
+"Wikidata record Q156624",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q156624",
+"Wikidata"
+]
+],
+"selfport": [
+[
+"Wikidata record Q192110",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q192110",
+"Wikidata"
+]
+],
+"landscapeq": [
+[
+"Wikidata record Q191163",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q191163",
+"Wikidata"
+]
+],
+"oneway": [
+[
+"Wikidata record Q786886",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q786886",
+"Wikidata"
+]
+],
+"breakdown": [
+[
+"Wikidata record Q337810",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q337810",
+"Wikidata"
+]
+],
+"carpool": [
+[
+"Wikidata record Q749649",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q749649",
+"Wikidata"
+]
+],
+"backpackq": [
+[
+"Wikidata record Q492202",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q492202",
+"Wikidata"
+]
+],
+"beachq": [
+[
+"Wikidata record Q1021711",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1021711",
+"Wikidata"
+]
+],
+"pierq": [
+[
+"Wikidata record Q863454",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q863454",
+"Wikidata"
+]
+],
+"scoutq": [
+[
+"Wikidata record Q872181",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q872181",
+"Wikidata"
+]
+],
+"hangarq": [
+[
+"Wikidata record Q192375",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q192375",
+"Wikidata"
+]
+],
+"lowcost": [
+[
+"Wikidata record Q190915",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q190915",
+"Wikidata"
+]
+],
+"firstclass": [
+[
+"Wikidata record Q1340505",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1340505",
+"Wikidata"
+]
+],
+"shiplaunch": [
+[
+"Wikidata record Q596643",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q596643",
+"Wikidata"
+]
+],
+"crowsnest": [
+[
+"Wikidata record Q529688",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q529688",
+"Wikidata"
+]
+],
+"lido": [
+[
+"Wikidata record Q1757063",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1757063",
+"Wikidata"
+]
+],
+"privateer": [
+[
+"Wikidata record Q201559",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q201559",
+"Wikidata"
+]
+],
+"piracyflag": [
+[
+"Wikidata record Q182773",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q182773",
+"Wikidata"
+]
+],
+"convoyq": [
+[
+"Wikidata record Q370330",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q370330",
+"Wikidata"
+]
+],
+"paratroop": [
+[
+"Wikidata record Q749387",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q749387",
+"Wikidata"
+]
+],
+"camouflageq": [
+[
+"Wikidata record Q196086",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q196086",
+"Wikidata"
+]
+],
+"dogtag": [
+[
+"Wikidata record Q590167",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q590167",
+"Wikidata"
+]
+],
+"uniformq": [
+[
+"Wikidata record Q1196123",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1196123",
+"Wikidata"
+]
+],
+"saluteq": [
+[
+"Wikidata record Q858893",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q858893",
+"Wikidata"
+]
+],
+"drumcorps": [
+[
+"Wikidata record Q1547148",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1547148",
+"Wikidata"
+]
+],
+"cointoss": [
+[
+"Wikidata record Q825367",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q825367",
+"Wikidata"
+]
+],
+"whist": [
+[
+"Wikidata record Q767979",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q767979",
+"Wikidata"
+]
+],
+"baccarat": [
+[
+"Wikidata record Q739895",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q739895",
+"Wikidata"
+]
+],
+"crapsq": [
+[
+"Wikidata record Q869499",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q869499",
+"Wikidata"
+]
+],
+"crypticc": [
+[
+"Wikidata record Q934140",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q934140",
+"Wikidata"
+]
+],
+"anagram": [
+[
+"Wikidata record Q122981",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q122981",
+"Wikidata"
+]
+],
+"asciiart": [
+[
+"Wikidata record Q193097",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q193097",
+"Wikidata"
+]
+],
+"graffitiq": [
+[
+"Wikidata record Q17514",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q17514",
+"Wikidata"
+]
+],
+"muralq": [
+[
+"Wikidata record Q219423",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q219423",
+"Wikidata"
+]
+],
+"bookbind": [
+[
+"Wikidata record Q240471",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q240471",
+"Wikidata"
+]
+],
+"dustjacket": [
+[
+"Wikidata record Q1434845",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1434845",
+"Wikidata"
+]
+],
+"tableofc": [
+[
+"Wikidata record Q1456936",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1456936",
+"Wikidata"
+]
+],
+"italictype": [
+[
+"Wikidata record Q344098",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q344098",
+"Wikidata"
+]
+],
+"serifq": [
+[
+"Wikidata record Q243449",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q243449",
+"Wikidata"
+]
+],
+"sansserif": [
+[
+"Wikidata record Q864011",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q864011",
+"Wikidata"
+]
+],
+"blackletter": [
+[
+"Wikidata record Q213686",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q213686",
+"Wikidata"
+]
+],
+"morselamp": [
+[
+"Wikidata record Q327721",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q327721",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
