@@ -42120,6 +42120,166 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"sicklep": [
+[
+"Wikidata record Q42233",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q42233",
+"Wikidata"
+]
+],
+"scythe": [
+[
+"Wikidata record Q130912",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q130912",
+"Wikidata"
+]
+],
+"adze": [
+[
+"Wikidata record Q2517447",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2517447",
+"Wikidata"
+]
+],
+"krispykreme": [
+[
+"Wikidata record Q1192805",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1192805",
+"Wikidata"
+]
+],
+"heatpump": [
+[
+"Wikidata record Q131313",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q131313",
+"Wikidata"
+]
+],
+"neckbrace": [
+[
+"Wikidata record Q1056508",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1056508",
+"Wikidata"
+]
+],
+"inductioncooking": [
+[
+"Wikidata record Q751960",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q751960",
+"Wikidata"
+]
+],
+"dentalimplant": [
+[
+"Wikidata record Q143680",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q143680",
+"Wikidata"
+]
+],
+"blowtorch": [
+[
+"Wikidata record Q1445068",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1445068",
+"Wikidata"
+]
+],
+"bouncycastle": [
+[
+"Wikidata record Q1652438",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1652438",
+"Wikidata"
+]
+],
+"codeine": [
+[
+"Wikidata record Q174723",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q174723",
+"Wikidata"
+]
+],
+"hammereddulcimer": [
+[
+"Wikidata record Q1588017",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1588017",
+"Wikidata"
+]
+],
+"fleecejacket": [
+[
+"Wikidata record Q1143415",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1143415",
+"Wikidata"
+]
+],
+"sportsbra": [
+[
+"Wikidata record Q1894809",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1894809",
+"Wikidata"
+]
+],
+"leatherjacket": [
+[
+"Wikidata record Q1619986",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1619986",
+"Wikidata"
+]
+],
+"cowboyhat": [
+[
+"Wikidata record Q1138175",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1138175",
+"Wikidata"
+]
+],
+"luge": [
+[
+"Wikidata record Q273285",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q273285",
+"Wikidata"
+]
+],
+"trangia": [
+[
+"Wikidata record Q1452647",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1452647",
+"Wikidata"
+]
+],
+"belaydevice": [
+[
+"Wikidata record Q637982",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q637982",
+"Wikidata"
+]
+],
+"bungeecord": [
+[
+"Wikidata record Q4413188",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4413188",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

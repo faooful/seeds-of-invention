@@ -67250,6 +67250,574 @@ window.PHOTOS={
 "file": "fluoxetine-2.webp"
 }
 ],
+"sicklep": [
+{
+"w": 960,
+"h": 596,
+"caption": "A steel sickle from Nepal.",
+"date": "2010",
+"author": "Krish Dulal",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hasiya_krish.jpg",
+"file": "sicklep.webp"
+},
+{
+"w": 960,
+"h": 292,
+"caption": "A flint sickle from about 7000 BC, in the Israel Museum.",
+"date": "2018",
+"author": "Gary Todd",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:The_Oldest_Sickle%2C_Flint_%26_Resin%2C_Tahunian_Culture%2C_c._7000_BC.jpg",
+"file": "sicklep-2.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A Stone Age sickle with flint teeth, in the Museum Quintana.",
+"date": "2009",
+"author": "Wolfgang Sauber",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Museum_Quintana_-_Neolithische_Sichel.jpg",
+"file": "sicklep-3.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A Sumerian sickle of baked clay, about 3000 BC.",
+"date": "",
+"author": "Ancheta Wis",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:ClaySumerianSickle.jpg",
+"file": "sicklep-4.webp"
+}
+],
+"scythe": [
+{
+"w": 851,
+"h": 1000,
+"caption": "Sharpening a scythe during the rye harvest in Germany.",
+"date": "1945",
+"author": "Abraham Pisarek",
+"licence": "CC BY-SA 3.0 de",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+"page": "https://commons.wikimedia.org/wiki/File:Fotothek_df_pk_0000130_014.jpg",
+"file": "scythe.webp"
+},
+{
+"w": 960,
+"h": 437,
+"caption": "A modern European scythe.",
+"date": "2009",
+"author": "user Kku",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Scythe.jpg",
+"file": "scythe-2.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A sharpening stone kept wet in a holder on the belt.",
+"date": "2014",
+"author": "Ex nihil",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Honing_stone_in_sheath.jpg",
+"file": "scythe-3.webp"
+}
+],
+"adze": [
+{
+"w": 960,
+"h": 720,
+"caption": "Two stone adzes and a spare blade from New Guinea.",
+"date": "2012",
+"author": "User:Bullenwächter",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Adzes_from_New_Guinea.jpg",
+"file": "adze.webp"
+},
+{
+"w": 960,
+"h": 631,
+"caption": "Shaping a canoe paddle with an adze, Tobi island, Palau.",
+"date": "1980",
+"author": "Dr. James P. McVey, NOAA Sea Grant Program",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Making_paddle_with_adze%2C_Tobi%2C_Western_Caroline_Islands%2C_Micronesia.jpg",
+"file": "adze-2.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Egyptian boat builders at work, about 664 to 634 BC.",
+"date": "2009",
+"author": "trish (Wikipedia Loves Art participant)",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:WLA_brooklynmuseum_Boat_Building_Scene_2.jpg",
+"file": "adze-3.webp"
+},
+{
+"w": 960,
+"h": 532,
+"caption": "Drawing of a Japanese adze.",
+"date": "1904",
+"author": "Robert Clegg",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:19th_century_knowledge_carpentry_and_woodworking_japanese_adze.jpg",
+"file": "adze-4.webp"
+}
+],
+"krispykreme": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Krispy Kreme shop in Concord, North Carolina.",
+"date": "2026",
+"author": "Harrison Keely",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:A_Krispy_Kreme_Doughnuts_shop_in_Concord%2C_North_Carolina_04.jpg",
+"file": "krispykreme.webp"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "The plaque where the first shop stood, in Winston-Salem.",
+"date": "2019",
+"author": "Megsig27",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Krispy_Kreme_Plaque%2C_Winston-Salem.jpg",
+"file": "krispykreme-2.webp"
+},
+{
+"w": 960,
+"h": 382,
+"caption": "An old Krispy Kreme delivery van.",
+"date": "2001",
+"author": "Bob Palin",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Krispyvan.jpg",
+"file": "krispykreme-3.webp"
+}
+],
+"heatpump": [
+{
+"w": 960,
+"h": 960,
+"caption": "A modern heat pump on a balcony.",
+"date": "2023",
+"author": "Wikideas1",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Heat_pump_on_balcony.jpg",
+"file": "heatpump.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Pipes for a heat pump being sunk in a pond.",
+"date": "2006",
+"author": "Mark Johnson ( Marktj at English Wikipedia )",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Pond_Loop_Being_Sunk.jpg",
+"file": "heatpump-2.webp"
+}
+],
+"neckbrace": [
+{
+"w": 960,
+"h": 967,
+"caption": "A modern stiff neck brace.",
+"date": "",
+"author": "James Heilman, MD",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Lateral_Collar.JPG",
+"file": "neckbrace.webp"
+},
+{
+"w": 960,
+"h": 641,
+"caption": "Fitting a neck brace during a training exercise.",
+"date": "2018",
+"author": "Senior Airman Janiqua P. Robinson",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Military_neck_trauma_simulation.jpg",
+"file": "neckbrace-2.webp"
+}
+],
+"inductioncooking": [
+{
+"w": 704,
+"h": 1000,
+"caption": "A drawing of an early induction hob.",
+"date": "1909",
+"author": "Andy Dingley (scanner)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Early_induction_hob_cooker_%28Rankin_Kennedy%2C_Electrical_Installations%2C_Vol_II%2C_1909%29.jpg",
+"file": "inductioncooking.webp"
+},
+{
+"w": 960,
+"h": 872,
+"caption": "The copper coil inside an induction cooker.",
+"date": "2008",
+"author": "Wdwd",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Induktionskochfeld_Spule.jpg",
+"file": "inductioncooking-2.webp"
+},
+{
+"w": 960,
+"h": 740,
+"caption": "The Cool Top 2 induction cooktop.",
+"date": "1972",
+"author": "Bill Moreland & Terry Malarkey",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cool_Top_2_induction_cooktop_1972.jpg",
+"file": "inductioncooking-3.webp"
+}
+],
+"dentalimplant": [
+{
+"w": 567,
+"h": 1000,
+"caption": "A titanium implant with a crown attached.",
+"date": "2013",
+"author": "Coronation Dental Specialty Group",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Single_crown_implant.jpg",
+"file": "dentalimplant.webp"
+},
+{
+"w": 768,
+"h": 1000,
+"caption": "An implant beside the tip of a pen.",
+"date": "2013",
+"author": "Coronation Dental Specialty Group [1]",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Relative_size_of_implant.jpg",
+"file": "dentalimplant-2.webp"
+},
+{
+"w": 960,
+"h": 644,
+"caption": "Three short implants with fins.",
+"date": "2014",
+"author": "Jlayerbear",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Three_Bicon_plateau_root_form_%28finned%29_implants.tif",
+"file": "dentalimplant-3.webp"
+}
+],
+"blowtorch": [
+{
+"w": 705,
+"h": 1000,
+"caption": "A brass blowtorch that burns kerosene.",
+"date": "2009",
+"author": "Eugbug",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Kerosene_Blow_Torch.jpg",
+"file": "blowtorch.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A modern gas blowtorch.",
+"date": "2008",
+"author": "Anthony Appleyard",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Aa_butaneblowlamp.jpg",
+"file": "blowtorch-2.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A modern blowtorch with its gas cartridge.",
+"date": "2011",
+"author": "Dmitry G",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Soudogaz_X2000.JPG",
+"file": "blowtorch-3.webp"
+}
+],
+"codeine": [
+{
+"w": 960,
+"h": 645,
+"caption": "A model of the codeine molecule.",
+"date": "2015",
+"author": "Jynto ( more from this user )",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Codeine_molecule_ball.png",
+"file": "codeine.webp"
+},
+{
+"w": 960,
+"h": 685,
+"caption": "A cough syrup with codeine in it.",
+"date": "2010",
+"author": "Stickpen",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Coughsyrup-promethcode.jpg",
+"file": "codeine-2.webp"
+}
+],
+"hammereddulcimer": [
+{
+"w": 960,
+"h": 720,
+"caption": "Playing a hammered dulcimer in Portland, Oregon.",
+"date": "2005",
+"author": "Dvortygirl",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Hammered_dulcimer.JPG",
+"file": "hammereddulcimer.webp"
+},
+{
+"w": 814,
+"h": 1000,
+"caption": "An angel playing the dulcimer, painted by Bartolomeo della Gatta.",
+"date": "1473",
+"author": "Bartolomeo della Gatta",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Hammer_Dulcimer_in_painting_by_Bartolomeo_della_Gatta%2C_circa1473.jpg",
+"file": "hammereddulcimer-2.webp"
+},
+{
+"w": 960,
+"h": 639,
+"caption": "A German hammered dulcimer.",
+"date": "2012",
+"author": "photozou: 白石准",
+"licence": "CC BY-SA 2.1 jp",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.1/jp/",
+"page": "https://commons.wikimedia.org/wiki/File:Hackbrett_%28photozou_168404790%29.jpg",
+"file": "hammereddulcimer-3.webp"
+}
+],
+"fleecejacket": [
+{
+"w": 960,
+"h": 960,
+"caption": "Rolls of fleece cloth.",
+"date": "2013",
+"author": "iPowahFX Studio",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Antron_Fleece.jpg",
+"file": "fleecejacket.webp"
+}
+],
+"sportsbra": [
+{
+"w": 960,
+"h": 528,
+"caption": "An early Jogbra with its package.",
+"date": "2017",
+"author": "Mary Mark Ockerbloom",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Jogbra_np193950z_7d278t288_dl_full_size.jpg",
+"file": "sportsbra.webp"
+}
+],
+"leatherjacket": [
+{
+"w": 960,
+"h": 425,
+"caption": "A later motorcycle jacket, front, back and lining.",
+"date": "2013",
+"author": "A7N8X",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Giubbotto_Chiodo.jpg",
+"file": "leatherjacket.webp"
+}
+],
+"cowboyhat": [
+{
+"w": 960,
+"h": 672,
+"caption": "A felt cowboy hat.",
+"date": "2007",
+"author": "Ealdgyth",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Felthat.jpg",
+"file": "cowboyhat.webp"
+},
+{
+"w": 960,
+"h": 635,
+"caption": "A Boss of the Plains hat from the 1800s.",
+"date": "2009",
+"author": "-oo0(GoldTrader)0oo-",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1800s_Boss_of_the_plains_5.jpg",
+"file": "cowboyhat-2.webp"
+},
+{
+"w": 960,
+"h": 752,
+"caption": "A Stetson from the 1920s.",
+"date": "2009",
+"author": "-oo0(GoldTrader)0oo-",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Stetson_cowboy_hat_1920s_renovated.jpg",
+"file": "cowboyhat-3.webp"
+},
+{
+"w": 699,
+"h": 1000,
+"caption": "Two cowboys near Benjamin, Texas.",
+"date": "",
+"author": "Pschemp",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Texascowboys_%28cropped%29.jpg",
+"file": "cowboyhat-4.webp"
+}
+],
+"belaydevice": [
+{
+"w": 960,
+"h": 736,
+"caption": "A Sticht plate.",
+"date": "2008",
+"author": "Carivaldi",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sticht_plate.jpg",
+"file": "belaydevice.webp"
+},
+{
+"w": 960,
+"h": 427,
+"caption": "Three newer rope brakes made by Petzl.",
+"date": "2020",
+"author": "Climber.Ben.Johnson",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Petzl_Belay_Devices.jpg",
+"file": "belaydevice-2.webp"
+}
+],
+"bouncycastle": [
+{
+"w": 960,
+"h": 720,
+"caption": "A later inflatable slide shaped like a wave.",
+"date": "2007",
+"author": "The original uploader was J.smith at English Wikipedia .",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Catch-A-Wave.JPG",
+"file": "bouncycastle.webp"
+}
+],
+"bungeecord": [
+{
+"w": 960,
+"h": 481,
+"caption": "Small bungee cords with hooks.",
+"date": "2006",
+"author": "The original uploader was Jmb at English Wikipedia .",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Bungee_Cord_PICT6882a.jpg",
+"file": "bungeecord.webp"
+}
+],
+"luge": [
+{
+"w": 960,
+"h": 638,
+"caption": "A pair of American riders at the 2014 Winter Olympics.",
+"date": "2014",
+"author": "The U.S. Army",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mortensen_and_Griffall.jpg",
+"file": "luge.webp"
+},
+{
+"w": 960,
+"h": 563,
+"caption": "A modern luge sled.",
+"date": "2009",
+"author": "Mmartling",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Luge_sled.jpg",
+"file": "luge-2.webp"
+},
+{
+"w": 960,
+"h": 608,
+"caption": "Two curves of the Olympic track near Park City, Utah.",
+"date": "2010",
+"author": "Mmartling",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Utah_Olympic_track.jpg",
+"file": "luge-3.webp"
+}
+],
+"trangia": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A Trangia 27 stove unpacked, with its pots and burner.",
+"date": "2019",
+"author": "Ashley Pomeroy",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Trangia_7641.jpg",
+"file": "trangia.webp"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "Cooking on a Trangia-type stove.",
+"date": "2004",
+"author": "Axelv",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Trangia_cooking.jpg",
+"file": "trangia-2.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
