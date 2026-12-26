@@ -43072,6 +43072,198 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"dogsled": [
+[
+"Wikidata record Q1339732",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1339732",
+"Wikidata"
+]
+],
+"cog": [
+[
+"Wikidata record Q164057",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q164057",
+"Wikidata"
+]
+],
+"galleon": [
+[
+"Wikidata record Q181469",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q181469",
+"Wikidata"
+]
+],
+"schooner": [
+[
+"Wikidata record Q204577",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q204577",
+"Wikidata"
+]
+],
+"conestoga": [
+[
+"Wikidata record Q2060586",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2060586",
+"Wikidata"
+]
+],
+"pedicab": [
+[
+"Wikidata record Q1362895",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1362895",
+"Wikidata"
+]
+],
+"coasterbrake": [
+[
+"Wikidata record Q1147317",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1147317",
+"Wikidata"
+]
+],
+"arrestinggear": [
+[
+"Wikidata record Q1364312",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1364312",
+"Wikidata"
+]
+],
+"slat": [
+[
+"Wikidata record Q2534008",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2534008",
+"Wikidata"
+]
+],
+"stabilizerfin": [
+[
+"Wikidata record Q979701",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q979701",
+"Wikidata"
+]
+],
+"railbus": [
+[
+"Wikidata record Q3707399",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3707399",
+"Wikidata"
+]
+],
+"deicing": [
+[
+"Wikidata record Q4781538",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4781538",
+"Wikidata"
+]
+],
+"minibike": [
+[
+"Wikidata record Q1610966",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1610966",
+"Wikidata"
+]
+],
+"dunebuggy": [
+[
+"Wikidata record Q936066",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q936066",
+"Wikidata"
+]
+],
+"skijump": [
+[
+"Wikidata record Q27960872",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q27960872",
+"Wikidata"
+]
+],
+"balancebike": [
+[
+"Wikidata record Q1189497",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1189497",
+"Wikidata"
+]
+],
+"cider": [
+[
+"Wikidata record Q167296",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q167296",
+"Wikidata"
+]
+],
+"liqueur": [
+[
+"Wikidata record Q178780",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q178780",
+"Wikidata"
+]
+],
+"sherry": [
+[
+"Wikidata record Q16398",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q16398",
+"Wikidata"
+]
+],
+"port": [
+[
+"Wikidata record Q191034",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q191034",
+"Wikidata"
+]
+],
+"tequila": [
+[
+"Wikidata record Q122195",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q122195",
+"Wikidata"
+]
+],
+"absinthe": [
+[
+"Wikidata record Q170210",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q170210",
+"Wikidata"
+]
+],
+"licorice": [
+[
+"Wikidata record Q138811",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q138811",
+"Wikidata"
+]
+],
+"fudge": [
+[
+"Wikidata record Q379138",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q379138",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

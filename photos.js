@@ -69950,6 +69950,659 @@ window.PHOTOS={
 "file": "grahamcracker.webp"
 }
 ],
+"dogsled": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A Siberian dog sled called a narta.",
+"date": "2024",
+"author": "Книжная пыль",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:%D0%A7%D1%83%D0%BA%D0%BE%D1%82%D1%81%D0%BA%D0%B0%D1%8F_%D0%B8%D0%BB%D0%B8_%D0%BA%D0%BE%D0%BB%D1%8B%D0%BC%D1%81%D0%BA%D0%B0%D1%8F_%D0%BD%D0%B0%D1%80%D1%82%D0%B0.jpg",
+"file": "dogsled.webp"
+},
+{
+"w": 960,
+"h": 540,
+"caption": "A dog sled with a kayak on top in Kulusuk, Greenland.",
+"date": "2010",
+"author": "Algkalv",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Kulusuk-sled-and-kayak.jpg",
+"file": "dogsled-2.webp"
+}
+],
+"cog": [
+{
+"w": 946,
+"h": 1000,
+"caption": "A modern copy of the Bremen cog under sail in Kiel, Germany.",
+"date": "2007",
+"author": "VollwertBIT",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Ubena_von_Bremen_Kiel2007_1_%28cropped%29.jpg",
+"file": "cog.webp"
+},
+{
+"w": 960,
+"h": 643,
+"caption": "The real Bremen cog, built in about 1380, in its museum in Bremerhaven.",
+"date": "2002",
+"author": "Uwe H. Friese",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hansekogge_Bremerhaven_uf.jpg",
+"file": "cog-2.webp"
+}
+],
+"galleon": [
+{
+"w": 960,
+"h": 332,
+"caption": "Dutch and Spanish warships in battle, painted by Cornelis Verbeeck.",
+"date": "about 1620",
+"author": "Cornelis Verbeeck",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Cornelis_Verbeeck%2C_A_Naval_Encounter_between_Dutch_and_Spanish_Warships%2C_156252_original.jpg",
+"file": "galleon.webp"
+},
+{
+"w": 960,
+"h": 813,
+"caption": "A model of an English galleon.",
+"date": "2002",
+"author": "Tvbanfield at en.wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:English_Galleon_Model.jpg",
+"file": "galleon-2.webp"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "A modern copy of a Spanish galleon, visiting Quebec City.",
+"date": "2016",
+"author": "Cephas",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Gale%C3%B3n_Andaluc%C3%ADa_Quebec_City_02.jpg",
+"file": "galleon-3.webp"
+}
+],
+"schooner": [
+{
+"w": 960,
+"h": 918,
+"caption": "The American schooner Lewis R. French.",
+"date": "",
+"author": "Raphodon",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Lewis_R._French_NHL.jpg",
+"file": "schooner.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The Dutch schooner Oosterschelde off Kiel, Germany.",
+"date": "2005",
+"author": "VollwertBIT",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Oosterschelde_Kieler_Foerde.jpg",
+"file": "schooner-2.webp"
+},
+{
+"w": 960,
+"h": 674,
+"caption": "The Margaret Todd, a modern schooner with four masts, in Maine.",
+"date": "2009",
+"author": "Brian Snelson from Hockley, Essex, England",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Margaret_Todd_under_sail_%284005478541%29.jpg",
+"file": "schooner-3.webp"
+}
+],
+"conestoga": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Conestoga wagon in the National Museum of American History.",
+"date": "2013",
+"author": "Daderot",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Conestoga_Wagon%2C_about_1840-1850_-_National_Museum_of_American_History_-_DSC06103.JPG",
+"file": "conestoga.webp"
+},
+{
+"w": 960,
+"h": 697,
+"caption": "A Conestoga wagon and its team of horses in an old photograph.",
+"date": "",
+"author": "Ware Bros. Co.",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:A_historic_conestoga_wagon_LCCN2012645747.jpg",
+"file": "conestoga-2.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Bells for a Conestoga team, painted by Samuel W. Ford.",
+"date": "about 1938",
+"author": "Samuel W. Ford",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Samuel_W._Ford%2C_Conestoga_Wagon_Bells%2C_1935-1942%2C_NGA_20867.jpg",
+"file": "conestoga-3.webp"
+}
+],
+"pedicab": [
+{
+"w": 960,
+"h": 588,
+"caption": "Becaks, the cycle rickshaws of Solo, Indonesia.",
+"date": "2018",
+"author": "Paco Pater",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Warna-warni_Becak_di_Kota_Solo.jpg",
+"file": "pedicab.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Cycle rickshaws on a street in Dhaka.",
+"date": "2007",
+"author": "Tony Cassidy",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Rickshaws_Dhaka.jpg",
+"file": "pedicab-2.webp"
+}
+],
+"coasterbrake": [
+{
+"w": 960,
+"h": 829,
+"caption": "What came before: a brake on an 1898 Columbia bicycle that pressed on the front tyre.",
+"date": "2013",
+"author": "AndrewDressel",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bicycle_spoon_brake_on_1898_Columbia_Model_51_Ladies_Chainless.png",
+"file": "coasterbrake.webp"
+}
+],
+"arrestinggear": [
+{
+"w": 960,
+"h": 716,
+"caption": "A Fairey III-F lands on HMS Furious in the early 1930s, with the wires stretched over the deck.",
+"date": "early 1930s",
+"author": "U.S. Naval Historical Center",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:HMS_Furious-19.jpg",
+"file": "arrestinggear.webp"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "A jet's front wheel running over a cable on a carrier deck.",
+"date": "2009",
+"author": "e2a2j",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Aircraft_Carrier_3-wire.jpg",
+"file": "arrestinggear-2.webp"
+},
+{
+"w": 702,
+"h": 1000,
+"caption": "US Marines setting up arresting gear for a runway on land.",
+"date": "1996",
+"author": "Camera Operator: TSGT ROBERT JACKSON, USAF",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Marines_working_on_aircraft_arresting_gear.jpg",
+"file": "arrestinggear-3.webp"
+}
+],
+"slat": [
+{
+"w": 742,
+"h": 1000,
+"caption": "The slats and flaps of an Airbus A310, fully out.",
+"date": "2003",
+"author": "Adrian Pingstone",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Wing.slat.600pix.jpg",
+"file": "slat.webp"
+},
+{
+"w": 960,
+"h": 667,
+"caption": "A slat on the wing of a German Messerschmitt fighter in 1940.",
+"date": "1940",
+"author": "Höss",
+"licence": "CC BY-SA 3.0 de",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+"page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1980-005-05%2C_Fl%C3%BCgel_einer_Messerschmitt_Me_109.jpg",
+"file": "slat-2.webp"
+},
+{
+"w": 960,
+"h": 721,
+"caption": "A Fieseler Storch in a Spanish museum. Its slats run the whole length of the wing.",
+"date": "2006",
+"author": "The original uploader was Diego Dabrio at English Wikipedia .",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Argus_As_10_C_%26_Storch.jpg",
+"file": "slat-3.webp"
+}
+],
+"stabilizerfin": [
+{
+"w": 754,
+"h": 1000,
+"caption": "How the fins fold in for harbour and tilt in rough seas.",
+"date": "2023",
+"author": "Lämpel",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Flossenstabilisatoren_schematisch_en.png",
+"file": "stabilizerfin.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A stabiliser fin sticking out from the side of a hull.",
+"date": "2006",
+"author": "Templar52",
+"licence": "Free to use with credit",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Stabilizer1.JPG",
+"file": "stabilizerfin-2.webp"
+}
+],
+"railbus": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Swedish railbus on a museum railway near Uppsala.",
+"date": "2008",
+"author": "Nils Öberg",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:ULJ_Railbus_SJ_YBo5p_809.JPG",
+"file": "railbus.webp"
+},
+{
+"w": 960,
+"h": 652,
+"caption": "A railbus with a trailer at Visby station in Sweden, 1960.",
+"date": "1960",
+"author": "Olof Sjöholm",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:R%C3%A4lsbusst%C3%A5g_vid_Visby_station_1960.jpg",
+"file": "railbus-2.webp"
+},
+{
+"w": 960,
+"h": 609,
+"caption": "A German railbus on the Kasbach valley line.",
+"date": "2007",
+"author": "Thomas Wolf ( Der Wolf im Wald ) If you enjoy my work, and would like to see more, please visit my profile on Facebook .",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Baureihe_798_752-2.jpg",
+"file": "railbus-3.webp"
+}
+],
+"deicing": [
+{
+"w": 748,
+"h": 1000,
+"caption": "A drawing of the boot flat, and puffed up to crack the ice.",
+"date": "2016",
+"author": "Federal Aviation Administration",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Deicing_boots_on_the_leading_edge_of_the_wing.png",
+"file": "deicing.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A de-icing boot, in black, on the wing of an airliner.",
+"date": "2009",
+"author": "Littlematt",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Horizon_Air_Q400_deicing_boot.JPG",
+"file": "deicing-2.webp"
+}
+],
+"minibike": [
+{
+"w": 867,
+"h": 1000,
+"caption": "A 1961 Honda Monkey, a Japanese minibike, in Honda's museum.",
+"date": "2010",
+"author": "baku13",
+"licence": "CC BY-SA 2.1 jp",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.1/jp/",
+"page": "https://commons.wikimedia.org/wiki/File:Honda_Monkey_Z100_1961_in_Honda_Collection_Hall.jpg",
+"file": "minibike.webp"
+}
+],
+"dunebuggy": [
+{
+"w": 960,
+"h": 591,
+"caption": "Bruce Meyers driving the first Meyers Manx in 2007.",
+"date": "2007",
+"author": "The original uploader was Astrogeek at English Wikipedia .",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1stMeyersManxWithBruceMeyers.jpg",
+"file": "dunebuggy.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A Greek beach buggy from the 1980s.",
+"date": "",
+"author": "Cv05648",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Greekbuggy2.JPG",
+"file": "dunebuggy-2.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A sandrail, a buggy built from the ground up on a frame of tubes.",
+"date": "2010",
+"author": "Magnus1313",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sandrail.jpg",
+"file": "dunebuggy-3.webp"
+}
+],
+"skijump": [
+{
+"w": 960,
+"h": 640,
+"caption": "An F-35B jet leaving the ramp of HMS Queen Elizabeth.",
+"date": "2020",
+"author": "LPhot Luke",
+"licence": "OGL v1.0",
+"licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+"page": "https://commons.wikimedia.org/wiki/File:Carrier_Sea_Training_MOD_45166691.jpg",
+"file": "skijump.webp"
+},
+{
+"w": 960,
+"h": 727,
+"caption": "A Barracuda bomber taking off over the temporary ramp on HMS Furious.",
+"date": "1944",
+"author": "Mason, H A (Lt), Royal Navy official photographer",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:830_Squadron_Barracuda_taking_off_from_HMS_Furious_at_the_start_of_Operation_Mascot.jpg",
+"file": "skijump-2.webp"
+},
+{
+"w": 960,
+"h": 561,
+"caption": "An Indian Tejas jet taking off from a practice ramp on land.",
+"date": "2019",
+"author": "Ministry of Defence",
+"licence": "GODL-India",
+"licence_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+"page": "https://commons.wikimedia.org/wiki/File:LCA_Tejas_Naval_Prototype-2_launched_off_ski_jump.jpg",
+"file": "skijump-3.webp"
+}
+],
+"balancebike": [
+{
+"w": 960,
+"h": 720,
+"caption": "A draisine from about 1820, the first kind of balance bike.",
+"date": "2008",
+"author": "Gun Powder Ma",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Draisine_or_Laufmaschine%2C_around_1820._Archetype_of_the_Bicycle._Pic_01.jpg",
+"file": "balancebike.webp"
+}
+],
+"cider": [
+{
+"w": 960,
+"h": 960,
+"caption": "American hard cider in a jar.",
+"date": "",
+"author": "ChuckDabs",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Midwest_hard_cider.jpg",
+"file": "cider.webp"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "Old cider jugs from Somerset, England.",
+"date": "2008",
+"author": "IDS.photos from Tiverton, UK",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Somerset_Cider_Jugs_%282518375463%29.jpg",
+"file": "cider-2.webp"
+}
+],
+"liqueur": [
+{
+"w": 544,
+"h": 1000,
+"caption": "A bottle of Bénédictine, a French herbal liqueur.",
+"date": "2008",
+"author": "Хрюша",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Benedictine_01_08.jpg",
+"file": "liqueur.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A strawberry liqueur from Belgium.",
+"date": "2012",
+"author": "Marianne Casamance",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:W%C3%A9pion_-_liqueur_de_fraise.jpg",
+"file": "liqueur-2.webp"
+}
+],
+"sherry": [
+{
+"w": 960,
+"h": 718,
+"caption": "Sherry from 1775, the oldest wine in the Massandra collection in Crimea.",
+"date": "",
+"author": "Pavel Mozhaev",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sherry_de_la_Frontera_1775.jpg",
+"file": "sherry.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A sherry barrel with a glass front, showing the skin of yeast on the wine.",
+"date": "2008",
+"author": "El Pantera",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:FLOR-ValdiviaJerez59.jpg",
+"file": "sherry-2.webp"
+}
+],
+"port": [
+{
+"w": 960,
+"h": 720,
+"caption": "A glass of port.",
+"date": "2003",
+"author": "Jon Sullivan",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Port_wine.jpg",
+"file": "port.webp"
+},
+{
+"w": 960,
+"h": 639,
+"caption": "Vineyards in the Douro Valley.",
+"date": "2013",
+"author": "mat's eye",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:The_Douro_Valley_vineyards.jpg",
+"file": "port-2.webp"
+},
+{
+"w": 960,
+"h": 636,
+"caption": "A rabelo, the boat that carried barrels of port down the river to Porto.",
+"date": "",
+"author": "Photographer: Thomas Istvan Seibel",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Rabelo_Douro_en%E2%80%93Porto.jpg",
+"file": "port-3.webp"
+}
+],
+"tequila": [
+{
+"w": 960,
+"h": 720,
+"caption": "A field of blue agave at Tequila, Mexico.",
+"date": "2017",
+"author": "T2O media México",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Paisaje_agavero_de_Jose_Cuervo_en_Tequila%2C_Jalisco.jpg",
+"file": "tequila.webp"
+},
+{
+"w": 757,
+"h": 1000,
+"caption": "An oven where agave hearts are baked.",
+"date": "2005",
+"author": "Stan Shebs",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tequila_oven.jpg",
+"file": "tequila-2.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Three tequilas: new, rested and aged. Time in the barrel darkens them.",
+"date": "2020",
+"author": "Anonymous editor2066",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tequila_Silver%2C_Reposado%2C_and_Anejo.jpg",
+"file": "tequila-3.webp"
+}
+],
+"absinthe": [
+{
+"w": 697,
+"h": 1000,
+"caption": "A glass of absinthe before water is added, with its slotted spoon.",
+"date": "2006",
+"author": "Eric Litton",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Absinthe-glass.jpg",
+"file": "absinthe.webp"
+},
+{
+"w": 729,
+"h": 1000,
+"caption": "In a Café, painted by Edgar Degas in the 1870s. A glass of absinthe stands on the table.",
+"date": "1870s",
+"author": "Edgar Degas",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_In_a_Caf%C3%A9_-_Google_Art_Project_2.jpg",
+"file": "absinthe-2.webp"
+}
+],
+"licorice": [
+{
+"w": 960,
+"h": 840,
+"caption": "Liquorice wheels made by Haribo.",
+"date": "2005",
+"author": "Pikaluk from UK",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Liquorice_wheels.jpg",
+"file": "licorice.webp"
+}
+],
+"fudge": [
+{
+"w": 960,
+"h": 647,
+"caption": "Fudge with fruit in it.",
+"date": "2009",
+"author": "Siona Watson",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Handmade_fruit_fudge_squares.jpg",
+"file": "fudge.webp"
+},
+{
+"w": 960,
+"h": 839,
+"caption": "A 1910 advertisement for corn syrup, with college women making fudge.",
+"date": "1910",
+"author": "The Modern Priscilla",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Karo_Corn_Syrup_fudge_advertisement.png",
+"file": "fudge-2.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Chocolate fudge.",
+"date": "2008",
+"author": "Veganbaking.net",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Vegan_Chocolate_Fudge.jpg",
+"file": "fudge-3.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
