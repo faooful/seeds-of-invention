@@ -69377,6 +69377,579 @@ window.PHOTOS={
 "file": "dimsum-2.webp"
 }
 ],
+"lateen": [
+{
+"w": 960,
+"h": 720,
+"caption": "A dhow with a lateen sail carrying passengers in Mozambique.",
+"date": "2006",
+"author": "—Steven G. Johnson",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Inhambane-dhow.JPG",
+"file": "lateen.webp"
+},
+{
+"w": 960,
+"h": 739,
+"caption": "A painting of a Maldivian trading ship with lateen sails.",
+"date": "2009",
+"author": "Xavier Romero-Frias",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sd11-boom.JPG",
+"file": "lateen-2.webp"
+}
+],
+"fishinglure": [
+{
+"w": 960,
+"h": 535,
+"caption": "A hand-carved and painted wooden lure.",
+"date": "",
+"author": "Unbiassed",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Fishing_lure.jpg",
+"file": "fishinglure.webp"
+},
+{
+"w": 960,
+"h": 548,
+"caption": "An angler tying on a lure for bass.",
+"date": "2008",
+"author": "Islamoradasportsman",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bass_fishing_lures.jpg",
+"file": "fishinglure-2.webp"
+}
+],
+"snaredrum": [
+{
+"w": 960,
+"h": 695,
+"caption": "The wires that lie across the bottom of the drum and make it buzz.",
+"date": "",
+"author": "Dpdrums",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Snare_wires.jpg",
+"file": "snaredrum.webp"
+}
+],
+"brandy": [
+{
+"w": 960,
+"h": 812,
+"caption": "Brandy in the rounded glass made for it.",
+"date": "2013",
+"author": "Didier Descouens",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cognac_glass.jpg",
+"file": "brandy.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Barrels in the cellars of Tío Pepe in Jerez, Spain.",
+"date": "2006",
+"author": "El Pantera",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bodega-TioPepe-Jerez-Dsc02980.jpg",
+"file": "brandy-2.webp"
+}
+],
+"whisk": [
+{
+"w": 960,
+"h": 656,
+"caption": "A chasen, the bamboo whisk used for matcha.",
+"date": "",
+"author": "D-Kuru",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Chasen-top_oblique-fs_PNr%C2%B00500.jpg",
+"file": "whisk.webp"
+},
+{
+"w": 960,
+"h": 781,
+"caption": "Three modern kitchen whisks.",
+"date": "2005",
+"author": "Peng",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Schneebesen1.JPG",
+"file": "whisk-2.webp"
+}
+],
+"toboggan": [
+{
+"w": 960,
+"h": 333,
+"caption": "A drawing of a trapper's toboggan loaded with goods, 1881.",
+"date": "1881",
+"author": "William Hamilton Gibson, 1850–1896",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Toboggan_or_Indian_sledge.jpg",
+"file": "toboggan.webp"
+},
+{
+"w": 960,
+"h": 649,
+"caption": "A toboggan party at Rideau Hall in Ottawa in the 1870s, put together from many photographs.",
+"date": "1870s",
+"author": "William James Topley",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Toboggan_Party.jpg",
+"file": "toboggan-2.webp"
+}
+],
+"sombrero": [
+{
+"w": 960,
+"h": 643,
+"caption": "Sombreros in a museum in Mexico City.",
+"date": "2009",
+"author": "AlejandroLinaresGarcia",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:CharroHatsMAPDF.JPG",
+"file": "sombrero.webp"
+},
+{
+"w": 960,
+"h": 906,
+"caption": "A Mexican nobleman on horseback, drawn by Claudio Linati in 1828.",
+"date": "1828",
+"author": "Claudio Linati",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Noble_Mexicano_%281828%29.jpg",
+"file": "sombrero-2.webp"
+}
+],
+"cottagecheese": [
+{
+"w": 960,
+"h": 763,
+"caption": "A bowl of cottage cheese.",
+"date": "",
+"author": "FASTILY",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cottagecheese200px.jpg",
+"file": "cottagecheese.webp"
+},
+{
+"w": 663,
+"h": 1000,
+"caption": "A United States poster from the First World War asking people to eat cottage cheese and save meat.",
+"date": "1910s",
+"author": "U.S. Department of Agriculture, scan by Pritzker Military Library",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:WWI_Cottage_Cheese.jpg",
+"file": "cottagecheese-2.webp"
+}
+],
+"cowcatcher": [
+{
+"w": 960,
+"h": 638,
+"caption": "The cowcatcher on an old steam engine in San Antonio, Texas.",
+"date": "2012",
+"author": "TParis",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1911_Baldwin_2-8-0_Steam_at_Texas_Transportation_museum_3.jpg",
+"file": "cowcatcher.webp"
+}
+],
+"railjoint": [
+{
+"w": 960,
+"h": 720,
+"caption": "A fishplate with four bolts on the Bluebell Railway in England.",
+"date": "2006",
+"author": "Les Chatfield from Brighton, England",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fishplate_UK_2006.jpg",
+"file": "railjoint.webp"
+},
+{
+"w": 960,
+"h": 492,
+"caption": "Adams's own drawing of his fishplate, from 1847.",
+"date": "1847",
+"author": "William Bridges Adams",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Fishplate_1847.png",
+"file": "railjoint-2.webp"
+}
+],
+"drumkit": [
+{
+"w": 960,
+"h": 640,
+"caption": "A modern drum kit with many cymbals.",
+"date": "2008",
+"author": "Kamal Aboul-Hosn from New York, United States",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Drumset_IMG_1231-1_%282476620859%29_%28brighter%29.jpg",
+"file": "drumkit.webp"
+}
+],
+"ornithopter": [
+{
+"w": 960,
+"h": 492,
+"caption": "Otto Lilienthal with his small flapping-wing machine in Germany, photographed by Ottomar Anschütz.",
+"date": "1890s",
+"author": "Ottomar Anschütz",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Otto_is_going_to_fly.jpg",
+"file": "ornithopter.webp"
+}
+],
+"spork": [
+{
+"w": 953,
+"h": 1000,
+"caption": "Four kinds of spork, in steel and plastic.",
+"date": "2007",
+"author": "Original uploader was Jmb at en.wikipedia",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Sporks_-_20070804.jpg",
+"file": "spork.webp"
+},
+{
+"w": 960,
+"h": 567,
+"caption": "A metal spork.",
+"date": "",
+"author": "Jason L. Gohlke",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Spork.jpg",
+"file": "spork-2.webp"
+}
+],
+"streetsign": [
+{
+"w": 750,
+"h": 1000,
+"caption": "Road signs in Sturminster Marshall, England.",
+"date": "2010",
+"author": "Chris Downer",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sturminster_Marshall%2C_new_signage_on_the_A350_-_geograph.org.uk_-_1741455.jpg",
+"file": "streetsign.webp"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "A Roman milestone in Rome, one of the first road signs.",
+"date": "",
+"author": "user:Lalupa",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Campidoglio_-_il_miliarium.JPG",
+"file": "streetsign-2.webp"
+}
+],
+"trolleypole": [
+{
+"w": 960,
+"h": 720,
+"caption": "A trolley pole on a Toronto streetcar.",
+"date": "2008",
+"author": "GTD Aquitaine",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:CLRV_Trolley_Pole.jpg",
+"file": "trolleypole.webp"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "The wheel at the tip of a trolley pole, running under the wire.",
+"date": "2008",
+"author": "Ben Franske",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Trolley_Wheel.jpg",
+"file": "trolleypole-2.webp"
+}
+],
+"sparetire": [
+{
+"w": 960,
+"h": 722,
+"caption": "A Stepney rim, the first kind of spare.",
+"date": "2016",
+"author": "Geni",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Stepney_rim.JPG",
+"file": "sparetire.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A 1931 Nash with a spare wheel on each side.",
+"date": "2004",
+"author": "CZmarlin — Christopher Ziemnowicz",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:1931_Nash_Ambassador_Sedan_Front.jpg",
+"file": "sparetire-2.webp"
+}
+],
+"macaron": [
+{
+"w": 960,
+"h": 845,
+"caption": "Vanilla macarons.",
+"date": "2014",
+"author": "Michelle Naherny",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:VanillaMacaron.jpg",
+"file": "macaron.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Macarons being filled.",
+"date": "2011",
+"author": "Michelle Suzanne",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Preparing_macarons_for_Valentine%27s_Day%2C_filling%2C_February_2011.jpg",
+"file": "macaron-2.webp"
+}
+],
+"cloverleaf": [
+{
+"w": 960,
+"h": 640,
+"caption": "A cloverleaf junction in Virginia from the air.",
+"date": "2013",
+"author": "formulanone from Huntsville, United States",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:VA_28_Cloverleaf_-_VA_606_%2833635098084%29.jpg",
+"file": "cloverleaf.webp"
+},
+{
+"w": 960,
+"h": 651,
+"caption": "A changed cloverleaf near Los Angeles, from the air in 2004.",
+"date": "2004",
+"author": "U.S. Geological Survey",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:I-405_at_CA_19.jpg",
+"file": "cloverleaf-2.webp"
+}
+],
+"haribo": [
+{
+"w": 960,
+"h": 238,
+"caption": "Six colours of Haribo gummy bears sold in Germany.",
+"date": "2007",
+"author": "Benjamin Mussler at German Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Haribo-goldbaeren-2007.jpg",
+"file": "haribo.webp"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "A Haribo shop in Bonn.",
+"date": "2021",
+"author": "Asif Masimov",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Haribo_Weksverkauf_in_Bonn_-_drau%C3%9Fen.jpg",
+"file": "haribo-2.webp"
+}
+],
+"headrest": [
+{
+"w": 960,
+"h": 720,
+"caption": "A head restraint on a car seat.",
+"date": "2006",
+"author": "User:BrendelSignature",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Headrest.jpg",
+"file": "headrest.webp"
+}
+],
+"moonroof": [
+{
+"w": 960,
+"h": 720,
+"caption": "A glass sunroof on a 1992 Acura.",
+"date": "2006",
+"author": "ren0 talk at en.wikipedia",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Slidingmoonroof.jpg",
+"file": "moonroof.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A Volkswagen Beetle from about 1961 with a folding sunroof.",
+"date": "2006",
+"author": "The original uploader was Sugarcaddy at English Wikipedia . Later versions were uploaded by DarkEvil , Towsonu2003 at en.wikipedia .",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:1961Beetle.jpg",
+"file": "moonroof-2.webp"
+}
+],
+"hihat": [
+{
+"w": 495,
+"h": 1000,
+"caption": "A hi-hat on its stand, with the pedal at the bottom.",
+"date": "2006",
+"author": "Wyglif",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Hi-hat.jpg",
+"file": "hihat.webp"
+}
+],
+"crumplezone": [
+{
+"w": 960,
+"h": 818,
+"caption": "A crash test in a General Motors laboratory. The front has crumpled.",
+"date": "",
+"author": "U.S. Navy",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Strefa_zgniotu_w_tescie_zderzeniowym.jpg",
+"file": "crumplezone.webp"
+},
+{
+"w": 960,
+"h": 721,
+"caption": "A crash-tested car in a Glasgow museum.",
+"date": "2006",
+"author": "StaraBlazkova at Czech Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Muzeum_of_trans_Gla_crash_test.jpg",
+"file": "crumplezone-2.webp"
+}
+],
+"powerwindow": [
+{
+"w": 960,
+"h": 717,
+"caption": "Inside the door of an old Buick, showing its hydraulic window lift.",
+"date": "2011",
+"author": "CZmarlin — Christopher Ziemnowicz, releases all rights but a photo credit would be appreciated if this image is used anywhere other than Wikipedia. Please leave a note at Wikipedia here . Thank you!",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Inside_Buick_drivers_door_showing_hydraulic_power_window_lift.jpg",
+"file": "powerwindow.webp"
+}
+],
+"trafficcam": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A red light camera in Chicago.",
+"date": "2010",
+"author": "Joe Ravi",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Red_Light_Camera.jpg",
+"file": "trafficcam.webp"
+}
+],
+"jakebrake": [
+{
+"w": 960,
+"h": 438,
+"caption": "A Jake Brake unit by Jacobs Vehicle Systems.",
+"date": "2011",
+"author": "Jacobs Vehicle Systems",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Jake_Brake.jpg",
+"file": "jakebrake.webp"
+},
+{
+"w": 960,
+"h": 874,
+"caption": "A sign in Unadilla, Georgia, banning noisy engine brakes.",
+"date": "2016",
+"author": "Michael Rivera",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:No_Jake_brakes_within_city_limits.jpg",
+"file": "jakebrake-2.webp"
+}
+],
+"botts": [
+{
+"w": 960,
+"h": 720,
+"caption": "A round white road dot in Texas.",
+"date": "2025",
+"author": "Famartin",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2025-09-13_18_29_07_Raised%2C_round_white_pavement_marker_along_Westgreen_Boulevard_in_the_Westfield_Village_section_of_western_Harris_County%2C_Texas.jpg",
+"file": "botts.webp"
+},
+{
+"w": 960,
+"h": 630,
+"caption": "Road dots marking the lanes in Redwood City, California.",
+"date": "2005",
+"author": "Coolcaesar",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Farmhillblvd.jpg",
+"file": "botts-2.webp"
+}
+],
+"grahamcracker": [
+{
+"w": 960,
+"h": 689,
+"caption": "A stack of modern graham crackers.",
+"date": "2011",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Graham-Cracker-Stack.jpg",
+"file": "grahamcracker.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,

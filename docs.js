@@ -42848,6 +42848,230 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"lateen": [
+[
+"Wikidata record Q1164174",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1164174",
+"Wikidata"
+]
+],
+"fishinglure": [
+[
+"Wikidata record Q1197418",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1197418",
+"Wikidata"
+]
+],
+"snaredrum": [
+[
+"Wikidata record Q208421",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q208421",
+"Wikidata"
+]
+],
+"brandy": [
+[
+"Wikidata record Q146470",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q146470",
+"Wikidata"
+]
+],
+"whisk": [
+[
+"Wikidata record Q263057",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q263057",
+"Wikidata"
+]
+],
+"toboggan": [
+[
+"Wikidata record Q144101",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q144101",
+"Wikidata"
+]
+],
+"sombrero": [
+[
+"Wikidata record Q326735",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q326735",
+"Wikidata"
+]
+],
+"cottagecheese": [
+[
+"Wikidata record Q13221624",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13221624",
+"Wikidata"
+]
+],
+"cowcatcher": [
+[
+"Wikidata record Q1417516",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1417516",
+"Wikidata"
+]
+],
+"railjoint": [
+[
+"Wikidata record Q2143500",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2143500",
+"Wikidata"
+]
+],
+"drumkit": [
+[
+"Wikidata record Q128309",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q128309",
+"Wikidata"
+]
+],
+"ornithopter": [
+[
+"Wikidata record Q667431",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q667431",
+"Wikidata"
+]
+],
+"spork": [
+[
+"Wikidata record Q1987186",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1987186",
+"Wikidata"
+]
+],
+"streetsign": [
+[
+"Wikidata record Q170285",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q170285",
+"Wikidata"
+]
+],
+"trolleypole": [
+[
+"Wikidata record Q2353239",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2353239",
+"Wikidata"
+]
+],
+"sparetire": [
+[
+"Wikidata record Q2074836",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2074836",
+"Wikidata"
+]
+],
+"macaron": [
+[
+"Wikidata record Q12478",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12478",
+"Wikidata"
+]
+],
+"cloverleaf": [
+[
+"Wikidata record Q11075207",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11075207",
+"Wikidata"
+]
+],
+"haribo": [
+[
+"Wikidata record Q169552",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q169552",
+"Wikidata"
+]
+],
+"headrest": [
+[
+"Wikidata record Q938792",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q938792",
+"Wikidata"
+]
+],
+"moonroof": [
+[
+"Wikidata record Q2165438",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2165438",
+"Wikidata"
+]
+],
+"hihat": [
+[
+"Wikidata record Q963334",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q963334",
+"Wikidata"
+]
+],
+"crumplezone": [
+[
+"Wikidata record Q1776962",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1776962",
+"Wikidata"
+]
+],
+"powerwindow": [
+[
+"Wikidata record Q1404893",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1404893",
+"Wikidata"
+]
+],
+"trafficcam": [
+[
+"Wikidata record Q2168864",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2168864",
+"Wikidata"
+]
+],
+"jakebrake": [
+[
+"Wikidata record Q4386790",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4386790",
+"Wikidata"
+]
+],
+"botts": [
+[
+"Wikidata record Q4949187",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4949187",
+"Wikidata"
+]
+],
+"grahamcracker": [
+[
+"Wikidata record Q5593383",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5593383",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
