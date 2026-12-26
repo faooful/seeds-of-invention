@@ -70060,6 +70060,1046 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"vigenere": [
+[
+"Wikidata record Q55516",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q55516",
+"Wikidata"
+]
+],
+"playfair": [
+[
+"Wikidata record Q829915",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q829915",
+"Wikidata"
+]
+],
+"onetimepad": [
+[
+"Wikidata record Q150474",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q150474",
+"Wikidata"
+]
+],
+"hillc": [
+[
+"Wikidata record Q2454939",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2454939",
+"Wikidata"
+]
+],
+"adfgvx": [
+[
+"Wikidata record Q290299",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q290299",
+"Wikidata"
+]
+],
+"baconc": [
+[
+"Wikidata record Q798585",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q798585",
+"Wikidata"
+]
+],
+"polybius": [
+[
+"Wikidata record Q846324",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q846324",
+"Wikidata"
+]
+],
+"pigpen": [
+[
+"Wikidata record Q682772",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q682772",
+"Wikidata"
+]
+],
+"scytale2": [
+[
+"Wikidata record Q869360",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q869360",
+"Wikidata"
+]
+],
+"autokey": [
+[
+"Wikidata record Q1989639",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1989639",
+"Wikidata"
+]
+],
+"feistel": [
+[
+"Wikidata record Q1044361",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1044361",
+"Wikidata"
+]
+],
+"des": [
+[
+"Wikidata record Q135035",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q135035",
+"Wikidata"
+]
+],
+"blowfish": [
+[
+"Wikidata record Q815853",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q815853",
+"Wikidata"
+]
+],
+"bcrypt": [
+[
+"Wikidata record Q286896",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q286896",
+"Wikidata"
+]
+],
+"sha1": [
+[
+"Wikidata record Q13414952",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13414952",
+"Wikidata"
+]
+],
+"sha2": [
+[
+"Wikidata record Q1968605",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1968605",
+"Wikidata"
+]
+],
+"ecc": [
+[
+"Wikidata record Q1048911",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1048911",
+"Wikidata"
+]
+],
+"merkletree": [
+[
+"Wikidata record Q14746",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q14746",
+"Wikidata"
+]
+],
+"zkp": [
+[
+"Wikidata record Q191943",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q191943",
+"Wikidata"
+]
+],
+"homomorphic": [
+[
+"Wikidata record Q2154943",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2154943",
+"Wikidata"
+]
+],
+"mergesort": [
+[
+"Wikidata record Q189057",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q189057",
+"Wikidata"
+]
+],
+"heapsort": [
+[
+"Wikidata record Q474095",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q474095",
+"Wikidata"
+]
+],
+"bubblesort": [
+[
+"Wikidata record Q60864",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q60864",
+"Wikidata"
+]
+],
+"timsort": [
+[
+"Wikidata record Q942403",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q942403",
+"Wikidata"
+]
+],
+"bloomf": [
+[
+"Wikidata record Q885373",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q885373",
+"Wikidata"
+]
+],
+"btree": [
+[
+"Wikidata record Q677051",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q677051",
+"Wikidata"
+]
+],
+"trie": [
+[
+"Wikidata record Q387015",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q387015",
+"Wikidata"
+]
+],
+"quadtree": [
+[
+"Wikidata record Q934791",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q934791",
+"Wikidata"
+]
+],
+"astar": [
+[
+"Wikidata record Q277680",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q277680",
+"Wikidata"
+]
+],
+"rsyncalg": [
+[
+"Wikidata record Q283774",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q283774",
+"Wikidata"
+]
+],
+"levenshtein": [
+[
+"Wikidata record Q496939",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q496939",
+"Wikidata"
+]
+],
+"soundex": [
+[
+"Wikidata record Q1502023",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1502023",
+"Wikidata"
+]
+],
+"luhn": [
+[
+"Wikidata record Q915402",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q915402",
+"Wikidata"
+]
+],
+"convcode": [
+[
+"Wikidata record Q1395022",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1395022",
+"Wikidata"
+]
+],
+"ldpc": [
+[
+"Wikidata record Q187444",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q187444",
+"Wikidata"
+]
+],
+"turboc": [
+[
+"Wikidata record Q2164281",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2164281",
+"Wikidata"
+]
+],
+"graycode": [
+[
+"Wikidata record Q332772",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q332772",
+"Wikidata"
+]
+],
+"manchesterc": [
+[
+"Wikidata record Q832147",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q832147",
+"Wikidata"
+]
+],
+"deflatez": [
+[
+"Wikidata record Q2712",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2712",
+"Wikidata"
+]
+],
+"bwt": [
+[
+"Wikidata record Q2806",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2806",
+"Wikidata"
+]
+],
+"simanneal": [
+[
+"Wikidata record Q863783",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q863783",
+"Wikidata"
+]
+],
+"alphabeta": [
+[
+"Wikidata record Q570496",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q570496",
+"Wikidata"
+]
+],
+"mcts": [
+[
+"Wikidata record Q11785332",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11785332",
+"Wikidata"
+]
+],
+"genalg": [
+[
+"Wikidata record Q187787",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q187787",
+"Wikidata"
+]
+],
+"gouraud": [
+[
+"Wikidata record Q141529",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q141529",
+"Wikidata"
+]
+],
+"phong": [
+[
+"Wikidata record Q631518",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q631518",
+"Wikidata"
+]
+],
+"zbuffer": [
+[
+"Wikidata record Q135743",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q135743",
+"Wikidata"
+]
+],
+"bumpmap": [
+[
+"Wikidata record Q851953",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q851953",
+"Wikidata"
+]
+],
+"perlin": [
+[
+"Wikidata record Q1404167",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1404167",
+"Wikidata"
+]
+],
+"marchingc": [
+[
+"Wikidata record Q1886184",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1886184",
+"Wikidata"
+]
+],
+"bezier": [
+[
+"Wikidata record Q214728",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q214728",
+"Wikidata"
+]
+],
+"radiosity": [
+[
+"Wikidata record Q1068239",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1068239",
+"Wikidata"
+]
+],
+"clapposc": [
+[
+"Wikidata record Q1095102",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1095102",
+"Wikidata"
+]
+],
+"pert": [
+[
+"Wikidata record Q873428",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q873428",
+"Wikidata"
+]
+],
+"ermodel": [
+[
+"Wikidata record Q624546",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q624546",
+"Wikidata"
+]
+],
+"feynmandiag": [
+[
+"Wikidata record Q386272",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q386272",
+"Wikidata"
+]
+],
+"rubylith": [
+[
+"Wikidata record Q7376429",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7376429",
+"Wikidata"
+]
+],
+"colorchecker": [
+[
+"Wikidata record Q5148536",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5148536",
+"Wikidata"
+]
+],
+"hollander": [
+[
+"Wikidata record Q1474867",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1474867",
+"Wikidata"
+]
+],
+"chemmill": [
+[
+"Wikidata record Q221425",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q221425",
+"Wikidata"
+]
+],
+"humpyard": [
+[
+"Wikidata record Q519608",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q519608",
+"Wikidata"
+]
+],
+"boosterl": [
+[
+"Wikidata record Q893103",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q893103",
+"Wikidata"
+]
+],
+"gondola2": [
+[
+"Wikidata record Q17105849",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q17105849",
+"Wikidata"
+]
+],
+"winkeltp": [
+[
+"Wikidata record Q861364",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q861364",
+"Wikidata"
+]
+],
+"gallpeters": [
+[
+"Wikidata record Q27123",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q27123",
+"Wikidata"
+]
+],
+"azimuthal": [
+[
+"Wikidata record Q1753196",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1753196",
+"Wikidata"
+]
+],
+"lambertconic": [
+[
+"Wikidata record Q541151",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q541151",
+"Wikidata"
+]
+],
+"stereographicp": [
+[
+"Wikidata record Q17189348",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q17189348",
+"Wikidata"
+]
+],
+"goodehomo": [
+[
+"Wikidata record Q1189702",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1189702",
+"Wikidata"
+]
+],
+"geohash": [
+[
+"Wikidata record Q3101207",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3101207",
+"Wikidata"
+]
+],
+"what3words": [
+[
+"Wikidata record Q20489028",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q20489028",
+"Wikidata"
+]
+],
+"esperanto": [
+[
+"Wikidata record Q143",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q143",
+"Wikidata"
+]
+],
+"cherokeesy": [
+[
+"Wikidata record Q26549",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q26549",
+"Wikidata"
+]
+],
+"glagolitic": [
+[
+"Wikidata record Q145625",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q145625",
+"Wikidata"
+]
+],
+"shavian": [
+[
+"Wikidata record Q1970098",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1970098",
+"Wikidata"
+]
+],
+"deseret": [
+[
+"Wikidata record Q1200582",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1200582",
+"Wikidata"
+]
+],
+"vaisyl": [
+[
+"Wikidata record Q523078",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q523078",
+"Wikidata"
+]
+],
+"creesyl": [
+[
+"Wikidata record Q2479183",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2479183",
+"Wikidata"
+]
+],
+"osmanya": [
+[
+"Wikidata record Q1377866",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1377866",
+"Wikidata"
+]
+],
+"adlam": [
+[
+"Wikidata record Q19606346",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q19606346",
+"Wikidata"
+]
+],
+"tengwar": [
+[
+"Wikidata record Q473725",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q473725",
+"Wikidata"
+]
+],
+"quenya": [
+[
+"Wikidata record Q56383",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q56383",
+"Wikidata"
+]
+],
+"klingon": [
+[
+"Wikidata record Q10134",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q10134",
+"Wikidata"
+]
+],
+"lojban": [
+[
+"Wikidata record Q36350",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q36350",
+"Wikidata"
+]
+],
+"tokipona": [
+[
+"Wikidata record Q36846",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q36846",
+"Wikidata"
+]
+],
+"basicenglish": [
+[
+"Wikidata record Q26746",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q26746",
+"Wikidata"
+]
+],
+"volapuk": [
+[
+"Wikidata record Q36986",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q36986",
+"Wikidata"
+]
+],
+"idolang": [
+[
+"Wikidata record Q35224",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q35224",
+"Wikidata"
+]
+],
+"blissymbols": [
+[
+"Wikidata record Q609817",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q609817",
+"Wikidata"
+]
+],
+"wadegiles": [
+[
+"Wikidata record Q208442",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q208442",
+"Wikidata"
+]
+],
+"bopomofo": [
+[
+"Wikidata record Q198269",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q198269",
+"Wikidata"
+]
+],
+"simplchinese": [
+[
+"Wikidata record Q185614",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q185614",
+"Wikidata"
+]
+],
+"hepburnrom": [
+[
+"Wikidata record Q667558",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q667558",
+"Wikidata"
+]
+],
+"ipaalpha": [
+[
+"Wikidata record Q21204",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q21204",
+"Wikidata"
+]
+],
+"greggsh": [
+[
+"Wikidata record Q3844848",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3844848",
+"Wikidata"
+]
+],
+"tironian": [
+[
+"Wikidata record Q1786161",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1786161",
+"Wikidata"
+]
+],
+"gabelsberger": [
+[
+"Wikidata record Q1331154",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1331154",
+"Wikidata"
+]
+],
+"newyorkpoint": [
+[
+"Wikidata record Q11790893",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11790893",
+"Wikidata"
+]
+],
+"lcclass": [
+[
+"Wikidata record Q621080",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q621080",
+"Wikidata"
+]
+],
+"colonclass": [
+[
+"Wikidata record Q1110558",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1110558",
+"Wikidata"
+]
+],
+"marcrec": [
+[
+"Wikidata record Q722609",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q722609",
+"Wikidata"
+]
+],
+"doix": [
+[
+"Wikidata record Q25670",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q25670",
+"Wikidata"
+]
+],
+"papersize": [
+[
+"Wikidata record Q839751",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q839751",
+"Wikidata"
+]
+],
+"tablature": [
+[
+"Wikidata record Q143217",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q143217",
+"Wikidata"
+]
+],
+"tonicsolfa": [
+[
+"Wikidata record Q1078884",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1078884",
+"Wikidata"
+]
+],
+"figuredbass": [
+[
+"Wikidata record Q349603",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q349603",
+"Wikidata"
+]
+],
+"algchess": [
+[
+"Wikidata record Q738653",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q738653",
+"Wikidata"
+]
+],
+"frenchrepcal": [
+[
+"Wikidata record Q181974",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q181974",
+"Wikidata"
+]
+],
+"decimaltime": [
+[
+"Wikidata record Q1207405",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1207405",
+"Wikidata"
+]
+],
+"swatchbeat": [
+[
+"Wikidata record Q643066",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q643066",
+"Wikidata"
+]
+],
+"iso8601": [
+[
+"Wikidata record Q50101",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q50101",
+"Wikidata"
+]
+],
+"decimalsep": [
+[
+"Wikidata record Q427968",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q427968",
+"Wikidata"
+]
+],
+"infinitysy": [
+[
+"Wikidata record Q6030066",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6030066",
+"Wikidata"
+]
+],
+"exclamationm": [
+[
+"Wikidata record Q166764",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q166764",
+"Wikidata"
+]
+],
+"interrobang": [
+[
+"Wikidata record Q427676",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q427676",
+"Wikidata"
+]
+],
+"quotationm": [
+[
+"Wikidata record Q8043",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q8043",
+"Wikidata"
+]
+],
+"percentsign": [
+[
+"Wikidata record Q7559698",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7559698",
+"Wikidata"
+]
+],
+"hashsign": [
+[
+"Wikidata record Q175743",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q175743",
+"Wikidata"
+]
+],
+"dollarsign": [
+[
+"Wikidata record Q11110",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11110",
+"Wikidata"
+]
+],
+"eurosign": [
+[
+"Wikidata record Q18100",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q18100",
+"Wikidata"
+]
+],
+"recyclingsy": [
+[
+"Wikidata record Q219534",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q219534",
+"Wikidata"
+]
+],
+"biohazard": [
+[
+"Wikidata record Q900971",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q900971",
+"Wikidata"
+]
+],
+"carolingian": [
+[
+"Wikidata record Q785729",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q785729",
+"Wikidata"
+]
+],
+"plusminus": [
+[
+"Wikidata record Q747083",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q747083",
+"Wikidata"
+]
+],
+"paragraphm": [
+[
+"Wikidata record Q331864",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q331864",
+"Wikidata"
+]
+],
+"wheelchairsym": [
+[
+"Wikidata record Q2326276",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2326276",
+"Wikidata"
+]
+],
+"smiley": [
+[
+"Wikidata record Q11241",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11241",
+"Wikidata"
+]
+],
+"logperiodic": [
+[
+"Wikidata record Q1433783",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1433783",
+"Wikidata"
+]
+],
+"rhombic": [
+[
+"Wikidata record Q1632863",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1632863",
+"Wikidata"
+]
+],
+"beverageant": [
+[
+"Wikidata record Q511263",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q511263",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
