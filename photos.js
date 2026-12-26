@@ -91869,6 +91869,422 @@ window.PHOTOS={
 "file": "winetasting.webp"
 }
 ],
+"swizzle": [
+{
+"w": 960,
+"h": 686,
+"caption": "Three plastic stirring sticks.",
+"date": "2007",
+"author": "Nono64 08:52, 2 January 2007 (UTC)",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Touillettes.JPG",
+"file": "swizzle.webp"
+}
+],
+"cocktailumb": [
+{
+"w": 960,
+"h": 720,
+"caption": "Cocktails with paper umbrellas.",
+"date": "2008",
+"author": "Alpha du centaure",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cocktails_mit_Schirmchen.jpg",
+"file": "cocktailumb.webp"
+}
+],
+"beerengine": [
+{
+"w": 960,
+"h": 641,
+"caption": "A row of beer pump handles at the Wenlock Arms in London.",
+"date": "2019",
+"author": "N Chadwick",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Wide_range_of_beers%2C_The_Wenlock_Arms_-_geograph.org.uk_-_6632654.jpg",
+"file": "beerengine.webp"
+}
+],
+"cookingshow": [
+{
+"w": 960,
+"h": 651,
+"caption": "The studio of the German cooking show Die Küchenschlacht.",
+"date": "2008",
+"author": "Michail Jungierek",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Kuechenschlacht_Studio.JPG",
+"file": "cookingshow.webp"
+}
+],
+"chefhat": [
+{
+"w": 807,
+"h": 1000,
+"caption": "A painting of the chef of the Hôtel Chatham in Paris, by William Orpen.",
+"date": "1921",
+"author": "William Orpen",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:William_Orpen_Le_Chef_de_l%27H%C3%B4tel_Chatham%2C_Paris.jpg",
+"file": "chefhat.webp"
+}
+],
+"almanacq": [
+{
+"w": 625,
+"h": 1000,
+"caption": "The cover of the first Farmers' Almanac.",
+"date": "1818",
+"author": "",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Farmers_1818.jpg",
+"file": "almanacq.webp"
+}
+],
+"cloudatlas": [
+{
+"w": 960,
+"h": 548,
+"caption": "A modern chart of the kinds of cloud.",
+"date": "2015",
+"author": "Antonio Ciccolella",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Clouds_Atlas.png",
+"file": "cloudatlas.webp"
+}
+],
+"saffir": [
+{
+"w": 778,
+"h": 1000,
+"caption": "Hurricane Melissa seen from a satellite.",
+"date": "2025",
+"author": "ABI Imagery from NOAA's GOES-19 Satellite",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Melissa_2025-10-28_1230Z.jpg",
+"file": "saffir.webp"
+}
+],
+"tsunamiw": [
+{
+"w": 960,
+"h": 643,
+"caption": "A sign for the way to safety from a tsunami, in Seaside, Oregon.",
+"date": "2008",
+"author": "M.O. Stevens",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Tsunami_evac_sign_Seaside_Oregon.JPG",
+"file": "tsunamiw.webp"
+}
+],
+"avalanche": [
+{
+"w": 960,
+"h": 949,
+"caption": "A later model of avalanche transceiver.",
+"date": "2008",
+"author": "Nolispanmo",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:LVS-Tracker-DTS.jpg",
+"file": "avalanche.webp"
+}
+],
+"antifreeze": [
+{
+"w": 960,
+"h": 720,
+"caption": "Antifreeze in a car's radiator.",
+"date": "2009",
+"author": "EvelynGiggles",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Antifreeze_in_the_radiator.jpg",
+"file": "antifreeze.webp"
+}
+],
+"chimneysw": [
+{
+"w": 960,
+"h": 683,
+"caption": "Chimney sweeps on a roof in Stockholm.",
+"date": "1905 to 1920",
+"author": "Axel Swinhufvud",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sotare_p%C3%A5_ett_tak_i_Stockholm.jpg",
+"file": "chimneysw.webp"
+}
+],
+"kang": [
+{
+"w": 960,
+"h": 778,
+"caption": "An inn in north-east China, with people resting on the kang.",
+"date": "1887",
+"author": "H.E.M. James or one of his travel companions/contacts (possibly Rev. John Ross of Mukden; see p. xi)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Long_White_Mountain_-_p235_-_Interior_of_an_inn.png",
+"file": "kang.webp"
+}
+],
+"onesie": [
+{
+"w": 960,
+"h": 960,
+"caption": "A drawing of a baby bodysuit.",
+"date": "2019",
+"author": "Mvolz",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Onesie.png",
+"file": "onesie.webp"
+}
+],
+"nurseryrhyme": [
+{
+"w": 786,
+"h": 1000,
+"caption": "Baa, Baa, Black Sheep, drawn by William Wallace Denslow for Mother Goose.",
+"date": "1901",
+"author": "William Wallace Denslow",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:The_Black_sheep_illustrated_by_William_Wallace_Denslow.jpg",
+"file": "nurseryrhyme.webp"
+}
+],
+"fairytale": [
+{
+"w": 791,
+"h": 1000,
+"caption": "Mother Goose reading fairy tales, drawn by Gustave Doré.",
+"date": "1866",
+"author": "Gustave Doré",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Perrault1.jpg",
+"file": "fairytale.webp"
+}
+],
+"watercooler": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A water cooler in Brazil.",
+"date": "2009",
+"author": "Andrevruas",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bebedoro.JPG",
+"file": "watercooler.webp"
+}
+],
+"cot": [
+{
+"w": 960,
+"h": 803,
+"caption": "A drawing of a cot.",
+"date": "",
+"author": "Pearson Scott Foresman",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Crib_%28PSF%29.png",
+"file": "cot.webp"
+}
+],
+"woodstove": [
+{
+"w": 750,
+"h": 1000,
+"caption": "An old wood stove at a coffee estate in Coorg, India.",
+"date": "2010",
+"author": "L. Shyamal",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:WoodStoveSpencer.jpg",
+"file": "woodstove.webp"
+}
+],
+"teddyq": [
+{
+"w": 703,
+"h": 1000,
+"caption": "A replica of a Steiff bear from 1903.",
+"date": "By 2006",
+"author": "MatthiasKabel",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Nachbildung_55PB_Steiff_Museum_Giengen.jpg",
+"file": "teddyq.webp"
+}
+],
+"walkietalk": [
+{
+"w": 960,
+"h": 850,
+"caption": "A drawing of two people talking on a string telephone.",
+"date": "1880",
+"author": "Benoît Bonnafoux",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Fig_7_Le_Telephone_by_T_du_Moncel_Paris_1880_%28Large%29.jpg",
+"file": "walkietalk.webp"
+}
+],
+"fingerpaint": [
+{
+"w": 480,
+"h": 1000,
+"caption": "A Chinese picture painted with the fingers, by Gao Qipei.",
+"date": "",
+"author": "Gao Qipei",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:GaoQipei-FingerPaintingOfEagleAndPineTrees-ShanghaiMuseum-May27-08.jpg",
+"file": "fingerpaint.webp"
+}
+],
+"glitter": [
+{
+"w": 960,
+"h": 818,
+"caption": "Glitter seen close up.",
+"date": "2007",
+"author": "Inkwina",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Glitter_close_up.jpg",
+"file": "glitter.webp"
+}
+],
+"openplan": [
+{
+"w": 960,
+"h": 720,
+"caption": "An open-plan office.",
+"date": "2009",
+"author": "VeronicaTherese",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg",
+"file": "openplan.webp"
+}
+],
+"nametag": [
+{
+"w": 960,
+"h": 720,
+"caption": "A name badge on a neck strap.",
+"date": "2018",
+"author": "Grissl",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Lanyard_mit_Logo_bedruckt.jpg",
+"file": "nametag.webp"
+}
+],
+"todo": [
+{
+"w": 960,
+"h": 648,
+"caption": "A pilot of a DC-10 going through the checklist.",
+"date": "1981",
+"author": "Janke",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:DC10Checklist.jpg",
+"file": "todo.webp"
+}
+],
+"shipbell": [
+{
+"w": 960,
+"h": 981,
+"caption": "The bell of the Titanic.",
+"date": "2005",
+"author": "Bell4ever",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Titanic_bell.JPG",
+"file": "shipbell.webp"
+}
+],
+"bosunp": [
+{
+"w": 960,
+"h": 698,
+"caption": "A bosun's whistle on its chain.",
+"date": "2007",
+"author": "ThoKay 21:11, 18 August 2007 (UTC)",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bootsmannpfeife.jpg",
+"file": "bosunp.webp"
+}
+],
+"binnacle": [
+{
+"w": 960,
+"h": 706,
+"caption": "The wheel and compass stand of HMS Trincomalee.",
+"date": "2009",
+"author": "Ian Petticrew",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Compass_binnacle_HMS_Trincomalee_geograph.org.uk_1605101_0c4ac14c-by-Ian-Petticrew.jpg",
+"file": "binnacle.webp"
+}
+],
+"knarr": [
+{
+"w": 960,
+"h": 640,
+"caption": "A copy of an old Norse cargo boat under sail.",
+"date": "2011",
+"author": "Peter EA Lindström",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Vidfamne2.JPG",
+"file": "knarr.webp"
+}
+],
+"felucca": [
+{
+"w": 736,
+"h": 1000,
+"caption": "A felucca on the Nile at Luxor.",
+"date": "2011",
+"author": "Marc Ryckaert ( MJJR )",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Felucca_R02.jpg",
+"file": "felucca.webp"
+}
+],
+"messagebottle": [
+{
+"w": 960,
+"h": 640,
+"caption": "A message put in a bottle by the German ship Paula to study ocean currents.",
+"date": "1886",
+"author": "German Naval Observatory , 1886 or before.",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:18860612_Paula_message_in_bottle.jpg",
+"file": "messagebottle.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,

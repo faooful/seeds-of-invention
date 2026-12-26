@@ -53430,6 +53430,270 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"swizzle": [
+[
+"Wikidata record Q2267337",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2267337",
+"Wikidata"
+]
+],
+"cocktailumb": [
+[
+"Wikidata record Q2776523",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2776523",
+"Wikidata"
+]
+],
+"beerengine": [
+[
+"Wikidata record Q326899",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q326899",
+"Wikidata"
+]
+],
+"cookingshow": [
+[
+"Wikidata record Q1457145",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1457145",
+"Wikidata"
+]
+],
+"chefhat": [
+[
+"Wikidata record Q2309028",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2309028",
+"Wikidata"
+]
+],
+"almanacq": [
+[
+"Wikidata record Q5435752",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5435752",
+"Wikidata"
+]
+],
+"cloudatlas": [
+[
+"Wikidata record Q5135690",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5135690",
+"Wikidata"
+]
+],
+"saffir": [
+[
+"Wikidata record Q205801",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q205801",
+"Wikidata"
+]
+],
+"tsunamiw": [
+[
+"Wikidata record Q2744117",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2744117",
+"Wikidata"
+]
+],
+"avalanche": [
+[
+"Wikidata record Q645178",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q645178",
+"Wikidata"
+]
+],
+"antifreeze": [
+[
+"Wikidata record Q503288",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q503288",
+"Wikidata"
+]
+],
+"chimneysw": [
+[
+"Wikidata record Q506126",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q506126",
+"Wikidata"
+]
+],
+"kang": [
+[
+"Wikidata record Q1319618",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1319618",
+"Wikidata"
+]
+],
+"onesie": [
+[
+"Wikidata record Q2069823",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2069823",
+"Wikidata"
+]
+],
+"nurseryrhyme": [
+[
+"Wikidata record Q1123037",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1123037",
+"Wikidata"
+]
+],
+"fairytale": [
+[
+"Wikidata record Q699",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q699",
+"Wikidata"
+]
+],
+"watercooler": [
+[
+"Wikidata record Q1809623",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1809623",
+"Wikidata"
+]
+],
+"cot": [
+[
+"Wikidata record Q412770",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q412770",
+"Wikidata"
+]
+],
+"woodstove": [
+[
+"Wikidata record Q1370219",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1370219",
+"Wikidata"
+]
+],
+"teddyq": [
+[
+"Wikidata record Q682582",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q682582",
+"Wikidata"
+]
+],
+"walkietalk": [
+[
+"Wikidata record Q863640",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q863640",
+"Wikidata"
+]
+],
+"fingerpaint": [
+[
+"Wikidata record Q67649265",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q67649265",
+"Wikidata"
+]
+],
+"glitter": [
+[
+"Wikidata record Q1531522",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1531522",
+"Wikidata"
+]
+],
+"openplan": [
+[
+"Wikidata record Q7877510",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7877510",
+"Wikidata"
+]
+],
+"suggestionbox": [
+[
+"Wikidata record Q2923114",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2923114",
+"Wikidata"
+]
+],
+"nametag": [
+[
+"Wikidata record Q1056101",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1056101",
+"Wikidata"
+]
+],
+"todo": [
+[
+"Wikidata record Q922625",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q922625",
+"Wikidata"
+]
+],
+"shipbell": [
+[
+"Wikidata record Q275365",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q275365",
+"Wikidata"
+]
+],
+"bosunp": [
+[
+"Wikidata record Q893187",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q893187",
+"Wikidata"
+]
+],
+"binnacle": [
+[
+"Wikidata record Q2452225",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2452225",
+"Wikidata"
+]
+],
+"knarr": [
+[
+"Wikidata record Q1163179",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1163179",
+"Wikidata"
+]
+],
+"felucca": [
+[
+"Wikidata record Q914260",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q914260",
+"Wikidata"
+]
+],
+"messagebottle": [
+[
+"Wikidata record Q23529",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q23529",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
