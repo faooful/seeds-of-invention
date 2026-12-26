@@ -3821,7 +3821,24 @@ window.NODES=[
 ["bagatelle","Bagatelle",1777,"by the 1770s","Not known","A table game of knocking balls past pins into holes."],
 ["crossword","Crossword",1913,"1913","Arthur Wynne","A grid of words to fill in from clues."],
 ["nixietube","Nixie tube",1955,"1955","Haydu Brothers Laboratories and Burroughs","A glass tube that shows glowing orange numbers."],
-["flipdot","Flip-dot display",1961,"1961","Kenyon Taylor at Ferranti-Packard","A sign made of small discs that flip between black and a bright colour."]
+["flipdot","Flip-dot display",1961,"1961","Kenyon Taylor at Ferranti-Packard","A sign made of small discs that flip between black and a bright colour."],
+["checkers","Draughts (checkers)",1243,"by the 1200s","Not known","A board game of jumping over the other side's pieces to take them."],
+["parcheesi","Pachisi",1590,"ancient; well known by the 1500s","Not known","An Indian race game on a cross-shaped cloth board."],
+["ludo","Ludo",1896,"1896","Alfred Coller","A race around a cross-shaped board with a single dice."],
+["snakesladders","Snakes and ladders",1890,"in Britain from the 1890s; older in India","Not known","A dice race where ladders lift you up and snakes drop you down."],
+["poker","Poker",1829,"by 1829","Not known","A card game of betting and bluffing."],
+["slotmachine","Slot machine",1895,"between 1887 and 1895","Charles Fey","A gambling machine with spinning reels and a lever."],
+["rummikub","Rummikub",1950,"1950s","Ephraim Hertzano","A game of making runs and sets with numbered tiles."],
+["shogi","Shogi",1400,"by the 1400s","Not known","Japanese chess, in which captured pieces can join your side."],
+["wargame","Kriegsspiel",1812,"1812","George Leopold von Reisswitz","A war game used to teach battle tactics to Prussian officers."],
+["yahtzee","Yahtzee",1956,"1956","A Canadian couple, by the maker's account; Edwin S. Lowe","A game of rolling five dice to make scoring sets."],
+["astroturf","AstroTurf",1965,"1965","Monsanto","Artificial grass for sports grounds."],
+["beanbag","Bean bag chair",1968,"1968","Piero Gatti, Cesare Paolini and Franco Teodoro","A soft bag full of light beads that takes the shape of the person in it."],
+["binbag","Plastic bin bag",1950,"1950","Harry Wasylyk, Larry Hansen and Frank Plomp","A thin plastic bag for rubbish."],
+["dumpster","Dumpster",1935,"1935","Dempster Brothers","A big metal bin that a truck can lift and empty."],
+["football_ball","Laceless football",1931,"1931","Romano Polo, Antonio Tossolini and Juan Valbonesi","A football that is pumped up without needing a lace to close it."],
+["climbingwall","Indoor climbing wall",1964,"1964","Don Robinson","A wall with holds for practising rock climbing."],
+["cricketbat","Spliced cricket bat",1886,"1880s","Charles Richardson","A cricket bat with a springy cane handle set into a willow blade."]
 ].map(([id,name,year,date,who,line])=>({id,name,year,date,who,line}));
 // from, to, kind, what happened, Wikipedia page checked in Dec 2026
 window.EDGES=[
@@ -9366,7 +9383,29 @@ window.EDGES=[
 ["neon","nixietube","grew","It is a kind of neon lamp with a shaped wire for each number.","Nixie tube"],
 ["nixietube","anita","part","It showed its results on Nixie tubes.","Nixie tube"],
 ["magnet","flipdot","part","An electromagnet turns each disc.","Flip-disc display"],
-["frozen","surimi","need","It was worked out so that fish paste could be frozen, which used to spoil it.","Surimi"]
+["frozen","surimi","need","It was worked out so that fish paste could be frozen, which used to spoil it.","Surimi"],
+["chess","checkers","idea","Its crowned piece took the name of the chess queen of the time.","Checkers"],
+["checkers","ibm701","idea","Arthur Samuel taught this computer to play it, an early step in artificial intelligence.","IBM 701"],
+["parcheesi","ludo","grew","It is a simpler version of the Indian game.","Ludo"],
+["dice","ludo","part","Moves are set by rolling a dice.","Ludo"],
+["dice","snakesladders","part","Moves are set by rolling a dice.","Snakes and ladders"],
+["playingcards","poker","part","It is played with a pack of cards.","Poker"],
+["poker","slotmachine","idea","The first machines showed poker hands on spinning drums.","Slot machine"],
+["mahjong","rummikub","idea","It mixes mahjong tiles with the card game rummy.","Rummikub"],
+["playingcards","rummikub","idea","Its numbers and colours work like the suits of a card game.","Rummikub"],
+["chess","shogi","grew","Both come from the same Indian game, chaturanga.","Shogi"],
+["shogi","alphazero","idea","This program taught itself to play it.","AlphaZero"],
+["chess","wargame","grew","The first war games were versions of chess.","Kriegsspiel"],
+["wargame","dungeonsdragons","grew","It grew out of war games played with model soldiers.","Dungeons & Dragons"],
+["dice","yahtzee","part","It is played with five dice.","Yahtzee"],
+["astrodome","astroturf","need","The grass in this covered stadium died, and AstroTurf took its place.","Astrodome"],
+["nylon","astroturf","made","Its fibres were made of nylon.","AstroTurf"],
+["styrofoam","beanbag","part","It is filled with tiny pellets of polystyrene foam.","Bean bag chair"],
+["polythene","binbag","made","Most are made of polyethylene.","Bin bag"],
+["garbagetruck","dumpster","need","It was made for a truck to lift and empty.","Dumpster"],
+["rubber","football_ball","part","It has a rubber bladder inside.","Ball (association football)"],
+["plywood","climbingwall","part","Most walls today are thick plywood with holes for the holds.","Climbing wall"],
+["severntunnel","cricketbat","idea","The first chief engineer of this tunnel also invented the bat's handle.","Cricket bat"]
 ].map(([from,to,kind,text,page])=>({from,to,kind,text,src:"https://en.wikipedia.org/wiki/"+page}));
 // the same kinds worded for the page of one invention ("this"), looking back or forward ("it")
 window.KIND_TEXT={

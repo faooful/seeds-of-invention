@@ -61595,6 +61595,337 @@
    "file": "flipdot-2.webp"
   }
  ],
+ "checkers": [
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "A draughts board set up to play on 64 squares.",
+   "date": "2008",
+   "author": "Jud McCranie",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:CheckersStandard.jpg",
+   "file": "checkers.webp"
+  },
+  {
+   "w": 960,
+   "h": 948,
+   "caption": "Christopher Strachey's draughts program on the screen of a Ferranti Mark 1, an early computer.",
+   "date": "1951",
+   "author": "Christopher Strachey",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Christopher_Strachey%27s_Draughts_Program.png",
+   "file": "checkers-2.webp"
+  }
+ ],
+ "parcheesi": [
+  {
+   "w": 960,
+   "h": 962,
+   "caption": "A cloth pachisi board with cowrie shells to throw.",
+   "date": "2008",
+   "author": "Micha L. Rieser",
+   "licence": "Free to use with credit",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Pachisi-real.jpg",
+   "file": "parcheesi.webp"
+  },
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "The giant pachisi court at Fatehpur Sikri, India.",
+   "date": "2013",
+   "author": "g.kaustav",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:The_pachisi_court.JPG",
+   "file": "parcheesi-2.webp"
+  }
+ ],
+ "ludo": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "An old Ludo board with its box.",
+   "date": "2007",
+   "author": "Micha L. Rieser",
+   "licence": "Free to use with credit",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Ludo-3.jpg",
+   "file": "ludo.webp"
+  }
+ ],
+ "snakesladders": [
+  {
+   "w": 960,
+   "h": 712,
+   "caption": "A modern snakes and ladders board.",
+   "date": "2020",
+   "author": "Meghmollar2017",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Snakes_and_Ladders_board.jpg",
+   "file": "snakesladders.webp"
+  }
+ ],
+ "poker": [
+  {
+   "w": 960,
+   "h": 609,
+   "caption": "Cards laid out for a hand of Texas Hold'em, a popular kind of poker.",
+   "date": "2007",
+   "author": "Nyks",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Poker-Texas-Holdem-multiplayer.jpg",
+   "file": "poker.webp"
+  }
+ ],
+ "slotmachine": [
+  {
+   "w": 727,
+   "h": 1000,
+   "caption": "A Liberty Bell slot machine by Charles Fey.",
+   "date": "2007",
+   "author": "Nazox",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Liberty_bell.jpg",
+   "file": "slotmachine.webp"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Old fruit machines on the pier in Teignmouth, England.",
+   "date": "2006",
+   "author": "Billy Hicks",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Old_fruit_machines_in_Teignmouth_10-08-06.jpg",
+   "file": "slotmachine-2.webp"
+  }
+ ],
+ "rummikub": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Rummikub tiles during a game.",
+   "date": "2007",
+   "author": "ryan harvey",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Rummikub_Tiles.jpg",
+   "file": "rummikub.webp"
+  }
+ ],
+ "shogi": [
+  {
+   "w": 960,
+   "h": 417,
+   "caption": "A shogi board and pieces.",
+   "date": "2010",
+   "author": "Oliver Orschiedt",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Shogi_board_pieces_and_komadai.jpg",
+   "file": "shogi.webp"
+  },
+  {
+   "w": 960,
+   "h": 660,
+   "caption": "Shogi pieces set up to start.",
+   "date": "2005",
+   "author": "Tamago915",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Shogi_Ban_Koma.jpg",
+   "file": "shogi-2.webp"
+  }
+ ],
+ "wargame": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A rebuilt copy of the Prussian war game, from the rules of 1824.",
+   "date": "2016",
+   "author": "Matthew Kirschenbaum",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Kriegsspiel_1824.jpg",
+   "file": "wargame.webp"
+  },
+  {
+   "w": 960,
+   "h": 672,
+   "caption": "People playing Kriegsspiel today.",
+   "date": "2019",
+   "author": "Kurzon",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Kriegsspiel-match.jpg",
+   "file": "wargame-2.webp"
+  }
+ ],
+ "yahtzee": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A Yahtzee set with its score pads, pencils and cup.",
+   "date": "2022",
+   "author": "Nema Evin",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Original_Yahtzee_game_set_-_1980s_UK_release.jpg",
+   "file": "yahtzee.webp"
+  },
+  {
+   "w": 960,
+   "h": 643,
+   "caption": "A game of Yahtzee being scored.",
+   "date": "2010",
+   "author": "Virginia State Parks staff",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Yahtzee_game_example.jpg",
+   "file": "yahtzee-2.webp"
+  }
+ ],
+ "astroturf": [
+  {
+   "w": 795,
+   "h": 1000,
+   "caption": "Artificial grass on a sports field in recent times.",
+   "date": "2021",
+   "author": "Park taeho",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Artificial_turf_at_a_stadium.jpg",
+   "file": "astroturf.webp"
+  },
+  {
+   "w": 960,
+   "h": 622,
+   "caption": "The Houston Astrodome, where AstroTurf made its name, during a baseball game.",
+   "date": "1969",
+   "author": "Bill Wilson from Oklahoma City, USA",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Astrodome_scoreboard_1969.jpg",
+   "file": "astroturf-2.webp"
+  }
+ ],
+ "beanbag": [
+  {
+   "w": 667,
+   "h": 1000,
+   "caption": "A Sacco, the first bean bag chair.",
+   "date": "2017",
+   "author": "Daniela De Ponti",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Zanotta_Sacco_chair_with_houndstooth_upholstery.jpg",
+   "file": "beanbag.webp"
+  }
+ ],
+ "binbag": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A black bin bag in the UK.",
+   "date": "2006",
+   "author": "Yuyudevil",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:A_typical_black_bin_bag_from_the_UK_20060811.jpg",
+   "file": "binbag.webp"
+  }
+ ],
+ "dumpster": [
+  {
+   "w": 960,
+   "h": 602,
+   "caption": "Three dumpsters behind a building.",
+   "date": "2007",
+   "author": "Jonathan Boeke",
+   "licence": "CC BY-SA 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Dumpster.jpg",
+   "file": "dumpster.webp"
+  }
+ ],
+ "football_ball": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A Superball Duplo T, the ball of the 1950 World Cup.",
+   "date": "2012",
+   "author": "MDBR",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Duplo_T-1950.jpg",
+   "file": "football_ball.webp"
+  },
+  {
+   "w": 935,
+   "h": 1000,
+   "caption": "An older ball with laces, one of two used in the 1930 World Cup final.",
+   "date": "2008",
+   "author": "Oldelpaso",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:1930_World_Cup_Final_Ball_Uruguay.jpg",
+   "file": "football_ball-2.webp"
+  }
+ ],
+ "climbingwall": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "An indoor climbing wall in Helsinki, Finland.",
+   "date": "2009",
+   "author": "Jonik",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Indoors_bouldering_in_Pasila%2C_Helsinki.jpg",
+   "file": "climbingwall.webp"
+  },
+  {
+   "w": 960,
+   "h": 646,
+   "caption": "The 85 metre climbing wall on the CopenHill power plant in Copenhagen.",
+   "date": "2023",
+   "author": "kallerna",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Copenhill_5.jpg",
+   "file": "climbingwall-2.webp"
+  }
+ ],
+ "cricketbat": [
+  {
+   "w": 391,
+   "h": 1000,
+   "caption": "The front and back of a cricket bat.",
+   "date": "2006",
+   "author": "THUGCHILDz",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bat%28cricket%29.jpg",
+   "file": "cricketbat.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A cricket bat being made by hand.",
+   "date": "2013",
+   "author": "Amit.kapil",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Pod_shaving_of_cricket_bat_by_hands.jpg",
+   "file": "cricketbat-2.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,

@@ -39938,6 +39938,142 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"checkers": [
+[
+"Wikidata record Q1293",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1293",
+"Wikidata"
+]
+],
+"parcheesi": [
+[
+"Wikidata record Q796171",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q796171",
+"Wikidata"
+]
+],
+"ludo": [
+[
+"Wikidata record Q1030283",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1030283",
+"Wikidata"
+]
+],
+"snakesladders": [
+[
+"Wikidata record Q697302",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q697302",
+"Wikidata"
+]
+],
+"poker": [
+[
+"Wikidata record Q80131",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q80131",
+"Wikidata"
+]
+],
+"slotmachine": [
+[
+"Wikidata record Q33972",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q33972",
+"Wikidata"
+]
+],
+"rummikub": [
+[
+"Wikidata record Q829265",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q829265",
+"Wikidata"
+]
+],
+"shogi": [
+[
+"Wikidata record Q131375",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q131375",
+"Wikidata"
+]
+],
+"wargame": [
+[
+"Wikidata record Q1788845",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1788845",
+"Wikidata"
+]
+],
+"yahtzee": [
+[
+"Wikidata record Q696920",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q696920",
+"Wikidata"
+]
+],
+"astroturf": [
+[
+"Wikidata record Q4593385",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4593385",
+"Wikidata"
+]
+],
+"beanbag": [
+[
+"Wikidata record Q55698",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q55698",
+"Wikidata"
+]
+],
+"binbag": [
+[
+"Wikidata record Q1197414",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1197414",
+"Wikidata"
+]
+],
+"dumpster": [
+[
+"Wikidata record Q8703132",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q8703132",
+"Wikidata"
+]
+],
+"football_ball": [
+[
+"Wikidata record Q12252328",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12252328",
+"Wikidata"
+]
+],
+"climbingwall": [
+[
+"Wikidata record Q1427951",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1427951",
+"Wikidata"
+]
+],
+"cricketbat": [
+[
+"Wikidata record Q577263",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q577263",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
