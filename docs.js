@@ -46312,6 +46312,254 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"shawm": [
+[
+"Wikidata record Q677921",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q677921",
+"Wikidata"
+]
+],
+"crossstaff": [
+[
+"Wikidata record Q843239",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q843239",
+"Wikidata"
+]
+],
+"lampshade": [
+[
+"Wikidata record Q947686",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q947686",
+"Wikidata"
+]
+],
+"hatpin": [
+[
+"Wikidata record Q1584340",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1584340",
+"Wikidata"
+]
+],
+"boxershorts": [
+[
+"Wikidata record Q895612",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q895612",
+"Wikidata"
+]
+],
+"strawhat": [
+[
+"Wikidata record Q204390",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q204390",
+"Wikidata"
+]
+],
+"fireworks": [
+[
+"Wikidata record Q127933",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q127933",
+"Wikidata"
+]
+],
+"wigq": [
+[
+"Wikidata record Q105507",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q105507",
+"Wikidata"
+]
+],
+"modelaircraft": [
+[
+"Wikidata record Q60055387",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q60055387",
+"Wikidata"
+]
+],
+"curlers": [
+[
+"Wikidata record Q2902462",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2902462",
+"Wikidata"
+]
+],
+"nutcracker": [
+[
+"Wikidata record Q14880",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q14880",
+"Wikidata"
+]
+],
+"featherduster": [
+[
+"Wikidata record Q1061814",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1061814",
+"Wikidata"
+]
+],
+"cropduster": [
+[
+"Wikidata record Q396067",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q396067",
+"Wikidata"
+]
+],
+"caboose": [
+[
+"Wikidata record Q1470867",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1470867",
+"Wikidata"
+]
+],
+"matryoshka": [
+[
+"Wikidata record Q17297",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q17297",
+"Wikidata"
+]
+],
+"pinata": [
+[
+"Wikidata record Q673051",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q673051",
+"Wikidata"
+]
+],
+"shipinbottle": [
+[
+"Wikidata record Q32904820",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q32904820",
+"Wikidata"
+]
+],
+"clogs": [
+[
+"Wikidata record Q167633",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q167633",
+"Wikidata"
+]
+],
+"glockenspiel": [
+[
+"Wikidata record Q626035",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q626035",
+"Wikidata"
+]
+],
+"medal": [
+[
+"Wikidata record Q131647",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q131647",
+"Wikidata"
+]
+],
+"damask": [
+[
+"Wikidata record Q901382",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q901382",
+"Wikidata"
+]
+],
+"brocade": [
+[
+"Wikidata record Q649022",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q649022",
+"Wikidata"
+]
+],
+"satin": [
+[
+"Wikidata record Q14298",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q14298",
+"Wikidata"
+]
+],
+"muslin": [
+[
+"Wikidata record Q725457",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q725457",
+"Wikidata"
+]
+],
+"chintz": [
+[
+"Wikidata record Q1074462",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1074462",
+"Wikidata"
+]
+],
+"flannel": [
+[
+"Wikidata record Q58162",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q58162",
+"Wikidata"
+]
+],
+"gingham": [
+[
+"Wikidata record Q2289640",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2289640",
+"Wikidata"
+]
+],
+"seersucker": [
+[
+"Wikidata record Q1185750",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1185750",
+"Wikidata"
+]
+],
+"terrycloth": [
+[
+"Wikidata record Q1470617",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1470617",
+"Wikidata"
+]
+],
+"paisley": [
+[
+"Wikidata record Q937704",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q937704",
+"Wikidata"
+]
+],
+"pincushion": [
+[
+"Wikidata record Q1083709",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1083709",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

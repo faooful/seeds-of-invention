@@ -80278,6 +80278,596 @@ window.PHOTOS={
 "file": "scroll.webp"
 }
 ],
+"shawm": [
+{
+"w": 902,
+"h": 1000,
+"caption": "A shepherd playing a shawm to a woman and her animals. Painted by Jan Baptist Wolfaerts in 1646.",
+"date": "1646",
+"author": "Jan Baptist Wolfaerts",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Herderstafereel_met_een_schalmeispeler_Rijksmuseum_SK-A-1494.jpeg",
+"file": "shawm.webp"
+},
+{
+"w": 791,
+"h": 1000,
+"caption": "A woman with a bass shawm, in a woodcut by Tobias Stimmer.",
+"date": "1570s",
+"author": "Tobias Stimmer",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Woman_playing_bass_Shawn%2C_Tobias_Stimmer.jpg",
+"file": "shawm-2.webp"
+}
+],
+"crossstaff": [
+{
+"w": 960,
+"h": 960,
+"caption": "A cross-staff with its sliding crosspiece.",
+"date": "",
+"author": "Rama",
+"licence": "CC BY-SA 3.0 fr",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/fr/",
+"page": "https://commons.wikimedia.org/wiki/File:Cross-staff-MnM_11_NA_5-IMG_5989-black.jpg",
+"file": "crossstaff.webp"
+},
+{
+"w": 960,
+"h": 529,
+"caption": "A Jacob's staff in the Museo Galileo in Florence.",
+"date": "2010",
+"author": "Museo Galileo",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bastone_di_Giacobbe_inv_3167_IF_46850.jpg",
+"file": "crossstaff-2.webp"
+}
+],
+"hatpin": [
+{
+"w": 715,
+"h": 1000,
+"caption": "A drawing of hatpins with decorated heads.",
+"date": "2014",
+"author": "David Ring",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hatpin.jpg",
+"file": "hatpin.webp"
+},
+{
+"w": 960,
+"h": 768,
+"caption": "Two hatpins from Sweden in gilded steel, with gold and garnets.",
+"date": "1904",
+"author": "Helena Bonnevier",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Hattn%C3%A5lar_av_f%C3%B6rgyllt_st%C3%A5l_med_guld_och_granater%2C_1904_-_Hallwylska_museet_-_110154.tif",
+"file": "hatpin-2.webp"
+}
+],
+"boxershorts": [
+{
+"w": 960,
+"h": 950,
+"caption": "Checked cotton boxer shorts.",
+"date": "2008",
+"author": "Phillip from Miami and Jacklee",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:BoxerShorts-20070901.jpg",
+"file": "boxershorts.webp"
+}
+],
+"strawhat": [
+{
+"w": 960,
+"h": 796,
+"caption": "A Swedish straw hat from the middle of the 18th century.",
+"date": "1770",
+"author": "Birgit Brånvall, Nordiska museet",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:NMA.0032509.jpg",
+"file": "strawhat.webp"
+},
+{
+"w": 960,
+"h": 540,
+"caption": "A buntal hat from the Philippines, woven from very fine palm fibre.",
+"date": "2012",
+"author": "Ramon FVelasquez",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Buntaljfccc.JPG",
+"file": "strawhat-2.webp"
+}
+],
+"wigq": [
+{
+"w": 960,
+"h": 658,
+"caption": "A statue of the Egyptian princess Nofret in a heavy wig, more than 4,000 years old.",
+"date": "2016",
+"author": "Djehouty",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:%C3%84gyptisches_Museum_Kairo_2016-03-29_Nofret_03.jpg",
+"file": "wigq.webp"
+}
+],
+"modelaircraft": [
+{
+"w": 960,
+"h": 722,
+"caption": "A simple model glider made of light wood.",
+"date": "2005",
+"author": "Equilibrium",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Airplane.JPG",
+"file": "modelaircraft.webp"
+}
+],
+"curlers": [
+{
+"w": 960,
+"h": 481,
+"caption": "Danish heated rollers from the 1960s, with the box that warmed them.",
+"date": "1960s",
+"author": "R. Henrik Nilsson",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Carmen_Curlers_22_1960s_heated_hair_rollers_device_Kalundborg_Denmark.jpg",
+"file": "curlers.webp"
+}
+],
+"nutcracker": [
+{
+"w": 906,
+"h": 1000,
+"caption": "Wooden nutcrackers carved as soldiers and kings.",
+"date": "2004",
+"author": "Raul654",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Nutcrackers.jpg",
+"file": "nutcracker.webp"
+},
+{
+"w": 663,
+"h": 1000,
+"caption": "A nutcracker that works with a screw.",
+"date": "2012",
+"author": "sarang",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Nutcracker_%C3%96AM.jpg",
+"file": "nutcracker-2.webp"
+}
+],
+"featherduster": [
+{
+"w": 848,
+"h": 1000,
+"caption": "A duster made of ostrich feathers.",
+"date": "2023",
+"author": "freebie.photography",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ostrich_Feather_Duster_cropped.jpg",
+"file": "featherduster.webp"
+},
+{
+"w": 562,
+"h": 1000,
+"caption": "Feather dusters for sale.",
+"date": "2014",
+"author": "ProjectManhattan",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Feather_dusters.jpg",
+"file": "featherduster-2.webp"
+}
+],
+"cropduster": [
+{
+"w": 786,
+"h": 1000,
+"caption": "A biplane spraying a field in the United States.",
+"date": "1997",
+"author": "Ken Hammond, USDA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Crop_Duster.jpg",
+"file": "cropduster.webp"
+},
+{
+"w": 960,
+"h": 643,
+"caption": "An Air Tractor AT-802, a modern farm plane that can also fight fires.",
+"date": "2008",
+"author": "Gons",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Air_Tractor_AT-802.JPG",
+"file": "cropduster-2.webp"
+}
+],
+"caboose": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Grand Trunk Western caboose with its lookout on the roof, in Michigan.",
+"date": "2008",
+"author": "Railfan Jack at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Grand_trunk_western_caboose.JPG",
+"file": "caboose.webp"
+},
+{
+"w": 669,
+"h": 1000,
+"caption": "The raised seats inside a caboose, in a museum in Canada.",
+"date": "2008",
+"author": "SriMesh",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:CabooseInteriorSRM.jpg",
+"file": "caboose-2.webp"
+}
+],
+"matryoshka": [
+{
+"w": 960,
+"h": 676,
+"caption": "The first matryoshka set, carved by Vasily Zvyozdochkin and painted by Sergey Malyutin.",
+"date": "1890s",
+"author": "RK812",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:First_matryoshka_museum_doll_open.jpg",
+"file": "matryoshka.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A set of matryoshka dolls in a row.",
+"date": "2005",
+"author": "Fanghong",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Russian-Matroshka.jpg",
+"file": "matryoshka-2.webp"
+}
+],
+"pinata": [
+{
+"w": 960,
+"h": 720,
+"caption": "Star-shaped piñatas for sale at a market in Mexico City.",
+"date": "2023",
+"author": "Paricutina",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Traditional_Mexican_Pi%C3%B1atas_02.jpg",
+"file": "pinata.webp"
+},
+{
+"w": 960,
+"h": 965,
+"caption": "A prize-winning piñata at a museum contest in Mexico City.",
+"date": "2013",
+"author": "Thelmadatter",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pinata2013MAP01.JPG",
+"file": "pinata-2.webp"
+}
+],
+"shipinbottle": [
+{
+"w": 960,
+"h": 640,
+"caption": "A sailing ship in a bottle.",
+"date": "2012",
+"author": "Bin im Garten",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Buddelschiff_2012_PD_06.JPG",
+"file": "shipinbottle.webp"
+}
+],
+"clogs": [
+{
+"w": 960,
+"h": 540,
+"caption": "Dutch wooden clogs, called klompen.",
+"date": "2014",
+"author": "OXLAEY.com",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Klompen_%28Dutch_Clogs%29%2C_Wooden_Shoes_Museum_in_Drenthe.jpg",
+"file": "clogs.webp"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "Shepherds' clogs from Cantabria in Spain, which stand on three feet.",
+"date": "",
+"author": "Tamorlan",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Albarcas-Cantabria.jpg",
+"file": "clogs-2.webp"
+}
+],
+"glockenspiel": [
+{
+"w": 960,
+"h": 940,
+"caption": "A glockenspiel in its case, made in Leipzig about 1910.",
+"date": "1910",
+"author": "Museum of the University of Leipzig",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Glockenspiel_%28c._1910%29.jpg",
+"file": "glockenspiel.webp"
+},
+{
+"w": 960,
+"h": 501,
+"caption": "A modern glockenspiel.",
+"date": "2006",
+"author": "flamurai",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Glockenspiel-malletech.jpg",
+"file": "glockenspiel-2.webp"
+}
+],
+"medal": [
+{
+"w": 960,
+"h": 967,
+"caption": "Pisanello's medal of the Byzantine emperor John VIII.",
+"date": "1438",
+"author": "Sailko",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pisanello%2C_medaglia_di_giovanni_paleologo%2C_I_esemplare_del_bargello.JPG",
+"file": "medal.webp"
+},
+{
+"w": 960,
+"h": 953,
+"caption": "Pisanello's medal of Cecilia Gonzaga, from 1447.",
+"date": "1447",
+"author": "Pisanello",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Portrait_medal_of_Cecilia_Gonzaga_%28obverse%29%3B_Innocence_and_a_Unicorn_in_a_Moonlit_Landscape_%28reverse%29_MET_DP-1241-015_%28cropped%29.jpg",
+"file": "medal-2.webp"
+}
+],
+"damask": [
+{
+"w": 960,
+"h": 568,
+"caption": "A piece of damask in the Royal Ontario Museum, Toronto.",
+"date": "2013",
+"author": "Daderot",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Damask_with_floral_sprigs%2C_Italy%2C_Baroque%2C_1600-1650%2C_silk_two-tone_damask_-_Royal_Ontario_Museum_-_DSC04376.JPG",
+"file": "damask.webp"
+},
+{
+"w": 960,
+"h": 587,
+"caption": "Women's shoes covered in silk damask, made in London in the 1740s.",
+"date": "1740s",
+"author": "Los Angeles County Museum of Art",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Woman%27s_Spitalfields_silk_damask_shoes_with_buckles_1740s.jpg",
+"file": "damask-2.webp"
+}
+],
+"brocade": [
+{
+"w": 960,
+"h": 653,
+"caption": "French silk brocade from Lyon, about 1760 to 1770.",
+"date": "1760s",
+"author": "Yelkrokoyade",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Brocart_de_soie_fran%C3%A7ais.jpg",
+"file": "brocade.webp"
+}
+],
+"satin": [
+{
+"w": 755,
+"h": 1000,
+"caption": "A dress of silk satin and brocade from 1884.",
+"date": "1884",
+"author": "RISD Museum",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1884_reception_dress%2C_silk_satin_and_brocade_with_chenille_fringe_08.jpg",
+"file": "satin.webp"
+}
+],
+"muslin": [
+{
+"w": 747,
+"h": 1000,
+"caption": "A dress of white muslin from about 1855.",
+"date": "1855",
+"author": "Los Angeles County Museum of Art",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Woman%27s_muslin_dress_c._1855.jpg",
+"file": "muslin.webp"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "Fine muslin from Dhaka, shown at a market in 2024.",
+"date": "2024",
+"author": "Wasiul Bahar",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Art_Market_by_Shilpakala_Academy_2024_188.jpg",
+"file": "muslin-2.webp"
+}
+],
+"chintz": [
+{
+"w": 782,
+"h": 1000,
+"caption": "A piece of Indian chintz from the 18th century.",
+"date": "1700s",
+"author": "Cooper Hewitt, Smithsonian Design Museum",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Chintz_Panel_%28India%29%2C_18th_century_%28CH_18481755%29.jpg",
+"file": "chintz.webp"
+},
+{
+"w": 960,
+"h": 401,
+"caption": "A carved wooden block for printing chintz, from Catalonia.",
+"date": "1700s",
+"author": "Dalcubierre",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Motlle_de_fusta_per_a_l%27estampaci%C3%B3_d%27indianes.jpg",
+"file": "chintz-2.webp"
+}
+],
+"flannel": [
+{
+"w": 960,
+"h": 960,
+"caption": "A checked flannel shirt.",
+"date": "2018",
+"author": "kelly",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Flannel_Shirt_For_Abi.jpg",
+"file": "flannel.webp"
+}
+],
+"gingham": [
+{
+"w": 960,
+"h": 768,
+"caption": "Green and white gingham.",
+"date": "2009",
+"author": "Kent Wang",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Greengingham.jpg",
+"file": "gingham.webp"
+}
+],
+"seersucker": [
+{
+"w": 960,
+"h": 731,
+"caption": "A close look at striped seersucker, with its bumps.",
+"date": "2017",
+"author": "Giftzwerg 88",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Seersucker-sample1.jpg",
+"file": "seersucker.webp"
+}
+],
+"terrycloth": [
+{
+"w": 960,
+"h": 640,
+"caption": "The loops of towelling, seen close up.",
+"date": "2005",
+"author": "MatthiasKabel",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Frottee.jpg",
+"file": "terrycloth.webp"
+}
+],
+"paisley": [
+{
+"w": 960,
+"h": 977,
+"caption": "A shawl woven in Paisley, Scotland, about 1830.",
+"date": "1830",
+"author": "Los Angeles County Museum of Art",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Shawl_LACMA_M.84.244.1.jpg",
+"file": "paisley.webp"
+}
+],
+"pincushion": [
+{
+"w": 960,
+"h": 786,
+"caption": "A tomato-shaped pincushion. The small strawberry is filled with grit to clean the pins.",
+"date": "2010",
+"author": "Dvortygirl",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Strawberry_pincushion.jpg",
+"file": "pincushion.webp"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "A pincushion worn on the wrist.",
+"date": "2007",
+"author": "SteveK",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Klettnadelkissen.jpg",
+"file": "pincushion-2.webp"
+}
+],
+"fireworks": [
+{
+"w": 960,
+"h": 540,
+"caption": "Fireworks at the Eiffel Tower in Paris on 14 July 2013.",
+"date": "2013",
+"author": "Yann Caradec from Paris, France",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2013_Fireworks_on_Eiffel_Tower_10.jpg",
+"file": "fireworks.webp"
+}
+],
+"lampshade": [
+{
+"w": 960,
+"h": 638,
+"caption": "Lamps with shades of handmade paper, in a museum in Mino, Japan.",
+"date": "2020",
+"author": "Asturio Cantabrio",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mino_Washi_Akari_Art_Hall_ac_%282%29.jpg",
+"file": "lampshade.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
