@@ -58074,6 +58074,322 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"kneereplacement": [
+[
+"Themistocles Gluck",
+"Who the surgeon was. Wikipedia",
+"https://en.wikipedia.org/wiki/Themistocles_Gluck",
+"Wikipedia"
+],
+[
+"Wikidata record Q1693864",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1693864",
+"Wikidata"
+]
+],
+"motorizedwheelchai": [
+[
+"George Klein",
+"Who made the well-known chair. Wikipedia",
+"https://en.wikipedia.org/wiki/George_Klein_(inventor)",
+"Wikipedia"
+],
+[
+"Wikidata record Q6918338",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6918338",
+"Wikidata"
+]
+],
+"meatthermometer": [
+[
+"Wikidata record Q899600",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q899600",
+"Wikidata"
+]
+],
+"biscuitjoiner": [
+[
+"Wikidata record Q351466",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q351466",
+"Wikidata"
+]
+],
+"memoryfoam": [
+[
+"Wikidata record Q2662695",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2662695",
+"Wikidata"
+]
+],
+"clearaligners": [
+[
+"Wikidata record Q593903",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q593903",
+"Wikidata"
+]
+],
+"centrifugalfan": [
+[
+"Wikidata record Q1058834",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1058834",
+"Wikidata"
+]
+],
+"bicyclewheel": [
+[
+"Wikidata record Q161798",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q161798",
+"Wikidata"
+]
+],
+"cantileverbridge": [
+[
+"Wikidata record Q1429218",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1429218",
+"Wikidata"
+]
+],
+"armoredcar": [
+[
+"Wikidata record Q649062",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q649062",
+"Wikidata"
+]
+],
+"film3d": [
+[
+"Wikidata record Q229390",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q229390",
+"Wikidata"
+]
+],
+"rack19inch": [
+[
+"Wikidata record Q431000",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q431000",
+"Wikidata"
+]
+],
+"automaticgaincontr": [
+[
+"Harold Alden Wheeler",
+"Who the inventor was. Wikipedia",
+"https://en.wikipedia.org/wiki/Harold_Alden_Wheeler",
+"Wikipedia"
+],
+[
+"Wikidata record Q782524",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q782524",
+"Wikidata"
+]
+],
+"conveniencestore": [
+[
+"Wikidata record Q7361709",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7361709",
+"Wikidata"
+]
+],
+"airbrakez": [
+[
+"Wikidata record Q1004684",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1004684",
+"Wikidata"
+]
+],
+"bicyclepedal": [
+[
+"Wikidata record Q305026",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q305026",
+"Wikidata"
+]
+],
+"coppersheathing": [
+[
+"Wikidata record Q4330146",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4330146",
+"Wikidata"
+]
+],
+"flightdeck": [
+[
+"Wikidata record Q622031",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q622031",
+"Wikidata"
+]
+],
+"effectsunit": [
+[
+"DeArmond",
+"Who the company was. Wikipedia",
+"https://en.wikipedia.org/wiki/DeArmond",
+"Wikipedia"
+],
+[
+"Wikidata record Q862880",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q862880",
+"Wikidata"
+]
+],
+"garbagecollection": [
+[
+"Wikidata record Q322202",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q322202",
+"Wikidata"
+]
+],
+"markuplanguage": [
+[
+"Wikidata record Q37045",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q37045",
+"Wikidata"
+]
+],
+"digitalaudioworkst": [
+[
+"Soundstream",
+"Where the company began. Wikipedia",
+"https://en.wikipedia.org/wiki/Soundstream",
+"Wikipedia"
+],
+[
+"Wikidata record Q1060750",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1060750",
+"Wikidata"
+]
+],
+"draganddrop": [
+[
+"Wikidata record Q558376",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q558376",
+"Wikidata"
+]
+],
+"neonlamp": [
+[
+"Wikidata record Q622970",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q622970",
+"Wikidata"
+]
+],
+"phasedarray": [
+[
+"Wikidata record Q727898",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q727898",
+"Wikidata"
+]
+],
+"powertakeoff": [
+[
+"Wikidata record Q952371",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q952371",
+"Wikidata"
+]
+],
+"radiocontrol": [
+[
+"Wikidata record Q1436167",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1436167",
+"Wikidata"
+]
+],
+"singlesidebandmodu": [
+[
+"Wikidata record Q560348",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q560348",
+"Wikidata"
+]
+],
+"browserextension": [
+[
+"Wikidata record Q874411",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q874411",
+"Wikidata"
+]
+],
+"justintimecompilat": [
+[
+"Wikidata record Q110546",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q110546",
+"Wikidata"
+]
+],
+"ballasttank": [
+[
+"Wikidata record Q1242130",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1242130",
+"Wikidata"
+]
+],
+"selfdrivingcar": [
+[
+"Wikidata record Q741490",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q741490",
+"Wikidata"
+]
+],
+"mercurybattery": [
+[
+"Samuel Ruben",
+"Who the inventor was. Wikipedia",
+"https://en.wikipedia.org/wiki/Samuel_Ruben",
+"Wikipedia"
+],
+[
+"Wikidata record Q899725",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q899725",
+"Wikidata"
+]
+],
+"wingfence": [
+[
+"Wikidata record Q1545843",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1545843",
+"Wikidata"
+]
+],
+"firecontrolsystem": [
+[
+"Wikidata record Q1568940",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1568940",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

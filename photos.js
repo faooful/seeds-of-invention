@@ -97661,6 +97661,370 @@ window.PHOTOS={
 "file": "spaceframe.webp"
 }
 ],
+"kneereplacement": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A model of an artificial knee, fitted to plastic bones.",
+"date": "2006",
+"author": "Rama",
+"licence": "CC BY-SA 2.0 fr",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/",
+"page": "https://commons.wikimedia.org/wiki/File:Prothese-genou-IMG_0033.jpg",
+"file": "kneereplacement.webp"
+}
+],
+"motorizedwheelchai": [
+{
+"w": 960,
+"h": 654,
+"caption": "George Klein and others with their electric wheelchair in Canada.",
+"date": "1953",
+"author": "National Research Council Canada",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Klein_Drive_Chair_1953.jpg",
+"file": "motorizedwheelchai.webp"
+}
+],
+"meatthermometer": [
+{
+"w": 960,
+"h": 960,
+"caption": "A meat thermometer. The dial shows when each kind of meat is done.",
+"date": "2005",
+"author": "Bev Sykes from Davis, CA, USA",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Meat_thermometer.jpg",
+"file": "meatthermometer.webp"
+}
+],
+"biscuitjoiner": [
+{
+"w": 960,
+"h": 636,
+"caption": "A wooden biscuit in its slot, before the second board goes on.",
+"date": "2007",
+"author": "Billbeee at en.wikipedia",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Biscuit-joint.jpg",
+"file": "biscuitjoiner.webp"
+}
+],
+"memoryfoam": [
+{
+"w": 960,
+"h": 720,
+"caption": "A hand print slowly fading from memory foam.",
+"date": "2006",
+"author": "Johan",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:MemoryFoam-slow.jpg",
+"file": "memoryfoam.webp"
+}
+],
+"clearaligners": [
+{
+"w": 960,
+"h": 660,
+"caption": "A clear aligner.",
+"date": "2011",
+"author": "Smikey Io",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Invisalign_aligner.jpg",
+"file": "clearaligners.webp"
+}
+],
+"centrifugalfan": [
+{
+"w": 960,
+"h": 640,
+"caption": "A household fan with centrifugal blades.",
+"date": "2017",
+"author": "Morn",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sichler_centrifugal_household_fan%2C_closeup.jpg",
+"file": "centrifugalfan.webp"
+}
+],
+"bicyclewheel": [
+{
+"w": 733,
+"h": 1000,
+"caption": "A racing bicycle's wheel, with thin wire spokes.",
+"date": "2005",
+"author": "Dhodges at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bicycle_wheel.jpg",
+"file": "bicyclewheel.webp"
+}
+],
+"cantileverbridge": [
+{
+"w": 960,
+"h": 639,
+"caption": "The Forth Bridge in Scotland, three double cantilevers in a row.",
+"date": "",
+"author": "Users MakeChooChooGoNow , Renata on en.wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:ForthBridgeEdinburgh.jpg",
+"file": "cantileverbridge.webp"
+}
+],
+"film3d": [
+{
+"w": 960,
+"h": 734,
+"caption": "People watching a 3D film through special glasses in London.",
+"date": "1951",
+"author": "The National Archives UK",
+"licence": "OGL v1.0",
+"licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+"page": "https://commons.wikimedia.org/wiki/File:The_National_Archives_UK_-_WORK_25-208.jpg",
+"file": "film3d.webp"
+}
+],
+"rack19inch": [
+{
+"w": 960,
+"h": 289,
+"caption": "An oscilloscope made to screw into a 19-inch rack. The holes are at each end.",
+"date": "2022",
+"author": "Pittigrilli",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tektronix_oscilloscope_7603_in_19_inch_rack_version_with_three_plug-ins.jpg",
+"file": "rack19inch.webp"
+}
+],
+"conveniencestore": [
+{
+"w": 960,
+"h": 720,
+"caption": "A convenience store in Montreal, Canada.",
+"date": "2006",
+"author": "Beltz",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Couchetard_convenience_store2.jpg",
+"file": "conveniencestore.webp"
+}
+],
+"airbrakez": [
+{
+"w": 960,
+"h": 644,
+"caption": "Air brakes standing up from the wing of a glider.",
+"date": "2012",
+"author": "TSRL",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Airbrakes_on_Capstan.jpg",
+"file": "airbrakez.webp"
+}
+],
+"bicyclepedal": [
+{
+"w": 960,
+"h": 669,
+"caption": "A modern pair of Look clipless pedals.",
+"date": "2020",
+"author": "Petar Milošević",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:LOOK_Keo_Blade_Carbon_clipless_pedals.jpg",
+"file": "bicyclepedal.webp"
+}
+],
+"coppersheathing": [
+{
+"w": 960,
+"h": 640,
+"caption": "The metal skin of the clipper Cutty Sark in London.",
+"date": "",
+"author": "Cmglee",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cutty_Sark_stern.jpg",
+"file": "coppersheathing.webp"
+}
+],
+"flightdeck": [
+{
+"w": 960,
+"h": 638,
+"caption": "Crew on a flight deck watch a Hornet take off.",
+"date": "2012",
+"author": "DoD photo by Seaman Sabrina Fine, U.S. Navy. (Released)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Flight_deck_crewmen_watch_as_an_F-A-18_Hornet_launches_from_the_flight_deck_of_the_aircraft_carrier_USS_Dwight_D._Eisenhower_%28CVN_69%29_as_the_ship_conducts_flight_operations_in_the_Arabian_Sea_on_Nov_121125-N-NB538-105.jpg",
+"file": "flightdeck.webp"
+}
+],
+"effectsunit": [
+{
+"w": 960,
+"h": 590,
+"caption": "A guitarist's effects pedals, fixed to a board.",
+"date": "2011",
+"author": "Pedalboard_.jpg : Michael Morel from Barcelona, Spain derivative work: Atlantictire",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pedalboard_%28995939579%29-2.jpg",
+"file": "effectsunit.webp"
+}
+],
+"digitalaudioworkst": [
+{
+"w": 960,
+"h": 720,
+"caption": "Peter Francken at work in a home studio.",
+"date": "2009",
+"author": "Peter2005",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Peter_Francken_in_his_studio.jpg",
+"file": "digitalaudioworkst.webp"
+}
+],
+"neonlamp": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A small neon lamp. It is about 5 mm wide.",
+"date": "2015",
+"author": "Junkyardsparkle",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:AC_powered_NE-2_type_neon_lamp_close-up.jpg",
+"file": "neonlamp.webp"
+}
+],
+"phasedarray": [
+{
+"w": 960,
+"h": 777,
+"caption": "Some of the many small aerials on a PAVE PAWS radar in the United States.",
+"date": "",
+"author": "Historic American Engineering Record (HAER), creator",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Cape_Cod_Air_Station_-_HAER_MA-151-A_-_384568pu.jpg",
+"file": "phasedarray.webp"
+}
+],
+"powertakeoff": [
+{
+"w": 960,
+"h": 662,
+"caption": "A tractor's shaft, in its yellow cover, joined to the machine behind.",
+"date": "2004",
+"author": "Jesster79",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:TractorPTOshaftMay04.jpg",
+"file": "powertakeoff.webp"
+}
+],
+"radiocontrol": [
+{
+"w": 667,
+"h": 1000,
+"caption": "Nikola Tesla's radio-controlled boat.",
+"date": "1898",
+"author": "Nikola Tesla 1898",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Tesla_boat1.jpg",
+"file": "radiocontrol.webp"
+}
+],
+"singlesidebandmodu": [
+{
+"w": 960,
+"h": 893,
+"caption": "A Collins KWM-1, an amateur radio set that used single sideband.",
+"date": "2011",
+"author": "Trixt",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Collins_KWM-1.jpg",
+"file": "singlesidebandmodu.webp"
+}
+],
+"ballasttank": [
+{
+"w": 960,
+"h": 634,
+"caption": "A ship lets ballast water out of its tanks.",
+"date": "",
+"author": "division, CSIRO",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_1010_Discharging_ballast_water.jpg",
+"file": "ballasttank.webp"
+}
+],
+"selfdrivingcar": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Waymo self-driving car in Mountain View, California.",
+"date": "2017",
+"author": "Grendelkhan",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Waymo_self-driving_car_front_view.gk.jpg",
+"file": "selfdrivingcar.webp"
+}
+],
+"mercurybattery": [
+{
+"w": 960,
+"h": 960,
+"caption": "A Soviet mercury battery.",
+"date": "1989",
+"author": "Andshel",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%A6-53%D0%9C.JPG",
+"file": "mercurybattery.webp"
+}
+],
+"wingfence": [
+{
+"w": 960,
+"h": 640,
+"caption": "A MiG-17. The dark lines across its wings are fences.",
+"date": "2006",
+"author": "Robert Lawton",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:MiG-17F_Top_View.JPG",
+"file": "wingfence.webp"
+}
+],
+"firecontrolsystem": [
+{
+"w": 960,
+"h": 640,
+"caption": "The room on HMS Belfast where the guns' aim was worked out.",
+"date": "2007",
+"author": "Rémi Kaupp",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:HMS_Belfast_-_6inch_transmitting_station_1.jpg",
+"file": "firecontrolsystem.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
