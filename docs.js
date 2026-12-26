@@ -58724,6 +58724,338 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"superball": [
+[
+"Super Ball",
+"The whole story of the ball. Wikipedia",
+"https://en.wikipedia.org/wiki/Super_Ball",
+"Wikipedia"
+],
+[
+"Wikidata record Q1554447",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1554447",
+"Wikidata"
+]
+],
+"dishcabinet": [
+[
+"Wikidata record Q1469010",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1469010",
+"Wikidata"
+]
+],
+"moylanarrow": [
+[
+"Wikidata record Q1786026",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1786026",
+"Wikidata"
+]
+],
+"divergingdiamond": [
+[
+"Wikidata record Q13586568",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13586568",
+"Wikidata"
+]
+],
+"littlelibrary": [
+[
+"Wikidata record Q6650101",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6650101",
+"Wikidata"
+]
+],
+"bathbomb": [
+[
+"Wikidata record Q2869238",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2869238",
+"Wikidata"
+]
+],
+"sensorama": [
+[
+"Wikidata record Q1093450",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1093450",
+"Wikidata"
+]
+],
+"skeeball": [
+[
+"Wikidata record Q1542474",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1542474",
+"Wikidata"
+]
+],
+"spiritduplicator": [
+[
+"Wikidata record Q1342952",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1342952",
+"Wikidata"
+]
+],
+"tensunit": [
+[
+"Wikidata record Q142091",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q142091",
+"Wikidata"
+]
+],
+"ritzcrackers": [
+[
+"Wikidata record Q1763170",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1763170",
+"Wikidata"
+]
+],
+"twinkie": [
+[
+"Wikidata record Q525586",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q525586",
+"Wikidata"
+]
+],
+"ricekrispies": [
+[
+"Wikidata record Q1763921",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1763921",
+"Wikidata"
+]
+],
+"captopril": [
+[
+"Wikidata record Q421119",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q421119",
+"Wikidata"
+]
+],
+"vimto": [
+[
+"Wikidata record Q1971958",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1971958",
+"Wikidata"
+]
+],
+"tinsel": [
+[
+"Wikidata record Q1707568",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1707568",
+"Wikidata"
+]
+],
+"ricehuller": [
+[
+"Wikidata record Q371996",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q371996",
+"Wikidata"
+]
+],
+"duryea": [
+[
+"Wikidata record Q5316828",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5316828",
+"Wikidata"
+]
+],
+"timeclock": [
+[
+"Wikidata record Q1500858",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1500858",
+"Wikidata"
+]
+],
+"tinwhistle": [
+[
+"Wikidata record Q615403",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q615403",
+"Wikidata"
+]
+],
+"sousvide": [
+[
+"Wikidata record Q1417461",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1417461",
+"Wikidata"
+]
+],
+"aerialcarriage": [
+[
+"Wikidata record Q4688033",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4688033",
+"Wikidata"
+]
+],
+"argusc3": [
+[
+"Wikidata record Q3503360",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3503360",
+"Wikidata"
+]
+],
+"boxplot": [
+[
+"John Tukey",
+"The life of the mathematician. Wikipedia",
+"https://en.wikipedia.org/wiki/John_Tukey",
+"Wikipedia"
+],
+[
+"Wikidata record Q895726",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q895726",
+"Wikidata"
+]
+],
+"buoyancycomp": [
+[
+"Maurice Fenzy",
+"About the inventor and the company. Wikipedia",
+"https://en.wikipedia.org/wiki/Maurice_Fenzy",
+"Wikipedia"
+],
+[
+"Wikidata record Q1455572",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1455572",
+"Wikidata"
+]
+],
+"librium": [
+[
+"Leo Sternbach",
+"The life of the chemist. Wikipedia",
+"https://en.wikipedia.org/wiki/Leo_Sternbach",
+"Wikipedia"
+],
+[
+"Wikidata record Q178566",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q178566",
+"Wikidata"
+]
+],
+"atorvastatin": [
+[
+"Bruce Roth",
+"The life of the chemist. Wikipedia",
+"https://en.wikipedia.org/wiki/Bruce_Roth",
+"Wikipedia"
+],
+[
+"Wikidata record Q668093",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q668093",
+"Wikidata"
+]
+],
+"nickelhydrogenbatt": [
+[
+"Wikidata record Q900403",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q900403",
+"Wikidata"
+]
+],
+"videoediting": [
+[
+"Wikidata record Q1330119",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1330119",
+"Wikidata"
+]
+],
+"policebox": [
+[
+"Wikidata record Q933402",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q933402",
+"Wikidata"
+]
+],
+"runlength": [
+[
+"Wikidata record Q2797",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2797",
+"Wikidata"
+]
+],
+"sprinkles": [
+[
+"Wikidata record Q97371416",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q97371416",
+"Wikidata"
+]
+],
+"torsionbalance": [
+[
+"Wikidata record Q27037480",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q27037480",
+"Wikidata"
+]
+],
+"velomobile": [
+[
+"Recumbent bicycle",
+"More about Charles Mochet's machines. Wikipedia",
+"https://en.wikipedia.org/wiki/Recumbent_bicycle",
+"Wikipedia"
+],
+[
+"Wikidata record Q892572",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q892572",
+"Wikidata"
+]
+],
+"waltzer": [
+[
+"Wikidata record Q385671",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q385671",
+"Wikidata"
+]
+],
+"xenonarclamp": [
+[
+"Wikidata record Q839845",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q839845",
+"Wikidata"
+]
+],
+"doorcloser": [
+[
+"Wikidata record Q1936189",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1936189",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
