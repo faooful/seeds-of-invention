@@ -88918,6 +88918,448 @@ window.PHOTOS={
 "file": "hotrod.webp"
 }
 ],
+"cheerlead": [
+{
+"w": 674,
+"h": 1000,
+"caption": "Cheerleaders at the University of Pennsylvania.",
+"date": "2019",
+"author": "Kenneth C. Zirkel",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Penn_cheerleaders_formation.jpg",
+"file": "cheerlead.webp"
+}
+],
+"marchingband": [
+{
+"w": 960,
+"h": 601,
+"caption": "The Texas Tech University marching band at half-time.",
+"date": "2006",
+"author": "Krista Mericle",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:TTUband.jpg",
+"file": "marchingband.webp"
+}
+],
+"anthem": [
+{
+"w": 960,
+"h": 766,
+"caption": "Rouget de Lisle sings La Marseillaise for the first time, painted later by Isidore Pils.",
+"date": "1849",
+"author": "Isidore Pils",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Pils_rouget_lisle_chantant_marseillaise_mb_%28Mus%C3%A9e%29.jpg",
+"file": "anthem.webp"
+}
+],
+"hymn": [
+{
+"w": 960,
+"h": 819,
+"caption": "A man singing a hymn, by Arvid Liljelund.",
+"date": "1884",
+"author": "Arvid Liljelund",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Arvid_Liljelund_-_Man_Singing_Hymn_-_A_I_187_-_Finnish_National_Gallery.jpg",
+"file": "hymn.webp"
+}
+],
+"concerto": [
+{
+"w": 960,
+"h": 720,
+"caption": "A piano concerto by Liszt, played with an orchestra in Miami.",
+"date": "2018",
+"author": "PianoTiger106",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:A_performance_of_a_piano_concerto.jpg",
+"file": "concerto.webp"
+}
+],
+"sonata": [
+{
+"w": 645,
+"h": 1000,
+"caption": "A sketch for a piano sonata in Beethoven's handwriting.",
+"date": "1816",
+"author": "Ludwig van Beethoven",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Beethoven_opus_101_manuscript.jpg",
+"file": "sonata.webp"
+}
+],
+"stringq": [
+{
+"w": 960,
+"h": 720,
+"caption": "The Fitzwilliam Quartet rehearsing in Switzerland.",
+"date": "2008",
+"author": "Surreybirder",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fitzwilliam_Quartet.jpg",
+"file": "stringq.webp"
+}
+],
+"swingm": [
+{
+"w": 960,
+"h": 720,
+"caption": "Benny Goodman in the film Stage Door Canteen.",
+"date": "1943",
+"author": "Stage Door Canteen, 1943 film",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:BennyGoodmanStageDoorCanteen.jpg",
+"file": "swingm.webp"
+}
+],
+"bebop": [
+{
+"w": 726,
+"h": 1000,
+"caption": "Charlie Parker with Miles Davis, photographed by William Gottlieb.",
+"date": "1947",
+"author": "William P. Gottlieb",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Charlie_Parker%2C_Tommy_Potter%2C_Miles_Davis%2C_Max_Roach_%28Gottlieb_06941%29.jpg",
+"file": "bebop.webp"
+}
+],
+"soulm": [
+{
+"w": 848,
+"h": 1000,
+"caption": "Ray Charles.",
+"date": "1969",
+"author": "William Morris Agency (management)/Photo by Maurice Seymour, New York.",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ray_Charles_classic_piano_pose.jpg",
+"file": "soulm.webp"
+}
+],
+"funk": [
+{
+"w": 960,
+"h": 642,
+"caption": "James Brown on stage in Hamburg.",
+"date": "1973",
+"author": "Heinrich Klaffs",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:James-Brown_1973.jpg",
+"file": "funk.webp"
+}
+],
+"bluegrass": [
+{
+"w": 960,
+"h": 540,
+"caption": "A bluegrass band with a double bass, guitar, mandolin, banjo and fiddle.",
+"date": "2019",
+"author": "Paul VanDerWerf",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bluegrass_Band.jpg",
+"file": "bluegrass.webp"
+}
+],
+"housem": [
+{
+"w": 960,
+"h": 640,
+"caption": "Frankie Knuckles at the decks in a club in Amsterdam.",
+"date": "2012",
+"author": "deepstereo",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Frankie_Knuckles_%40_ADE_2012.jpg",
+"file": "housem.webp"
+}
+],
+"ambient": [
+{
+"w": 960,
+"h": 939,
+"caption": "Brian Eno on Dutch television.",
+"date": "1974",
+"author": "AVRO",
+"licence": "CC BY-SA 3.0 nl",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/nl/",
+"page": "https://commons.wikimedia.org/wiki/File:Brian_Eno_-_TopPop_1974_11.png",
+"file": "ambient.webp"
+}
+],
+"grunge": [
+{
+"w": 774,
+"h": 1000,
+"caption": "The singer of Mudhoney on stage.",
+"date": "2007",
+"author": "Daigo Oliva from São Paulo, Brasil",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mark_Arm.jpg",
+"file": "grunge.webp"
+}
+],
+"kpop": [
+{
+"w": 960,
+"h": 720,
+"caption": "Girls' Generation on stage in New York.",
+"date": "2011",
+"author": "Angela Zhao from New York, NY, USA",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Girls%27_Generation_%28SNSD%29_intro_at_SMTown_Live_NY.jpg",
+"file": "kpop.webp"
+}
+],
+"gothicq": [
+{
+"w": 774,
+"h": 1000,
+"caption": "A picture by Theodor von Holst for the Gothic novel Frankenstein.",
+"date": "1831",
+"author": "Theodor von Holst",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Frontispiece_to_Frankenstein_1831.jpg",
+"file": "gothicq.webp"
+}
+],
+"horrorf": [
+{
+"w": 783,
+"h": 1000,
+"caption": "Max Schreck in Nosferatu, an early German horror film.",
+"date": "1922",
+"author": "F. W. Murnau",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Max_Schreck_as_Count_Orlok_in_Nosferatu_%E2%80%93_Eine_Symphonie_des_Grauens_%281922%29.jpg",
+"file": "horrorf.webp"
+}
+],
+"foley": [
+{
+"w": 824,
+"h": 1000,
+"caption": "A student makes sounds for a film at the Vancouver Film School.",
+"date": "2011",
+"author": "Vancouver Film School Retouched version by User:Quenhitran .",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Foley_Room_at_the_Sound_Design_Campus_%28cropped%29.jpg",
+"file": "foley.webp"
+}
+],
+"olympicflame": [
+{
+"w": 696,
+"h": 1000,
+"caption": "The tower in Amsterdam where the first Olympic flame burned.",
+"date": "2007",
+"author": "Vincent Steenberg at nl.wikipedia.",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Marathontoren01.jpg",
+"file": "olympicflame.webp"
+}
+],
+"olympicrings": [
+{
+"w": 960,
+"h": 848,
+"caption": "The Olympic flag in Victoria, Canada.",
+"date": "2007",
+"author": "Makaristos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Olympic-flag-Victoria.jpg",
+"file": "olympicrings.webp"
+}
+],
+"podium": [
+{
+"w": 960,
+"h": 640,
+"caption": "Figure skaters on the podium at the Vancouver Olympics.",
+"date": "2010",
+"author": "David W. Carmichael",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2010_Olympic_ladies_podium.jpg",
+"file": "podium.webp"
+}
+],
+"polevault": [
+{
+"w": 960,
+"h": 746,
+"caption": "Pole vaulting at the United States Naval Academy.",
+"date": "1890s",
+"author": "Detroit Publishing Co.",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Pole_vaulting_LOC_det.4a15081.jpg",
+"file": "polevault.webp"
+}
+],
+"skeletonq": [
+{
+"w": 960,
+"h": 719,
+"caption": "Amy Williams starts a run at the Vancouver Olympics.",
+"date": "2010",
+"author": "jonwick04",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:D%C3%A9part_de_skeleton_Amy_Williams.jpg",
+"file": "skeletonq.webp"
+}
+],
+"padel": [
+{
+"w": 960,
+"h": 720,
+"caption": "A padel court in Spain.",
+"date": "2009",
+"author": "Jacky Cheong",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sanchez-Casal_Paddle_Tennis_Game.jpg",
+"file": "padel.webp"
+}
+],
+"rounders": [
+{
+"w": 676,
+"h": 1000,
+"caption": "The page on base-ball from A Little Pretty Pocket-Book.",
+"date": "1760s printing",
+"author": "John Newbery (publisher)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Aprettylittlepocketbook.jpg",
+"file": "rounders.webp"
+}
+],
+"kickball": [
+{
+"w": 960,
+"h": 960,
+"caption": "An old kickball made in Cincinnati, Ohio.",
+"date": "2015",
+"author": "Thomasturkey",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Vintage_Early_KickBall_Hutch_Cincinnati.jpg",
+"file": "kickball.webp"
+}
+],
+"cricketb": [
+{
+"w": 960,
+"h": 720,
+"caption": "Fireworks at the start of a Twenty20 match between Australia and South Africa.",
+"date": "2009",
+"author": "Pattav2",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Twenty20_cricket_start.JPG",
+"file": "cricketb.webp"
+}
+],
+"redcard": [
+{
+"w": 960,
+"h": 640,
+"caption": "A referee shows a yellow card at the Asian Cup.",
+"date": "2019",
+"author": "Mehdi Bolourian",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Qatar_-_Japan%2C_AFC_Asian_Cup_2019_38.jpg",
+"file": "redcard.webp"
+}
+],
+"motogp": [
+{
+"w": 960,
+"h": 520,
+"caption": "Riders at the Aragon Grand Prix.",
+"date": "2025",
+"author": "TeamEG00",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Marc_M%C3%A1rquez_leading_the_pack_during_the_2025_Aragon_motorcycle_Grand_Prix_%28cropped%29.jpg",
+"file": "motogp.webp"
+}
+],
+"lemans": [
+{
+"w": 960,
+"h": 640,
+"caption": "The pits at Le Mans during the night.",
+"date": "2009",
+"author": "Sander from Rotterdam, Netherlands",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Le_Mans_Pits_at_Night.jpg",
+"file": "lemans.webp"
+}
+],
+"speedway": [
+{
+"w": 960,
+"h": 724,
+"caption": "Speedway riders in Sydney, photographed by Ray Olsen.",
+"date": "1946",
+"author": "Ray Olsen",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sydney_Speedway_1946_by_Ray_Olsen.jpg",
+"file": "speedway.webp"
+}
+],
+"rafting": [
+{
+"w": 960,
+"h": 720,
+"caption": "Rafting on a river in Himachal Pradesh, India.",
+"date": "2013",
+"author": "Royroydeb",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Rafting2.JPG",
+"file": "rafting.webp"
+}
+],
+"fieldhockey": [
+{
+"w": 960,
+"h": 720,
+"caption": "Great Britain plays Spain at the Paris Olympics.",
+"date": "2024",
+"author": "Chabe01",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Match_Hockey_Grande_Bretagne_x_Espagne_Jeux_Olympiques_2024_Terrain_1_Stade_Yves_Manoir_-_Colombes_%28FR92%29_-_2024-07-27_-_28.jpg",
+"file": "fieldhockey.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,

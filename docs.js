@@ -51422,6 +51422,318 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"cheerlead": [
+[
+"Wikidata record Q61391",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q61391",
+"Wikidata"
+]
+],
+"marchingband": [
+[
+"Wikidata record Q1426710",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1426710",
+"Wikidata"
+]
+],
+"anthem": [
+[
+"Wikidata record Q23691",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q23691",
+"Wikidata"
+]
+],
+"hymn": [
+[
+"Wikidata record Q484692",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q484692",
+"Wikidata"
+]
+],
+"concerto": [
+[
+"Wikidata record Q9748",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q9748",
+"Wikidata"
+]
+],
+"sonata": [
+[
+"Wikidata record Q131269",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q131269",
+"Wikidata"
+]
+],
+"overture": [
+[
+"Wikidata record Q202287",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q202287",
+"Wikidata"
+]
+],
+"stringq": [
+[
+"Wikidata record Q207338",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q207338",
+"Wikidata"
+]
+],
+"swingm": [
+[
+"Wikidata record Q203775",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q203775",
+"Wikidata"
+]
+],
+"bebop": [
+[
+"Wikidata record Q105513",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q105513",
+"Wikidata"
+]
+],
+"soulm": [
+[
+"Wikidata record Q131272",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q131272",
+"Wikidata"
+]
+],
+"funk": [
+[
+"Wikidata record Q164444",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q164444",
+"Wikidata"
+]
+],
+"bluegrass": [
+[
+"Wikidata record Q213714",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q213714",
+"Wikidata"
+]
+],
+"housem": [
+[
+"Wikidata record Q20502",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q20502",
+"Wikidata"
+]
+],
+"ambient": [
+[
+"Wikidata record Q193207",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q193207",
+"Wikidata"
+]
+],
+"grunge": [
+[
+"Wikidata record Q11365",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11365",
+"Wikidata"
+]
+],
+"kpop": [
+[
+"Wikidata record Q213665",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q213665",
+"Wikidata"
+]
+],
+"bossa": [
+[
+"Wikidata record Q486263",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q486263",
+"Wikidata"
+]
+],
+"gothicq": [
+[
+"Wikidata record Q20669641",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q20669641",
+"Wikidata"
+]
+],
+"horrorf": [
+[
+"Wikidata record Q200092",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q200092",
+"Wikidata"
+]
+],
+"foley": [
+[
+"Wikidata record Q762316",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q762316",
+"Wikidata"
+]
+],
+"filmrating": [
+[
+"Wikidata record Q1987792",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1987792",
+"Wikidata"
+]
+],
+"oscars": [
+[
+"Wikidata record Q19020",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q19020",
+"Wikidata"
+]
+],
+"olympicflame": [
+[
+"Wikidata record Q170320",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q170320",
+"Wikidata"
+]
+],
+"olympicrings": [
+[
+"Wikidata record Q381360",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q381360",
+"Wikidata"
+]
+],
+"podium": [
+[
+"Wikidata record Q60142",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q60142",
+"Wikidata"
+]
+],
+"polevault": [
+[
+"Wikidata record Q185027",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q185027",
+"Wikidata"
+]
+],
+"fieldhockey": [
+[
+"Wikidata record Q1455",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1455",
+"Wikidata"
+]
+],
+"skeletonq": [
+[
+"Wikidata record Q186190",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q186190",
+"Wikidata"
+]
+],
+"padel": [
+[
+"Wikidata record Q1582389",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1582389",
+"Wikidata"
+]
+],
+"rounders": [
+[
+"Wikidata record Q1075286",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1075286",
+"Wikidata"
+]
+],
+"kickball": [
+[
+"Wikidata record Q1154146",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1154146",
+"Wikidata"
+]
+],
+"cricketb": [
+[
+"Wikidata record Q868200",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q868200",
+"Wikidata"
+]
+],
+"redcard": [
+[
+"Wikidata record Q976745",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q976745",
+"Wikidata"
+]
+],
+"tourdefrance": [
+[
+"Wikidata record Q33881",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q33881",
+"Wikidata"
+]
+],
+"motogp": [
+[
+"Wikidata record Q850292",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q850292",
+"Wikidata"
+]
+],
+"lemans": [
+[
+"Wikidata record Q187579",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q187579",
+"Wikidata"
+]
+],
+"speedway": [
+[
+"Wikidata record Q750080",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q750080",
+"Wikidata"
+]
+],
+"rafting": [
+[
+"Wikidata record Q207238",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q207238",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
