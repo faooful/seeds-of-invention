@@ -93878,6 +93878,1046 @@ window.PHOTOS={
 "file": "nutella.webp"
 }
 ],
+"minwage": [
+{
+"w": 960,
+"h": 639,
+"caption": "A march in New York for a minimum wage of 15 dollars.",
+"date": "2015",
+"author": "The All-Nite Images from NY, NY, USA",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fight_for_%2415_on_4-15_%2817161520871%29.jpg",
+"file": "minwage.webp"
+}
+],
+"medicineball": [
+{
+"w": 744,
+"h": 1000,
+"caption": "Aaron Molyneaux Hewlett, who ran the Harvard gymnasium, with medicine balls and clubs.",
+"date": "1865",
+"author": "Warren, George Kendall",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Aaron_Molyneaux_Hewlett.jpg",
+"file": "medicineball.webp"
+}
+],
+"marmalade": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A jar of home-made marmalade from England.",
+"date": "2012",
+"author": "Amanda Slater",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Homemade_marmalade%2C_England.jpg",
+"file": "marmalade.webp"
+}
+],
+"maplesyrup": [
+{
+"w": 960,
+"h": 670,
+"caption": "Making maple sugar near Montreal, by Cornelius Krieghoff.",
+"date": "1852",
+"author": "Cornelius Krieghoff (artist); Sarony & Major (engraver)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sugar_Making_in_Canada%2C_1852._By_Cornelius_Krieghoff_%281815-1872%29.jpg",
+"file": "maplesyrup.webp"
+}
+],
+"lowrider": [
+{
+"w": 960,
+"h": 640,
+"caption": "Gypsy Rose, a famous lowrider made from a 1964 Chevrolet Impala.",
+"date": "2018",
+"author": "Cars Down Under",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1964_Chevrolet_Impala_Gypsy_Rose.jpg",
+"file": "lowrider.webp"
+}
+],
+"lithium": [
+{
+"w": 960,
+"h": 945,
+"caption": "John Cade, who found that lithium calms mania.",
+"date": "1971",
+"author": "Australian Information Service",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:John_Cade_1971.jpg",
+"file": "lithium.webp"
+}
+],
+"leblancsoda": [
+{
+"w": 960,
+"h": 543,
+"caption": "Washing soda, the powder that the Leblanc process made.",
+"date": "2007",
+"author": "Ondřej Mangl",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Uhli%C4%8Ditan_sodn%C3%BD.JPG",
+"file": "leblancsoda.webp"
+}
+],
+"lacrosse": [
+{
+"w": 960,
+"h": 769,
+"caption": "A Choctaw ball game, painted by George Catlin.",
+"date": "1846",
+"author": "George Catlin",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:George_Catlin_-_Ball-play_of_the_Choctaw--Ball_Up_-_Google_Art_Project.jpg",
+"file": "lacrosse.webp"
+}
+],
+"kimono": [
+{
+"w": 769,
+"h": 1000,
+"caption": "A long-sleeved kimono for a young woman, with a boat on swirling water.",
+"date": "1912",
+"author": "Khalili Collections",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Khalili_Collection_Kimono_02.jpg",
+"file": "kimono.webp"
+}
+],
+"kickscooter": [
+{
+"w": 960,
+"h": 720,
+"caption": "An old kick scooter made with roller skate wheels.",
+"date": "2009",
+"author": "Peter Hummers [1]",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Antique_scooter_3551872006_2bb76c7e88_z.jpg",
+"file": "kickscooter.webp"
+}
+],
+"keycardlock": [
+{
+"w": 807,
+"h": 1000,
+"caption": "A key card in a hotel door lock.",
+"date": "2010",
+"author": "Wolfgangus Mozart",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Rumsd%C3%B6rr%2C_Rica_Talk_Hotel.jpg",
+"file": "keycardlock.webp"
+}
+],
+"ketamine": [
+{
+"w": 960,
+"h": 856,
+"caption": "Two vials of ketamine for injection.",
+"date": "2019",
+"author": "Doc James",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Two_doses_of_iv_ketamine.jpg",
+"file": "ketamine.webp"
+}
+],
+"kefir": [
+{
+"w": 960,
+"h": 943,
+"caption": "Kefir grains, which turn milk into kefir.",
+"date": "2006",
+"author": "Webaware",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Kefir-grains-90grams.jpg",
+"file": "kefir.webp"
+}
+],
+"incometax": [
+{
+"w": 960,
+"h": 632,
+"caption": "A cartoon of Prime Minister Pitt taking money from John Bull, the year income tax began.",
+"date": "1799",
+"author": "Charles Williams",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:The_stratagem_alias_the_French_bug-a-bo_or_Iohn_Bull_turn%27d_scrub_%28BM_1868%2C0808.6811%29.jpg",
+"file": "incometax.webp"
+}
+],
+"hypnosis": [
+{
+"w": 960,
+"h": 758,
+"caption": "A hypnotic session, painted by Richard Bergh.",
+"date": "1887",
+"author": "Richard Bergh",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Hypnotic_S%C3%A9ance_%28Richard_Bergh%29_-_Nationalmuseum_-_18855.tif",
+"file": "hypnosis.webp"
+}
+],
+"natto": [
+{
+"w": 960,
+"h": 720,
+"caption": "Natto on rice.",
+"date": "2024",
+"author": "円周率３パーセント",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Matsunoya_Breakfast_20240421_102843.jpg",
+"file": "natto.webp"
+}
+],
+"memeq": [
+{
+"w": 960,
+"h": 868,
+"caption": "The \"doge\" meme, a Shiba Inu with its thoughts in Comic Sans.",
+"date": "2016",
+"author": "likeaduck",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Doge_meme_example.jpg",
+"file": "memeq.webp"
+}
+],
+"infographic": [
+{
+"w": 960,
+"h": 525,
+"caption": "Florence Nightingale's chart of why soldiers died in the Crimean War.",
+"date": "1858",
+"author": "Florence Nightingale",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Nightingale-mortality.jpg",
+"file": "infographic.webp"
+}
+],
+"compassrose": [
+{
+"w": 922,
+"h": 1000,
+"caption": "The first ornate compass rose on a map, in the Catalan Atlas.",
+"date": "1375",
+"author": "Cresques Abraham",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Compass_rose_from_Catalan_Atlas_%281375%29.jpg",
+"file": "compassrose.webp"
+}
+],
+"cornflakes": [
+{
+"w": 960,
+"h": 873,
+"caption": "A bowl of corn flakes with milk.",
+"date": "2022",
+"author": "Th78blue",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Kellogg%27s_Corn_Flakes%2C_with_milk.jpg",
+"file": "cornflakes.webp"
+}
+],
+"cornflour": [
+{
+"w": 960,
+"h": 720,
+"caption": "Cornflour being mixed with water to thicken a sauce.",
+"date": "2009",
+"author": "Picasa author kalaya",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cornstarch_mixed_with_water.jpg",
+"file": "cornflour.webp"
+}
+],
+"coronationtv": [
+{
+"w": 728,
+"h": 1000,
+"caption": "Inside Westminster Abbey at the coronation of Elizabeth II.",
+"date": "1953",
+"author": "BiblioArchives / LibraryArchives from Canada",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Coronation_of_Queen_Elizabeth_II_Couronnement_de_la_Reine_Elizabeth_II.jpg",
+"file": "coronationtv.webp"
+}
+],
+"crackerjack": [
+{
+"w": 960,
+"h": 641,
+"caption": "An open bag of Cracker Jack.",
+"date": "2007",
+"author": "Lindsey Turner",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cracker_jacks.jpg",
+"file": "crackerjack.webp"
+}
+],
+"crampons": [
+{
+"w": 960,
+"h": 720,
+"caption": "A modern strap-on crampon in the snow.",
+"date": "2009",
+"author": "Clayoquot",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Strap-on_crampon.JPG",
+"file": "crampons.webp"
+}
+],
+"divebomber": [
+{
+"w": 960,
+"h": 854,
+"caption": "An American Dauntless dive bomber letting go of its bomb.",
+"date": "1942",
+"author": "U.S. Navy photo",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Douglas_SBD_Dauntless_dropping_a_bomb%2C_circa_in_1942.jpg",
+"file": "divebomber.webp"
+}
+],
+"driveshaft": [
+{
+"w": 960,
+"h": 720,
+"caption": "The drive shaft under a truck.",
+"date": "",
+"author": "Panoha",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Universal_joints_shaft.jpg",
+"file": "driveshaft.webp"
+}
+],
+"drystone": [
+{
+"w": 960,
+"h": 600,
+"caption": "Dry stone walls on the Connemara coast in Ireland.",
+"date": "2014",
+"author": "JoachimKohler-HB",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Dry_stone_walls_at_the_Connemara_coast_near_Carna_%282014%29.jpg",
+"file": "drystone.webp"
+}
+],
+"dumbbell": [
+{
+"w": 960,
+"h": 638,
+"caption": "A stone halter from ancient Greece, the forerunner of the dumbbell.",
+"date": "2008",
+"author": "Portum",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Halteres_from_ancient_Greece.JPG",
+"file": "dumbbell.webp"
+}
+],
+"eiffelradio": [
+{
+"w": 728,
+"h": 1000,
+"caption": "The Mi Amigo, one of Radio Caroline's ships, in the North Sea.",
+"date": "1974",
+"author": "Albertoke at Dutch Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mi_Amigo_kleine.jpg",
+"file": "eiffelradio.webp"
+}
+],
+"endurance": [
+{
+"w": 723,
+"h": 1000,
+"caption": "Endurance under sail in the ice, photographed by Frank Hurley.",
+"date": "1915",
+"author": "Frank Hurley",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Endurance_under_full_sail_Frank_Hurley_State_Library_NSW_a090012h.jpg",
+"file": "endurance.webp"
+}
+],
+"eupalinos": [
+{
+"w": 960,
+"h": 720,
+"caption": "Inside the tunnel on Samos.",
+"date": "2007",
+"author": "Moumouza at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Eupalinian_aqueduct.JPG",
+"file": "eupalinos.webp"
+}
+],
+"fentanyl": [
+{
+"w": 866,
+"h": 1000,
+"caption": "A fentanyl patch on the skin.",
+"date": "2018",
+"author": "DanielTahar",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:A_generic_fentanyl_transdermal_patch%2C_with_a_release_rate_of_12mcg_per_hour%2C_applied_to_the_skin_%28cropped%29.jpg",
+"file": "fentanyl.webp"
+}
+],
+"filmfestival": [
+{
+"w": 960,
+"h": 637,
+"caption": "The film palace at the Venice Film Festival.",
+"date": "2009",
+"author": "nicolas genin from Paris, France",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:66%C3%A8me_Festival_de_Venise_%28Mostra%29_Palais_du_Cinema.jpg",
+"file": "filmfestival.webp"
+}
+],
+"flugelhorn": [
+{
+"w": 960,
+"h": 465,
+"caption": "A modern flugelhorn with three valves.",
+"date": "2017",
+"author": "Photograph: Yamaha Corporation",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Yamaha_Flugelhorn_YFH-8310Z.jpg",
+"file": "flugelhorn.webp"
+}
+],
+"gauze": [
+{
+"w": 960,
+"h": 907,
+"caption": "Gauze balls for dressing wounds.",
+"date": "2016",
+"author": "CHONION ANTOINE",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Boule_de_gaze_01.jpg",
+"file": "gauze.webp"
+}
+],
+"georgeforeman": [
+{
+"w": 960,
+"h": 625,
+"caption": "A George Foreman Grill with salmon on it.",
+"date": "2003",
+"author": "Popebrak at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:George_foreman_grill.jpg",
+"file": "georgeforeman.webp"
+}
+],
+"goggles": [
+{
+"w": 827,
+"h": 1000,
+"caption": "The airman Wilmer Stultz in flying goggles.",
+"date": "1928",
+"author": "Leslie Ronald Jones",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Aviator_Wilmer_Stultz_in_1928_%28cropped%29.jpg",
+"file": "goggles.webp"
+}
+],
+"greatwall": [
+{
+"w": 960,
+"h": 638,
+"caption": "The Great Wall at Jinshanling, built by the Ming dynasty.",
+"date": "2013",
+"author": "Severin.stalder",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
+"file": "greatwall.webp"
+}
+],
+"handgrenade": [
+{
+"w": 585,
+"h": 1000,
+"caption": "A British drawing of the army's first hand grenade.",
+"date": "1914",
+"author": "War Office, UK",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:HandGrenadeNo1Mk1.jpg",
+"file": "handgrenade.webp"
+}
+],
+"hauntedattractionsi": [
+{
+"w": 960,
+"h": 640,
+"caption": "The Haunted Mansion at Walt Disney World in Florida.",
+"date": "2008",
+"author": "Benjamin D. Esham ( bdesham )",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:The_Haunted_Mansion.jpg",
+"file": "hauntedattractionsi.webp"
+}
+],
+"hillclimb": [
+{
+"w": 960,
+"h": 538,
+"caption": "A Porsche 910 near the finish of a hillclimb in Germany.",
+"date": "1969",
+"author": "Slartibartfass",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Porsche_910_at_Bad_Neuenahr%2C_ca1969.jpg",
+"file": "hillclimb.webp"
+}
+],
+"accounting": [
+{
+"w": 960,
+"h": 800,
+"caption": "Luca Pacioli, the friar who printed the first book on double entry.",
+"date": "1495",
+"author": "Attributed to Jacopo de' Barbari",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Pacioli.jpg",
+"file": "accounting.webp"
+}
+],
+"airambulance": [
+{
+"w": 960,
+"h": 640,
+"caption": "A plane of the Royal Flying Doctor Service in Australia.",
+"date": "2015",
+"author": "Bidgee",
+"licence": "CC BY-SA 3.0 au",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/au/",
+"page": "https://commons.wikimedia.org/wiki/File:Royal_Flying_Doctor_Service_of_Australia_Central_Operations_%28VH-FGS%29_Pilatus_PC-12-45_at_Wagga_Wagga_Airport.jpg",
+"file": "airambulance.webp"
+}
+],
+"artgallery": [
+{
+"w": 960,
+"h": 501,
+"caption": "The Rijksmuseum in Amsterdam.",
+"date": "2024",
+"author": "Kerkhof123",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Rijksmuseum_2024.jpg",
+"file": "artgallery.webp"
+}
+],
+"ballroom": [
+{
+"w": 960,
+"h": 878,
+"caption": "The dancers Vernon and Irene Castle.",
+"date": "1910",
+"author": "Johnston, Frances Benjamin, 1864-1952, photographer.",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Vernon_and_Irene_Castle2.jpg",
+"file": "ballroom.webp"
+}
+],
+"bassoon": [
+{
+"w": 765,
+"h": 1000,
+"caption": "A drawing of a bassoon player.",
+"date": "",
+"author": "Pearson Scott Foresman",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Bassoon2_%28PSF%29.jpg",
+"file": "bassoon.webp"
+}
+],
+"billrights": [
+{
+"w": 495,
+"h": 1000,
+"caption": "The English Bill of Rights.",
+"date": "1689",
+"author": "Parliament of the United Kingdom",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:English_Bill_of_Rights_of_1689.jpg",
+"file": "billrights.webp"
+}
+],
+"cargobike": [
+{
+"w": 960,
+"h": 538,
+"caption": "A modern electric cargo bike.",
+"date": "2018",
+"author": "Jeanne à vélo",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Riese_und_M%C3%BCller_E-cargo_bike.jpg",
+"file": "cargobike.webp"
+}
+],
+"carolq": [
+{
+"w": 508,
+"h": 1000,
+"caption": "The carol Personent hodie in the Piae Cantiones, an early printed songbook.",
+"date": "1582",
+"author": "Henricus Theodoricus Nylandensis",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Personent_hodie.jpg",
+"file": "carolq.webp"
+}
+],
+"carrierp": [
+{
+"w": 960,
+"h": 766,
+"caption": "A pigeon vest, made so that paratroopers could carry a bird.",
+"date": "",
+"author": "Smithsonian Institution",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Pigeon_vest%2C_National_Museum_of_American_History%2C_Archives_Center%2C_Maidenform_Collection%2C_1922-1997%2C_0585%2C_Box_51%2C_Folder_22.jpg",
+"file": "carrierp.webp"
+}
+],
+"cartridge": [
+{
+"w": 960,
+"h": 364,
+"caption": "From paper cartridges to modern metal ones.",
+"date": "",
+"author": "Hmaag",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:US_paper_to_centerfire_rounds.jpg",
+"file": "cartridge.webp"
+}
+],
+"caviar": [
+{
+"w": 960,
+"h": 960,
+"caption": "Salmon roe, left, and sturgeon caviar, right.",
+"date": "2010",
+"author": "THOR",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Caviar_spoons.jpg",
+"file": "caviar.webp"
+}
+],
+"census": [
+{
+"w": 960,
+"h": 665,
+"caption": "A mosaic in Istanbul of Mary and Joseph being counted in a Roman census.",
+"date": "1315",
+"author": "Master of the Church of the Holy Saviour in Chora, Istanbul",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Meister_der_Kahriye-Cami-Kirche_in_Istanbul_005.jpg",
+"file": "census.webp"
+}
+],
+"chai": [
+{
+"w": 775,
+"h": 1000,
+"caption": "Masala chai being poured into a clay cup.",
+"date": "2015",
+"author": "Dadhichbittu007",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Chai_In_Sakora.jpg",
+"file": "chai.webp"
+}
+],
+"chaise": [
+{
+"w": 960,
+"h": 620,
+"caption": "Madame Récamier on a chaise longue, by Jacques-Louis David.",
+"date": "1800",
+"author": "Jacques-Louis David",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Madame_R%C3%A9camier_by_Jacques-Louis_David.jpg",
+"file": "chaise.webp"
+}
+],
+"coinpurse": [
+{
+"w": 960,
+"h": 747,
+"caption": "A model of a Roman leather purse, with coins.",
+"date": "2012",
+"author": "Wolfgang Sauber",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:ML_-_Geldbeutel.jpg",
+"file": "coinpurse.webp"
+}
+],
+"comics": [
+{
+"w": 960,
+"h": 568,
+"caption": "A page from Mr Cryptogame, by Rodolphe Töpffer.",
+"date": "1830",
+"author": "Rodolphe Töpffer",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Toepffer_Cryptogame_13.png",
+"file": "comics.webp"
+}
+],
+"comicsans": [
+{
+"w": 960,
+"h": 640,
+"caption": "A cash machine in Vatican City with instructions in Comic Sans.",
+"date": "2008",
+"author": "Seth Schoen",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Vatican_ATM_in_Latin.jpg",
+"file": "comicsans.webp"
+}
+],
+"americayacht": [
+{
+"w": 960,
+"h": 642,
+"caption": "America, painted by James Bard in the year it won the cup.",
+"date": "1851",
+"author": "James Bard",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:America_%28schooner_yacht%29_by_Bard.jpg",
+"file": "americayacht.webp"
+}
+],
+"armwrestle": [
+{
+"w": 960,
+"h": 768,
+"caption": "An arm wrestling contest in Russia.",
+"date": "2021",
+"author": "Tino.morales",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B0%D0%BB%D0%B5%D1%82%D0%B8%D0%BD-%D0%9A%D1%80%D1%8B%D0%BB%D0%BE%D0%B2_PAL_Russia_CUP.jpg",
+"file": "armwrestle.webp"
+}
+],
+"bacon": [
+{
+"w": 960,
+"h": 959,
+"caption": "Bacon in a frying pan.",
+"date": "2013",
+"author": "Joy",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bacon_in_a_pan.jpg",
+"file": "bacon.webp"
+}
+],
+"beanie": [
+{
+"w": 960,
+"h": 963,
+"caption": "The oldest Monmouth cap known, in the museum at Monmouth.",
+"date": "2012",
+"author": "Monmouth Museum",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:The_only_known_example_of_an_original_%27Monmouth_Cap%27%2Cdating_from_the_16th_century.jpg",
+"file": "beanie.webp"
+}
+],
+"borscht": [
+{
+"w": 960,
+"h": 627,
+"caption": "A bowl of borscht with sour cream.",
+"date": "2010",
+"author": "liz west from Boxborough, MA",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Borscht_served.jpg",
+"file": "borscht.webp"
+}
+],
+"bovril": [
+{
+"w": 661,
+"h": 1000,
+"caption": "A poster for Bovril.",
+"date": "1900",
+"author": "The Bovril company",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Bovril_poster_c1900.jpg",
+"file": "bovril.webp"
+}
+],
+"confetti": [
+{
+"w": 960,
+"h": 720,
+"caption": "Confetti falling on a football stadium in California.",
+"date": "2006",
+"author": "Eric R from Scranton, PA, USA",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2006_Rose_Bowl_post-game_celebration.jpg",
+"file": "confetti.webp"
+}
+],
+"cribbage": [
+{
+"w": 960,
+"h": 609,
+"caption": "A cribbage board carved from a tusk, in a Vancouver museum.",
+"date": "2010",
+"author": "John Hill",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Scrimshaw_cribbage_board._Museum_of_Anthropology._Vancouver._2010.jpg",
+"file": "cribbage.webp"
+}
+],
+"fedora": [
+{
+"w": 960,
+"h": 852,
+"caption": "A felt fedora made by Borsalino.",
+"date": "2005",
+"author": "Kjetil Ree",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:A_fedora_hat%2C_made_by_Borsalino.jpg",
+"file": "fedora.webp"
+}
+],
+"fingerprint": [
+{
+"w": 960,
+"h": 899,
+"caption": "A fingerprint with a whorl pattern.",
+"date": "1997",
+"author": "NIST database",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Fingerprint_Whorl.jpg",
+"file": "fingerprint.webp"
+}
+],
+"haggis": [
+{
+"w": 800,
+"h": 1000,
+"caption": "Haggis with mashed turnip and potato at a Burns supper.",
+"date": "2014",
+"author": "Colin",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Haggis%2C_neeps_and_tatties.jpg",
+"file": "haggis.webp"
+}
+],
+"marketq": [
+{
+"w": 960,
+"h": 675,
+"caption": "A country market, painted by Joachim Beuckelaer.",
+"date": "1566",
+"author": "Joachim Beuckelaer",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Joachim_Beuckelaer_-_Country_Market.jpg",
+"file": "marketq.webp"
+}
+],
+"oldlondonbridge": [
+{
+"w": 960,
+"h": 160,
+"caption": "The old bridge with houses on it, painted by Claude de Jongh.",
+"date": "1632",
+"author": "Claude de Jongh",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Claude_de_Jongh_-_View_of_London_Bridge_-_Google_Art_Project_bridge.jpg",
+"file": "oldlondonbridge.webp"
+}
+],
+"panamahat": [
+{
+"w": 960,
+"h": 640,
+"caption": "Weaving a Panama hat in Ecuador.",
+"date": "2016",
+"author": "hatsfromtheheart.ec",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:The_toquilla_straw_hat_is_woven_from_fibres_from_a_palm_tree_characteristic_of_the_Ecuadorian_coast.jpg",
+"file": "panamahat.webp"
+}
+],
+"pill": [
+{
+"w": 960,
+"h": 680,
+"caption": "A half-used pack of contraceptive pills.",
+"date": "",
+"author": "Tristanb at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pillpacketopen.jpg",
+"file": "pill.webp"
+}
+],
+"pub": [
+{
+"w": 960,
+"h": 720,
+"caption": "Ye Olde Fighting Cocks, a pub in St Albans, England.",
+"date": "2006",
+"author": "Legis at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ye_Olde_Fighting_Cocks_%282%29.JPG",
+"file": "pub.webp"
+}
+],
+"roulette": [
+{
+"w": 960,
+"h": 666,
+"caption": "A roulette wheel.",
+"date": "",
+"author": "Toni Lozano",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Roulette_wheel.jpg",
+"file": "roulette.webp"
+}
+],
+"scone": [
+{
+"w": 960,
+"h": 589,
+"caption": "Scones with cream and strawberries.",
+"date": "2010",
+"author": "Zymurgy",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Scone_with_strawberries.jpg",
+"file": "scone.webp"
+}
+],
+"shreddedwheat": [
+{
+"w": 960,
+"h": 720,
+"caption": "Two shredded wheat biscuits.",
+"date": "2009",
+"author": "Nick Saltmarsh from London, UK",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Two_shredded_wheat.jpg",
+"file": "shreddedwheat.webp"
+}
+],
+"sodabread": [
+{
+"w": 960,
+"h": 720,
+"caption": "A home-made Irish brown soda bread.",
+"date": "2009",
+"author": "O'Dea",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Irish_brown_soda_bread.JPG",
+"file": "sodabread.webp"
+}
+],
+"transsib": [
+{
+"w": 960,
+"h": 686,
+"caption": "A freight train on the line beside Lake Baikal.",
+"date": "2008",
+"author": "Sorovas",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:VL_85-022_container_train.jpg",
+"file": "transsib.webp"
+}
+],
+"wristwatch": [
+{
+"w": 559,
+"h": 1000,
+"caption": "A trench watch, a wristwatch for soldiers.",
+"date": "1914",
+"author": "Deutsches Uhrenmuseum",
+"licence": "CC BY 3.0 de",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/de/",
+"page": "https://commons.wikimedia.org/wiki/File:Wrist_Watch_WWI.jpg",
+"file": "wristwatch.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,

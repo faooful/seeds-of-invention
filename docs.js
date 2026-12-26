@@ -54806,6 +54806,718 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"minwage": [
+[
+"Wikidata record Q186228",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q186228",
+"Wikidata"
+]
+],
+"mutualfund": [
+[
+"Wikidata record Q791974",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q791974",
+"Wikidata"
+]
+],
+"medicineball": [
+[
+"Wikidata record Q1304461",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1304461",
+"Wikidata"
+]
+],
+"marmalade": [
+[
+"Wikidata record Q5834964",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5834964",
+"Wikidata"
+]
+],
+"maplesyrup": [
+[
+"Wikidata record Q402563",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q402563",
+"Wikidata"
+]
+],
+"lowrider": [
+[
+"Wikidata record Q916998",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q916998",
+"Wikidata"
+]
+],
+"lithium": [
+[
+"Wikidata record Q152763",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q152763",
+"Wikidata"
+]
+],
+"leblancsoda": [
+[
+"Wikidata record Q190227",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q190227",
+"Wikidata"
+]
+],
+"lacrosse": [
+[
+"Wikidata record Q185851",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q185851",
+"Wikidata"
+]
+],
+"kimono": [
+[
+"Wikidata record Q483444",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q483444",
+"Wikidata"
+]
+],
+"kickscooter": [
+[
+"Wikidata record Q502057",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q502057",
+"Wikidata"
+]
+],
+"keycardlock": [
+[
+"Wikidata record Q6398242",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6398242",
+"Wikidata"
+]
+],
+"ketamine": [
+[
+"Wikidata record Q243547",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q243547",
+"Wikidata"
+]
+],
+"kefir": [
+[
+"Wikidata record Q185749",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q185749",
+"Wikidata"
+]
+],
+"insurance": [
+[
+"Wikidata record Q43183",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q43183",
+"Wikidata"
+]
+],
+"incometax": [
+[
+"Wikidata record Q179222",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q179222",
+"Wikidata"
+]
+],
+"hypnosis": [
+[
+"Wikidata record Q8609",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q8609",
+"Wikidata"
+]
+],
+"natto": [
+[
+"Wikidata record Q505711",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q505711",
+"Wikidata"
+]
+],
+"memeq": [
+[
+"Wikidata record Q2927074",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2927074",
+"Wikidata"
+]
+],
+"infographic": [
+[
+"Wikidata record Q845734",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q845734",
+"Wikidata"
+]
+],
+"hillclimb": [
+[
+"Wikidata record Q820141",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q820141",
+"Wikidata"
+]
+],
+"hedgefund": [
+[
+"Wikidata record Q105611",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q105611",
+"Wikidata"
+]
+],
+"hauntedattractionsi": [
+[
+"Wikidata record Q1139917",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1139917",
+"Wikidata"
+]
+],
+"handgrenade": [
+[
+"Wikidata record Q173517",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q173517",
+"Wikidata"
+]
+],
+"greatwall": [
+[
+"Wikidata record Q12501",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12501",
+"Wikidata"
+]
+],
+"georgeforeman": [
+[
+"Wikidata record Q5539356",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5539356",
+"Wikidata"
+]
+],
+"gauze": [
+[
+"Wikidata record Q618710",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q618710",
+"Wikidata"
+]
+],
+"flugelhorn": [
+[
+"Wikidata record Q382616",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q382616",
+"Wikidata"
+]
+],
+"filmfestival": [
+[
+"Wikidata record Q220505",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q220505",
+"Wikidata"
+]
+],
+"fentanyl": [
+[
+"Wikidata record Q407541",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q407541",
+"Wikidata"
+]
+],
+"eupalinos": [
+[
+"Wikidata record Q955894",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q955894",
+"Wikidata"
+]
+],
+"endurance": [
+[
+"Wikidata record Q911858",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q911858",
+"Wikidata"
+]
+],
+"eiffelradio": [
+[
+"Wikidata record Q1936592",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1936592",
+"Wikidata"
+]
+],
+"dumbbell": [
+[
+"Wikidata record Q465453",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q465453",
+"Wikidata"
+]
+],
+"drystone": [
+[
+"Wikidata record Q5608878",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5608878",
+"Wikidata"
+]
+],
+"driveshaft": [
+[
+"Wikidata record Q6304756",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6304756",
+"Wikidata"
+]
+],
+"divebomber": [
+[
+"Wikidata record Q678321",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q678321",
+"Wikidata"
+]
+],
+"creativecommons": [
+[
+"Wikidata record Q284742",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q284742",
+"Wikidata"
+]
+],
+"crackerjack": [
+[
+"Wikidata record Q455721",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q455721",
+"Wikidata"
+]
+],
+"coronationtv": [
+[
+"Wikidata record Q3797766",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3797766",
+"Wikidata"
+]
+],
+"cornflour": [
+[
+"Wikidata record Q3393961",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3393961",
+"Wikidata"
+]
+],
+"cornflakes": [
+[
+"Wikidata record Q327115",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q327115",
+"Wikidata"
+]
+],
+"compassrose": [
+[
+"Wikidata record Q640047",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q640047",
+"Wikidata"
+]
+],
+"crampons": [
+[
+"Wikidata record Q1124273",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1124273",
+"Wikidata"
+]
+],
+"goggles": [
+[
+"Wikidata record Q72797",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q72797",
+"Wikidata"
+]
+],
+"comics": [
+[
+"Wikidata record Q1004",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1004",
+"Wikidata"
+]
+],
+"comicsans": [
+[
+"Wikidata record Q868492",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q868492",
+"Wikidata"
+]
+],
+"coinpurse": [
+[
+"Wikidata record Q1771699",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1771699",
+"Wikidata"
+]
+],
+"chaise": [
+[
+"Wikidata record Q1059232",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1059232",
+"Wikidata"
+]
+],
+"chai": [
+[
+"Wikidata record Q877661",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q877661",
+"Wikidata"
+]
+],
+"census": [
+[
+"Wikidata record Q39825",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q39825",
+"Wikidata"
+]
+],
+"caviar": [
+[
+"Wikidata record Q186385",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q186385",
+"Wikidata"
+]
+],
+"cartridge": [
+[
+"Wikidata record Q37144",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q37144",
+"Wikidata"
+]
+],
+"carrierp": [
+[
+"Wikidata record Q4142381",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4142381",
+"Wikidata"
+]
+],
+"carolq": [
+[
+"Wikidata record Q503354",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q503354",
+"Wikidata"
+]
+],
+"bassoon": [
+[
+"Wikidata record Q159998",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q159998",
+"Wikidata"
+]
+],
+"ballroom": [
+[
+"Wikidata record Q1085001",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1085001",
+"Wikidata"
+]
+],
+"artgallery": [
+[
+"Wikidata record Q207694",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q207694",
+"Wikidata"
+]
+],
+"altoids": [
+[
+"Wikidata record Q2757310",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2757310",
+"Wikidata"
+]
+],
+"airambulance": [
+[
+"Wikidata record Q763256",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q763256",
+"Wikidata"
+]
+],
+"agave": [
+[
+"Wikidata record Q11422173",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11422173",
+"Wikidata"
+]
+],
+"accounting": [
+[
+"Wikidata record Q4116214",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4116214",
+"Wikidata"
+]
+],
+"billrights": [
+[
+"Wikidata record Q191296",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q191296",
+"Wikidata"
+]
+],
+"cargobike": [
+[
+"Wikidata record Q573863",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q573863",
+"Wikidata"
+]
+],
+"wristwatch": [
+[
+"Wikidata record Q178794",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q178794",
+"Wikidata"
+]
+],
+"pub": [
+[
+"Wikidata record Q212198",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q212198",
+"Wikidata"
+]
+],
+"armwrestle": [
+[
+"Wikidata record Q282772",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q282772",
+"Wikidata"
+]
+],
+"borscht": [
+[
+"Wikidata record Q4551",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4551",
+"Wikidata"
+]
+],
+"pill": [
+[
+"Wikidata record Q817281",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q817281",
+"Wikidata"
+]
+],
+"fingerprint": [
+[
+"Wikidata record Q178022",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q178022",
+"Wikidata"
+]
+],
+"sodabread": [
+[
+"Wikidata record Q2336063",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2336063",
+"Wikidata"
+]
+],
+"roulette": [
+[
+"Wikidata record Q190975",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q190975",
+"Wikidata"
+]
+],
+"panamahat": [
+[
+"Wikidata record Q741814",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q741814",
+"Wikidata"
+]
+],
+"shreddedwheat": [
+[
+"Wikidata record Q7503454",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7503454",
+"Wikidata"
+]
+],
+"oldlondonbridge": [
+[
+"Wikidata record Q130206",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q130206",
+"Wikidata"
+]
+],
+"bacon": [
+[
+"Wikidata record Q11106",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11106",
+"Wikidata"
+]
+],
+"fedora": [
+[
+"Wikidata record Q638335",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q638335",
+"Wikidata"
+]
+],
+"haggis": [
+[
+"Wikidata record Q209500",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q209500",
+"Wikidata"
+]
+],
+"bovril": [
+[
+"Wikidata record Q2441410",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2441410",
+"Wikidata"
+]
+],
+"confetti": [
+[
+"Wikidata record Q815530",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q815530",
+"Wikidata"
+]
+],
+"beanie": [
+[
+"Wikidata record Q795738",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q795738",
+"Wikidata"
+]
+],
+"americayacht": [
+[
+"Wikidata record Q463110",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q463110",
+"Wikidata"
+]
+],
+"scone": [
+[
+"Wikidata record Q869660",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q869660",
+"Wikidata"
+]
+],
+"transsib": [
+[
+"Wikidata record Q58767",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q58767",
+"Wikidata"
+]
+],
+"happyhour": [
+[
+"Wikidata record Q1364401",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1364401",
+"Wikidata"
+]
+],
+"marketq": [
+[
+"Wikidata record Q330284",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q330284",
+"Wikidata"
+]
+],
+"cartoonq": [
+[
+"Wikidata record Q17175676",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q17175676",
+"Wikidata"
+]
+],
+"fable": [
+[
+"Wikidata record Q693",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q693",
+"Wikidata"
+]
+],
+"cribbage": [
+[
+"Wikidata record Q1139885",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1139885",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
