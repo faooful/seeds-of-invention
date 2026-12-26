@@ -56934,6 +56934,523 @@
    "file": "droitwich.webp"
   }
  ],
+ "wacom": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A Wacom Cintiq, a screen you can draw on.",
+   "date": "16 November 2013",
+   "author": "ButrintZymberi",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Wacom_Cintiq13HD.JPG",
+   "file": "wacom.webp"
+  }
+ ],
+ "banjo": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "Gibson tenor banjos at the American Banjo Museum.",
+   "date": "8 February 2020",
+   "author": "Jacqke",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Gibson_Tenor_Banjos_at_the_American_Banjo_Museum.jpg",
+   "file": "banjo.webp"
+  }
+ ],
+ "varieze": [
+  {
+   "w": 960,
+   "h": 641,
+   "caption": "A VariEze built in France.",
+   "date": "27 June 2015",
+   "author": "PA",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:F-PYHS-Rutan_VariEze_%28cropped%29.jpg",
+   "file": "varieze.webp"
+  }
+ ],
+ "appianway": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The Appian Way in the ancient town of Minturno.",
+   "date": "3 June 2002",
+   "author": "AlMare",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Minturno_Via-Appia.jpg",
+   "file": "appianway.webp"
+  }
+ ],
+ "candle": [
+  {
+   "w": 598,
+   "h": 1000,
+   "caption": "A candle clock. The marks show how much time has passed.",
+   "date": "7 November 2004",
+   "author": "de:Benutzer:Flyout . Cropped by Zginder",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:KerzenuhrEdited.jpg",
+   "file": "candle.webp"
+  }
+ ],
+ "harpoon": [
+  {
+   "w": 960,
+   "h": 367,
+   "caption": "An Inuit harpoon.",
+   "date": "1 April 2015",
+   "author": "Didier Descouens",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Harpon_Unaaq_MHNT_ETH_AC_198.jpg",
+   "file": "harpoon.webp"
+  },
+  {
+   "w": 721,
+   "h": 1000,
+   "caption": "A drawing of whalers' harpoons.",
+   "date": "1887",
+   "author": "Goode, George B., Assistant Secretary of the Smithsonian Institute",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Whaling_Harpoons_1887.jpg",
+   "file": "harpoon-2.webp"
+  }
+ ],
+ "saccharin": [
+  {
+   "w": 960,
+   "h": 602,
+   "caption": "An old box of saccharin tablets in a sugar museum in Berlin.",
+   "date": "May 2008",
+   "author": "Photo: User:FA2010",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:S%C3%BC%C3%9Fstoff_Saccharin_Zucker-Museum.jpg",
+   "file": "saccharin.webp"
+  }
+ ],
+ "perrier": [
+  {
+   "w": 703,
+   "h": 1000,
+   "caption": "A bottle of Perrier.",
+   "date": "4 October 2007",
+   "author": "Rodrigo Paredes from Rio de Janeiro, Brasil",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Perrier_%281562070194%29.jpg",
+   "file": "perrier.webp"
+  }
+ ],
+ "teasmade": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A Goblin Teasmade.",
+   "date": "21 May 2004",
+   "author": "MortimerCat",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:GoblinTeasmade.jpg",
+   "file": "teasmade.webp"
+  }
+ ],
+ "tofu": [
+  {
+   "w": 960,
+   "h": 602,
+   "caption": "A tofu seller, on the right, in a Japanese picture from about 1500.",
+   "date": "1500",
+   "author": "Tosa Mitsunobu",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:TofuSeller1500.jpg",
+   "file": "tofu.webp"
+  },
+  {
+   "w": 960,
+   "h": 820,
+   "caption": "A block of soft Japanese tofu.",
+   "date": "Date unknown",
+   "author": "DryPot",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Japanese_SilkyTofu_%28Kinugoshi_Tofu%29.JPG",
+   "file": "tofu-2.webp"
+  }
+ ],
+ "worcestershire": [
+  {
+   "w": 400,
+   "h": 1000,
+   "caption": "A bottle of Lea & Perrins.",
+   "date": "20 November 2011",
+   "author": "photo: Qurren",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Lea_%26_Perrins_worcestershire_sauce_150ml.jpg",
+   "file": "worcestershire.webp"
+  }
+ ],
+ "mayonnaise": [
+  {
+   "w": 960,
+   "h": 639,
+   "caption": "A jar of mayonnaise.",
+   "date": "9 July 2012",
+   "author": "jules",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mayonnaise_%281%29.jpg",
+   "file": "mayonnaise.webp"
+  }
+ ],
+ "sneakers": [
+  {
+   "w": 960,
+   "h": 643,
+   "caption": "A pair of black Converse shoes.",
+   "date": "20 January 2010",
+   "author": "Brooke Fishwick",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Black_Converse_sneakers.JPG",
+   "file": "sneakers.webp"
+  }
+ ],
+ "pallet": [
+  {
+   "w": 960,
+   "h": 678,
+   "caption": "A wooden pallet, about 1.2 metres long.",
+   "date": "14 December 2004",
+   "author": "Dbenbenn",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Wooden_pallet_with_glove.jpg",
+   "file": "pallet.webp"
+  }
+ ],
+ "phillipsscrew": [
+  {
+   "w": 960,
+   "h": 641,
+   "caption": "A Pozidriv screw and driver, a later design based on the Phillips.",
+   "date": "10 September 2015",
+   "author": "This photo was taken by Arkadiusz Zarzecki Autorem zdjęcia jest Arkadiusz Zarzecki",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:POZIDRIV_screw_and_screwdriver.jpg",
+   "file": "phillipsscrew.webp"
+  }
+ ],
+ "trenchcoat": [
+  {
+   "w": 708,
+   "h": 1000,
+   "caption": "A trench coat made at a clothing works in Leipzig.",
+   "date": "13 October 1953",
+   "author": "Illner",
+   "licence": "CC BY-SA 3.0 de",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-21752-0005%2C_VEB_Leipziger_Bekleidungswerke%2C_preiswerte_Trenchcoats.jpg",
+   "file": "trenchcoat.webp"
+  }
+ ],
+ "postit": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A small pad of Post-it notes.",
+   "date": "22 November 2008",
+   "author": "DangApricot (Erik Breedon)",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:PostItNotePad.JPG",
+   "file": "postit.webp"
+  }
+ ],
+ "lynton": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "The Lynton and Lynmouth Cliff Railway in Devon.",
+   "date": "3 June 2006",
+   "author": "Ben Shade ( BenShade or see wikipedia BenShade )",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:LyntonandLynmouthCliffRailway.jpg",
+   "file": "lynton.webp"
+  },
+  {
+   "w": 960,
+   "h": 686,
+   "caption": "A car of the cliff railway.",
+   "date": "22 July 2004",
+   "author": "Arpingstone at English Wikipedia",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Lynmouth.railway.arp.750pix.jpg",
+   "file": "lynton-2.webp"
+  }
+ ],
+ "foodprocessor": [
+  {
+   "w": 960,
+   "h": 809,
+   "caption": "A Braun food processor, a later model.",
+   "date": "24 April 2005",
+   "author": "Donovan Govan",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Food_Processor_2.jpg",
+   "file": "foodprocessor.webp"
+  }
+ ],
+ "file": [
+  {
+   "w": 960,
+   "h": 703,
+   "caption": "A modern file with a plastic handle.",
+   "date": "19 April 2019",
+   "author": "Blind cyclist",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:File_%28tool%29.jpg",
+   "file": "file.webp"
+  }
+ ],
+ "typhoonsub": [
+  {
+   "w": 960,
+   "h": 714,
+   "caption": "TK-202, a Typhoon class submarine, coated in ice.",
+   "date": "1984",
+   "author": "Bellona foundation Original uploader was CP\\M at en.wikipedia",
+   "licence": "Free to use with credit",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Typhoon_iced.jpg",
+   "file": "typhoonsub.webp"
+  }
+ ],
+ "seacat": [
+  {
+   "w": 960,
+   "h": 569,
+   "caption": "SeaCat Scotland leaving Belfast.",
+   "date": "1999",
+   "author": "SeaExpress1",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:SeaCatS.jpg",
+   "file": "seacat.webp"
+  }
+ ],
+ "cyanideproc": [
+  {
+   "w": 960,
+   "h": 633,
+   "caption": "A leaching heap at a gold mine near Elko, Nevada.",
+   "date": "1992",
+   "author": "U.S. Fish and Wildlife Service",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Gold_heap_leaching.jpeg",
+   "file": "cyanideproc.webp"
+  },
+  {
+   "w": 677,
+   "h": 1000,
+   "caption": "John Stewart MacArthur, who invented the process.",
+   "date": "Before 1920",
+   "author": "Elliott & Fry according to verso jsmacarthur-X-007v on flickr",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Jsmacarthur-X-007r.jpg",
+   "file": "cyanideproc-2.webp"
+  }
+ ],
+ "revolvingdoor": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A drawing from Theophilus Van Kannel's patent for a revolving door.",
+   "date": "1888",
+   "author": "Theophilus van Kannel",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:PatentzeichnungStormDoor.jpg",
+   "file": "revolvingdoor.webp"
+  }
+ ],
+ "scalpel": [
+  {
+   "w": 960,
+   "h": 368,
+   "caption": "Two modern steel scalpel handles.",
+   "date": "23 February 2016",
+   "author": "Phyo WP",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Scalpel_handle_3.jpg",
+   "file": "scalpel.webp"
+  }
+ ],
+ "allenkey": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A set of eight Allen keys on a ring.",
+   "date": "Date unknown",
+   "author": "Leon Brooks",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Set_of_eight_hex_allen_keys_on_ring_on_table.jpg",
+   "file": "allenkey.webp"
+  },
+  {
+   "w": 960,
+   "h": 773,
+   "caption": "An advertisement for Allen's safety screws.",
+   "date": "1913",
+   "author": "Allen Manufacturing Company Inc",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Allen_Mfg_Co_Inc_1913_advert_in_Auto_Trade_Dir.png",
+   "file": "allenkey-2.webp"
+  }
+ ],
+ "steelyardbalance": [
+  {
+   "w": 960,
+   "h": 977,
+   "caption": "A Roman bronze steelyard from Pompeii.",
+   "date": "2007",
+   "author": "Claus Ableiter",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bronze-Schnellwage_mit_Gewicht%2C_Pompeji.jpg",
+   "file": "steelyardbalance.webp"
+  },
+  {
+   "w": 960,
+   "h": 710,
+   "caption": "A Roman steelyard and its weight.",
+   "date": "Date unknown",
+   "author": "Wellcome Collection",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Roman_steelyard_and_weight_Wellcome_M0000471.jpg",
+   "file": "steelyardbalance-2.webp"
+  }
+ ],
+ "leicam3": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A Leica M3 with its 50 mm lens.",
+   "date": "18 April 2005",
+   "author": "Rama",
+   "licence": "CC BY-SA 2.0 fr",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/",
+   "page": "https://commons.wikimedia.org/wiki/File:Leica_M3_mg_3848.jpg",
+   "file": "leicam3.webp"
+  }
+ ],
+ "lostwax": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "Step one of lost-wax casting: an apple made of wax.",
+   "date": "December 2006",
+   "author": "José-Manuel Benito",
+   "licence": "CC BY-SA 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Lost_Wax-Model_of_apple_in_wax.jpg",
+   "file": "lostwax.webp"
+  },
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A later step: the metal apple, just out of its mould, still with the channels the metal ran through.",
+   "date": "December 2006",
+   "author": "José-Manuel Benito",
+   "licence": "CC BY-SA 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Lost_Wax-Apple_in_bronze.jpg",
+   "file": "lostwax-2.webp"
+  }
+ ],
+ "ukulele": [
+  {
+   "w": 552,
+   "h": 1000,
+   "caption": "A Martin ukulele made in 1930.",
+   "date": "20 September 2008",
+   "author": "Wemba",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ukulele1_HiRes.jpg",
+   "file": "ukulele.webp"
+  }
+ ],
+ "pencilsharpener": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A small metal pencil sharpener.",
+   "date": "7 March 2010",
+   "author": "Alexander Klink",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sharpener_with_Pencil.jpg",
+   "file": "pencilsharpener.webp"
+  }
+ ],
+ "sealab": [
+  {
+   "w": 960,
+   "h": 628,
+   "caption": "SEALAB I on land.",
+   "date": "1964",
+   "author": "Undersea Technologies/Undersea Labs (Habitats) & Obs",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Sealab_1.jpg",
+   "file": "sealab.webp"
+  },
+  {
+   "w": 737,
+   "h": 1000,
+   "caption": "SEALAB I being lowered into the sea off Bermuda.",
+   "date": "20 July 1964",
+   "author": "U.S. Department of Defense",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:SEALAB_I_is_lowered_near_Argus_Island_Tower_in_1964.jpg",
+   "file": "sealab-2.webp"
+  }
+ ],
+ "lipstick": [
+  {
+   "w": 697,
+   "h": 1000,
+   "caption": "A modern lipstick.",
+   "date": "12 November 2011",
+   "author": "Jen",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:MAC_pink_lipstick_%281%29.jpg",
+   "file": "lipstick.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,

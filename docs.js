@@ -37426,6 +37426,286 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"appianway": [
+[
+"Wikidata record Q189417",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q189417",
+"Wikidata"
+]
+],
+"windlass": [
+[
+"Wikidata record Q2373406",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2373406",
+"Wikidata"
+]
+],
+"candle": [
+[
+"Wikidata record Q12888135",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12888135",
+"Wikidata"
+]
+],
+"harpoon": [
+[
+"Wikidata record Q207574",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q207574",
+"Wikidata"
+]
+],
+"saccharin": [
+[
+"Wikidata record Q191381",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q191381",
+"Wikidata"
+]
+],
+"sucralose": [
+[
+"Wikidata record Q410209",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q410209",
+"Wikidata"
+]
+],
+"perrier": [
+[
+"Wikidata record Q1471021",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1471021",
+"Wikidata"
+]
+],
+"teasmade": [
+[
+"Wikidata record Q377147",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q377147",
+"Wikidata"
+]
+],
+"hovis": [
+[
+"Wikidata record Q5917245",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5917245",
+"Wikidata"
+]
+],
+"tofu": [
+[
+"Wikidata record Q177378",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q177378",
+"Wikidata"
+]
+],
+"worcestershire": [
+[
+"Wikidata record Q842618",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q842618",
+"Wikidata"
+]
+],
+"mayonnaise": [
+[
+"Wikidata record Q167893",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q167893",
+"Wikidata"
+]
+],
+"sneakers": [
+[
+"Wikidata record Q1929383",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1929383",
+"Wikidata"
+]
+],
+"pallet": [
+[
+"Wikidata record Q505996",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q505996",
+"Wikidata"
+]
+],
+"phillipsscrew": [
+[
+"Wikidata record Q12357600",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12357600",
+"Wikidata"
+]
+],
+"trenchcoat": [
+[
+"Wikidata record Q654290",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q654290",
+"Wikidata"
+]
+],
+"postit": [
+[
+"Wikidata record Q181331",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q181331",
+"Wikidata"
+]
+],
+"lynton": [
+[
+"Wikidata record Q1541864",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1541864",
+"Wikidata"
+]
+],
+"foodprocessor": [
+[
+"Wikidata record Q1126251",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1126251",
+"Wikidata"
+]
+],
+"file": [
+[
+"Wikidata record Q193142",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q193142",
+"Wikidata"
+]
+],
+"methanepioneer": [
+[
+"Wikidata record Q15834945",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q15834945",
+"Wikidata"
+]
+],
+"typhoonsub": [
+[
+"Wikidata record Q330080",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q330080",
+"Wikidata"
+]
+],
+"glomar": [
+[
+"Wikidata record Q1531993",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1531993",
+"Wikidata"
+]
+],
+"seacat": [
+[
+"Wikidata record Q7439804",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7439804",
+"Wikidata"
+]
+],
+"cyanideproc": [
+[
+"Wikidata record Q775155",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q775155",
+"Wikidata"
+]
+],
+"revolvingdoor": [
+[
+"Wikidata record Q1256780",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1256780",
+"Wikidata"
+]
+],
+"scalpel": [
+[
+"Wikidata record Q207172",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q207172",
+"Wikidata"
+]
+],
+"allenkey": [
+[
+"Wikidata record Q16953",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q16953",
+"Wikidata"
+]
+],
+"steelyardbalance": [
+[
+"Wikidata record Q1650330",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1650330",
+"Wikidata"
+]
+],
+"leicam3": [
+[
+"Wikidata record Q15266940",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q15266940",
+"Wikidata"
+]
+],
+"lostwax": [
+[
+"Wikidata record Q765814",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q765814",
+"Wikidata"
+]
+],
+"ukulele": [
+[
+"Wikidata record Q61285",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q61285",
+"Wikidata"
+]
+],
+"pencilsharpener": [
+[
+"Wikidata record Q193811",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q193811",
+"Wikidata"
+]
+],
+"sealab": [
+[
+"Wikidata record Q2919945",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2919945",
+"Wikidata"
+]
+],
+"lipstick": [
+[
+"Wikidata record Q184191",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q184191",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
