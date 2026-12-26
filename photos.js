@@ -105320,6 +105320,266 @@ window.PHOTOS={
 "file": "veggieburger.webp"
 }
 ],
+"boggle": [
+{
+"w": 720,
+"h": 1000,
+"caption": "A Boggle tray and its sand timer.",
+"date": "2009",
+"author": "Stilfehler",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Boggle.jpg",
+"file": "boggle.webp"
+}
+],
+"stretcharm": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Stretch Armstrong with its box.",
+"date": "2001",
+"author": "Alex Beattie on Flickr",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Stretch_Armstrong_toy.jpg",
+"file": "stretcharm.webp"
+}
+],
+"loombands": [
+{
+"w": 960,
+"h": 960,
+"caption": "A Rainbow Loom in use.",
+"date": "2013",
+"author": "Will Merydith",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Rainbow_Loom_toy.jpg",
+"file": "loombands.webp"
+}
+],
+"mousetrapg": [
+{
+"w": 606,
+"h": 1000,
+"caption": "A drawing from the 1967 patent.",
+"date": "1967",
+"author": "Marvin I. Glass and Gordon A. Barlow",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:US3298692_Mouse_Trap_game_patent_drawings_page-2.png",
+"file": "mousetrapg.webp"
+}
+],
+"veneers": [
+{
+"w": 663,
+"h": 1000,
+"caption": "Two dental crowns, and a veneer marked 3.",
+"date": "2012",
+"author": "Jeffrey Dorfman",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Comparison_-_Crowns_and_veneer.jpg",
+"file": "veneers.webp"
+}
+],
+"hotisostatic": [
+{
+"w": 828,
+"h": 1000,
+"caption": "Nickel alloy test bars made by isostatic pressing.",
+"date": "1975",
+"author": "Martin Brown",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:ISOSTATICALLY_PRESSED_NICKEL_ALLOY_TEST_SPECIMENS_-_NARA_-_17441738.jpg",
+"file": "hotisostatic.webp"
+}
+],
+"tizer": [
+{
+"w": 960,
+"h": 720,
+"caption": "An old Tizer sign.",
+"date": "2008",
+"author": "David Roberts",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Old_Tizer_Advert_-_geograph.org.uk_-_2163443.jpg",
+"file": "tizer.webp"
+}
+],
+"soylent": [
+{
+"w": 960,
+"h": 720,
+"caption": "A glass of Soylent with its powder.",
+"date": "2015",
+"author": "Dan Leveille ( danlev on Wikimedia)",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Soylent_drink.jpg",
+"file": "soylent.webp"
+}
+],
+"aero": [
+{
+"w": 960,
+"h": 265,
+"caption": "An Aero bar broken in half.",
+"date": "2010",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Aero-Bar-Split.jpg",
+"file": "aero.webp"
+}
+],
+"hobnob": [
+{
+"w": 960,
+"h": 762,
+"caption": "Three Hobnobs, one bitten.",
+"date": "2007",
+"author": "Sargant at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Hobnobs.jpg",
+"file": "hobnob.webp"
+}
+],
+"funyuns": [
+{
+"w": 960,
+"h": 639,
+"caption": "A tray of Funyuns.",
+"date": "2011",
+"author": "Dwight Burdette",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Regular_Funyuns.JPG",
+"file": "funyuns.webp"
+}
+],
+"toffeeapple": [
+{
+"w": 960,
+"h": 679,
+"caption": "Red candy apples for sale.",
+"date": "2002",
+"author": "Greudin",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Pommes_d_amour.jpg",
+"file": "toffeeapple.webp"
+}
+],
+"oatmilk": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A glass and two bottles of oat milk.",
+"date": "2020",
+"author": "Shisma",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Oat_milk_glass_and_bottles.jpg",
+"file": "oatmilk.webp"
+}
+],
+"soymilk": [
+{
+"w": 960,
+"h": 720,
+"caption": "A bowl of soy milk with fried dough in Taipei.",
+"date": "2007",
+"author": "Yun Huang Yong",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Taipei_breakfast_with_fresh_soymilk_20071023.jpg",
+"file": "soymilk.webp"
+}
+],
+"lifestraw": [
+{
+"w": 960,
+"h": 720,
+"caption": "A LifeStraw.",
+"date": "2008",
+"author": "Badri Seshadri from Chennai, India",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Lifestraw_-_safe_drinking_water_%282722820246%29.jpg",
+"file": "lifestraw.webp"
+}
+],
+"smartmeter": [
+{
+"w": 960,
+"h": 910,
+"caption": "A smart electricity meter in Michigan.",
+"date": "2012",
+"author": "Dwight Burdette",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Itron_OpenWay_Electricity_Meter_with_Two-Way_Communications.JPG",
+"file": "smartmeter.webp"
+}
+],
+"firealarmbox": [
+{
+"w": 960,
+"h": 960,
+"caption": "A fire alarm box in Somerville, Massachusetts.",
+"date": "2019",
+"author": "Decreasing volume",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:GAMEWELL_Fire_Alarm_Call_Box.jpg",
+"file": "firealarmbox.webp"
+}
+],
+"canningjarweck": [
+{
+"w": 960,
+"h": 720,
+"caption": "Weck jars in three sizes.",
+"date": "2023",
+"author": "Raimond Spekking",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Weckgl%C3%A4ser_in_drei_verschiedenen_Gr%C3%B6%C3%9Fen-5717.jpg",
+"file": "canningjarweck.webp"
+}
+],
+"harrow": [
+{
+"w": 960,
+"h": 720,
+"caption": "Clydesdale horses pull spike harrows in Australia.",
+"date": "2009",
+"author": "Cgoodwin",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Clydesdales-harrows.JPG",
+"file": "harrow.webp"
+}
+],
+"easybake": [
+{
+"w": 960,
+"h": 451,
+"caption": "The first three versions of the Easy-Bake Oven.",
+"date": "2015",
+"author": "Bradross63",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:The_first_three_versions_of_the_famous_Easy-Bake_oven.jpg",
+"file": "easybake.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,

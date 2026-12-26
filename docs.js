@@ -63542,6 +63542,212 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"boggle": [
+[
+"Wikidata record Q890566",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q890566",
+"Wikidata"
+]
+],
+"stretcharm": [
+[
+"Wikidata record Q7623469",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7623469",
+"Wikidata"
+]
+],
+"loombands": [
+[
+"Wikidata record Q16740954",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q16740954",
+"Wikidata"
+]
+],
+"mousetrapg": [
+[
+"Wikidata record Q6926039",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6926039",
+"Wikidata"
+]
+],
+"veneers": [
+[
+"Wikidata record Q1686140",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1686140",
+"Wikidata"
+]
+],
+"hotisostatic": [
+[
+"Wikidata record Q1601582",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1601582",
+"Wikidata"
+]
+],
+"lostfoam": [
+[
+"Wikidata record Q384684",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q384684",
+"Wikidata"
+]
+],
+"cookingspray": [
+[
+"PAM (cooking oil)",
+"Who started the first brand, and when. Wikipedia",
+"https://en.wikipedia.org/wiki/PAM_(cooking_oil)",
+"Wikipedia"
+],
+[
+"Wikidata record Q5167151",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5167151",
+"Wikidata"
+]
+],
+"tizer": [
+[
+"Wikidata record Q113339",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q113339",
+"Wikidata"
+]
+],
+"soylent": [
+[
+"Wikidata record Q13384640",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13384640",
+"Wikidata"
+]
+],
+"aero": [
+[
+"Wikidata record Q2989610",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2989610",
+"Wikidata"
+]
+],
+"dippindots": [
+[
+"Wikidata record Q3029195",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3029195",
+"Wikidata"
+]
+],
+"hobnob": [
+[
+"Wikidata record Q5874601",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5874601",
+"Wikidata"
+]
+],
+"funyuns": [
+[
+"Wikidata record Q49853",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q49853",
+"Wikidata"
+]
+],
+"toffeeapple": [
+[
+"Wikidata record Q1358074",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1358074",
+"Wikidata"
+]
+],
+"oatmilk": [
+[
+"Wikidata record Q20972637",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q20972637",
+"Wikidata"
+]
+],
+"soymilk": [
+[
+"Wikidata record Q192199",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q192199",
+"Wikidata"
+]
+],
+"easybake": [
+[
+"Wikidata record Q5331055",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5331055",
+"Wikidata"
+]
+],
+"lunchables": [
+[
+"Wikidata record Q6704012",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6704012",
+"Wikidata"
+]
+],
+"lifestraw": [
+[
+"Wikidata record Q968807",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q968807",
+"Wikidata"
+]
+],
+"smartmeter": [
+[
+"Wikidata record Q1630602",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1630602",
+"Wikidata"
+]
+],
+"firealarmbox": [
+[
+"Wikidata record Q5451510",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5451510",
+"Wikidata"
+]
+],
+"firefoam": [
+[
+"Wikidata record Q903513",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q903513",
+"Wikidata"
+]
+],
+"canningjarweck": [
+[
+"Wikidata record Q17119193",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q17119193",
+"Wikidata"
+]
+],
+"harrow": [
+[
+"Wikidata record Q209042",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q209042",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
