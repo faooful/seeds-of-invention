@@ -90283,6 +90283,526 @@ window.PHOTOS={
 "file": "morselamp.webp"
 }
 ],
+"knighthood": [
+{
+"w": 677,
+"h": 1000,
+"caption": "A knight on horseback, from the Codex Manesse songbook.",
+"date": "About 1310",
+"author": "Meister des Codex Manesse",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Codex_Manesse_Hartmann_von_Aue.jpg",
+"file": "knighthood.webp"
+}
+],
+"tournament": [
+{
+"w": 960,
+"h": 955,
+"caption": "A tournament scene, drawn by Jörg Breu the Elder.",
+"date": "About 1510 to 1515",
+"author": "Jörg Breu the Elder",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tournament_Scene%2C_by_J%C3%B6rg_Breu_the_Elder_%28Getty_103R3E%29.jpg",
+"file": "tournament.webp"
+}
+],
+"joust": [
+{
+"w": 960,
+"h": 398,
+"caption": "Two knights joust, from Paulus Hector Mair's book of fighting.",
+"date": "1540s",
+"author": "Paulus Hector Mair",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Paulus_Hector_Mair_Tjost_fig2.jpg",
+"file": "joust.webp"
+}
+],
+"stable": [
+{
+"w": 960,
+"h": 640,
+"caption": "Wooden stalls in an old stable at a French castle.",
+"date": "2008",
+"author": "PMRMaeyaert",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_la_Fert%C3%A9_de_La_Fert%C3%A9-Saint-Aubin_PM_13709.jpg",
+"file": "stable.webp"
+}
+],
+"mazeq": [
+{
+"w": 960,
+"h": 720,
+"caption": "The hedge maze at Traquair House in Scotland.",
+"date": "2008",
+"author": "marsroverdriver",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Traquair_House_Maze.jpg",
+"file": "mazeq.webp"
+}
+],
+"hangingg": [
+{
+"w": 960,
+"h": 519,
+"caption": "A painter's idea of the gardens, signed H. Waldeck.",
+"date": "About 1900",
+"author": "H. Waldeck",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Waldeck_H%C3%A4ngende_G%C3%A4rten_der_Semiramis.jpg",
+"file": "hangingg.webp"
+}
+],
+"gutterq": [
+{
+"w": 960,
+"h": 956,
+"caption": "A wooden gutter at the Zuiderzee Museum in the Netherlands.",
+"date": "2010",
+"author": "Arend041",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Houten_goot_1000170.jpg",
+"file": "gutterq.webp"
+}
+],
+"kerb": [
+{
+"w": 960,
+"h": 540,
+"caption": "A street in Pompeii with raised kerbs.",
+"date": "2015",
+"author": "LoveItaly! Non Profit",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:LoveItaly_Pompei.jpg",
+"file": "kerb.webp"
+}
+],
+"cobbles": [
+{
+"w": 562,
+"h": 1000,
+"caption": "A street paved with stones.",
+"date": "2024",
+"author": "Colin McLaughlin",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cobblestones_%282%29.jpg",
+"file": "cobbles.webp"
+}
+],
+"belisha": [
+{
+"w": 660,
+"h": 1000,
+"caption": "A Belisha beacon in Orpington, England.",
+"date": "2006",
+"author": "Canthusus",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:BelishaBeacon2750Canthusus.jpg",
+"file": "belisha.webp"
+}
+],
+"magnacarta": [
+{
+"w": 960,
+"h": 640,
+"caption": "One of the four copies from 1215 that survive.",
+"date": "1215",
+"author": "British Library",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg",
+"file": "magnacarta.webp"
+}
+],
+"opinionpoll": [
+{
+"w": 770,
+"h": 1000,
+"caption": "A form used to question voters, at the National Museum of American History.",
+"date": "2010",
+"author": "RadioFan",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Voter_poll.jpg",
+"file": "opinionpoll.webp"
+}
+],
+"yearbook": [
+{
+"w": 719,
+"h": 1000,
+"caption": "The cover of the La Ventana yearbook.",
+"date": "1942",
+"author": "La Ventana",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:1942LaVentana.jpg",
+"file": "yearbook.webp"
+}
+],
+"pointtype": [
+{
+"w": 960,
+"h": 331,
+"caption": "A wooden ruler marked in points as well as inches.",
+"date": "2020",
+"author": "Jarek Tuszyński",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:The_Evening_Star_ruler_-_3.jpg",
+"file": "pointtype.webp"
+}
+],
+"guidebook": [
+{
+"w": 658,
+"h": 1000,
+"caption": "A Murray's Handbook for travellers to Turkey.",
+"date": "1871",
+"author": "John Murray",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:1871_Murrays_Handbook_for_Travellers_in_Turkey.png",
+"file": "guidebook.webp"
+}
+],
+"vaultbank": [
+{
+"w": 960,
+"h": 600,
+"caption": "The vault door of the Winona Savings Bank in Minnesota.",
+"date": "2009",
+"author": "Jonathunder",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:WinonaSavingsBankVault.JPG",
+"file": "vaultbank.webp"
+}
+],
+"taxstamp": [
+{
+"w": 960,
+"h": 971,
+"caption": "A United States tax stamp for beer, with Abraham Lincoln.",
+"date": "1871",
+"author": "National Bank Note Company",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Lincoln_Beer_Stamp_1871.JPG",
+"file": "taxstamp.webp"
+}
+],
+"truncheon": [
+{
+"w": 960,
+"h": 862,
+"caption": "Painted police truncheons from Victorian times in an Edinburgh museum.",
+"date": "2012",
+"author": "Kim Traynor",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Edinburgh_police_truncheons_%2819thC%29.JPG",
+"file": "truncheon.webp"
+}
+],
+"idcard": [
+{
+"w": 960,
+"h": 610,
+"caption": "A sample of South Africa's smart identity card.",
+"date": "1998",
+"author": "South African Department of Home Affairs",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:ZA_Smart_ID_Front.png",
+"file": "idcard.webp"
+}
+],
+"heraldry": [
+{
+"w": 880,
+"h": 1000,
+"caption": "The Grenville family's coat of arms, made up of 719 smaller ones.",
+"date": "1806",
+"author": "P. Sonard",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Stowe_Armorial.jpg",
+"file": "heraldry.webp"
+}
+],
+"swissroll": [
+{
+"w": 960,
+"h": 717,
+"caption": "A Swiss roll from a Chinese bakery.",
+"date": "2007",
+"author": "Benjwong",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Swissroll.jpg",
+"file": "swissroll.webp"
+}
+],
+"beergarden": [
+{
+"w": 960,
+"h": 640,
+"caption": "A beer garden in Munich.",
+"date": "2012",
+"author": "Henning Schlottmann ( User:H-stt )",
+"licence": "CC BY 1.0",
+"licence_url": "https://creativecommons.org/licenses/by/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hofbraeukeller_5906.JPG",
+"file": "beergarden.webp"
+}
+],
+"innq": [
+{
+"w": 960,
+"h": 720,
+"caption": "The Cott Inn in Devon, England, which dates from 1320.",
+"date": "2008",
+"author": "Totnesmartin",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Cott_inn.jpg",
+"file": "innq.webp"
+}
+],
+"teaceremony": [
+{
+"w": 960,
+"h": 640,
+"caption": "A hostess serves tea at a Japanese festival in France.",
+"date": "2010",
+"author": "Georges Seguin ( Okki )",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Japanese_tea_ceremony_20100502_Japan_Matsuri_02.jpg",
+"file": "teaceremony.webp"
+}
+],
+"teahouse": [
+{
+"w": 960,
+"h": 720,
+"caption": "Inside a tea shop in Britain.",
+"date": "2017",
+"author": "Bob Harvey",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Inside_the_Tea_Shop_-_geograph.org.uk_-_5539583.jpg",
+"file": "teahouse.webp"
+}
+],
+"recipe": [
+{
+"w": 650,
+"h": 1000,
+"caption": "A printed edition of the Roman recipes known as Apicius, from 1541.",
+"date": "1541",
+"author": "Kansas State University Libraries",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Apicius_1541.jpg",
+"file": "recipe.webp"
+}
+],
+"calorieq": [
+{
+"w": 521,
+"h": 1000,
+"caption": "The label that shows calories on packaged food in the United States, in its 2016 form.",
+"date": "2016",
+"author": "U.S. Food and Drug Administration",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:FDA_Nutrition_Facts_Label_2016.png",
+"file": "calorieq.webp"
+}
+],
+"rationing": [
+{
+"w": 809,
+"h": 1000,
+"caption": "A sample of a child's ration book from Britain in the 1940s.",
+"date": "1940s",
+"author": "The National Archives UK",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sample_UK_Childs_Ration_Book_WW2.jpg",
+"file": "rationing.webp"
+}
+],
+"brewery": [
+{
+"w": 785,
+"h": 1000,
+"caption": "A brewer at work, in a print from the 1500s by Jost Amman.",
+"date": "1500s",
+"author": "Jost Amman",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:The_Brewer_designed_and_engraved_in_the_Sixteenth._Century_by_J_Amman.png",
+"file": "brewery.webp"
+}
+],
+"grafting": [
+{
+"w": 960,
+"h": 840,
+"caption": "A graft on a tree two years after it was made.",
+"date": "2010",
+"author": "Chris Hibbard",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:CleftGraft2ndYr_%28cropped%29.JPG",
+"file": "grafting.webp"
+}
+],
+"dikeq": [
+{
+"w": 960,
+"h": 640,
+"caption": "A levee beside the Sacramento River in California.",
+"date": "2007",
+"author": "Indolences",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sacramento_River_Levee.jpg",
+"file": "dikeq.webp"
+}
+],
+"oysterfarm": [
+{
+"w": 960,
+"h": 720,
+"caption": "Oysters in crates in a pit at Yerseke in the Netherlands.",
+"date": "2014",
+"author": "Takeaway",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Oyster_pits_in_Yerseke_Netherlands_02.jpg",
+"file": "oysterfarm.webp"
+}
+],
+"fishladder": [
+{
+"w": 960,
+"h": 640,
+"caption": "The fish ladder at John Day Dam on the Columbia River, United States.",
+"date": "",
+"author": "U.S. Army Corps of Engineers",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:John_Day_Dam_fish_ladder.jpg",
+"file": "fishladder.webp"
+}
+],
+"whaling": [
+{
+"w": 960,
+"h": 556,
+"caption": "A Danish whaling station, painted by Abraham Speeck in 1634.",
+"date": "1634",
+"author": "Abraham Speeck – artist (Dutch) Born in Amsterdam(?). Died in Amsterdam(?). Details on Google Art Project",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Abraham_Speeck_-_Danish_Whaling_Station_-_Google_Art_Project.jpg",
+"file": "whaling.webp"
+}
+],
+"lifesaving": [
+{
+"w": 960,
+"h": 765,
+"caption": "A surf lifesaving club at Redhead in Australia in 1908.",
+"date": "1908",
+"author": "Chris Conrick",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:RedheadSurfLifsavingClub1908.jpg",
+"file": "lifesaving.webp"
+}
+],
+"portolan": [
+{
+"w": 960,
+"h": 742,
+"caption": "A portolan chart made by Jorge de Aguiar in 1492.",
+"date": "1492",
+"author": "Jorge de Aguiar",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Jorge_Aguiar_1492_MR.jpg",
+"file": "portolan.webp"
+}
+],
+"macrame": [
+{
+"w": 752,
+"h": 1000,
+"caption": "A ship made in macramé.",
+"date": "2011",
+"author": "Lidia Koifman and Leonid Koifman",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Decorative_macram%C3%A9_ship.jpg",
+"file": "macrame.webp"
+}
+],
+"pocketq": [
+{
+"w": 656,
+"h": 1000,
+"caption": "A pocket that a woman tied round the waist under a skirt.",
+"date": "mid-1700s",
+"author": "Los Angeles County Museum of Art",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Woman%27s_Pockets_LACMA_M.59.21.1a-b.jpg",
+"file": "pocketq.webp"
+}
+],
+"warehouse": [
+{
+"w": 960,
+"h": 720,
+"caption": "The front of an old Roman warehouse at Ostia in Italy.",
+"date": "2006",
+"author": "Patrick Denker",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ostia_antica-17.jpg",
+"file": "warehouse.webp"
+}
+],
+"breadline": [
+{
+"w": 960,
+"h": 635,
+"caption": "A food shelf, a place that gives out free food, in Sandstone, Minnesota.",
+"date": "2025",
+"author": "Myotus",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Food_shelf%2C_Sandstone%2C_Minnesota.jpg",
+"file": "breadline.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,

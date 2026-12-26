@@ -52382,6 +52382,334 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"knighthood": [
+[
+"Wikidata record Q102083",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q102083",
+"Wikidata"
+]
+],
+"tournament": [
+[
+"Wikidata record Q736161",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q736161",
+"Wikidata"
+]
+],
+"joust": [
+[
+"Wikidata record Q1413053",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1413053",
+"Wikidata"
+]
+],
+"heraldry": [
+[
+"Wikidata record Q18336",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q18336",
+"Wikidata"
+]
+],
+"stable": [
+[
+"Wikidata record Q214252",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q214252",
+"Wikidata"
+]
+],
+"mazeq": [
+[
+"Wikidata record Q13406558",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13406558",
+"Wikidata"
+]
+],
+"hangingg": [
+[
+"Wikidata record Q41931",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q41931",
+"Wikidata"
+]
+],
+"gutterq": [
+[
+"Wikidata record Q152833",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q152833",
+"Wikidata"
+]
+],
+"kerb": [
+[
+"Wikidata record Q37442",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q37442",
+"Wikidata"
+]
+],
+"cobbles": [
+[
+"Wikidata record Q2996907",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2996907",
+"Wikidata"
+]
+],
+"belisha": [
+[
+"Wikidata record Q2747919",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2747919",
+"Wikidata"
+]
+],
+"magnacarta": [
+[
+"Wikidata record Q12519",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12519",
+"Wikidata"
+]
+],
+"opinionpoll": [
+[
+"Wikidata record Q49958",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q49958",
+"Wikidata"
+]
+],
+"yearbook": [
+[
+"Wikidata record Q9311446",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q9311446",
+"Wikidata"
+]
+],
+"pointtype": [
+[
+"Wikidata record Q156389",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q156389",
+"Wikidata"
+]
+],
+"guidebook": [
+[
+"Wikidata record Q223638",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q223638",
+"Wikidata"
+]
+],
+"vaultbank": [
+[
+"Wikidata record Q3501496",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3501496",
+"Wikidata"
+]
+],
+"taxstamp": [
+[
+"Wikidata record Q699462",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q699462",
+"Wikidata"
+]
+],
+"truncheon": [
+[
+"Wikidata record Q121650",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q121650",
+"Wikidata"
+]
+],
+"idcard": [
+[
+"Wikidata record Q47988",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q47988",
+"Wikidata"
+]
+],
+"swissroll": [
+[
+"Wikidata record Q320657",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q320657",
+"Wikidata"
+]
+],
+"beergarden": [
+[
+"Wikidata record Q857909",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q857909",
+"Wikidata"
+]
+],
+"innq": [
+[
+"Wikidata record Q256020",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q256020",
+"Wikidata"
+]
+],
+"teaceremony": [
+[
+"Wikidata record Q1359655",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1359655",
+"Wikidata"
+]
+],
+"teahouse": [
+[
+"Wikidata record Q1072166",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1072166",
+"Wikidata"
+]
+],
+"recipe": [
+[
+"Wikidata record Q219239",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q219239",
+"Wikidata"
+]
+],
+"calorieq": [
+[
+"Wikidata record Q130964",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q130964",
+"Wikidata"
+]
+],
+"rationing": [
+[
+"Wikidata record Q843478",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q843478",
+"Wikidata"
+]
+],
+"breadline": [
+[
+"Wikidata record Q113603",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q113603",
+"Wikidata"
+]
+],
+"brewery": [
+[
+"Wikidata record Q131734",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q131734",
+"Wikidata"
+]
+],
+"grafting": [
+[
+"Wikidata record Q222958",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q222958",
+"Wikidata"
+]
+],
+"dikeq": [
+[
+"Wikidata record Q105190",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q105190",
+"Wikidata"
+]
+],
+"oysterfarm": [
+[
+"Wikidata record Q780811",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q780811",
+"Wikidata"
+]
+],
+"fishladder": [
+[
+"Wikidata record Q606619",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q606619",
+"Wikidata"
+]
+],
+"whaling": [
+[
+"Wikidata record Q42767",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q42767",
+"Wikidata"
+]
+],
+"lifesaving": [
+[
+"Wikidata record Q114197669",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q114197669",
+"Wikidata"
+]
+],
+"portolan": [
+[
+"Wikidata record Q266680",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q266680",
+"Wikidata"
+]
+],
+"macrame": [
+[
+"Wikidata record Q1161827",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1161827",
+"Wikidata"
+]
+],
+"schoolunif": [
+[
+"Wikidata record Q862633",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q862633",
+"Wikidata"
+]
+],
+"pocketq": [
+[
+"Wikidata record Q321767",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q321767",
+"Wikidata"
+]
+],
+"warehouse": [
+[
+"Wikidata record Q181623",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q181623",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
