@@ -44296,6 +44296,182 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"steelx": [
+[
+"Wikidata record Q11427",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11427",
+"Wikidata"
+]
+],
+"cottonx": [
+[
+"Wikidata record Q11457",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11457",
+"Wikidata"
+]
+],
+"wool": [
+[
+"Wikidata record Q42329",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q42329",
+"Wikidata"
+]
+],
+"linen": [
+[
+"Wikidata record Q1426327",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1426327",
+"Wikidata"
+]
+],
+"charcoal": [
+[
+"Wikidata record Q177463",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q177463",
+"Wikidata"
+]
+],
+"suture": [
+[
+"Wikidata record Q619800",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q619800",
+"Wikidata"
+]
+],
+"tattoo": [
+[
+"Wikidata record Q2708032",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2708032",
+"Wikidata"
+]
+],
+"compoundbow": [
+[
+"Wikidata record Q653015",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q653015",
+"Wikidata"
+]
+],
+"backpack": [
+[
+"Wikidata record Q5843",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5843",
+"Wikidata"
+]
+],
+"maewest": [
+[
+"Wikidata record Q1262971",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1262971",
+"Wikidata"
+]
+],
+"fermentation": [
+[
+"Wikidata record Q41760",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q41760",
+"Wikidata"
+]
+],
+"limemortar": [
+[
+"Wikidata record Q189566",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q189566",
+"Wikidata"
+]
+],
+"mining": [
+[
+"Wikidata record Q44497",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q44497",
+"Wikidata"
+]
+],
+"canvas": [
+[
+"Wikidata record Q4259259",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4259259",
+"Wikidata"
+]
+],
+"tar": [
+[
+"Wikidata record Q186209",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q186209",
+"Wikidata"
+]
+],
+"amradio": [
+[
+"Wikidata record Q183755",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q183755",
+"Wikidata"
+]
+],
+"softdrink": [
+[
+"Wikidata record Q147538",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q147538",
+"Wikidata"
+]
+],
+"weaving": [
+[
+"Wikidata record Q192296",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q192296",
+"Wikidata"
+]
+],
+"wirex": [
+[
+"Wikidata record Q551997",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q551997",
+"Wikidata"
+]
+],
+"insulator": [
+[
+"Wikidata record Q178150",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q178150",
+"Wikidata"
+]
+],
+"saltx": [
+[
+"Wikidata record Q11254",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11254",
+"Wikidata"
+]
+],
+"road": [
+[
+"Wikidata record Q34442",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q34442",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
