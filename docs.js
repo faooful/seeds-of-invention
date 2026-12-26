@@ -37922,6 +37922,142 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"gatorade": [
+[
+"Wikidata record Q304992",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q304992",
+"Wikidata"
+]
+],
+"beyondburger": [
+[
+"Wikidata record Q18205509",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q18205509",
+"Wikidata"
+]
+],
+"hotdog": [
+[
+"Wikidata record Q181055",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q181055",
+"Wikidata"
+]
+],
+"babybel": [
+[
+"Wikidata record Q1501260",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1501260",
+"Wikidata"
+]
+],
+"phmeter": [
+[
+"Wikidata record Q300965",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q300965",
+"Wikidata"
+]
+],
+"buttonhole": [
+[
+"Wikidata record Q2017717",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2017717",
+"Wikidata"
+]
+],
+"nailx": [
+[
+"Wikidata record Q37077",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q37077",
+"Wikidata"
+]
+],
+"continuouscasting": [
+[
+"Wikidata record Q1506832",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1506832",
+"Wikidata"
+]
+],
+"reflectorv": [
+[
+"Wikidata record Q16041252",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q16041252",
+"Wikidata"
+]
+],
+"dashboard": [
+[
+"Wikidata record Q1417134",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1417134",
+"Wikidata"
+]
+],
+"busx": [
+[
+"Wikidata record Q5638",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5638",
+"Wikidata"
+]
+],
+"indigo": [
+[
+"Wikidata record Q422662",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q422662",
+"Wikidata"
+]
+],
+"mead": [
+[
+"Wikidata record Q184442",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q184442",
+"Wikidata"
+]
+],
+"tempeh": [
+[
+"Wikidata record Q120096",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q120096",
+"Wikidata"
+]
+],
+"wafer": [
+[
+"Wikidata record Q267131",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q267131",
+"Wikidata"
+]
+],
+"mayflower": [
+[
+"Wikidata record Q187093",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q187093",
+"Wikidata"
+]
+],
+"quorn": [
+[
+"Wikidata record Q2123676",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2123676",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

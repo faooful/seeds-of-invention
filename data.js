@@ -3569,7 +3569,24 @@ window.NODES=[
 ["tissue","Kleenex tissue",1924,"1924","Kimberly-Clark","A soft paper square, used once and thrown away."],
 ["stairlift","Stairlift",1930,"By the 1930s","C. C. Crispen","A seat that carries a person up and down the stairs."],
 ["carouselslideproje","Carousel slide projector",1965,"1965","David E. Hansen and Kodak","A projector that drops slides in from a round tray."],
-["blockandtackle","Block and tackle",50,"The 1st century","Described by Hero of Alexandria","Two or more pulleys and a rope that make a heavy load easier to lift."]
+["blockandtackle","Block and tackle",50,"The 1st century","Described by Hero of Alexandria","Two or more pulleys and a rope that make a heavy load easier to lift."],
+["gatorade","Gatorade",1965,"1965","Robert Cade's team","A salty, sweet drink made to replace what athletes sweat out."],
+["beyondburger","Beyond Meat",2009,"2009","Ethan Brown","Burgers and sausages made from peas instead of animals."],
+["hotdog","Hot dog",1867,"1867","Charles Feltman, among others","A hot sausage in a soft roll."],
+["babybel","The Laughing Cow",1921,"1921","Fromageries Bel","Soft cheese triangles in foil, sold in a round box."],
+["phmeter","pH meter",1934,"1934","Arnold Beckman","A meter that shows how acid something is."],
+["buttonhole","Buttonhole",1250,"The 1200s","Tailors in Germany","A stitched slit that a button passes through."],
+["nailx","Nail",86,"By AD 86","Not known","A metal pin hammered in to hold wood together."],
+["continuouscasting","Continuous casting",1857,"1857, common from the 1950s","Henry Bessemer","Pouring molten metal so that it sets as one endless strip."],
+["reflectorv","Hi-vis jacket",1964,"1964","British Railways, Scottish Region","Bright clothing that makes workers easy to see."],
+["dashboard","Dashboard",1826,"1826","Not known","The panel in front of a driver, first a board against splashes."],
+["busx","Motor bus",1895,"1895","Built from a Benz carriage","A petrol-powered bus."],
+["indigo","Indigo dye",-4000,"About 4000 BC","Not known","A deep blue dye, first made from plants."],
+["mead","Mead",-7000,"About 7000 BC","Not known","An alcoholic drink made from honey."],
+["tempeh","Tempeh",1700,"By about 1700","Cooks of Java","A firm cake of soybeans bound together by a mould."],
+["wafer","Silicon wafer",1950,"The 1940s and 1950s","Not known","A thin, polished slice of silicon that chips are built on."],
+["mayflower","Mayflower",1609,"By 1609, sailed 1620","English shipbuilders","The merchant ship that carried the Pilgrims to America."],
+["quorn","Quorn",1985,"1985","Marlow Foods","A meat substitute grown from a fungus."]
 ].map(([id,name,year,date,who,line])=>({id,name,year,date,who,line}));
 // from, to, kind, what happened, Wikipedia page checked in Dec 2026
 window.EDGES=[
@@ -8733,7 +8750,34 @@ window.EDGES=[
 ["slideprojector","carouselslideproje","grew","It is a slide projector with a round tray.","Carousel slide projector"],
 ["kodachrome","carouselslideproje","part","Kodak made a small Carousel for Kodachrome slides in 110 size.","Carousel slide projector"],
 ["pulley","blockandtackle","grew","A block and tackle is two or more pulleys used together.","Block and tackle"],
-["rope","blockandtackle","part","A rope runs back and forth between the pulleys.","Block and tackle"]
+["rope","blockandtackle","part","A rope runs back and forth between the pulleys.","Block and tackle"],
+["saccharin","gatorade","part","Gatorade Light was sweetened with saccharin.","Gatorade"],
+["hamburger","beyondburger","grew","Beyond Meat made a hamburger from peas instead of beef.","Hamburger"],
+["mustard","hotdog","part","Mustard is the most popular topping for a hot dog in America.","Hot dog"],
+["processedcheese","babybel","grew","The Laughing Cow is a brand of processed cheese.","The Laughing Cow"],
+["multimeter","phmeter","part","A multimeter with the right probes can be used as a pH meter.","PH meter"],
+["button","buttonhole","need","A button needs a hole to pass through.","Buttonhole"],
+["buttonhole","sewing","need","Charles Miller patented the first machine to stitch buttonholes.","Sewing machine"],
+["hammer","nailx","need","Nails are driven in with a hammer.","Nail (fastener)"],
+["nailx","nailgun","need","A nail gun drives nails without a hammer.","Nail gun"],
+["bessemer","continuouscasting","idea","Bessemer, who made cheap steel, patented this way to cast it.","Continuous casting"],
+["rollingmill","continuouscasting","part","The hot strip goes straight on to a rolling mill.","Rolling (metalworking)"],
+["raincoat","reflectorv","grew","In the early 1960s raincoats began to be made in bright safety colours.","Raincoat"],
+["dashboard","curveddash","part","The Curved Dash was named after its dashboard, curved like a sleigh's.","Dashboard"],
+["omnibus","busx","grew","The word bus is short for omnibus, the horse-drawn service of the 1820s.","Bus"],
+["car","busx","made","The first motor bus was built from a Benz carriage.","Bus"],
+["busx","routemaster","grew","The Routemaster was a pioneering bus design of the 1950s.","Bus"],
+["indigo","denim","part","Indigo is the usual dye for denim.","Indigo dye"],
+["indigo","jeans","part","Blue jeans get their colour from indigo.","Jeans"],
+["pottery","mead","part","The oldest traces of mead are on pottery.","Mead"],
+["mead","barrel","need","Anglo-Saxons kept ale, honey and mead in wooden barrels.","Barrel"],
+["vinegar","tempeh","part","A little vinegar helps the right mould to grow.","Tempeh"],
+["czochralski","wafer","made","Wafers are sliced from crystals pulled by the Czochralski method.","Wafer (electronics)"],
+["wafer","ic","part","Integrated circuits are built on wafers.","Wafer (electronics)"],
+["wafer","solar","part","Solar cells are made from wafers.","Wafer (electronics)"],
+["capstan","mayflower","part","Sailors on the Mayflower turned a capstan to pull ropes and cables.","Mayflower"],
+["windlass","mayflower","part","A windlass raised and lowered the Mayflower's main anchor.","Mayflower"],
+["hovis","quorn","made","The company behind Hovis bread helped to start Quorn.","Quorn"]
 ].map(([from,to,kind,text,page])=>({from,to,kind,text,src:"https://en.wikipedia.org/wiki/"+page}));
 // the same kinds worded for the page of one invention ("this"), looking back or forward ("it")
 window.KIND_TEXT={
