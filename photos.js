@@ -86488,6 +86488,474 @@ window.PHOTOS={
 "file": "deweydecimal.webp"
 }
 ],
+"marathonq": [
+{
+"w": 960,
+"h": 668,
+"caption": "Three athletes training for the first Olympic marathon, on the road from Marathon to Athens.",
+"date": "1896",
+"author": "Burton Holmes , published 1901, book title The Burton Holmes Lectures (Volume 3): With Illustrations from Photographs by the Author , page 69, ISBN 9781333405755 .",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:1896_Olympic_marathon.jpg",
+"file": "marathonq.webp"
+}
+],
+"skydivingq": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A skydiver about to land.",
+"date": "2020s",
+"author": "SkydivePhoto",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Skydiver_landing_parachute.jpg",
+"file": "skydivingq.webp"
+}
+],
+"charades": [
+{
+"w": 609,
+"h": 1000,
+"caption": "A charade acted out at a party in the novel Vanity Fair, drawn by its author, William Makepeace Thackeray.",
+"date": "1848",
+"author": "William Makepeace Thackeray",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Vanity_Fair_538.jpg",
+"file": "charades.webp"
+}
+],
+"rummy": [
+{
+"w": 960,
+"h": 637,
+"caption": "A game of Rummy 500.",
+"date": "",
+"author": "David Lazich",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:A_Game_of_Rummy.JPG",
+"file": "rummy.webp"
+}
+],
+"crazyeights": [
+{
+"w": 960,
+"h": 935,
+"caption": "An eight on the pile, which lets the player choose the next suit.",
+"date": "2023",
+"author": "Belbury",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Crazy_Eights.jpg",
+"file": "crazyeights.webp"
+}
+],
+"reversi": [
+{
+"w": 960,
+"h": 720,
+"caption": "A game of Othello, the modern version of Reversi.",
+"date": "2008",
+"author": "Paul_012",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Othello_%28Reversi%29_board.jpg",
+"file": "reversi.webp"
+}
+],
+"solitaire": [
+{
+"w": 960,
+"h": 539,
+"caption": "A game of Klondike that cannot be won, with all the cards turned up.",
+"date": "2018",
+"author": "Leduyquang03",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Klondike_lost_game.jpg",
+"file": "solitaire.webp"
+}
+],
+"connectfour": [
+{
+"w": 960,
+"h": 720,
+"caption": "A game of Connect Four.",
+"date": "2005",
+"author": "Jonathan Kellenberg from Seattle, WA",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Connect-four.jpg",
+"file": "connectfour.webp"
+}
+],
+"vaudevilleq": [
+{
+"w": 693,
+"h": 1000,
+"caption": "A poster for a vaudeville company, with dancers, clowns and acrobats.",
+"date": "1894",
+"author": "Strobridge Lithographing Co., Cincinnati & New York",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:The_Sandow_Trocadero_Vaudevilles%2C_performing_arts_poster%2C_1894.jpg",
+"file": "vaudevilleq.webp"
+}
+],
+"magicshow": [
+{
+"w": 793,
+"h": 1000,
+"caption": "A poster for a stage mind-reading act.",
+"date": "1900",
+"author": "The U.S. Printing Co., Russell-Morgan Print, Cincinnati & New York.",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Mind-reading-Russell-Morgan.jpeg",
+"file": "magicshow.webp"
+}
+],
+"kabuki": [
+{
+"w": 960,
+"h": 660,
+"caption": "A full house at the Ichimura-za kabuki theatre, in a print by Okumura Masanobu.",
+"date": "about 1741",
+"author": "Okumura Masanobu",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Shibai_Ukie_by_Masanobu_Okumura.jpg",
+"file": "kabuki.webp"
+}
+],
+"noh": [
+{
+"w": 678,
+"h": 1000,
+"caption": "Women watching a Noh play, in a print by Ogata Gekko.",
+"date": "1891",
+"author": "Ogata Gekkō",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Nogaku-In-the_Noh-Theatre-by-Ogata-Gekko-1891.png",
+"file": "noh.webp"
+}
+],
+"commediaq": [
+{
+"w": 960,
+"h": 663,
+"caption": "Travelling comedians on a cart, painted by Jan Miel.",
+"date": "1640",
+"author": "Jan Miel",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Jan_Miel_%E2%80%93_Actors_from_the_Commedia_dell%E2%80%99Arte_on_a_Wagon_in_a_Town_Square.jpg",
+"file": "commediaq.webp"
+}
+],
+"shadowpuppet": [
+{
+"w": 960,
+"h": 717,
+"caption": "Chinese shadow puppets.",
+"date": "2023",
+"author": "악준동",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Chinese_shadow_puppetry.jpg",
+"file": "shadowpuppet.webp"
+}
+],
+"photojournalism": [
+{
+"w": 960,
+"h": 729,
+"caption": "A road covered in cannonballs in the Crimean War, photographed by Roger Fenton 25 years before a paper could print a photograph.",
+"date": "1855",
+"author": "Roger Fenton",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Roger_Fenton_-_Shadow_of_the_Valley_of_Death.jpg",
+"file": "photojournalism.webp"
+}
+],
+"selfieq": [
+{
+"w": 788,
+"h": 1000,
+"caption": "Robert Cornelius's photograph of himself.",
+"date": "1839",
+"author": "Robert Cornelius",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:1839_Self-portrait_by_Robert_Cornelius_%28cropped%29.jpg",
+"file": "selfieq.webp"
+}
+],
+"weatherforecast": [
+{
+"w": 960,
+"h": 768,
+"caption": "A forecast map of where Hurricane Rita would go over the next three days.",
+"date": "2005",
+"author": "NOAA National Hurricane Center",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:2005-09-22-10PM_CDT_Hurricane_Rita_3_day_path.png",
+"file": "weatherforecast.webp"
+}
+],
+"halloweenq": [
+{
+"w": 777,
+"h": 1000,
+"caption": "An Irish turnip lantern from the early 1900s, in the Museum of Country Life.",
+"date": "early 1900s",
+"author": "rannṗáirtí anaiṫnid ( coṁrá )",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Traditional_Irish_halloween_Jack-o%27-lantern.jpg",
+"file": "halloweenq.webp"
+}
+],
+"weddingdress": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A blue wedding dress from 1840, the year Queen Victoria wore white.",
+"date": "1840",
+"author": "The wub",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1840_blue_wedding_dress.jpg",
+"file": "weddingdress.webp"
+}
+],
+"auctionq": [
+{
+"w": 960,
+"h": 721,
+"caption": "An auction of paintings at Christie's in London, drawn by Thomas Rowlandson and Augustus Pugin.",
+"date": "1808",
+"author": "Thomas Rowlandson and Augustus Charles Pugin (after) John Bluck (fl. 1791–1819), Joseph Constantine Stadler (fl. 1780–1812), Thomas Sutherland, J. Hill, and Harraden (aquatint engravers) [1]",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_006_-_Auction_Room%2C_Christie%27s_%28colour%29.jpg",
+"file": "auctionq.webp"
+}
+],
+"crowdsourcing": [
+{
+"w": 960,
+"h": 933,
+"caption": "A drawing of a crowd in a speech bubble.",
+"date": "2015",
+"author": "Testbirds GmbH",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Crowdtesting.jpg",
+"file": "crowdsourcing.webp"
+}
+],
+"swimmingsport": [
+{
+"w": 960,
+"h": 627,
+"caption": "Australian swimmers training for the Atlanta Paralympic Games.",
+"date": "1996",
+"author": "John Sherwell",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:16_ACPS_Atlanta_1996_Australian_Swim_Team_Training.jpg",
+"file": "swimmingsport.webp"
+}
+],
+"eighthour": [
+{
+"w": 740,
+"h": 1000,
+"caption": "American signs for the eight-hour day.",
+"date": "1910s",
+"author": "Harris & Ewing Collection",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:8_HOUR_DAY_SIGNS_LOC_hec.07566.tif",
+"file": "eighthour.webp"
+}
+],
+"telephonenumber": [
+{
+"w": 960,
+"h": 960,
+"caption": "A telephone dial from about 1940 with its own number, LAkewood 2697, on the card.",
+"date": "about 1940",
+"author": "Kbrose",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:US-NJ-LAkewood2697-bell-system-telephone-number-rotary-dial-1940.jpg",
+"file": "telephonenumber.webp"
+}
+],
+"emergencynumber": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A sign for an emergency telephone in the United States.",
+"date": "2007",
+"author": "nadbasher",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:911sign.jpg",
+"file": "emergencynumber.webp"
+}
+],
+"yellowpages": [
+{
+"w": 960,
+"h": 515,
+"caption": "Yellow Pages books for Auckland, New Zealand.",
+"date": "2004",
+"author": "Andrew Sullivan ( Kabl00ey )",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Auckland_Yellow_pages.jpg",
+"file": "yellowpages.webp"
+}
+],
+"postcodeq": [
+{
+"w": 960,
+"h": 690,
+"caption": "A Soviet stamp showing how to write a postcode on an envelope.",
+"date": "1977",
+"author": "Post of the USSR, designer G. Komlev, engraver L. Mayorova; scanned and processed by [[User:# Michael Romanov|# Michael Romanov]]",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Stamp_Soviet_Union_1977_CPA_4775.jpg",
+"file": "postcodeq.webp"
+}
+],
+"zipcode": [
+{
+"w": 875,
+"h": 1000,
+"caption": "An American stamp asking people to use ZIP Codes.",
+"date": "1973",
+"author": "Bureau of Engraving and Printing. Designed by Randall McDougall.",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:USA-Stamp-1973-ZIPCode.jpg",
+"file": "zipcode.webp"
+}
+],
+"secretballot": [
+{
+"w": 960,
+"h": 709,
+"caption": "A polling place in New York, with voting booths on the left.",
+"date": "1900",
+"author": "E. Benjamin Andrews",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:1900_New_York_polling_place.jpg",
+"file": "secretballot.webp"
+}
+],
+"votingq": [
+{
+"w": 960,
+"h": 640,
+"caption": "The lever of a voting machine.",
+"date": "2008",
+"author": "Pauljoffe at en.wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Voting_machine_lever.jpg",
+"file": "votingq.webp"
+}
+],
+"triage": [
+{
+"w": 960,
+"h": 768,
+"caption": "A US Air Force emergency worker helps a volunteer playing a patient in a training exercise.",
+"date": "2012",
+"author": "Petty Officer 2nd Class Kenneth Takada",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Misawa_Air_Base_conducts_mass_casualty_exercise_120830-N-VZ328-005.jpg",
+"file": "triage.webp"
+}
+],
+"clinicaltrial": [
+{
+"w": 960,
+"h": 720,
+"caption": "A drug company's stand telling visitors about clinical trials.",
+"date": "2023",
+"author": "Jaireeodell",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Eli_Lilly_clinical_trials_booth.jpg",
+"file": "clinicaltrial.webp"
+}
+],
+"firstaidq": [
+{
+"w": 960,
+"h": 445,
+"caption": "Friedrich von Esmarch's triangular bandage, printed with pictures of how to use it.",
+"date": "",
+"author": "RudolfH",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Esmarch_original.jpg",
+"file": "firstaidq.webp"
+}
+],
+"zodiac": [
+{
+"w": 960,
+"h": 805,
+"caption": "Photographs of the twelve star groups of the zodiac.",
+"date": "2000s",
+"author": "Till Credner",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Zodiac_Constellations.jpg",
+"file": "zodiac.webp"
+}
+],
+"leapsecond": [
+{
+"w": 960,
+"h": 504,
+"caption": "The official United States clock showing 23:59:60 during a leap second.",
+"date": "31 December 2016",
+"author": "US Government / NIST",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Leapsecond2016.png",
+"file": "leapsecond.webp"
+}
+],
+"bmi": [
+{
+"w": 960,
+"h": 540,
+"caption": "A chart of body mass index for different heights and weights.",
+"date": "2021",
+"author": "nagualdesign",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:BMI_chart.png",
+"file": "bmi.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,

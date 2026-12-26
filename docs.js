@@ -49798,6 +49798,326 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"marathonq": [
+[
+"Wikidata record Q40244",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q40244",
+"Wikidata"
+]
+],
+"skydivingq": [
+[
+"Wikidata record Q193210",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q193210",
+"Wikidata"
+]
+],
+"charades": [
+[
+"Wikidata record Q2144077",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2144077",
+"Wikidata"
+]
+],
+"rummy": [
+[
+"Wikidata record Q756011",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q756011",
+"Wikidata"
+]
+],
+"crazyeights": [
+[
+"Wikidata record Q2739146",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2739146",
+"Wikidata"
+]
+],
+"reversi": [
+[
+"Wikidata record Q748139",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q748139",
+"Wikidata"
+]
+],
+"solitaire": [
+[
+"Wikidata record Q1191033",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1191033",
+"Wikidata"
+]
+],
+"connectfour": [
+[
+"Wikidata record Q17254",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q17254",
+"Wikidata"
+]
+],
+"vaudevilleq": [
+[
+"Wikidata record Q186286",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q186286",
+"Wikidata"
+]
+],
+"magicshow": [
+[
+"Wikidata record Q148442",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q148442",
+"Wikidata"
+]
+],
+"kabuki": [
+[
+"Wikidata record Q199701",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q199701",
+"Wikidata"
+]
+],
+"noh": [
+[
+"Wikidata record Q226887",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q226887",
+"Wikidata"
+]
+],
+"commediaq": [
+[
+"Wikidata record Q191890",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q191890",
+"Wikidata"
+]
+],
+"shadowpuppet": [
+[
+"Wikidata record Q854836",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q854836",
+"Wikidata"
+]
+],
+"photojournalism": [
+[
+"Wikidata record Q506858",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q506858",
+"Wikidata"
+]
+],
+"selfieq": [
+[
+"Wikidata record Q12068677",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12068677",
+"Wikidata"
+]
+],
+"musicvideoq": [
+[
+"Wikidata record Q193977",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q193977",
+"Wikidata"
+]
+],
+"weatherforecast": [
+[
+"Wikidata record Q182868",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q182868",
+"Wikidata"
+]
+],
+"tvcommercial": [
+[
+"Wikidata record Q854995",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q854995",
+"Wikidata"
+]
+],
+"halloweenq": [
+[
+"Wikidata record Q221009",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q221009",
+"Wikidata"
+]
+],
+"weddingdress": [
+[
+"Wikidata record Q170063",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q170063",
+"Wikidata"
+]
+],
+"auctionq": [
+[
+"Wikidata record Q177923",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q177923",
+"Wikidata"
+]
+],
+"crowdsourcing": [
+[
+"Wikidata record Q275969",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q275969",
+"Wikidata"
+]
+],
+"swimmingsport": [
+[
+"Wikidata record Q31920",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q31920",
+"Wikidata"
+]
+],
+"eighthour": [
+[
+"Wikidata record Q130386731",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q130386731",
+"Wikidata"
+]
+],
+"telephonenumber": [
+[
+"Wikidata record Q214995",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q214995",
+"Wikidata"
+]
+],
+"areacode": [
+[
+"Wikidata record Q2390458",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2390458",
+"Wikidata"
+]
+],
+"emergencynumber": [
+[
+"Wikidata record Q694554",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q694554",
+"Wikidata"
+]
+],
+"yellowpages": [
+[
+"Wikidata record Q934552",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q934552",
+"Wikidata"
+]
+],
+"postcodeq": [
+[
+"Wikidata record Q37447",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q37447",
+"Wikidata"
+]
+],
+"zipcode": [
+[
+"Wikidata record Q136208",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q136208",
+"Wikidata"
+]
+],
+"secretballot": [
+[
+"Wikidata record Q337987",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q337987",
+"Wikidata"
+]
+],
+"votingq": [
+[
+"Wikidata record Q1779692",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1779692",
+"Wikidata"
+]
+],
+"triage": [
+[
+"Wikidata record Q780067",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q780067",
+"Wikidata"
+]
+],
+"bmi": [
+[
+"Wikidata record Q131191",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q131191",
+"Wikidata"
+]
+],
+"clinicaltrial": [
+[
+"Wikidata record Q30612",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q30612",
+"Wikidata"
+]
+],
+"firstaidq": [
+[
+"Wikidata record Q133981",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q133981",
+"Wikidata"
+]
+],
+"zodiac": [
+[
+"Wikidata record Q40540",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q40540",
+"Wikidata"
+]
+],
+"leapsecond": [
+[
+"Wikidata record Q194230",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q194230",
+"Wikidata"
+]
+],
+"utcq": [
+[
+"Wikidata record Q1536",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1536",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
