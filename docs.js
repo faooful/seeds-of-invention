@@ -49102,6 +49102,334 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"tennisq": [
+[
+"Wikidata record Q847",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q847",
+"Wikidata"
+]
+],
+"cricketq": [
+[
+"Wikidata record Q5375",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5375",
+"Wikidata"
+]
+],
+"golfq": [
+[
+"Wikidata record Q5377",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5377",
+"Wikidata"
+]
+],
+"skiing": [
+[
+"Wikidata record Q130949",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q130949",
+"Wikidata"
+]
+],
+"surfing": [
+[
+"Wikidata record Q159992",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q159992",
+"Wikidata"
+]
+],
+"gymnastics": [
+[
+"Wikidata record Q326827",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q326827",
+"Wikidata"
+]
+],
+"ballet": [
+[
+"Wikidata record Q41425",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q41425",
+"Wikidata"
+]
+],
+"tango": [
+[
+"Wikidata record Q338450",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q338450",
+"Wikidata"
+]
+],
+"flamenco": [
+[
+"Wikidata record Q9764",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q9764",
+"Wikidata"
+]
+],
+"opera": [
+[
+"Wikidata record Q1344",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1344",
+"Wikidata"
+]
+],
+"musicalq": [
+[
+"Wikidata record Q2743",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2743",
+"Wikidata"
+]
+],
+"puppetshow": [
+[
+"Wikidata record Q2250832",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2250832",
+"Wikidata"
+]
+],
+"soapopera": [
+[
+"Wikidata record Q23739",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q23739",
+"Wikidata"
+]
+],
+"sitcom": [
+[
+"Wikidata record Q170238",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q170238",
+"Wikidata"
+]
+],
+"gameshow": [
+[
+"Wikidata record Q846662",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q846662",
+"Wikidata"
+]
+],
+"shoppingmall": [
+[
+"Wikidata record Q31374404",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q31374404",
+"Wikidata"
+]
+],
+"comicstrip": [
+[
+"Wikidata record Q838795",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q838795",
+"Wikidata"
+]
+],
+"manga": [
+[
+"Wikidata record Q8274",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q8274",
+"Wikidata"
+]
+],
+"graphicnovel": [
+[
+"Wikidata record Q725377",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q725377",
+"Wikidata"
+]
+],
+"scifi": [
+[
+"Wikidata record Q24925",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q24925",
+"Wikidata"
+]
+],
+"jazz": [
+[
+"Wikidata record Q8341",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q8341",
+"Wikidata"
+]
+],
+"bluesq": [
+[
+"Wikidata record Q9759",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q9759",
+"Wikidata"
+]
+],
+"ragtime": [
+[
+"Wikidata record Q185652",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q185652",
+"Wikidata"
+]
+],
+"rocknroll": [
+[
+"Wikidata record Q7749",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7749",
+"Wikidata"
+]
+],
+"hiphop": [
+[
+"Wikidata record Q11401",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11401",
+"Wikidata"
+]
+],
+"technomusic": [
+[
+"Wikidata record Q170611",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q170611",
+"Wikidata"
+]
+],
+"discoq": [
+[
+"Wikidata record Q58339",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q58339",
+"Wikidata"
+]
+],
+"reggae": [
+[
+"Wikidata record Q9794",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q9794",
+"Wikidata"
+]
+],
+"countrymusic": [
+[
+"Wikidata record Q83440",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q83440",
+"Wikidata"
+]
+],
+"symphony": [
+[
+"Wikidata record Q9734",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q9734",
+"Wikidata"
+]
+],
+"solfege": [
+[
+"Wikidata record Q159563",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q159563",
+"Wikidata"
+]
+],
+"gregorian": [
+[
+"Wikidata record Q26473",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q26473",
+"Wikidata"
+]
+],
+"driveinq": [
+[
+"Wikidata record Q1195412",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1195412",
+"Wikidata"
+]
+],
+"stockexchange": [
+[
+"Wikidata record Q11691",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11691",
+"Wikidata"
+]
+],
+"thesaurus": [
+[
+"Wikidata record Q179797",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q179797",
+"Wikidata"
+]
+],
+"calendarq": [
+[
+"Wikidata record Q12138",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12138",
+"Wikidata"
+]
+],
+"juliancal": [
+[
+"Wikidata record Q11184",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11184",
+"Wikidata"
+]
+],
+"weekday": [
+[
+"Wikidata record Q23387",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q23387",
+"Wikidata"
+]
+],
+"daylightsaving": [
+[
+"Wikidata record Q36669",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q36669",
+"Wikidata"
+]
+],
+"timezone": [
+[
+"Wikidata record Q12143",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12143",
+"Wikidata"
+]
+],
+"primemeridian": [
+[
+"Wikidata record Q3401774",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3401774",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

@@ -85441,6 +85441,535 @@ window.PHOTOS={
 "file": "triathlon.webp"
 }
 ],
+"tennisq": [
+{
+"w": 960,
+"h": 694,
+"caption": "A game of lawn tennis in a print of 1887.",
+"date": "1887",
+"author": "Prang (L.) & Co.",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Lawn-tennis-Prang-1887.jpeg",
+"file": "tennisq.webp"
+}
+],
+"cricketq": [
+{
+"w": 960,
+"h": 421,
+"caption": "The earliest known photo of a cricket match still in existence, taken at Hunsdonbury, England.",
+"date": "July 25, 1857",
+"author": "Desertarun1",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:First_photo_of_a_cricket_match_by_Roger_Fenton.jpg",
+"file": "cricketq.webp"
+}
+],
+"golfq": [
+{
+"w": 960,
+"h": 638,
+"caption": "A golf club beside a ball on the grass.",
+"date": "2009",
+"author": "wkulicki",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Golf_ball_resting_near_fairway_wood.jpg",
+"file": "golfq.webp"
+}
+],
+"skiing": [
+{
+"w": 960,
+"h": 895,
+"caption": "A row of skis for different kinds of skiing, old and new.",
+"date": "2015",
+"author": "Fancy-cats-are-happy-cats",
+"licence": "Free to use with credit",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:SkiCollection.jpg",
+"file": "skiing.webp"
+}
+],
+"surfing": [
+{
+"w": 960,
+"h": 756,
+"caption": "People surfing in Hawaii, in a magazine drawing of 1858.",
+"date": "1858",
+"author": "Hutchings' California Magazine",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Surf-riding_1858.jpg",
+"file": "surfing.webp"
+}
+],
+"gymnastics": [
+{
+"w": 960,
+"h": 640,
+"caption": "Illia Kovtun on the parallel bars at the Paris Olympics.",
+"date": "2024",
+"author": "Ministry of Youth and Sports of Ukraine",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Illia_Kovtun_performing_in_the_men%27s_parallel_bars_final_at_Paris_2024.png",
+"file": "gymnastics.webp"
+}
+],
+"tango": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A tango show in Buenos Aires.",
+"date": "2005",
+"author": "Jenny Mealing",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tango-Show-Buenos-Aires-01.jpg",
+"file": "tango.webp"
+}
+],
+"flamenco": [
+{
+"w": 960,
+"h": 750,
+"caption": "A flamenco show in a Spanish café, around 1885.",
+"date": "about 1885",
+"author": "Emilio Beauchy",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:EMILIO_BEAUCHY%2C_Caf%C3%A9_cantante%2C_hacia_1885%2C_copia_a_la_alb%C3%BAmina.jpg",
+"file": "flamenco.webp"
+}
+],
+"opera": [
+{
+"w": 960,
+"h": 770,
+"caption": "A musical celebration in a theatre in Rome, painted by Giovanni Paolo Panini.",
+"date": "1747",
+"author": "Giovanni Paolo Panini",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Pannini%2C_Giovanni_Paolo_-_Musical_F%C3%AAte_-_1747.png",
+"file": "opera.webp"
+}
+],
+"musicalq": [
+{
+"w": 960,
+"h": 640,
+"caption": "A poster for a later production of The Black Crook.",
+"date": "1886",
+"author": "Central Litho. & Eng. Co.",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Crookfinale.jpg",
+"file": "musicalq.webp"
+}
+],
+"puppetshow": [
+{
+"w": 960,
+"h": 791,
+"caption": "A crowd at a Punch and Judy show, painted by Benjamin Haydon.",
+"date": "1829",
+"author": "Benjamin Haydon",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Benjamin_Robert_Haydon_%281786-1846%29_-_Punch_or_May_Day_-_N00682_-_National_Gallery.jpg",
+"file": "puppetshow.webp"
+},
+{
+"w": 777,
+"h": 1000,
+"caption": "The plaque in Covent Garden that marks the show Samuel Pepys saw in 1662.",
+"date": "2016",
+"author": "Jack1956",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Punch_Plaque_Covent_Garden.jpg",
+"file": "puppetshow-2.webp"
+}
+],
+"soapopera": [
+{
+"w": 960,
+"h": 643,
+"caption": "Two actors in the American soap opera All My Children.",
+"date": "1970",
+"author": "ABC Television",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Joanna_Miles_Larry_Keith_All_My_Children_1972.JPG",
+"file": "soapopera.webp"
+}
+],
+"gameshow": [
+{
+"w": 960,
+"h": 638,
+"caption": "The game show Wheel of Fortune, with military guests.",
+"date": "2006",
+"author": "U.S. Navy",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Wheel_of_Fortune_Navy.jpg",
+"file": "gameshow.webp"
+}
+],
+"shoppingmall": [
+{
+"w": 960,
+"h": 720,
+"caption": "The Mall of America in Minnesota, a later mall.",
+"date": "2018",
+"author": "Farragutful",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2018_Mall_of_America_01.jpg",
+"file": "shoppingmall.webp"
+}
+],
+"comicstrip": [
+{
+"w": 742,
+"h": 1000,
+"caption": "The cover of the British comic paper Illustrated Chips.",
+"date": "May 16, 1896",
+"author": "Tom Browne",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Cover_of_Illustrated_Chips_298_%281896%29.jpg",
+"file": "comicstrip.webp"
+}
+],
+"manga": [
+{
+"w": 702,
+"h": 1000,
+"caption": "A page of self-defense moves from the Hokusai Manga.",
+"date": "1800s",
+"author": "Katsushika Hokusai, Original uploader, Nataraja",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Manga_Hokusai.jpg",
+"file": "manga.webp"
+}
+],
+"graphicnovel": [
+{
+"w": 750,
+"h": 1000,
+"caption": "Will Eisner at the San Diego comics convention.",
+"date": "2004",
+"author": "Patty Mooney",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Will_Eisner_%28San_Diego_Comic_Con%2C_2004%29.jpg",
+"file": "graphicnovel.webp"
+}
+],
+"scifi": [
+{
+"w": 730,
+"h": 1000,
+"caption": "The September 1928 cover of Amazing Stories, by Frank R. Paul.",
+"date": "1928",
+"author": "Frank R. Paul",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Amazing_stories_192809.jpg",
+"file": "scifi.webp"
+}
+],
+"jazz": [
+{
+"w": 954,
+"h": 1000,
+"caption": "The singer Ethel Waters in New York, photographed by William Gottlieb.",
+"date": "about 1938 to 1948",
+"author": "William P. Gottlieb",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ethel_Waters_-_William_P._Gottlieb.jpg",
+"file": "jazz.webp"
+}
+],
+"bluesq": [
+{
+"w": 741,
+"h": 1000,
+"caption": "The first page of W. C. Handy's \"Saint Louis Blues\".",
+"date": "1914",
+"author": "W. C. Handy",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:W._C._Handy_-_The_%22St._Louis_Blues%22_-_First_page.jpg",
+"file": "bluesq.webp"
+}
+],
+"ragtime": [
+{
+"w": 784,
+"h": 1000,
+"caption": "A page of the first edition of Scott Joplin's \"Maple Leaf Rag\".",
+"date": "1899",
+"author": "Scott Joplin",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Maple_Leaf_Rag_1st_ed_2.jpg",
+"file": "ragtime.webp"
+}
+],
+"rocknroll": [
+{
+"w": 828,
+"h": 1000,
+"caption": "The disc jockey Alan Freed.",
+"date": "1950s",
+"author": "James Kriegsmann",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Alan_Freed_disk_jockey.jpg",
+"file": "rocknroll.webp"
+}
+],
+"hiphop": [
+{
+"w": 750,
+"h": 1000,
+"caption": "1520 Sedgwick Avenue in the Bronx, where DJ Kool Herc held parties.",
+"date": "2009",
+"author": "Bigtimepeace",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:1520_Sedwick_Ave.%2C_Bronx%2C_New_York1.JPG",
+"file": "hiphop.webp"
+},
+{
+"w": 960,
+"h": 425,
+"caption": "Two turntables and a mixer, the tools of a hip-hop DJ.",
+"date": "2004",
+"author": "Baskoner",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Turntables_and_mixer.jpg",
+"file": "hiphop-2.webp"
+}
+],
+"technomusic": [
+{
+"w": 960,
+"h": 720,
+"caption": "Robert Hood playing techno in Dublin.",
+"date": "2009",
+"author": "Ventolin",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Robert_Hood_Live_%40_Kennedys%2C_Dublin%2C_Ireland_2009.JPG",
+"file": "technomusic.webp"
+}
+],
+"discoq": [
+{
+"w": 960,
+"h": 636,
+"caption": "The lit ceiling of a disco in Texas.",
+"date": "2011",
+"author": "John Vance",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Disco_TGI_Bar_by_John_Vance.jpg",
+"file": "discoq.webp"
+}
+],
+"reggae": [
+{
+"w": 724,
+"h": 1000,
+"caption": "Peter Tosh and Robbie Shakespeare on stage in Cardiff.",
+"date": "1978",
+"author": "TimDuncan",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:PeterToshWithRobbieShakespeare1978.jpg",
+"file": "reggae.webp"
+}
+],
+"countrymusic": [
+{
+"w": 693,
+"h": 1000,
+"caption": "The Carter Family in a record company portrait.",
+"date": "late 1920s",
+"author": "Victor Talking Machine Company",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Carter_Family_1927.jpg",
+"file": "countrymusic.webp"
+}
+],
+"symphony": [
+{
+"w": 960,
+"h": 721,
+"caption": "An orchestra and choirs perform Mahler's Eighth Symphony in Cologne.",
+"date": "2009",
+"author": "Hanserblich",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:8th_symphony_of_Mahler%2C_K%C3%B6lner_Philharmonie%2C_27-6-2009.JPG",
+"file": "symphony.webp"
+}
+],
+"solfege": [
+{
+"w": 960,
+"h": 734,
+"caption": "The hymn that gave the notes their names, in modern print.",
+"date": "modern copy",
+"author": "Guido of Arezzo",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ut_Queant_Laxis_MT.png",
+"file": "solfege.webp"
+}
+],
+"gregorian": [
+{
+"w": 960,
+"h": 720,
+"caption": "An old book of chants in a church in Évora, Portugal.",
+"date": "2006",
+"author": "Georges Jansoone",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Evora06.jpg",
+"file": "gregorian.webp"
+}
+],
+"driveinq": [
+{
+"w": 960,
+"h": 782,
+"caption": "A drive-in tray hooked on the window of an old car.",
+"date": "2023",
+"author": "BUTTON74",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:TrayThunderbird.jpg",
+"file": "driveinq.webp"
+}
+],
+"stockexchange": [
+{
+"w": 960,
+"h": 745,
+"caption": "The Amsterdam exchange built by Hendrick de Keyser, drawn from above.",
+"date": "1612",
+"author": "Visscher, Claes Jansz",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Bird%27s-eye_view_of_the_Beurs_van_Hendrick_de_Keyser_by_Claes_Jansz._Visscher_%28II%29_1612_Stadsarchief_Amsterdam_010001000620.jpg",
+"file": "stockexchange.webp"
+}
+],
+"thesaurus": [
+{
+"w": 799,
+"h": 1000,
+"caption": "Peter Mark Roget.",
+"date": "1834",
+"author": "Thomas Pettigrew",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Roget_P_M.jpg",
+"file": "thesaurus.webp"
+}
+],
+"calendarq": [
+{
+"w": 652,
+"h": 1000,
+"caption": "The first page of the letter from Pope Gregory XIII that brought in the calendar.",
+"date": "1582",
+"author": "Gregory XIII",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Inter-grav.jpg",
+"file": "calendarq.webp"
+}
+],
+"juliancal": [
+{
+"w": 736,
+"h": 1000,
+"caption": "A portrait head of Julius Caesar.",
+"date": "ancient portrait",
+"author": "Ángel M. Felicísimo from Mérida, España",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Retrato_de_Julio_C%C3%A9sar_%2826724093101%29_%28cropped%29.jpg",
+"file": "juliancal.webp"
+}
+],
+"weekday": [
+{
+"w": 960,
+"h": 190,
+"caption": "A bracelet with the gods of the seven days in their order.",
+"date": "mid 1800s",
+"author": "The Walters Art Museum",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Italian_-_Bracelet_-_Walters_41269.jpg",
+"file": "weekday.webp"
+}
+],
+"daylightsaving": [
+{
+"w": 570,
+"h": 1000,
+"caption": "An American poster of 1918 asking for daylight saving time to save coal.",
+"date": "1918",
+"author": "United Cigar Stores Company",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Saving_Daylight_-_Save_1%2C000%2C000_tons_of_coal_NMAH-AC0433-0000103.jpg",
+"file": "daylightsaving.webp"
+}
+],
+"timezone": [
+{
+"w": 960,
+"h": 630,
+"caption": "A map of the time zones of the United States in 1913, with color added later.",
+"date": "1913",
+"author": "OwenBlacker",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Time_zone_map_of_the_United_States_1913_%28colorized%29.png",
+"file": "timezone.webp"
+}
+],
+"primemeridian": [
+{
+"w": 750,
+"h": 1000,
+"caption": "The Greenwich meridian marked on the wall of the Royal Observatory.",
+"date": "2000s",
+"author": "ChrisO",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Prime_meridian.jpg",
+"file": "primemeridian.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
