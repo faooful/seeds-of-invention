@@ -38234,6 +38234,230 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"continuouslyvariab": [
+[
+"Wikidata record Q863787",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q863787",
+"Wikidata"
+]
+],
+"dualclutchtransmis": [
+[
+"Wikidata record Q1153003",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1153003",
+"Wikidata"
+]
+],
+"limitedslipdiffere": [
+[
+"Wikidata record Q1571585",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1571585",
+"Wikidata"
+]
+],
+"oxygensensor": [
+[
+"Wikidata record Q286588",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q286588",
+"Wikidata"
+]
+],
+"wheelclamp": [
+[
+"Wikidata record Q2830312",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2830312",
+"Wikidata"
+]
+],
+"jerseybarrier": [
+[
+"Wikidata record Q2300314",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2300314",
+"Wikidata"
+]
+],
+"pelicancrossing": [
+[
+"Wikidata record Q7161439",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7161439",
+"Wikidata"
+]
+],
+"electronictollcoll": [
+[
+"Wikidata record Q1191337",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1191337",
+"Wikidata"
+]
+],
+"ezpass": [
+[
+"Wikidata record Q800074",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q800074",
+"Wikidata"
+]
+],
+"inlineskates": [
+[
+"Wikidata record Q616765",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q616765",
+"Wikidata"
+]
+],
+"tricyclex": [
+[
+"Wikidata record Q536135",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q536135",
+"Wikidata"
+]
+],
+"unicycle": [
+[
+"Wikidata record Q223924",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q223924",
+"Wikidata"
+]
+],
+"airlesstire": [
+[
+"Wikidata record Q4152867",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4152867",
+"Wikidata"
+]
+],
+"bicyclepump": [
+[
+"Wikidata record Q637484",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q637484",
+"Wikidata"
+]
+],
+"bodyboarding": [
+[
+"Wikidata record Q890097",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q890097",
+"Wikidata"
+]
+],
+"kitesurfing": [
+[
+"Wikidata record Q219554",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q219554",
+"Wikidata"
+]
+],
+"pogostick": [
+[
+"Wikidata record Q1506083",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1506083",
+"Wikidata"
+]
+],
+"heelys": [
+[
+"Wikidata record Q74586",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q74586",
+"Wikidata"
+]
+],
+"selfbalancingscoot": [
+[
+"Wikidata record Q21161871",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q21161871",
+"Wikidata"
+]
+],
+"waterskiing": [
+[
+"Wikidata record Q472827",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q472827",
+"Wikidata"
+]
+],
+"gondola": [
+[
+"Wikidata record Q182916",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q182916",
+"Wikidata"
+]
+],
+"azimuththruster": [
+[
+"Wikidata record Q565690",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q565690",
+"Wikidata"
+]
+],
+"bulbousbow": [
+[
+"Wikidata record Q1753464",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1753464",
+"Wikidata"
+]
+],
+"inflatableboat": [
+[
+"Wikidata record Q830356",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q830356",
+"Wikidata"
+]
+],
+"kortnozzle": [
+[
+"Wikidata record Q1755997",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1755997",
+"Wikidata"
+]
+],
+"pumpjet": [
+[
+"Wikidata record Q1356704",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1356704",
+"Wikidata"
+]
+],
+"rigidinflatableboa": [
+[
+"Wikidata record Q251295",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q251295",
+"Wikidata"
+]
+],
+"voithschneiderprop": [
+[
+"Wikidata record Q20855",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q20855",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
