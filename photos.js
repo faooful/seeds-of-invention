@@ -64740,6 +64740,454 @@ window.PHOTOS={
 "file": "concretepump-2.webp"
 }
 ],
+"ophthalmoscope": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A modern ophthalmoscope, left, beside a tool for looking in ears.",
+"date": "2008",
+"author": "James Heilman, MD",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ophthalmoscope_Otoscope08.JPG",
+"file": "ophthalmoscope.webp"
+}
+],
+"handaxe": [
+{
+"w": 738,
+"h": 1000,
+"caption": "John Frere's drawing of a hand axe found at Hoxne, England.",
+"date": "1800",
+"author": "John Frere",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Handaxe_by_John_Frere.png",
+"file": "handaxe.webp"
+},
+{
+"w": 960,
+"h": 615,
+"caption": "Nine hand axes in the Metropolitan Museum of Art, New York.",
+"date": "",
+"author": "The Metropolitan Museum of Art",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Nine_Bifaces_DP-15498-036.jpg",
+"file": "handaxe-2.webp"
+}
+],
+"strobe": [
+{
+"w": 688,
+"h": 1000,
+"caption": "A modern strobe light.",
+"date": "2007",
+"author": "Scoreed",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:StrobeLight.jpg",
+"file": "strobe.webp"
+}
+],
+"automaticidentific": [
+{
+"w": 960,
+"h": 625,
+"caption": "The U.S. Coast Guard watching ships in New York Harbor.",
+"date": "2003",
+"author": "U.S. Coast Guard, photo PA2 Mike Hvozda",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:OperationsSpecialistVTS.jpg",
+"file": "automaticidentific.webp"
+},
+{
+"w": 960,
+"h": 611,
+"caption": "A ship's AIS screen, showing other ships nearby.",
+"date": "2006",
+"author": "Clipper",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Ais_dcu_bridge.jpg",
+"file": "automaticidentific-2.webp"
+}
+],
+"solarstill": [
+{
+"w": 960,
+"h": 804,
+"caption": "How a solar still in the ground works. The labels are in French.",
+"date": "2010",
+"author": "Solar_still.svg : Daniele Pugliesi derivative work: OrTaf",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Puits_Solaire.jpg",
+"file": "solarstill.webp"
+}
+],
+"rockclimbingshoe": [
+{
+"w": 960,
+"h": 421,
+"caption": "Climbing shoes, centre, with mountain boots and spikes for ice.",
+"date": "2015",
+"author": "Zikking",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mountainandclimbingbootsandshoes.jpg",
+"file": "rockclimbingshoe.webp"
+}
+],
+"bchnerfunnel": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A porcelain Büchner funnel on its flask.",
+"date": "",
+"author": "Chino",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Embudo_B%C3%BCchner.jpeg",
+"file": "bchnerfunnel.webp"
+}
+],
+"rotaryevaporator": [
+{
+"w": 960,
+"h": 867,
+"caption": "A Büchi rotary evaporator.",
+"date": "2007",
+"author": "Gmhofmann 12:13, 26. Jun. 2007 (CEST)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Rotationsverdampfer.jpg",
+"file": "rotaryevaporator.webp"
+}
+],
+"soxhletextractor": [
+{
+"w": 429,
+"h": 1000,
+"caption": "A Soxhlet extractor at work on some fruit.",
+"date": "2007",
+"author": "Alex Tan",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Soxhlet_Extractor.jpg",
+"file": "soxhletextractor.webp"
+}
+],
+"kippsapparatus": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A handmade glass Kipp's apparatus.",
+"date": "2014",
+"author": "DOCTrial",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Kipp_Apparat.jpg",
+"file": "kippsapparatus.webp"
+},
+{
+"w": 800,
+"h": 1000,
+"caption": "A drawing from a chemistry book by Carl Remigius Fresenius.",
+"date": "1859",
+"author": "Carl Remigius Fresenius",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Kipp_apparatus.jpg",
+"file": "kippsapparatus-2.webp"
+}
+],
+"magneticstirrer": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A stir bar spinning in a beaker on a heated stirrer.",
+"date": "2006",
+"author": "User:Ruhrfisch",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Magnetic_Stirrer.JPG",
+"file": "magneticstirrer.webp"
+}
+],
+"gravimeter": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A modern gravimeter, the CG-5 Autograv.",
+"date": "2013",
+"author": "User:Sandeep vats",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Autograv_CG5_P1150838.JPG",
+"file": "gravimeter.webp"
+}
+],
+"hydrometer": [
+{
+"w": 960,
+"h": 640,
+"caption": "A brewer's saccharometer, a kind of hydrometer, by Dring & Fage of London, mid-20th century.",
+"date": "2014",
+"author": "Photograph by Mike Peel ( www.mikepeel.net ).",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Saccharometer%2C_Merseyside_Maritime_Museum.jpg",
+"file": "hydrometer.webp"
+}
+],
+"mop": [
+{
+"w": 750,
+"h": 1000,
+"caption": "Modern mops with three kinds of handle.",
+"date": "",
+"author": "Bjornwireen",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Mop%2C_three_different_mop_handles.jpg",
+"file": "mop.webp"
+},
+{
+"w": 571,
+"h": 1000,
+"caption": "A redrawing of Thomas W. Stewart's mop of 1893.",
+"date": "2012",
+"author": "Mcapdevila",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:T_W_stewart_1893mop.jpg",
+"file": "mop-2.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A mop hung out to dry in China.",
+"date": "2014",
+"author": "Immanuel Giel",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Chinese_Mop_Peking_02.JPG",
+"file": "mop-3.webp"
+}
+],
+"fumehood": [
+{
+"w": 960,
+"h": 720,
+"caption": "A modern fume cupboard at Argonne National Laboratory.",
+"date": "",
+"author": "Argonne National Laboratory",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Fume_hood.jpg",
+"file": "fumehood.webp"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "A wooden fume cupboard from 1904 in Gdansk, older than the Leeds one.",
+"date": "2016",
+"author": "LukaszKatlewa",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Wooden_fume_hood_Gdansk_University_of_Technology.jpg",
+"file": "fumehood-2.webp"
+}
+],
+"escapement": [
+{
+"w": 960,
+"h": 720,
+"caption": "An early anchor escapement by William Clement of London, in the Franklin Institute, Philadelphia.",
+"date": "1675",
+"author": "Daderot",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:1675_anchor_recoil_escapement%2C_G._Clement%2C_London_-_Franklin_Institute_-_DSC06665.jpg",
+"file": "escapement.webp"
+}
+],
+"pipewrench": [
+{
+"w": 467,
+"h": 1000,
+"caption": "A modern pipe wrench.",
+"date": "2014",
+"author": "J.C. Fields ( Talk ) ( Uploads )",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ridgid_10%22_pipe_wrench.jpg",
+"file": "pipewrench.webp"
+}
+],
+"calculatorwatch": [
+{
+"w": 960,
+"h": 626,
+"caption": "Hewlett-Packard's HP-01 calculator watch.",
+"date": "2015",
+"author": "Antiquekid3",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:HP-01_Calculator_Watch_%28cropped%29.jpg",
+"file": "calculatorwatch.webp"
+},
+{
+"w": 850,
+"h": 1000,
+"caption": "A later calculator watch, the Casio CFX-400, made about 1985.",
+"date": "2008",
+"author": "Septagram at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Cfx400c.JPG",
+"file": "calculatorwatch-2.webp"
+}
+],
+"insulinpen": [
+{
+"w": 960,
+"h": 230,
+"caption": "A modern insulin pen.",
+"date": "2018",
+"author": "User:Wesalius , labeled by User:Berchanhimez",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Insulin_pen_%28labeled%29.jpg",
+"file": "insulinpen.webp"
+},
+{
+"w": 960,
+"h": 638,
+"caption": "A later pen with a cover that hides the needle.",
+"date": "2008",
+"author": "Björn Heller",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Penmate.jpg",
+"file": "insulinpen-2.webp"
+}
+],
+"reciprocatingsaw": [
+{
+"w": 960,
+"h": 498,
+"caption": "A modern reciprocating saw.",
+"date": "2007",
+"author": "Junglecat",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Reciprocating_Saw.JPG",
+"file": "reciprocatingsaw.webp"
+},
+{
+"w": 834,
+"h": 1000,
+"caption": "Cutting nails during a stair repair.",
+"date": "2010",
+"author": "Tomwsulcer",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cutting_nails_with_sawsall.jpg",
+"file": "reciprocatingsaw-2.webp"
+}
+],
+"gunterschain": [
+{
+"w": 960,
+"h": 485,
+"caption": "A land surveyor's chain from New York state, about 1830.",
+"date": "2011",
+"author": "Daderot",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:NMAH_DC_-_IMG_8738.JPG",
+"file": "gunterschain.webp"
+}
+],
+"pocketknife": [
+{
+"w": 960,
+"h": 665,
+"caption": "A collection of modern pocketknives.",
+"date": "2007",
+"author": "Alexander Rushing from Montgomery, Alabama, USA",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pocket_knives.jpg",
+"file": "pocketknife.webp"
+},
+{
+"w": 960,
+"h": 972,
+"caption": "A Roman pocketknife from Germany, with a copy of how it looked when new.",
+"date": "2006",
+"author": "Jeroen Zuiderwijk",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Roman_pocket_knife_Roman_Gellep_Germany.jpg",
+"file": "pocketknife-2.webp"
+}
+],
+"multitool": [
+{
+"w": 960,
+"h": 720,
+"caption": "A later folding-plier tool by another maker, Victorinox.",
+"date": "2006",
+"author": "EvaK",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Victorinox_Multitool.jpg",
+"file": "multitool.webp"
+}
+],
+"arthroscopy": [
+{
+"w": 960,
+"h": 720,
+"caption": "Inside a knee, seen during keyhole surgery.",
+"date": "2008",
+"author": "Arthroscopist",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Lateral_meniscus_damaged_tibial_cartilage.jpg",
+"file": "arthroscopy.webp"
+}
+],
+"liebigcondenser": [
+{
+"w": 960,
+"h": 686,
+"caption": "Two glass Liebig condensers.",
+"date": "2011",
+"author": "real name: Nadina Wiórkiewicz pl.wiki: Nadine90 commons: Nadine90",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Liebig_condensers-two_1.jpg",
+"file": "liebigcondenser.webp"
+}
+],
+"harpm": [
+{
+"w": 827,
+"h": 1000,
+"caption": "A marble harp player from the Greek islands, 2800 to 2700 BC, in the Metropolitan Museum of Art.",
+"date": "",
+"author": "The Metropolitan Museum of Art",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Marble_seated_harp_player_MET_gr47.100.1.R.jpg",
+"file": "harpm.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,

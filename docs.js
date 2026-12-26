@@ -41208,6 +41208,214 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"ophthalmoscope": [
+[
+"Wikidata record Q837188",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q837188",
+"Wikidata"
+]
+],
+"handaxe": [
+[
+"Wikidata record Q479448",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q479448",
+"Wikidata"
+]
+],
+"harpm": [
+[
+"Wikidata record Q47369",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q47369",
+"Wikidata"
+]
+],
+"strobe": [
+[
+"Wikidata record Q8271517",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q8271517",
+"Wikidata"
+]
+],
+"automaticidentific": [
+[
+"Wikidata record Q787197",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q787197",
+"Wikidata"
+]
+],
+"solarstill": [
+[
+"Wikidata record Q3030716",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3030716",
+"Wikidata"
+]
+],
+"rockclimbingshoe": [
+[
+"Wikidata record Q1774270",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1774270",
+"Wikidata"
+]
+],
+"bchnerfunnel": [
+[
+"Wikidata record Q649572",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q649572",
+"Wikidata"
+]
+],
+"liebigcondenser": [
+[
+"Wikidata record Q899594",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q899594",
+"Wikidata"
+]
+],
+"rotaryevaporator": [
+[
+"Wikidata record Q899083",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q899083",
+"Wikidata"
+]
+],
+"soxhletextractor": [
+[
+"Wikidata record Q826533",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q826533",
+"Wikidata"
+]
+],
+"kippsapparatus": [
+[
+"Wikidata record Q898470",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q898470",
+"Wikidata"
+]
+],
+"magneticstirrer": [
+[
+"Wikidata record Q900248",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q900248",
+"Wikidata"
+]
+],
+"gravimeter": [
+[
+"Wikidata record Q499964",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q499964",
+"Wikidata"
+]
+],
+"hydrometer": [
+[
+"Wikidata record Q184846",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q184846",
+"Wikidata"
+]
+],
+"mop": [
+[
+"Wikidata record Q828361",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q828361",
+"Wikidata"
+]
+],
+"fumehood": [
+[
+"Wikidata record Q336727",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q336727",
+"Wikidata"
+]
+],
+"escapement": [
+[
+"Wikidata record Q1137941",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1137941",
+"Wikidata"
+]
+],
+"pipewrench": [
+[
+"Wikidata record Q9654942",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q9654942",
+"Wikidata"
+]
+],
+"calculatorwatch": [
+[
+"Wikidata record Q5018889",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5018889",
+"Wikidata"
+]
+],
+"insulinpen": [
+[
+"Wikidata record Q5936640",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5936640",
+"Wikidata"
+]
+],
+"reciprocatingsaw": [
+[
+"Wikidata record Q2282074",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2282074",
+"Wikidata"
+]
+],
+"gunterschain": [
+[
+"Wikidata record Q2961801",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2961801",
+"Wikidata"
+]
+],
+"pocketknife": [
+[
+"Wikidata record Q390383",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q390383",
+"Wikidata"
+]
+],
+"multitool": [
+[
+"Wikidata record Q1419325",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1419325",
+"Wikidata"
+]
+],
+"arthroscopy": [
+[
+"Wikidata record Q708232",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q708232",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
