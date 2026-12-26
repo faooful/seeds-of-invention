@@ -97309,6 +97309,357 @@
    "file": "zincairbattery.webp"
   }
  ],
+ "chromolithography": [
+  {
+   "w": 752,
+   "h": 1000,
+   "caption": "\"Love or Duty\", a colour lithograph of 1873 printed with nineteen inks.",
+   "date": "1873",
+   "author": "Gabriele Castagnola / Adam Cuerden",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel%C3%A9_Castagnola_-_Love_or_Duty.jpg",
+   "file": "chromolithography.webp"
+  }
+ ],
+ "flexography": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A bendy printing plate up close. The raised letters carry the ink.",
+   "date": "2005",
+   "author": "en:user:Celshader",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Flexography-Platecloseup.JPG",
+   "file": "flexography.webp"
+  }
+ ],
+ "drycleaning": [
+  {
+   "w": 960,
+   "h": 616,
+   "caption": "A dry cleaner's shop in East Germany.",
+   "date": "1975",
+   "author": "Friedrich Gahlbeck",
+   "licence": "CC BY-SA 3.0 de",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-P0226-0010%2C_Dommitzsch-Trossin%2C_Blick_in_die_Reinigung.jpg",
+   "file": "drycleaning.webp"
+  }
+ ],
+ "mercerisedcotton": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Reels of mercerised cotton thread.",
+   "date": "2006",
+   "author": "johannrela",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bobinas_de_hilo_de_algod%C3%B3n_mercerizado_-_Cotton_thread_reels.jpg",
+   "file": "mercerisedcotton.webp"
+  }
+ ],
+ "carbondioxidelaser": [
+  {
+   "w": 701,
+   "h": 1000,
+   "caption": "A carbon dioxide laser made for surgeons.",
+   "date": "2011",
+   "author": "Etan J. Tal",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sharplan_40C.jpg",
+   "file": "carbondioxidelaser.webp"
+  }
+ ],
+ "flybywirez": [
+  {
+   "w": 960,
+   "h": 550,
+   "caption": "NASA's F-8 jet, the first to fly by digital wire alone.",
+   "date": "1972",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:F-8C_FBW.jpg",
+   "file": "flybywirez.webp"
+  }
+ ],
+ "icz": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A small sensor board that talks over I²C. The pins SDA and SCL are the two wires.",
+   "date": "",
+   "author": "Pradeep717",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:16bit_ADC_Card.jpg",
+   "file": "icz.webp"
+  }
+ ],
+ "imageintensifier": [
+  {
+   "w": 960,
+   "h": 772,
+   "caption": "A modern image intensifier tube, partly drawn cut open.",
+   "date": "2010",
+   "author": "No machine-readable author provided. Szymon Żywicki assumed (based on copyright claims).",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Gen3-Image-Tube.jpg",
+   "file": "imageintensifier.webp"
+  }
+ ],
+ "liquidcrystalonsil": [
+  {
+   "w": 960,
+   "h": 664,
+   "caption": "A JVC home projector that uses liquid crystal on silicon.",
+   "date": "2010",
+   "author": "JVCAmerica",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:JVC_D-ILA_projector.jpg",
+   "file": "liquidcrystalonsil.webp"
+  }
+ ],
+ "imagestabilization": [
+  {
+   "w": 960,
+   "h": 763,
+   "caption": "The same photo with stabilisation off (top) and on.",
+   "date": "2007",
+   "author": "Dave.Hulick",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:ISComparison.png",
+   "file": "imagestabilization.webp"
+  }
+ ],
+ "dsl": [
+  {
+   "w": 960,
+   "h": 941,
+   "caption": "A DSL modem.",
+   "date": "2005",
+   "author": "Heidas",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:T-DSL_Modem.jpg",
+   "file": "dsl.webp"
+  }
+ ],
+ "mimo": [
+  {
+   "w": 960,
+   "h": 855,
+   "caption": "A flat MIMO aerial for 4G, with two aerials inside.",
+   "date": "2012",
+   "author": "BAZ Spezialantennen",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:LteMimoAntennen.jpg",
+   "file": "mimo.webp"
+  }
+ ],
+ "pressuresuit": [
+  {
+   "w": 960,
+   "h": 873,
+   "caption": "NASA test pilot Joe Walker in a pressure suit, beside the X-1E.",
+   "date": "1958",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Joe_Walker_X-1E.jpg",
+   "file": "pressuresuit.webp"
+  }
+ ],
+ "precastconcrete": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A car park put together from precast concrete parts.",
+   "date": "2014",
+   "author": "z22",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Precast_parking_structure.jpg",
+   "file": "precastconcrete.webp"
+  }
+ ],
+ "warpknitting": [
+  {
+   "w": 500,
+   "h": 442,
+   "caption": "Drawing of a warp knitting machine from the early 1900s.",
+   "date": "",
+   "author": "Josef Worm",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Drawing_of_an_old_Raschel_machine.jpg",
+   "file": "warpknitting.webp"
+  }
+ ],
+ "twinlensreflexcame": [
+  {
+   "w": 469,
+   "h": 1000,
+   "caption": "A twin-lens reflex camera made in Nice, France.",
+   "date": "",
+   "author": "User Ericd on en.wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Kinaflex_%28Made_in_Nice%2C_France%29_TLR_camera.jpg",
+   "file": "twinlensreflexcame.webp"
+  }
+ ],
+ "telephotolens": [
+  {
+   "w": 960,
+   "h": 266,
+   "caption": "A 500 mm telephoto lens.",
+   "date": "2006",
+   "author": ":) Dlohcierekim",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:500mm_telephoto_lens_01.jpg",
+   "file": "telephotolens.webp"
+  }
+ ],
+ "tensilestructure": [
+  {
+   "w": 960,
+   "h": 707,
+   "caption": "Shukhov's round pavilion for the fair at Nizhny Novgorod, still being built.",
+   "date": "1895",
+   "author": "Andrei Osipovich Karelin",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Membrane_Roof_and_Tensile_Lattice_Shell_of_Shukhov_Rotunda_1895.jpg",
+   "file": "tensilestructure.webp"
+  }
+ ],
+ "pulsejet": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The pulsejet from a V-1 flying bomb, in the RAF Museum in London.",
+   "date": "2010",
+   "author": "Nimbus227",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Argus_As14_RAFM.jpg",
+   "file": "pulsejet.webp"
+  }
+ ],
+ "shotcrete": [
+  {
+   "w": 960,
+   "h": 667,
+   "caption": "An early cement gun at work in Sydney.",
+   "date": "1914",
+   "author": "Sydney Water Corporation",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Early_cement_gun_Sydney_Water_Photograph_Collection_A-00069917.tif",
+   "file": "shotcrete.webp"
+  }
+ ],
+ "rangefindercamera": [
+  {
+   "w": 960,
+   "h": 642,
+   "caption": "A Contax II, a rangefinder camera.",
+   "date": "2008",
+   "author": "Rama",
+   "licence": "CC BY-SA 2.0 fr",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/",
+   "page": "https://commons.wikimedia.org/wiki/File:Contax_II_img_1875.jpg",
+   "file": "rangefindercamera.webp"
+  }
+ ],
+ "vhfomnidirectional": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A VOR beacon on a hilltop.",
+   "date": "2009",
+   "author": "ZabMilenko",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Table_Rock_VOR.jpg",
+   "file": "vhfomnidirectional.webp"
+  }
+ ],
+ "sidescansonar": [
+  {
+   "w": 960,
+   "h": 315,
+   "caption": "A sunken bridge on the bottom of a lake, drawn by side-scan sonar.",
+   "date": "2006",
+   "author": "Greygh0st at English Wikipedia",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Lakemurray-wyse_ferry_Bridge_sonar.jpg",
+   "file": "sidescansonar.webp"
+  }
+ ],
+ "rollerballpen": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The tip of a rollerball pen, with a letter of the Armenian alphabet.",
+   "date": "2008",
+   "author": "User:Ben_pcc",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:UniballElitePenTip.jpg",
+   "file": "rollerballpen.webp"
+  }
+ ],
+ "scramjet": [
+  {
+   "w": 960,
+   "h": 768,
+   "caption": "An artist's picture of NASA's X-43A, which flew with a scramjet.",
+   "date": "1999",
+   "author": "NASA",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:X43a2_nasa_scramjet.jpg",
+   "file": "scramjet.webp"
+  }
+ ],
+ "networkswitch": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A small switch with five sockets.",
+   "date": "2018",
+   "author": "www.heimnetzwerke.net",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:5_Port_Gigabit_Netzwerk-Switch_TL-SG1005D_01.jpg",
+   "file": "networkswitch.webp"
+  }
+ ],
+ "spaceframe": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A railway station in Chennai, India, under a space frame roof.",
+   "date": "2007",
+   "author": "Srini G",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Tirumailai_MRTS_station_Chennai_%28Madras%29.jpg",
+   "file": "spaceframe.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,

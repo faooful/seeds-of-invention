@@ -57734,6 +57734,346 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"achromaticlens": [
+[
+"Wikidata record Q340600",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q340600",
+"Wikidata"
+]
+],
+"chromolithography": [
+[
+"Wikidata record Q1121337",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1121337",
+"Wikidata"
+]
+],
+"flexography": [
+[
+"Wikidata record Q1137927",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1137927",
+"Wikidata"
+]
+],
+"drycleaning": [
+[
+"Wikidata record Q878156",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q878156",
+"Wikidata"
+]
+],
+"mercerisedcotton": [
+[
+"John Mercer",
+"Who the inventor was. Wikipedia",
+"https://en.wikipedia.org/wiki/John_Mercer_(scientist)",
+"Wikipedia"
+],
+[
+"Wikidata record Q1896513",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1896513",
+"Wikidata"
+]
+],
+"carbondioxidelaser": [
+[
+"Wikidata record Q1362150",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1362150",
+"Wikidata"
+]
+],
+"cyclicredundancych": [
+[
+"W. Wesley Peterson",
+"Who the inventor was. Wikipedia",
+"https://en.wikipedia.org/wiki/W._Wesley_Peterson",
+"Wikipedia"
+],
+[
+"Wikidata record Q245471",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q245471",
+"Wikidata"
+]
+],
+"groundproximitywar": [
+[
+"Wikidata record Q1138034",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1138034",
+"Wikidata"
+]
+],
+"flybywirez": [
+[
+"Wikidata record Q626658",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q626658",
+"Wikidata"
+]
+],
+"frequencyhoppingsp": [
+[
+"Wikidata record Q1136013",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1136013",
+"Wikidata"
+]
+],
+"icz": [
+[
+"Wikidata record Q750469",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q750469",
+"Wikidata"
+]
+],
+"imageintensifier": [
+[
+"Wikidata record Q861692",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q861692",
+"Wikidata"
+]
+],
+"liquidcrystalonsil": [
+[
+"Wikidata record Q1758065",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1758065",
+"Wikidata"
+]
+],
+"pressuresuit": [
+[
+"Wikidata record Q1260747",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1260747",
+"Wikidata"
+]
+],
+"precastconcrete": [
+[
+"Wikidata record Q831541",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q831541",
+"Wikidata"
+]
+],
+"imagestabilization": [
+[
+"Wikidata record Q31009",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q31009",
+"Wikidata"
+]
+],
+"outoforderexecutio": [
+[
+"Wikidata record Q1153762",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1153762",
+"Wikidata"
+]
+],
+"dsl": [
+[
+"Wikidata record Q104534",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q104534",
+"Wikidata"
+]
+],
+"mimo": [
+[
+"Wikidata record Q176862",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q176862",
+"Wikidata"
+]
+],
+"watermark": [
+[
+"Wikidata record Q43065",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q43065",
+"Wikidata"
+]
+],
+"warpknitting": [
+[
+"Wikidata record Q73309",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q73309",
+"Wikidata"
+]
+],
+"twinlensreflexcame": [
+[
+"Wikidata record Q209811",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q209811",
+"Wikidata"
+]
+],
+"telephotolens": [
+[
+"Thomas Rudolphus Dallmeyer",
+"Who the inventor was. Wikipedia",
+"https://en.wikipedia.org/wiki/Thomas_Rudolphus_Dallmeyer",
+"Wikipedia"
+],
+[
+"Wikidata record Q516461",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q516461",
+"Wikidata"
+]
+],
+"tensilestructure": [
+[
+"Wikidata record Q145765",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q145765",
+"Wikidata"
+]
+],
+"spaceframe": [
+[
+"Wikidata record Q578444",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q578444",
+"Wikidata"
+]
+],
+"pulsejet": [
+[
+"Wikidata record Q671090",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q671090",
+"Wikidata"
+]
+],
+"shotcrete": [
+[
+"Wikidata record Q1335568",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1335568",
+"Wikidata"
+]
+],
+"rangefindercamera": [
+[
+"Wikidata record Q209892",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q209892",
+"Wikidata"
+]
+],
+"vhfomnidirectional": [
+[
+"Wikidata record Q820036",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q820036",
+"Wikidata"
+]
+],
+"simd": [
+[
+"TX-2",
+"Where the computer was built. Wikipedia",
+"https://en.wikipedia.org/wiki/TX-2",
+"Wikipedia"
+],
+[
+"Wikidata record Q339387",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q339387",
+"Wikidata"
+]
+],
+"semaphorez": [
+[
+"Wikidata record Q221682",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q221682",
+"Wikidata"
+]
+],
+"sidescansonar": [
+[
+"Wikidata record Q357527",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q357527",
+"Wikidata"
+]
+],
+"rollerballpen": [
+[
+"Wikidata record Q1326301",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1326301",
+"Wikidata"
+]
+],
+"scramjet": [
+[
+"Wikidata record Q60591",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q60591",
+"Wikidata"
+]
+],
+"remoteprocedurecal": [
+[
+"Wikidata record Q62270",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q62270",
+"Wikidata"
+]
+],
+"firewall": [
+[
+"Digital Equipment Corporation",
+"Who the company was. Wikipedia",
+"https://en.wikipedia.org/wiki/Digital_Equipment_Corporation",
+"Wikipedia"
+],
+[
+"Wikidata record Q80998",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q80998",
+"Wikidata"
+]
+],
+"trafficcollisionav": [
+[
+"Wikidata record Q333044",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q333044",
+"Wikidata"
+]
+],
+"networkswitch": [
+[
+"Digital Equipment Corporation",
+"Who the company was. Wikipedia",
+"https://en.wikipedia.org/wiki/Digital_Equipment_Corporation",
+"Wikipedia"
+],
+[
+"Wikidata record Q4503",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4503",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
