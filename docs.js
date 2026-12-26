@@ -40074,6 +40074,398 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"foldingbicycle": [
+[
+"Wikidata record Q1137570",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1137570",
+"Wikidata"
+]
+],
+"hansomcab": [
+[
+"Wikidata record Q1583962",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1583962",
+"Wikidata"
+]
+],
+"radarspeedgun": [
+[
+"Wikidata record Q1032075",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1032075",
+"Wikidata"
+]
+],
+"refrigeratortruck": [
+[
+"Wikidata record Q492013",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q492013",
+"Wikidata"
+]
+],
+"minivan": [
+[
+"Wikidata record Q223189",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q223189",
+"Wikidata"
+]
+],
+"paddleboard": [
+[
+"Wikidata record Q48003",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q48003",
+"Wikidata"
+]
+],
+"handcar": [
+[
+"Wikidata record Q3008463",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3008463",
+"Wikidata"
+]
+],
+"vehicleregistratio": [
+[
+"Wikidata record Q22706",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q22706",
+"Wikidata"
+]
+],
+"inflightentertainm": [
+[
+"Wikidata record Q1239480",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1239480",
+"Wikidata"
+]
+],
+"nougat": [
+[
+"Wikidata record Q208729",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q208729",
+"Wikidata"
+]
+],
+"smore": [
+[
+"Wikidata record Q2339814",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2339814",
+"Wikidata"
+]
+],
+"hawaiianpunch": [
+[
+"Wikidata record Q3309707",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3309707",
+"Wikidata"
+]
+],
+"trivialpursuit": [
+[
+"Wikidata record Q17250",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q17250",
+"Wikidata"
+]
+],
+"stopwatch": [
+[
+"Wikidata record Q843994",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q843994",
+"Wikidata"
+]
+],
+"maskingtape": [
+[
+"Wikidata record Q3775755",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3775755",
+"Wikidata"
+]
+],
+"mailchute": [
+[
+"Wikidata record Q6735714",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6735714",
+"Wikidata"
+]
+],
+"postbox": [
+[
+"Wikidata record Q49844",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q49844",
+"Wikidata"
+]
+],
+"packingpeanut": [
+[
+"Wikidata record Q5463810",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5463810",
+"Wikidata"
+]
+],
+"cardboardbox": [
+[
+"Wikidata record Q1395006",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1395006",
+"Wikidata"
+]
+],
+"mechanicalpencil": [
+[
+"Wikidata record Q908237",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q908237",
+"Wikidata"
+]
+],
+"drawingpin": [
+[
+"Wikidata record Q406839",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q406839",
+"Wikidata"
+]
+],
+"binderclip": [
+[
+"Wikidata record Q1435328",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1435328",
+"Wikidata"
+]
+],
+"stapler": [
+[
+"Wikidata record Q489157",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q489157",
+"Wikidata"
+]
+],
+"stapleremover": [
+[
+"Wikidata record Q389980",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q389980",
+"Wikidata"
+]
+],
+"snowglobe": [
+[
+"Wikidata record Q262046",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q262046",
+"Wikidata"
+]
+],
+"firecracker": [
+[
+"Wikidata record Q588748",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q588748",
+"Wikidata"
+]
+],
+"artificialchristma": [
+[
+"Wikidata record Q1017198",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1017198",
+"Wikidata"
+]
+],
+"greetingcard": [
+[
+"Wikidata record Q915196",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q915196",
+"Wikidata"
+]
+],
+"cubicle": [
+[
+"Wikidata record Q1549531",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1549531",
+"Wikidata"
+]
+],
+"mosquitonet": [
+[
+"Wikidata record Q696265",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q696265",
+"Wikidata"
+]
+],
+"flyscreen": [
+[
+"Wikidata record Q910768",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q910768",
+"Wikidata"
+]
+],
+"garagedooropener": [
+[
+"Wikidata record Q5521874",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5521874",
+"Wikidata"
+]
+],
+"bugzapper": [
+[
+"Wikidata record Q1326541",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1326541",
+"Wikidata"
+]
+],
+"mailbox": [
+[
+"Wikidata record Q1587360",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1587360",
+"Wikidata"
+]
+],
+"secateurs": [
+[
+"Wikidata record Q144764",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q144764",
+"Wikidata"
+]
+],
+"wateringcan": [
+[
+"Wikidata record Q50643",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q50643",
+"Wikidata"
+]
+],
+"gardengnome": [
+[
+"Wikidata record Q1425332",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1425332",
+"Wikidata"
+]
+],
+"compost": [
+[
+"Wikidata record Q212254",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q212254",
+"Wikidata"
+]
+],
+"aerosolpaint": [
+[
+"Wikidata record Q3055935",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3055935",
+"Wikidata"
+]
+],
+"spraypainting": [
+[
+"Wikidata record Q2066608",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2066608",
+"Wikidata"
+]
+],
+"kazoo": [
+[
+"Wikidata record Q483994",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q483994",
+"Wikidata"
+]
+],
+"concertina": [
+[
+"Wikidata record Q593050",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q593050",
+"Wikidata"
+]
+],
+"vuvuzela": [
+[
+"Wikidata record Q83266",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q83266",
+"Wikidata"
+]
+],
+"vibraphone": [
+[
+"Wikidata record Q206987",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q206987",
+"Wikidata"
+]
+],
+"steelpan": [
+[
+"Wikidata record Q6610630",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6610630",
+"Wikidata"
+]
+],
+"marimba": [
+[
+"Wikidata record Q220971",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q220971",
+"Wikidata"
+]
+],
+"guitarpick": [
+[
+"Wikidata record Q7556928",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7556928",
+"Wikidata"
+]
+],
+"musicbox": [
+[
+"Wikidata record Q1365218",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1365218",
+"Wikidata"
+]
+],
+"electronictuner": [
+[
+"Wikidata record Q1298056",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1298056",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

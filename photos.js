@@ -61927,6 +61927,1048 @@ window.PHOTOS={
 "file": "cricketbat-2.webp"
 }
 ],
+"foldingbicycle": [
+{
+"w": 960,
+"h": 715,
+"caption": "Italian Bersaglieri soldiers carrying folding bicycles on their backs.",
+"date": "about 1915",
+"author": "Berliner Illustrations-Gesellschaft",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:BicycleBersaglieri2.jpg",
+"file": "foldingbicycle.webp"
+},
+{
+"w": 960,
+"h": 718,
+"caption": "A folded Brompton, a modern British folding bicycle.",
+"date": "",
+"author": "Guy Chapman",
+"licence": "Free to use",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Brompton5.jpeg",
+"file": "foldingbicycle-2.webp"
+}
+],
+"hansomcab": [
+{
+"w": 960,
+"h": 720,
+"caption": "A hansom cab and driver in London.",
+"date": "2004",
+"author": "Andrew Dunn",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:HansomCab.jpg",
+"file": "hansomcab.webp"
+},
+{
+"w": 960,
+"h": 634,
+"caption": "A hansom cab in Bourne Hall Museum, England.",
+"date": "2025",
+"author": "AndyScott",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ewell%2C_Bourne_Hall_Museum%2C_Hansom_carriage.jpg",
+"file": "hansomcab-2.webp"
+}
+],
+"radarspeedgun": [
+{
+"w": 960,
+"h": 639,
+"caption": "A hand-held radar speed gun.",
+"date": "2011",
+"author": "Dennis van Zuijlekom from Ermelo, The Netherlands",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Radar_Gun.jpg",
+"file": "radarspeedgun.webp"
+},
+{
+"w": 960,
+"h": 626,
+"caption": "A US military police officer checking speeds at an air base in Iraq.",
+"date": "",
+"author": "Lek Mateo, U.S. Army",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Radar_gun.jpg",
+"file": "radarspeedgun-2.webp"
+}
+],
+"refrigeratortruck": [
+{
+"w": 960,
+"h": 720,
+"caption": "A chilled delivery lorry in the UK.",
+"date": "2010",
+"author": "Graham Richardson",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sainsburys_lorry_refrigerated_trailer.jpg",
+"file": "refrigeratortruck.webp"
+}
+],
+"minivan": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Stout Scarab from the 1930s, an early car with a roomy body like a minivan's.",
+"date": "2007",
+"author": "Luc106",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Stout_Scarab.JPG",
+"file": "minivan.webp"
+},
+{
+"w": 960,
+"h": 707,
+"caption": "A DKW Schnellaster, a German van from 1949 with a similar shape.",
+"date": "2005",
+"author": "DKW-Schnellaster-Freund at German Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Dkw-schnellaster-bus.jpg",
+"file": "minivan-2.webp"
+},
+{
+"w": 960,
+"h": 547,
+"caption": "A modern Chrysler minivan, the Pacifica.",
+"date": "2019",
+"author": "Kevauto",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2019_Chrysler_Pacifica_Touring_L%2C_front_7.4.19.jpg",
+"file": "minivan-3.webp"
+}
+],
+"paddleboard": [
+{
+"w": 960,
+"h": 464,
+"caption": "Karakakooa in Hawaii, drawn by John Webber on James Cook's voyage. A person on a board is in the water.",
+"date": "published 1785",
+"author": "John Webber (–1793)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:A_view_of_Karakokooa%2C_in_Owyhee_by_John_Webber.jpg",
+"file": "paddleboard.webp"
+},
+{
+"w": 960,
+"h": 931,
+"caption": "A paddleboarder in big waves.",
+"date": "",
+"author": "Estrategy",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Paddleboard_big_waves.jpg",
+"file": "paddleboard-2.webp"
+}
+],
+"vehicleregistratio": [
+{
+"w": 960,
+"h": 375,
+"caption": "A number plate from Victoria, Australia.",
+"date": "2026",
+"author": "LuvsMG481",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2018_Victoria_registration_plate_2AX_8MH_The_Education_State.jpg",
+"file": "vehicleregistratio.webp"
+}
+],
+"inflightentertainm": [
+{
+"w": 960,
+"h": 734,
+"caption": "Passengers watching Howdy Chicago, the first film shown in flight.",
+"date": "1921",
+"author": "Motion Picture News",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:First-In-Flight-Film-1921.jpg",
+"file": "inflightentertainm.webp"
+},
+{
+"w": 960,
+"h": 625,
+"caption": "A passenger using a touch screen on a Swissair MD-11.",
+"date": "1997",
+"author": "Swissair",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Video-System_MD-11_Swissair_-_ETHZ_LBS_SR04-030222.jpg",
+"file": "inflightentertainm-2.webp"
+}
+],
+"nougat": [
+{
+"w": 960,
+"h": 881,
+"caption": "Bars of French nougat with nuts.",
+"date": "2004",
+"author": "Gregory at Finnish Wikipedia",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Nougat.jpg",
+"file": "nougat.webp"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "A nougat factory shop in Montélimar, France.",
+"date": "2011",
+"author": "Martinelli Sandy",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Nougat_chabert_et_guillot_Usine.jpg",
+"file": "nougat-2.webp"
+}
+],
+"smore": [
+{
+"w": 960,
+"h": 675,
+"caption": "A s'more.",
+"date": "2011",
+"author": "Evan-Amos",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Smores-Microwave.jpg",
+"file": "smore.webp"
+},
+{
+"w": 960,
+"h": 526,
+"caption": "The recipe in a Girl Scouts cookbook, under the name Some More.",
+"date": "1927",
+"author": "The Girl Scouts of the United States of America",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:1927_%22Some_More%22_recipe.png",
+"file": "smore-2.webp"
+}
+],
+"trivialpursuit": [
+{
+"w": 960,
+"h": 575,
+"caption": "The Trivial Pursuit board and its pieces.",
+"date": "2016",
+"author": "Pratyeka",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Trivial_Pursuit.jpg",
+"file": "trivialpursuit.webp"
+}
+],
+"stopwatch": [
+{
+"w": 860,
+"h": 1000,
+"caption": "A much older timer, made by Louis Moinet in 1815 and 1816 and called the first chronograph.",
+"date": "2013",
+"author": "Louis Moinet (company)",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Louis_Moinet%27s_%22Compteur_de_Tierces%22.jpg",
+"file": "stopwatch.webp"
+},
+{
+"w": 858,
+"h": 1000,
+"caption": "A mechanical Omega Speedmaster, a wristwatch that also works as a stopwatch.",
+"date": "2020",
+"author": "Pittigrilli",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Omega_Speedmaster_Schumacher_Edition10_36_22_158000.jpeg",
+"file": "stopwatch-2.webp"
+}
+],
+"maskingtape": [
+{
+"w": 960,
+"h": 720,
+"caption": "A roll of wide masking tape.",
+"date": "2011",
+"author": "Neitram",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Malerkrepp.jpg",
+"file": "maskingtape.webp"
+},
+{
+"w": 960,
+"h": 823,
+"caption": "Blue painter's tape, a kind that peels off more easily.",
+"date": "2010",
+"author": "Imjustmatthew",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:PaintersTape.jpg",
+"file": "maskingtape-2.webp"
+}
+],
+"mailchute": [
+{
+"w": 960,
+"h": 720,
+"caption": "Old mail chutes in the Empire State Building.",
+"date": "2007",
+"author": "Teknorat",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mail_Chute.jpg",
+"file": "mailchute.webp"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "A mail chute in the Law Building in Akron, Ohio.",
+"date": "2019",
+"author": "Cards84664",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mail_chute%2C_Law_Building%2C_Akron_%282%29.jpg",
+"file": "mailchute-2.webp"
+}
+],
+"postbox": [
+{
+"w": 960,
+"h": 720,
+"caption": "Modern post boxes in Taipei, Taiwan.",
+"date": "2007",
+"author": "Bigmorr",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Post_boxes_in_Gongguan%2C_Taipei_City_20070723.jpg",
+"file": "postbox.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A modern post box in Poland.",
+"date": "2017",
+"author": "MichalPL",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mailbox_in_Ustro%C5%84%2C_Poland.jpg",
+"file": "postbox-2.webp"
+}
+],
+"packingpeanut": [
+{
+"w": 960,
+"h": 720,
+"caption": "Foam packing peanuts.",
+"date": "2006",
+"author": "Alex Flury at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Foam_Peanuts.jpg",
+"file": "packingpeanut.webp"
+},
+{
+"w": 945,
+"h": 1000,
+"caption": "The tiny air pockets inside a foam packing peanut, seen through an electron microscope.",
+"date": "2015",
+"author": "Margalob",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Styrofoam_packing_peanut_inner_structure.jpg",
+"file": "packingpeanut-2.webp"
+}
+],
+"cardboardbox": [
+{
+"w": 960,
+"h": 759,
+"caption": "A modern box made of corrugated board.",
+"date": "2005",
+"author": "ArnoldReinhold",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Box.agr.jpg",
+"file": "cardboardbox.webp"
+}
+],
+"mechanicalpencil": [
+{
+"w": 960,
+"h": 611,
+"caption": "Drawings from the patent of 1822 by Sampson Mordan and John Isaac Hawkins.",
+"date": "printed 1826",
+"author": "T. and G. Underwood",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sampson_Mordan_1822_pencil-holders_patent.png",
+"file": "mechanicalpencil.webp"
+},
+{
+"w": 960,
+"h": 563,
+"caption": "A modern mechanical pencil taken apart, with its thin leads.",
+"date": "2006",
+"author": "Knulclunk",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Mechpencil05.jpg",
+"file": "mechanicalpencil-2.webp"
+}
+],
+"drawingpin": [
+{
+"w": 960,
+"h": 882,
+"caption": "A brass drawing pin.",
+"date": "2006",
+"author": "John Dalton",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Brass_thumbtack.jpg",
+"file": "drawingpin.webp"
+},
+{
+"w": 960,
+"h": 649,
+"caption": "A drawing pin made of 14 carat gold.",
+"date": "2023",
+"author": "Billjones94",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Drawing_pin_or_thumb_tack%2C_made_out_of_14_carat_gold%2C_from_a_personal_collection%2C_photographed_on_November_17%2C_2023.jpg",
+"file": "drawingpin-2.webp"
+}
+],
+"binderclip": [
+{
+"w": 960,
+"h": 593,
+"caption": "Binder clips with their arms in different positions.",
+"date": "2007",
+"author": "Thaurisil",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Three_binder_clips.jpg",
+"file": "binderclip.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Binder clips in several sizes.",
+"date": "2005",
+"author": "Polyparadigm",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Binder_clips.JPG",
+"file": "binderclip-2.webp"
+}
+],
+"stapler": [
+{
+"w": 960,
+"h": 770,
+"caption": "A McGill Single-Stroke Staple Press with its box of staples.",
+"date": "2009",
+"author": "Mikebartnz",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:McGill_Stapler.jpg",
+"file": "stapler.webp"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "A common modern stapler.",
+"date": "2010",
+"author": "Alex Fuerst",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:StaplerDHS.JPG",
+"file": "stapler-2.webp"
+}
+],
+"stapleremover": [
+{
+"w": 960,
+"h": 766,
+"caption": "A staple remover with jaws.",
+"date": "2023",
+"author": "Jacek Halicki",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2023_Rozszywacz_%282%29.jpg",
+"file": "stapleremover.webp"
+},
+{
+"w": 960,
+"h": 442,
+"caption": "A flat staple remover.",
+"date": "2010",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Flat-Staple-Remover.jpg",
+"file": "stapleremover-2.webp"
+}
+],
+"snowglobe": [
+{
+"w": 960,
+"h": 932,
+"caption": "A snow globe with a small Santa inside.",
+"date": "2004",
+"author": "Michael Nutt",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Santa_snow_globe.jpg",
+"file": "snowglobe.webp"
+},
+{
+"w": 960,
+"h": 678,
+"caption": "Souvenir snow globes from Australia.",
+"date": "2015",
+"author": "Tangerineduel",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Australian_Souvenir_Snow_Globes.jpg",
+"file": "snowglobe-2.webp"
+}
+],
+"firecracker": [
+{
+"w": 960,
+"h": 540,
+"caption": "A long roll of firecrackers.",
+"date": "2011",
+"author": "Zoravar at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Firecracker_roll.jpeg",
+"file": "firecracker.webp"
+},
+{
+"w": 960,
+"h": 732,
+"caption": "A roll of Chinese firecrackers going off.",
+"date": "2016",
+"author": "Pyrogrimace",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Firecrackers.png",
+"file": "firecracker-2.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Firecrackers made in Sivakasi, India.",
+"date": "2013",
+"author": "Sivahari",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Crackers_vishu_5.jpg",
+"file": "firecracker-3.webp"
+}
+],
+"artificialchristma": [
+{
+"w": 660,
+"h": 1000,
+"caption": "An old feather tree, the kind that came before brush trees.",
+"date": "2009",
+"author": "Melinda Shelton; edited by IvoShandor",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Antique_feather_tree2.jpg",
+"file": "artificialchristma.webp"
+},
+{
+"w": 960,
+"h": 639,
+"caption": "An aluminium Christmas tree, popular in the USA from the late 1950s.",
+"date": "2007",
+"author": "Michelleration",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Aluminum_christmas_tree4.jpg",
+"file": "artificialchristma-2.webp"
+}
+],
+"cubicle": [
+{
+"w": 499,
+"h": 1000,
+"caption": "A plan of an office with hundreds of cubicles.",
+"date": "2007",
+"author": "Newell Post at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sea-of-cubicles-2.jpg",
+"file": "cubicle.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A cubicle in a high-rise office.",
+"date": "2020",
+"author": "DisquietingSuggestion",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cubicle-in-urban-high-rise.jpg",
+"file": "cubicle-2.webp"
+}
+],
+"mosquitonet": [
+{
+"w": 960,
+"h": 720,
+"caption": "A mosquito net hung over a bed.",
+"date": "2003",
+"author": "Tjeerd Wiersma from Amsterdam, The Netherlands",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mosquito_Netting.jpg",
+"file": "mosquitonet.webp"
+}
+],
+"flyscreen": [
+{
+"w": 960,
+"h": 720,
+"caption": "A mesh screen on a sloping window.",
+"date": "2007",
+"author": "Maniago",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Window_with_insect_screen.JPG",
+"file": "flyscreen.webp"
+}
+],
+"garagedooropener": [
+{
+"w": 960,
+"h": 594,
+"caption": "A chain-driven garage door opener.",
+"date": "2008",
+"author": "Oleg Alexandrov",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Garage_door_opener.jpg",
+"file": "garagedooropener.webp"
+}
+],
+"bugzapper": [
+{
+"w": 960,
+"h": 720,
+"caption": "A bug zapper hanging outdoors.",
+"date": "2008",
+"author": "ZooFari at en.wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bug_zapper.JPG",
+"file": "bugzapper.webp"
+}
+],
+"mailbox": [
+{
+"w": 564,
+"h": 1000,
+"caption": "A roadside mailbox in Jacksonville, Florida, with its flag.",
+"date": "2013",
+"author": "Anthony Inswasty",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mailbox_in_Jacksonville%2C_Florida.jpg",
+"file": "mailbox.webp"
+},
+{
+"w": 960,
+"h": 654,
+"caption": "A US country mail delivery car, from Popular Mechanics.",
+"date": "1905",
+"author": "Popular Mechanics",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Rural_Free_Delivery_early_vehicle.JPG",
+"file": "mailbox-2.webp"
+}
+],
+"secateurs": [
+{
+"w": 894,
+"h": 1000,
+"caption": "Open secateurs.",
+"date": "2006",
+"author": "KoS",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Secateur_ouvert.jpg",
+"file": "secateurs.webp"
+},
+{
+"w": 800,
+"h": 1000,
+"caption": "A collection of old secateurs at Breamore House, England.",
+"date": "2019",
+"author": "Twotonetoo",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Collection_of_secateurs.jpg",
+"file": "secateurs-2.webp"
+}
+],
+"wateringcan": [
+{
+"w": 960,
+"h": 643,
+"caption": "Old metal watering cans.",
+"date": "2008",
+"author": "Bas Leenders",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:MetalwateringcansDec08.jpg",
+"file": "wateringcan.webp"
+}
+],
+"gardengnome": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A traditional German garden gnome made of red clay.",
+"date": "2013",
+"author": "Bullenwächter",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Traditional_Garden_Dwarf.jpg",
+"file": "gardengnome.webp"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "A copy of the gnome brought to Lamport Hall, England, in 1847.",
+"date": "2004",
+"author": "Amos Wolfe",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Lamport-gnome-replica-amoswolfe.jpg",
+"file": "gardengnome-2.webp"
+}
+],
+"compost": [
+{
+"w": 960,
+"h": 720,
+"caption": "Heaps of compost at a site in Germany.",
+"date": "2007",
+"author": "Crystalclear",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Compost_site_germany.JPG",
+"file": "compost.webp"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "Compost bins on a college farm in Washington State.",
+"date": "2019",
+"author": "Matthew.kowal",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Compost_bins_at_the_Evergreen_State_College_Organic_Farm_during_mid_June_of_2019.jpg",
+"file": "compost-2.webp"
+}
+],
+"aerosolpaint": [
+{
+"w": 960,
+"h": 728,
+"caption": "Cans of spray paint for model trains.",
+"date": "2013",
+"author": "Stealth3327",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Railwaycolorspray2.jpg",
+"file": "aerosolpaint.webp"
+},
+{
+"w": 960,
+"h": 708,
+"caption": "The cap of a well used can of spray paint.",
+"date": "2017",
+"author": "Mattia Luigi Nappi",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Spray_paint_cap.jpg",
+"file": "aerosolpaint-2.webp"
+}
+],
+"spraypainting": [
+{
+"w": 960,
+"h": 665,
+"caption": "A US airman spray painting equipment in Florida.",
+"date": "2004",
+"author": "Gary Nichols, U.S. Navy",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:US_Navy_040413-N-5328N-029_A_U.S._Air_Force_Airman_spray_paints_a_piece_of_equipment_in_a_paint_booth_at_Naval_Air_Technical_Training_Command_%28NATTC%29.jpg",
+"file": "spraypainting.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A booth for spray painting cars.",
+"date": "2009",
+"author": "Sebog6",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Kabina_Lakiernicza_2.jpg",
+"file": "spraypainting-2.webp"
+}
+],
+"kazoo": [
+{
+"w": 960,
+"h": 533,
+"caption": "A metal kazoo.",
+"date": "2023",
+"author": "Jacek Halicki",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2023_Kazoo_%281%29.jpg",
+"file": "kazoo.webp"
+},
+{
+"w": 960,
+"h": 820,
+"caption": "The steps in making a metal kazoo, shown at the Kazoo Factory and Museum.",
+"date": "2014",
+"author": "Z22",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Kazoo_manufacturing_steps.JPG",
+"file": "kazoo-2.webp"
+}
+],
+"concertina": [
+{
+"w": 960,
+"h": 713,
+"caption": "An English concertina made by Wheatstone and Co. around 1920.",
+"date": "2004",
+"author": "DannyChapman",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Wheatstone_English_Concertina.jpg",
+"file": "concertina.webp"
+},
+{
+"w": 960,
+"h": 789,
+"caption": "A Chemnitzer concertina, a German kind, made in Illinois.",
+"date": "2006",
+"author": "Theodore Kloba at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Chemnitzer_Concertina_Star_Old_Timer.jpg",
+"file": "concertina-2.webp"
+}
+],
+"vuvuzela": [
+{
+"w": 960,
+"h": 177,
+"caption": "A plastic vuvuzela.",
+"date": "2007",
+"author": "Berndt Meyer",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Vuvuzela_red.jpg",
+"file": "vuvuzela.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A crowd blowing vuvuzelas at the 2010 World Cup.",
+"date": "2010",
+"author": "Caldwella",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Vuvuzelas_1.jpg",
+"file": "vuvuzela-2.webp"
+}
+],
+"handcar": [
+{
+"w": 960,
+"h": 640,
+"caption": "A single-person railway velocipede in a Toronto museum.",
+"date": "2019",
+"author": "SAF",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Preserved_Velocipede.jpg",
+"file": "handcar.webp"
+},
+{
+"w": 960,
+"h": 603,
+"caption": "A US survey team on a railway velocipede in Oklahoma.",
+"date": "1902",
+"author": "NOAA John Hayford Album.",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Theb0741_-_Flickr_-_NOAA_Photo_Library.jpg",
+"file": "handcar-2.webp"
+}
+],
+"vibraphone": [
+{
+"w": 960,
+"h": 550,
+"caption": "A Musser vibraphone from above, with mallets.",
+"date": "2022",
+"author": "Why? I Ask",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Vibraphone_overhead_with_mallets.jpg",
+"file": "vibraphone.webp"
+},
+{
+"w": 960,
+"h": 982,
+"caption": "The motor and discs of a vibraphone.",
+"date": "2022",
+"author": "Why? I Ask",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Vibraphone_motor.jpg",
+"file": "vibraphone-2.webp"
+}
+],
+"steelpan": [
+{
+"w": 960,
+"h": 720,
+"caption": "Steelpan players at Carnival in Trinidad and Tobago.",
+"date": "2013",
+"author": "Kip1234",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Steelpan_Instruments_at_Trinidad_and_Tobago_Carnival.jpg",
+"file": "steelpan.webp"
+},
+{
+"w": 535,
+"h": 1000,
+"caption": "A treble steelpan from Tobago.",
+"date": "2004",
+"author": "Andrewa",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Aasteeldrum.jpg",
+"file": "steelpan-2.webp"
+}
+],
+"marimba": [
+{
+"w": 960,
+"h": 485,
+"caption": "A modern concert marimba.",
+"date": "2008",
+"author": "Marimbaone",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Marimba_One_4000_Series.jpg",
+"file": "marimba.webp"
+}
+],
+"guitarpick": [
+{
+"w": 960,
+"h": 720,
+"caption": "Celluloid guitar picks made to look like tortoiseshell.",
+"date": "2022",
+"author": "Urban Versis 32",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Celluloid_Picks.jpg",
+"file": "guitarpick.webp"
+},
+{
+"w": 960,
+"h": 448,
+"caption": "Guitar picks by several makers.",
+"date": "2022",
+"author": "Urban Versis 32",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:17_Assorted_Guitar_Picks.jpg",
+"file": "guitarpick-2.webp"
+}
+],
+"musicbox": [
+{
+"w": 853,
+"h": 1000,
+"caption": "A music box by Polyphon of Leipzig that plays metal discs.",
+"date": "2015",
+"author": "Harke",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Polyphon_Spieldose_%281%29.jpg",
+"file": "musicbox.webp"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "A music box in the Baud museum, Switzerland.",
+"date": "2007",
+"author": "Rama",
+"licence": "CC BY-SA 2.0 fr",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/",
+"page": "https://commons.wikimedia.org/wiki/File:Baud_museum_mg_8548.jpg",
+"file": "musicbox-2.webp"
+}
+],
+"electronictuner": [
+{
+"w": 960,
+"h": 555,
+"caption": "A Peterson Model 400 strobe tuner, first sold in 1967.",
+"date": "2011",
+"author": "Peterson Electro-Musical Products",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Peterson400Tuner.png",
+"file": "electronictuner.webp"
+}
+],
+"greetingcard": [
+{
+"w": 960,
+"h": 636,
+"caption": "A shop aisle full of greeting cards.",
+"date": "2015",
+"author": "Raysonho",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:GreetingCards3.jpg",
+"file": "greetingcard.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
