@@ -59664,6 +59664,162 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"simcard": [
+[
+"Wikidata record Q230110",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q230110",
+"Wikidata"
+]
+],
+"chronograph": [
+[
+"Nicolas Mathieu Rieussec",
+"The life of the man who sold the first one. Wikipedia",
+"https://en.wikipedia.org/wiki/Nicolas_Mathieu_Rieussec",
+"Wikipedia"
+],
+[
+"Wikidata record Q1088223",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1088223",
+"Wikidata"
+]
+],
+"gumballmachine": [
+[
+"Wikidata record Q1737075",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1737075",
+"Wikidata"
+]
+],
+"capsuletoy": [
+[
+"Wikidata record Q1204526",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1204526",
+"Wikidata"
+]
+],
+"cashcarrier": [
+[
+"Wikidata record Q5048678",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5048678",
+"Wikidata"
+]
+],
+"caralarm": [
+[
+"Wikidata record Q2475102",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2475102",
+"Wikidata"
+]
+],
+"cigarlighter": [
+[
+"Wikidata record Q199326",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q199326",
+"Wikidata"
+]
+],
+"clamshell": [
+[
+"Wikidata record Q287455",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q287455",
+"Wikidata"
+]
+],
+"champagneflute": [
+[
+"Wikidata record Q1635923",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1635923",
+"Wikidata"
+]
+],
+"percussioncap": [
+[
+"Wikidata record Q614853",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q614853",
+"Wikidata"
+]
+],
+"dentaldam": [
+[
+"Wikidata record Q1630725",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1630725",
+"Wikidata"
+]
+],
+"dragline": [
+[
+"Wikidata record Q237122",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q237122",
+"Wikidata"
+]
+],
+"drummachine": [
+[
+"Rhythmicon",
+"The story of the first one. Wikipedia",
+"https://en.wikipedia.org/wiki/Rhythmicon",
+"Wikipedia"
+],
+[
+"Wikidata record Q831698",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q831698",
+"Wikidata"
+]
+],
+"flipchart": [
+[
+"Wikidata record Q1428941",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1428941",
+"Wikidata"
+]
+],
+"fannypack": [
+[
+"Wikidata record Q2742804",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2742804",
+"Wikidata"
+]
+],
+"discgolf": [
+[
+"Wikidata record Q876737",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q876737",
+"Wikidata"
+]
+],
+"crossovercar": [
+[
+"Wikidata record Q875600",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q875600",
+"Wikidata"
+]
+],
+"tallboy": [
+[
+"Wikidata record Q1366827",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1366827",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

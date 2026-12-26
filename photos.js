@@ -99767,6 +99767,240 @@ window.PHOTOS={
 "file": "remotecar.webp"
 }
 ],
+"simcard": [
+{
+"w": 960,
+"h": 640,
+"caption": "SIM cards from many phone companies.",
+"date": "2019",
+"author": "Tim Reckmann from Hamm, Deutschland",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:SIM_Karten_%2847514651302%29.jpg",
+"file": "simcard.webp"
+}
+],
+"chronograph": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A Gallet chronograph wristwatch with a moon dial.",
+"date": "2010",
+"author": "Time Maven at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Gallet_multichron_astronomic_450x600.jpg",
+"file": "chronograph.webp"
+}
+],
+"gumballmachine": [
+{
+"w": 494,
+"h": 1000,
+"caption": "A gumball machine.",
+"date": "2007",
+"author": "Eric Schmuttenmaer from Downers Grove, USA",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Gumball_Machine_%282049568285%29.jpg",
+"file": "gumballmachine.webp"
+}
+],
+"capsuletoy": [
+{
+"w": 960,
+"h": 720,
+"caption": "A row of capsule toy machines in Hong Kong.",
+"date": "2012",
+"author": "Mk2010",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Gashapon_machines_%28Hong_Kong%29.jpg",
+"file": "capsuletoy.webp"
+}
+],
+"cashcarrier": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A cash ball system in the Up-To-Date Store museum, Australia.",
+"date": "2010",
+"author": "Bidgee",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Lamson_cash_ball_system_at_the_Up-To-Date_Store.jpg",
+"file": "cashcarrier.webp"
+}
+],
+"caralarm": [
+{
+"w": 882,
+"h": 1000,
+"caption": "The siren of a car alarm.",
+"date": "2008",
+"author": "Original uploader was Silverxxx at en.wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Car_alarm_siren.jpg",
+"file": "caralarm.webp"
+}
+],
+"cigarlighter": [
+{
+"w": 960,
+"h": 838,
+"caption": "The socket for a car cigarette lighter.",
+"date": "2011",
+"author": "Hundehalter",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:12volt-socket_21mm.jpg",
+"file": "cigarlighter.webp"
+}
+],
+"clamshell": [
+{
+"w": 960,
+"h": 720,
+"caption": "A hamburger in a clamshell box in Japan.",
+"date": "2007",
+"author": "Kici",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mega-tamago_McDonald%27s_Japan-2.jpg",
+"file": "clamshell.webp"
+}
+],
+"champagneflute": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A tower of champagne coupes.",
+"date": "2009",
+"author": "Filaos",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bigest_champagne_tower.jpg",
+"file": "champagneflute.webp"
+}
+],
+"percussioncap": [
+{
+"w": 960,
+"h": 640,
+"caption": "Percussion caps in two sizes.",
+"date": "2008",
+"author": "Thuringius",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Percussion_caps.jpg",
+"file": "percussioncap.webp"
+}
+],
+"dentaldam": [
+{
+"w": 960,
+"h": 720,
+"caption": "A dental dam in place at the dentist.",
+"date": "2001",
+"author": "Fotograf : Alen Vlahovic, Gelsenkirchen , Germany",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:ZahnarztAlen5690_Kofferdam.JPG",
+"file": "dentaldam.webp"
+}
+],
+"dragline": [
+{
+"w": 960,
+"h": 764,
+"caption": "Big Muskie, the largest walking dragline ever built, in Ohio.",
+"date": "2014",
+"author": "ENERGY.GOV",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:HD.11B.110_%2811823129254%29.jpg",
+"file": "dragline.webp"
+}
+],
+"drummachine": [
+{
+"w": 812,
+"h": 1000,
+"caption": "Inside a Wurlitzer Side Man, a drum machine of 1959.",
+"date": "2013",
+"author": "Wurlitzer_Sideman_drum_machine_(inside).jpg : guiltysin derivative work: Clusternote",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Wurlitzer_Sideman_drum_machine_%28inside%29_front_view.jpg",
+"file": "drummachine.webp"
+}
+],
+"flipchart": [
+{
+"w": 701,
+"h": 1000,
+"caption": "A flip chart on its stand.",
+"date": "2006",
+"author": "No machine-readable author provided. Asio otus assumed (based on copyright claims).",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Flipchart1-Asio.JPG",
+"file": "flipchart.webp"
+}
+],
+"fannypack": [
+{
+"w": 960,
+"h": 817,
+"caption": "A leather bum bag with a clip belt.",
+"date": "2006",
+"author": "No machine-readable author provided. RJFJR assumed (based on copyright claims).",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fannypack1a.jpg",
+"file": "fannypack.webp"
+}
+],
+"discgolf": [
+{
+"w": 960,
+"h": 686,
+"caption": "A throw at the World Team Disc Golf Championship in Croatia.",
+"date": "2022",
+"author": "Dinko.simenc",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Disc_golf_WTDGC_Varazdin_Croatia_08.jpg",
+"file": "discgolf.webp"
+}
+],
+"crossovercar": [
+{
+"w": 960,
+"h": 619,
+"caption": "An AMC Eagle of 1982.",
+"date": "2014",
+"author": "CZmarlin — Christopher Ziemnowicz, releases all rights but a photo credit would be appreciated if this image is used anywhere other than Wikipedia. Please leave a note at Wikipedia here . Thank you!",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1982_AMC_Eagle_4-door_wagon_two-tone_03.jpg",
+"file": "crossovercar.webp"
+}
+],
+"tallboy": [
+{
+"w": 960,
+"h": 994,
+"caption": "Lifting a Tallboy bomb with a crane.",
+"date": "1944",
+"author": "Stanley Arthur Devon",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Royal_Air_Force_Bomber_Command%2C_1942-1945._CH15363.jpg",
+"file": "tallboy.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
