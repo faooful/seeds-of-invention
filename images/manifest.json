@@ -93955,19 +93955,6 @@
    "file": "lithium.webp"
   }
  ],
- "leblancsoda": [
-  {
-   "w": 960,
-   "h": 543,
-   "caption": "Washing soda, the powder that the Leblanc process made.",
-   "date": "2007",
-   "author": "Ondřej Mangl",
-   "licence": "Public domain",
-   "licence_url": "",
-   "page": "https://commons.wikimedia.org/wiki/File:Uhli%C4%8Ditan_sodn%C3%BD.JPG",
-   "file": "leblancsoda.webp"
-  }
- ],
  "lacrosse": [
   {
    "w": 960,
@@ -94915,6 +94902,513 @@
    "licence_url": "https://creativecommons.org/licenses/by/3.0/de/",
    "page": "https://commons.wikimedia.org/wiki/File:Wrist_Watch_WWI.jpg",
    "file": "wristwatch.webp"
+  }
+ ],
+ "aftereight": [
+  {
+   "w": 960,
+   "h": 423,
+   "caption": "An After Eight mint with its paper sleeve.",
+   "date": "2007",
+   "author": "Picture taken by Adhishb",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:After_Eight_chocolate_thin_%28adjusted%29.jpg",
+   "file": "aftereight.webp"
+  }
+ ],
+ "bootq": [
+  {
+   "w": 960,
+   "h": 722,
+   "caption": "Boots about 2,000 years old, found at Loulan in China.",
+   "date": "2011",
+   "author": "John Hill",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Oxhide_boots._Loulan%2C_Xinjiang._Early_Han_220_BCE_-_8_CE.jpg",
+   "file": "bootq.webp"
+  }
+ ],
+ "cassoulet": [
+  {
+   "w": 960,
+   "h": 611,
+   "caption": "A bowl of cassoulet in Carcassonne.",
+   "date": "2005",
+   "author": "BrokenSphere",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bowl_of_cassoulet.JPG",
+   "file": "cassoulet.webp"
+  }
+ ],
+ "diaphragm": [
+  {
+   "w": 858,
+   "h": 1000,
+   "caption": "A diaphragm in its case.",
+   "date": "",
+   "author": "Axefan2",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Contraceptive_diaphragm.jpg",
+   "file": "diaphragm.webp"
+  }
+ ],
+ "eskimopie": [
+  {
+   "w": 783,
+   "h": 1000,
+   "caption": "Christian Kent Nelson.",
+   "date": "1922",
+   "author": "Knulclunk at en.wikipedia",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Christian_Kent_Nelson.jpg",
+   "file": "eskimopie.webp"
+  }
+ ],
+ "fireexit": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A fire exit sign in Britain, with the running figure.",
+   "date": "2019",
+   "author": "User:HarJIT",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Emergency_exit_UK_009.jpg",
+   "file": "fireexit.webp"
+  }
+ ],
+ "foodcoloring": [
+  {
+   "w": 890,
+   "h": 1000,
+   "caption": "Sweets coloured with food dyes.",
+   "date": "2023",
+   "author": "APK",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:M%26Ms_Belgium.jpg",
+   "file": "foodcoloring.webp"
+  }
+ ],
+ "ghoststory": [
+  {
+   "w": 622,
+   "h": 1000,
+   "caption": "The Ghost of Christmas Present, drawn by John Leech for A Christmas Carol.",
+   "date": "1843",
+   "author": "John Leech",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Scrooges_third_visitor-John_Leech%2C1843.jpg",
+   "file": "ghoststory.webp"
+  }
+ ],
+ "prosecco": [
+  {
+   "w": 631,
+   "h": 1000,
+   "caption": "A bottle and a glass of Prosecco.",
+   "date": "2008",
+   "author": "Sandstein",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Prosecco_di_Conegliano_bottle_and_glass.jpg",
+   "file": "prosecco.webp"
+  }
+ ],
+ "readingglass": [
+  {
+   "w": 960,
+   "h": 785,
+   "caption": "A magnifying glass over a pen.",
+   "date": "2004",
+   "author": "WolfenSilva",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mag_glass_request.jpg",
+   "file": "readingglass.webp"
+  }
+ ],
+ "sailing": [
+  {
+   "w": 960,
+   "h": 630,
+   "caption": "Santiago Lange and Cecilia Carranza racing for Argentina at the Tokyo Olympics.",
+   "date": "2021",
+   "author": "Secretaría de Deportes",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sailing_at_the_2020_Summer_Olympics_-_Argentina_%282%29.jpg",
+   "file": "sailing.webp"
+  }
+ ],
+ "sailortattoo": [
+  {
+   "w": 960,
+   "h": 773,
+   "caption": "Tattooing on board the cruiser USS Olympia.",
+   "date": "1899",
+   "author": "National Museum of the U.S. Navy",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Tattooing_on_USS_Olympia.jpg",
+   "file": "sailortattoo.webp"
+  }
+ ],
+ "zither": [
+  {
+   "w": 960,
+   "h": 643,
+   "caption": "Concert zithers in a museum in Trachselwald, Switzerland.",
+   "date": "2012",
+   "author": "Dietrich Michael Weidmann",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:2012-03-04-Trachselwald_%28Foto_Dietrich_Michael_Weidmann%29_001.JPG",
+   "file": "zither.webp"
+  }
+ ],
+ "hifi": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A hi-fi amplifier made by McIntosh.",
+   "date": "",
+   "author": "Akira Kamikura",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:McIntosh_MA6800.jpg",
+   "file": "hifi.webp"
+  }
+ ],
+ "chlorinex": [
+  {
+   "w": 749,
+   "h": 1000,
+   "caption": "Chlorine gas in a bottle.",
+   "date": "2005",
+   "author": "W. Oelen",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Chlorine_in_bottle.jpg",
+   "file": "chlorinex.webp"
+  }
+ ],
+ "cobaltx": [
+  {
+   "w": 960,
+   "h": 871,
+   "caption": "A piece of pure cobalt.",
+   "date": "2003",
+   "author": "Alchemist-hp",
+   "licence": "CC BY-SA 3.0 de",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+   "page": "https://commons.wikimedia.org/wiki/File:Kobalt_13g.jpg",
+   "file": "cobaltx.webp"
+  }
+ ],
+ "fluorinex": [
+  {
+   "w": 787,
+   "h": 1000,
+   "caption": "Henri Moissan's apparatus for making fluorine, from his own book.",
+   "date": "1887",
+   "author": "Henri Moissan et E. Peuchot",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Recherches_sur_l%E2%80%99isolement_du_fluor%2C_Fig._5.PNG",
+   "file": "fluorinex.webp"
+  }
+ ],
+ "goldx": [
+  {
+   "w": 960,
+   "h": 622,
+   "caption": "Crystals of pure gold, grown in a laboratory.",
+   "date": "2009",
+   "author": "Alchemist-hp",
+   "licence": "CC BY-SA 3.0 de",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+   "page": "https://commons.wikimedia.org/wiki/File:Gold-crystals.jpg",
+   "file": "goldx.webp"
+  }
+ ],
+ "graphitex": [
+  {
+   "w": 780,
+   "h": 1000,
+   "caption": "A piece of graphite from New Hampshire.",
+   "date": "",
+   "author": "Robert M. Lavinsky",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Graphite-233436.jpg",
+   "file": "graphitex.webp"
+  }
+ ],
+ "iodinex": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "Iodine turning into violet vapour.",
+   "date": "2009",
+   "author": "Jurii",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Iodine-evaporating.jpg",
+   "file": "iodinex.webp"
+  }
+ ],
+ "lithiumx": [
+  {
+   "w": 675,
+   "h": 1000,
+   "caption": "A piece of lithium kept in oil.",
+   "date": "2005",
+   "author": "W. Oelen",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Lithium_element.jpg",
+   "file": "lithiumx.webp"
+  }
+ ],
+ "magnesiumx": [
+  {
+   "w": 960,
+   "h": 769,
+   "caption": "Rolls of magnesium sheet, with ingots.",
+   "date": "",
+   "author": "Mark Fergus",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mg_sheets_and_ingots.jpg",
+   "file": "magnesiumx.webp"
+  }
+ ],
+ "mercuryx": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A pound coin floating on mercury.",
+   "date": "2009",
+   "author": "Alby",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Pound-coin-floating-in-mercury.jpg",
+   "file": "mercuryx.webp"
+  }
+ ],
+ "nitrogenx": [
+  {
+   "w": 667,
+   "h": 1000,
+   "caption": "Liquid nitrogen being poured.",
+   "date": "2011",
+   "author": "Robin Müller",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Fluessiger_Stickstoff.jpg",
+   "file": "nitrogenx.webp"
+  }
+ ],
+ "oxygenx": [
+  {
+   "w": 800,
+   "h": 1000,
+   "caption": "Liquid oxygen, which is pale blue.",
+   "date": "2010",
+   "author": "Staff Sgt. Nika Glover, U.S. Air Force",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Liquid_oxygen_in_a_beaker_%28cropped_and_retouched%29.jpg",
+   "file": "oxygenx.webp"
+  }
+ ],
+ "phosphorusx": [
+  {
+   "w": 771,
+   "h": 1000,
+   "caption": "The Alchemist, by Joseph Wright of Derby, thought to show Hennig Brand finding phosphorus.",
+   "date": "1771",
+   "author": "Joseph Wright of Derby",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Joseph_Wright_of_Derby_The_Alchemist.jpg",
+   "file": "phosphorusx.webp"
+  }
+ ],
+ "plutoniumx": [
+  {
+   "w": 960,
+   "h": 913,
+   "caption": "A ring of plutonium at Los Alamos.",
+   "date": "1995",
+   "author": "Los Alamos National Laboratory",
+   "licence": "Free to use with credit",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Plutonium_ring.jpg",
+   "file": "plutoniumx.webp"
+  }
+ ],
+ "siliconx": [
+  {
+   "w": 960,
+   "h": 736,
+   "caption": "A piece of very pure silicon.",
+   "date": "2016",
+   "author": "Rasiel Suarez on behalf of Luciteria LLC",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:A_piece_of_zone_refined_silicon.JPG",
+   "file": "siliconx.webp"
+  }
+ ],
+ "silverx": [
+  {
+   "w": 960,
+   "h": 753,
+   "caption": "A crystal of pure silver.",
+   "date": "2009",
+   "author": "Alchemist-hp",
+   "licence": "CC BY-SA 3.0 de",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+   "page": "https://commons.wikimedia.org/wiki/File:Silver_crystal.jpg",
+   "file": "silverx.webp"
+  }
+ ],
+ "sodiumx": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Pieces of sodium metal.",
+   "date": "2007",
+   "author": "The original uploader was Dnn87 at English Wikipedia .",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Na_%28Sodium%29.jpg",
+   "file": "sodiumx.webp"
+  }
+ ],
+ "sulfurx": [
+  {
+   "w": 960,
+   "h": 800,
+   "caption": "Sulphur crystals from a mine in Bolivia.",
+   "date": "2021",
+   "author": "Ivar Leidus",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sulfur_-_El_Desierto_mine%2C_San_Pablo_de_Napa%2C_Daniel_Campos_Province%2C_Potos%C3%AD%2C_Bolivia.jpg",
+   "file": "sulfurx.webp"
+  }
+ ],
+ "tinx": [
+  {
+   "w": 960,
+   "h": 592,
+   "caption": "White tin, left, and the grey tin it can turn into in the cold.",
+   "date": "2005",
+   "author": "Alchemist-hp",
+   "licence": "CC BY-SA 3.0 de",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sn-Alpha-Beta.jpg",
+   "file": "tinx.webp"
+  }
+ ],
+ "titaniumx": [
+  {
+   "w": 960,
+   "h": 603,
+   "caption": "A bar of pure titanium crystals.",
+   "date": "2009",
+   "author": "Alchemist-hp ( pse-mendelejew.de )",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Titan-crystal_bar.JPG",
+   "file": "titaniumx.webp"
+  }
+ ],
+ "chromiumx": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A piece of chromium.",
+   "date": "2009",
+   "author": "Jurii",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Chromium.jpg",
+   "file": "chromiumx.webp"
+  }
+ ],
+ "hydrogenx": [
+  {
+   "w": 960,
+   "h": 664,
+   "caption": "The airship Hindenburg, lifted by hydrogen, over New York on the day it burned.",
+   "date": "1937",
+   "author": "Associated Press",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Hindenburg_over_New_York_1937_%28cropped%29.jpg",
+   "file": "hydrogenx.webp"
+  }
+ ],
+ "nickelx": [
+  {
+   "w": 960,
+   "h": 700,
+   "caption": "Nickeline, the reddish ore that miners mistook for copper.",
+   "date": "2009",
+   "author": "Didier Descouens",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Nickeline.jpg",
+   "file": "nickelx.webp"
+  }
+ ],
+ "tungstenx": [
+  {
+   "w": 960,
+   "h": 973,
+   "caption": "A tungsten filament inside a halogen lamp.",
+   "date": "2007",
+   "author": "w:User:Planemad",
+   "licence": "CC BY-SA 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Tungsten_filament_in_halogen_lamp.JPG",
+   "file": "tungstenx.webp"
+  }
+ ],
+ "xenonx": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A big xenon lamp.",
+   "date": "2005",
+   "author": "Atlant",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Xenon_short_arc_1.jpg",
+   "file": "xenonx.webp"
+  }
+ ],
+ "heliumx": [
+  {
+   "w": 634,
+   "h": 1000,
+   "caption": "The piece of the mineral cleveite that helium was first got from.",
+   "date": "2012",
+   "author": "UCL Mathematical and Physical Sciences from London, UK",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Clevite_sample_%2835321726345%29.jpg",
+   "file": "heliumx.webp"
   }
  ],
  "flyingboat": [
