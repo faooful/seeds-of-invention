@@ -62420,6 +62420,102 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"waferstepper": [
+[
+"Wikidata record Q1751548",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1751548",
+"Wikidata"
+]
+],
+"atomiclayer": [
+[
+"Wikidata record Q757625",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q757625",
+"Wikidata"
+]
+],
+"finfet": [
+[
+"Wikidata record Q33114556",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q33114556",
+"Wikidata"
+]
+],
+"jfet": [
+[
+"Wikidata record Q385520",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q385520",
+"Wikidata"
+]
+],
+"hemt": [
+[
+"Wikidata record Q1617706",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1617706",
+"Wikidata"
+]
+],
+"ujt": [
+[
+"Wikidata record Q1129455",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1129455",
+"Wikidata"
+]
+],
+"sigmadelta": [
+[
+"Wikidata record Q1184820",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1184820",
+"Wikidata"
+]
+],
+"ringmodulator": [
+[
+"Wikidata record Q1564640",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1564640",
+"Wikidata"
+]
+],
+"compander": [
+[
+"Wikidata record Q1780765",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1780765",
+"Wikidata"
+]
+],
+"electretmic": [
+[
+"Wikidata record Q1326477",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1326477",
+"Wikidata"
+]
+],
+"bassreflex": [
+[
+"Wikidata record Q810553",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q810553",
+"Wikidata"
+]
+],
+"electrostat": [
+[
+"Wikidata record Q1327626",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1327626",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

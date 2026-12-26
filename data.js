@@ -6545,7 +6545,19 @@ window.NODES=[
 ["stereomic","Stereo microscope",1892,"1892","Horatio Saltonstall Greenough","A microscope for both eyes that shows depth"],
 ["variablecap","Variable capacitor",1893,"1893","Dezső Korda","A capacitor you turn to tune a radio"],
 ["coronagraph","Coronagraph",1931,"1931","Bernard Lyot","A telescope that hides the Sun to show the glow around it"],
-["schmidtcam","Schmidt camera",1930,"1930","Bernhard Schmidt","A telescope that photographs a wide patch of sky at once"]
+["schmidtcam","Schmidt camera",1930,"1930","Bernhard Schmidt","A telescope that photographs a wide patch of sky at once"],
+["waferstepper","Wafer stepper",1975,"1975","GCA","A camera that prints a chip pattern again and again across a silicon wafer"],
+["atomiclayer","Atomic layer deposition",1974,"1974","Tuomo Suntola","A way to coat things one layer of atoms at a time"],
+["finfet","FinFET",1989,"1989","Digh Hisamoto and others, Hitachi; later Chenming Hu","A transistor that stands up like a fin"],
+["jfet","Junction field-effect transistor",1953,"1953","George C. Dacey and Ian M. Ross","A transistor that squeezes a current like a foot on a hose"],
+["hemt","High-electron-mobility transistor",1979,"1979","Takashi Mimura, Fujitsu","A very fast transistor for faint microwave signals"],
+["ujt","Unijunction transistor",1953,"1953","General Electric","A simple transistor that makes pulses"],
+["sigmadelta","Delta-sigma converter",1954,"1954","C. Chapin Cutler, Bell Labs","A way to turn sound into digits with a very fast, simple measurement"],
+["ringmodulator","Ring modulator",1934,"1934","Frank A. Cowan, after Clyde R. Keith","A circuit that blends two sounds into a metallic one"],
+["compander","Compander",1928,"1928","A. B. Clark, AT&T","A trick that squeezes a signal, sends it and stretches it back"],
+["electretmic","Electret microphone",1961,"1961","Gerhard Sessler and James West, Bell Labs","A tiny, cheap microphone with a permanent electric charge"],
+["bassreflex","Bass reflex speaker",1930,"1930","A. L. Thuras","A loudspeaker box with a hole that makes the low notes stronger"],
+["electrostat","Electrostatic loudspeaker",1953,"1953","Arthur Janszen","A loudspeaker with a thin charged sheet in place of a cone"]
 ].map(([id,name,year,date,who,line])=>({id,name,year,date,who,line}));
 // from, to, kind, what happened, Wikipedia page checked in Dec 2026
 window.EDGES=[
@@ -17208,7 +17220,22 @@ window.EDGES=[
 ["coronagraph","soho","part","The SOHO spacecraft used coronagraphs, free from the glare of the sky.","Coronagraph"],
 ["reflector","schmidtcam","grew","It is a reflecting telescope with a correcting plate in front.","Schmidt camera"],
 ["schmidtcam","maksutov","idea","Maksutov started from the idea of the Schmidt camera and replaced its complicated plate.","Maksutov telescope"],
-["schmidtcam","kepler","part","The Kepler space telescope was built around a Schmidt camera.","Kepler space telescope"]
+["schmidtcam","kepler","part","The Kepler space telescope was built around a Schmidt camera.","Kepler space telescope"],
+["photolith","waferstepper","grew","The stepper is the machine that does the photolithography, one chip at a time.","Stepper"],
+["waferstepper","euv","grew","An EUV scanner does the same job as a stepper with light of a far shorter wavelength.","EUV lithography"],
+["mosfet","finfet","grew","A FinFET is a MOSFET whose channel stands up as a fin.","Fin field-effect transistor"],
+["atomiclayer","oled","part","The method can seal OLED screens on plastic against damp.","Atomic layer deposition"],
+["transistor","jfet","grew","It is a transistor that works by squeezing the channel the current flows through.","JFET"],
+["mosfet","hemt","idea","Mimura had been studying a gallium arsenide version of the MOSFET.","High-electron-mobility transistor"],
+["ujt","timerchip","need","The 555 timer took over jobs that the unijunction transistor had done.","Unijunction transistor"],
+["crystalosc","sigmadelta","part","It depends on a very accurate, fast clock.","Delta-sigma modulation"],
+["transformer","ringmodulator","part","The signals go in and out through transformers.","Ring modulation"],
+["ringmodulator","c64","part","The Commodore 64's sound chip had ring modulation.","Ring modulation"],
+["compander","dolby","part","Dolby noise reduction squeezes the sound and stretches it back.","Dolby noise-reduction system"],
+["mic","electretmic","grew","It is a microphone whose thin sheet keeps a permanent electric charge.","Electret microphone"],
+["teflon","electretmic","made","The charged sheet was a thin foil of Teflon.","Electret microphone"],
+["speaker","bassreflex","grew","It is a loudspeaker box with an opening that strengthens the bass.","Loudspeaker"],
+["speaker","electrostat","grew","It is a loudspeaker that moves a charged sheet instead of a cone.","Electrostatic loudspeaker"]
 ].map(([from,to,kind,text,page])=>({from,to,kind,text,src:"https://en.wikipedia.org/wiki/"+page}));
 // the same kinds worded for the page of one invention ("this"), looking back or forward ("it")
 window.KIND_TEXT={

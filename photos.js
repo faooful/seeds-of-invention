@@ -103823,6 +103823,58 @@ window.PHOTOS={
 "file": "schmidtcam.webp"
 }
 ],
+"waferstepper": [
+{
+"w": 960,
+"h": 720,
+"caption": "A wafer stepper in a clean room. The yellow light does not affect the coating on the wafers.",
+"date": "2012",
+"author": "a13ean",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Autostep_i-line_stepper.jpg",
+"file": "waferstepper.webp"
+}
+],
+"ujt": [
+{
+"w": 667,
+"h": 1000,
+"caption": "Two unijunction transistors.",
+"date": "2009",
+"author": "Retsnom 2 at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Unijunction_transistors.jpg",
+"file": "ujt.webp"
+}
+],
+"ringmodulator": [
+{
+"w": 960,
+"h": 802,
+"caption": "A tiny modern ring modulator with its two transformers and ring of diodes.",
+"date": "2013",
+"author": "Appaloosa",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Frequency_mixer_Mini_Circuits_ADE-1_macro.png",
+"file": "ringmodulator.webp"
+}
+],
+"bassreflex": [
+{
+"w": 960,
+"h": 720,
+"caption": "A pair of RCA bass reflex speakers.",
+"date": "",
+"author": "Daniel Christensen",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:RCA2ways.jpg",
+"file": "bassreflex.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
