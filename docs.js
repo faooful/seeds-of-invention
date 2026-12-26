@@ -57408,6 +57408,332 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"quenching": [
+[
+"Wikidata record Q871335",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q871335",
+"Wikidata"
+]
+],
+"tempering": [
+[
+"Wikidata record Q685487",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q685487",
+"Wikidata"
+]
+],
+"safetyvalve": [
+[
+"Wikidata record Q730458",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q730458",
+"Wikidata"
+]
+],
+"varistor": [
+[
+"Wikidata record Q465115",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q465115",
+"Wikidata"
+]
+],
+"straingauge": [
+[
+"Wikidata record Q610723",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q610723",
+"Wikidata"
+]
+],
+"ultrasonicwelding": [
+[
+"Wikidata record Q580160",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q580160",
+"Wikidata"
+]
+],
+"breadboard": [
+[
+"Wikidata record Q174334",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q174334",
+"Wikidata"
+]
+],
+"solenoidvalve": [
+[
+"Emerson Electric",
+"Who owns ASCO now. Wikipedia",
+"https://en.wikipedia.org/wiki/Emerson_Electric",
+"Wikipedia"
+],
+[
+"Wikidata record Q1430621",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1430621",
+"Wikidata"
+]
+],
+"operationalamplifi": [
+[
+"Wikidata record Q178947",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q178947",
+"Wikidata"
+]
+],
+"insulatedgatebipol": [
+[
+"Wikidata record Q176110",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q176110",
+"Wikidata"
+]
+],
+"shiftregister": [
+[
+"Wikidata record Q746165",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q746165",
+"Wikidata"
+]
+],
+"butterflyvalve": [
+[
+"Wikidata record Q332934",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q332934",
+"Wikidata"
+]
+],
+"flowbattery": [
+[
+"Wikidata record Q907511",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q907511",
+"Wikidata"
+]
+],
+"wirewrap": [
+[
+"Wikidata record Q605181",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q605181",
+"Wikidata"
+]
+],
+"stamping": [
+[
+"Wikidata record Q9363879",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q9363879",
+"Wikidata"
+]
+],
+"hydraulicram": [
+[
+"Wikidata record Q661",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q661",
+"Wikidata"
+]
+],
+"rollerbearing": [
+[
+"Wikidata record Q1335987",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1335987",
+"Wikidata"
+]
+],
+"hydroforming": [
+[
+"Wikidata record Q920531",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q920531",
+"Wikidata"
+]
+],
+"overheadcamshaft": [
+[
+"Wikidata record Q1163122",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1163122",
+"Wikidata"
+]
+],
+"mercuryswitch": [
+[
+"Wikidata record Q1761567",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1761567",
+"Wikidata"
+]
+],
+"synchromesh": [
+[
+"Wikidata record Q1208529",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1208529",
+"Wikidata"
+]
+],
+"bucklingspring": [
+[
+"Wikidata record Q4983384",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4983384",
+"Wikidata"
+]
+],
+"genevadrive": [
+[
+"Wikidata record Q12522",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12522",
+"Wikidata"
+]
+],
+"reedswitch": [
+[
+"Wikidata record Q1461745",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1461745",
+"Wikidata"
+]
+],
+"zincairbattery": [
+[
+"National Carbon Company",
+"Where the company was. Wikipedia",
+"https://en.wikipedia.org/wiki/National_Carbon_Company",
+"Wikipedia"
+],
+[
+"Wikidata record Q204582",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q204582",
+"Wikidata"
+]
+],
+"timingbelt": [
+[
+"Wikidata record Q1132815",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1132815",
+"Wikidata"
+]
+],
+"schmitttrigger": [
+[
+"Wikidata record Q202957",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q202957",
+"Wikidata"
+]
+],
+"optocoupler": [
+[
+"Wikidata record Q849084",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q849084",
+"Wikidata"
+]
+],
+"dipswitch": [
+[
+"Wikidata record Q1887587",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1887587",
+"Wikidata"
+]
+],
+"darlingtontransist": [
+[
+"Sidney Darlington",
+"Who the inventor was. Wikipedia",
+"https://en.wikipedia.org/wiki/Sidney_Darlington",
+"Wikipedia"
+],
+[
+"Wikidata record Q176011",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q176011",
+"Wikidata"
+]
+],
+"varicap": [
+[
+"TRW Inc.",
+"Who the parent company was. Wikipedia",
+"https://en.wikipedia.org/wiki/TRW_Inc.",
+"Wikipedia"
+],
+[
+"Wikidata record Q467463",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q467463",
+"Wikidata"
+]
+],
+"magneticbearing": [
+[
+"Wikidata record Q1587136",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1587136",
+"Wikidata"
+]
+],
+"bridgerectifier": [
+[
+"Wikidata record Q1146554",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1146554",
+"Wikidata"
+]
+],
+"peristalticpump": [
+[
+"Wikidata record Q650921",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q650921",
+"Wikidata"
+]
+],
+"electronbeamweldin": [
+[
+"Wikidata record Q3431241",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3431241",
+"Wikidata"
+]
+],
+"antirollbar": [
+[
+"Wikidata record Q1500099",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1500099",
+"Wikidata"
+]
+],
+"gearpump": [
+[
+"Johannes Kepler",
+"Where Kepler lived in 1600. Wikipedia",
+"https://en.wikipedia.org/wiki/Johannes_Kepler",
+"Wikipedia"
+],
+[
+"Wikidata record Q143899",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q143899",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

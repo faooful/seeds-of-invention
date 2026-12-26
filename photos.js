@@ -96881,6 +96881,435 @@ window.PHOTOS={
 "file": "truffle.webp"
 }
 ],
+"tempering": [
+{
+"w": 960,
+"h": 373,
+"caption": "Heated steel, showing the colours a smith tempers by.",
+"date": "2011",
+"author": "Zaereth",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tempering_colors_in_steel.jpg",
+"file": "tempering.webp"
+}
+],
+"safetyvalve": [
+{
+"w": 960,
+"h": 498,
+"caption": "Drawing of a safety valve held down by a weight on a lever.",
+"date": "",
+"author": "Andy Dingley (scanner)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Lever_safety_valve_%28Heat_Engines%2C_1913%29.jpg",
+"file": "safetyvalve.webp"
+}
+],
+"varistor": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A small varistor that guards against surges in the mains.",
+"date": "2005",
+"author": "Michael Schmid",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Varistor_S14K385_photo.jpg",
+"file": "varistor.webp"
+}
+],
+"straingauge": [
+{
+"w": 960,
+"h": 624,
+"caption": "A foil strain gauge, before it is glued on.",
+"date": "2017",
+"author": "Pleriche",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Unmounted_strain_gauge.jpg",
+"file": "straingauge.webp"
+}
+],
+"ultrasonicwelding": [
+{
+"w": 960,
+"h": 719,
+"caption": "Ultrasonic welding of thin foils at a trade fair in Essen.",
+"date": "2005",
+"author": "NearEMPTiness",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ultrasonic_Welding.JPG",
+"file": "ultrasonicwelding.webp"
+}
+],
+"breadboard": [
+{
+"w": 960,
+"h": 707,
+"caption": "A breadboard from above, and from below with its metal strips showing.",
+"date": "2020",
+"author": "Guhuru",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Breadboard.png",
+"file": "breadboard.webp"
+}
+],
+"solenoidvalve": [
+{
+"w": 960,
+"h": 488,
+"caption": "A row of solenoid valves for blasting tools.",
+"date": "",
+"author": "Hammelmann Oelde",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Solonoid_valves.jpg",
+"file": "solenoidvalve.webp"
+}
+],
+"operationalamplifi": [
+{
+"w": 960,
+"h": 640,
+"caption": "A 741 op-amp chip made in 1972.",
+"date": "1972",
+"author": "Teravolt",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ua741_opamp.jpg",
+"file": "operationalamplifi.webp"
+}
+],
+"insulatedgatebipol": [
+{
+"w": 960,
+"h": 678,
+"caption": "A big IGBT module for 3,300 volts, next to a pencil.",
+"date": "2005",
+"author": "User:ArséniureDeGallium",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:IGBT_3300V_1200A_Mitsubishi.jpg",
+"file": "insulatedgatebipol.webp"
+}
+],
+"shiftregister": [
+{
+"w": 960,
+"h": 813,
+"caption": "A 5-bit shift register chip.",
+"date": "2022",
+"author": "Drahtlos",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mitsubishi_M74LS96P.jpg",
+"file": "shiftregister.webp"
+}
+],
+"butterflyvalve": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A butterfly valve from a Japanese hydroelectric station.",
+"date": "2007",
+"author": "Qurren",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Yagisawa_power_station_inlet_valve.jpg",
+"file": "butterflyvalve.webp"
+}
+],
+"wirewrap": [
+{
+"w": 960,
+"h": 720,
+"caption": "Wires wrapped round the pins of a circuit board.",
+"date": "2022",
+"author": "Shri Hari Ram",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Wire_Wrap_1.jpg",
+"file": "wirewrap.webp"
+}
+],
+"hydraulicram": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A hydraulic ram at the Centre for Alternative Technology in Wales.",
+"date": "2005",
+"author": "The original uploader was William M. Connolley at English Wikipedia .",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:DSCN3606-hydraulic-ram.JPG",
+"file": "hydraulicram.webp"
+}
+],
+"rollerbearing": [
+{
+"w": 670,
+"h": 1000,
+"caption": "Computer drawing of a roller bearing cut open.",
+"date": "2006",
+"author": "Silberwolf",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Spherical-roller-bearing_double-row_din635-t2_120.png",
+"file": "rollerbearing.webp"
+}
+],
+"overheadcamshaft": [
+{
+"w": 960,
+"h": 795,
+"caption": "The top of a car engine, with its camshaft lying above the valves.",
+"date": "",
+"author": "IJB TA at English Wikipedia ( Original text: Ian Brockhoff )",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Head_D15A3.JPG",
+"file": "overheadcamshaft.webp"
+}
+],
+"mercuryswitch": [
+{
+"w": 960,
+"h": 500,
+"caption": "A glass mercury switch on graph paper. The silver blob closes the gap.",
+"date": "2011",
+"author": "Medvedev",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mercury_Switch_without_housing.jpg",
+"file": "mercuryswitch.webp"
+}
+],
+"synchromesh": [
+{
+"w": 960,
+"h": 720,
+"caption": "A gearbox with synchromesh from a 1998 Ford pickup.",
+"date": "2014",
+"author": "J.C. Fields ( Talk ) ( Uploads )",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:M5OD_transmission.jpg",
+"file": "synchromesh.webp"
+}
+],
+"bucklingspring": [
+{
+"w": 666,
+"h": 1000,
+"caption": "A key pulled off to show the spring that buckles.",
+"date": "",
+"author": "Amir Yalon / https://www.flickr.com/photos/yxejamir",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Unicomp_space_saver_model_m._with_removed_key_3864555240_9a2c6b95da_o.jpg",
+"file": "bucklingspring.webp"
+}
+],
+"genevadrive": [
+{
+"w": 960,
+"h": 720,
+"caption": "A hand-cranked film projector with a Geneva drive.",
+"date": "2009",
+"author": "M_H.DE",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Filmprojektor_mit_Handkurbel%2CHeimprojektor_f%C3%BCr_35mm_Stummfilm.Malteserkreuzgetriebe.JPG",
+"file": "genevadrive.webp"
+}
+],
+"reedswitch": [
+{
+"w": 960,
+"h": 223,
+"caption": "A reed switch: two thin metal strips sealed in glass.",
+"date": "",
+"author": "André Karwath aka Aka",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Reed_switch_%28aka%29.jpg",
+"file": "reedswitch.webp"
+}
+],
+"timingbelt": [
+{
+"w": 775,
+"h": 1000,
+"caption": "A mechanic changing a car's timing belt.",
+"date": "2014",
+"author": "Petar Milošević",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Replacing_a_timing_belt.jpg",
+"file": "timingbelt.webp"
+}
+],
+"schmitttrigger": [
+{
+"w": 960,
+"h": 720,
+"caption": "A chip with six Schmitt triggers inside, in an old laptop.",
+"date": "2016",
+"author": "Raimond Spekking",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Laptop_Acrobat_Model_NBD_486C%2C_Type_DXh2_-_Philips_74HCT14D_on_motherboard-2360.jpg",
+"file": "schmitttrigger.webp"
+}
+],
+"optocoupler": [
+{
+"w": 960,
+"h": 720,
+"caption": "An optocoupler cut in half. The light is above, the sensor below.",
+"date": "2019",
+"author": "TubeTimeUS",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Optocoupler_cross_section.jpg",
+"file": "optocoupler.webp"
+}
+],
+"dipswitch": [
+{
+"w": 960,
+"h": 520,
+"caption": "Two DIP switches, each with a row of tiny levers.",
+"date": "2019",
+"author": "Cindy CY Chen",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sab_2PST_DIP_Switch.jpg",
+"file": "dipswitch.webp"
+}
+],
+"darlingtontransist": [
+{
+"w": 960,
+"h": 668,
+"caption": "A Darlington transistor with its metal cover off.",
+"date": "2006",
+"author": "thomy_pc",
+"licence": "Free to use with credit",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Darlington_transistor_MJ1000.jpg",
+"file": "darlingtontransist.webp"
+}
+],
+"varicap": [
+{
+"w": 960,
+"h": 354,
+"caption": "Twelve varicap diodes.",
+"date": "2012",
+"author": "Globe Collector",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Varicap_Diodes.jpg",
+"file": "varicap.webp"
+}
+],
+"magneticbearing": [
+{
+"w": 960,
+"h": 721,
+"caption": "A magnetic bearing at NASA. The shaft floats in the middle.",
+"date": "",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Magneticbearings.jpg",
+"file": "magneticbearing.webp"
+}
+],
+"bridgerectifier": [
+{
+"w": 960,
+"h": 726,
+"caption": "Bridge rectifiers in several shapes and sizes.",
+"date": "2007",
+"author": "Smial at German Wikipedia",
+"licence": "CC BY-SA 2.0 de",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/de/",
+"page": "https://commons.wikimedia.org/wiki/File:Brueckengleichrichter_IMGP5380.jpg",
+"file": "bridgerectifier.webp"
+}
+],
+"peristalticpump": [
+{
+"w": 960,
+"h": 720,
+"caption": "A peristaltic pump at a waterworks.",
+"date": "2014",
+"author": "Z22",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Watson-Marlow_Peristaltic_Pump.JPG",
+"file": "peristalticpump.webp"
+}
+],
+"electronbeamweldin": [
+{
+"w": 960,
+"h": 638,
+"caption": "An electron beam welding machine.",
+"date": "2007",
+"author": "L.Zobac",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sv%C3%A1%C5%99e%C4%8Dka_v_DI.jpg",
+"file": "electronbeamweldin.webp"
+}
+],
+"antirollbar": [
+{
+"w": 960,
+"h": 366,
+"caption": "The anti-roll bar at the back of a Porsche 911.",
+"date": "2006",
+"author": "Stahlkocher",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Stabilisator_%28Porsche%29.jpg",
+"file": "antirollbar.webp"
+}
+],
+"gearpump": [
+{
+"w": 375,
+"h": 1000,
+"caption": "A scooter's oil pump, taken apart.",
+"date": "2009",
+"author": "Gophi",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Gear_type_oil_pump_from_139QMB_scooter_engine.jpg",
+"file": "gearpump.webp"
+}
+],
+"zincairbattery": [
+{
+"w": 960,
+"h": 484,
+"caption": "A tiny zinc-air battery for hearing aids, 5.8 mm across.",
+"date": "2022",
+"author": "Laserlicht",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Zink-Luft-Batterie_PR70_-_Powerone_p10.png",
+"file": "zincairbattery.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
