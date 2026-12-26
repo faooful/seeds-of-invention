@@ -39610,6 +39610,334 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"candycorn": [
+[
+"Wikidata record Q12054162",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12054162",
+"Wikidata"
+]
+],
+"hersheyskisses": [
+[
+"Wikidata record Q2893738",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2893738",
+"Wikidata"
+]
+],
+"tictac": [
+[
+"Wikidata record Q1050530",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1050530",
+"Wikidata"
+]
+],
+"cadburycremeegg": [
+[
+"Wikidata record Q2932621",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2932621",
+"Wikidata"
+]
+],
+"milkyway": [
+[
+"Wikidata record Q1752705",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1752705",
+"Wikidata"
+]
+],
+"reesespeanutbutter": [
+[
+"Wikidata record Q2136612",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2136612",
+"Wikidata"
+]
+],
+"smarties": [
+[
+"Wikidata record Q1400476",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1400476",
+"Wikidata"
+]
+],
+"twix": [
+[
+"Wikidata record Q869733",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q869733",
+"Wikidata"
+]
+],
+"bigmac": [
+[
+"Wikidata record Q506796",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q506796",
+"Wikidata"
+]
+],
+"cheeseburger": [
+[
+"Wikidata record Q667478",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q667478",
+"Wikidata"
+]
+],
+"ferrerorocher": [
+[
+"Wikidata record Q526516",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q526516",
+"Wikidata"
+]
+],
+"kindersurprise": [
+[
+"Wikidata record Q181042",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q181042",
+"Wikidata"
+]
+],
+"burgerking": [
+[
+"Wikidata record Q177054",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q177054",
+"Wikidata"
+]
+],
+"clubsandwich": [
+[
+"Wikidata record Q1093380",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1093380",
+"Wikidata"
+]
+],
+"dominos": [
+[
+"Wikidata record Q839466",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q839466",
+"Wikidata"
+]
+],
+"dunkin": [
+[
+"Wikidata record Q847743",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q847743",
+"Wikidata"
+]
+],
+"pizzahut": [
+[
+"Wikidata record Q191615",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q191615",
+"Wikidata"
+]
+],
+"starbucks": [
+[
+"Wikidata record Q37158",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q37158",
+"Wikidata"
+]
+],
+"subwayx": [
+[
+"Wikidata record Q244457",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q244457",
+"Wikidata"
+]
+],
+"tacobell": [
+[
+"Wikidata record Q752941",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q752941",
+"Wikidata"
+]
+],
+"cheese": [
+[
+"Wikidata record Q10943",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q10943",
+"Wikidata"
+]
+],
+"nachos": [
+[
+"Wikidata record Q466430",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q466430",
+"Wikidata"
+]
+],
+"fritos": [
+[
+"Wikidata record Q5504809",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5504809",
+"Wikidata"
+]
+],
+"cheetos": [
+[
+"Wikidata record Q484544",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q484544",
+"Wikidata"
+]
+],
+"lays": [
+[
+"Wikidata record Q723513",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q723513",
+"Wikidata"
+]
+],
+"doritos": [
+[
+"Wikidata record Q776795",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q776795",
+"Wikidata"
+]
+],
+"gelato": [
+[
+"Wikidata record Q1362405",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1362405",
+"Wikidata"
+]
+],
+"icecreammaker": [
+[
+"Wikidata record Q1319419",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1319419",
+"Wikidata"
+]
+],
+"icecreamsandwich": [
+[
+"Wikidata record Q628526",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q628526",
+"Wikidata"
+]
+],
+"cornetto": [
+[
+"Wikidata record Q1899311",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1899311",
+"Wikidata"
+]
+],
+"magnumice": [
+[
+"Wikidata record Q660801",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q660801",
+"Wikidata"
+]
+],
+"viennetta": [
+[
+"Wikidata record Q2348879",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2348879",
+"Wikidata"
+]
+],
+"muesli": [
+[
+"Wikidata record Q52406",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q52406",
+"Wikidata"
+]
+],
+"poptarts": [
+[
+"Wikidata record Q1585925",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1585925",
+"Wikidata"
+]
+],
+"waffleiron": [
+[
+"Wikidata record Q1139975",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1139975",
+"Wikidata"
+]
+],
+"surimi": [
+[
+"Wikidata record Q11269912",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11269912",
+"Wikidata"
+]
+],
+"californiaroll": [
+[
+"Wikidata record Q1139527",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1139527",
+"Wikidata"
+]
+],
+"bagatelle": [
+[
+"Wikidata record Q621875",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q621875",
+"Wikidata"
+]
+],
+"crossword": [
+[
+"Wikidata record Q83207",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q83207",
+"Wikidata"
+]
+],
+"nixietube": [
+[
+"Wikidata record Q289241",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q289241",
+"Wikidata"
+]
+],
+"flipdot": [
+[
+"Wikidata record Q866707",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q866707",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

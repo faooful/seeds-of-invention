@@ -60821,6 +60821,781 @@ window.PHOTOS={
 "file": "cheezwhiz.webp"
 }
 ],
+"candycorn": [
+{
+"w": 960,
+"h": 736,
+"caption": "Candy corn.",
+"date": "9 November 2010",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Candy-Corn.jpg",
+"file": "candycorn.webp"
+}
+],
+"hersheyskisses": [
+{
+"w": 960,
+"h": 540,
+"caption": "Two Hershey's Kisses with their paper flags.",
+"date": "3 April 2020",
+"author": "Kfarren23",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hershey%27s-Kiss-Wrapped-in-Foil-with-Plume-Sticking-Out.jpg",
+"file": "hersheyskisses.webp"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "An old advert for Hershey's Kisses.",
+"date": "Photo 23 March 2013",
+"author": "Victorgrigas",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Old_Hershey_Kisses_Ad_photographed_March_23_2013-8579.jpg",
+"file": "hersheyskisses-2.webp"
+}
+],
+"tictac": [
+{
+"w": 960,
+"h": 713,
+"caption": "A box of mint Tic Tacs.",
+"date": "16 March 2009",
+"author": "Neal Fowler",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mint_Tic_Tacs.jpg",
+"file": "tictac.webp"
+}
+],
+"cadburycremeegg": [
+{
+"w": 960,
+"h": 404,
+"caption": "A Creme Egg, whole and split.",
+"date": "16 April 2011",
+"author": "Evan-Amos",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cadbury-Creme-Egg-Whole-%26-Split.jpg",
+"file": "cadburycremeegg.webp"
+}
+],
+"milkyway": [
+{
+"w": 960,
+"h": 451,
+"caption": "An American Milky Way (left) and the British bar of the same name (right).",
+"date": "20 April 2011",
+"author": "Evan-Amos",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Milky-Way-Bars-USUK-Whole.jpg",
+"file": "milkyway.webp"
+}
+],
+"reesespeanutbutter": [
+{
+"w": 960,
+"h": 313,
+"caption": "Peanut Butter Cups in three sizes.",
+"date": "16 April 2011",
+"author": "Evan-Amos",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Reeses-PB-Cups-Size-Trio.jpg",
+"file": "reesespeanutbutter.webp"
+}
+],
+"smarties": [
+{
+"w": 960,
+"h": 680,
+"caption": "British Smarties.",
+"date": "25 April 2011",
+"author": "Evan-Amos",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Smarties-UK-Candies_%28cropped%29.jpg",
+"file": "smarties.webp"
+}
+],
+"twix": [
+{
+"w": 960,
+"h": 301,
+"caption": "A Twix broken in half.",
+"date": "31 August 2010",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Twix-broken.jpg",
+"file": "twix.webp"
+},
+{
+"w": 960,
+"h": 540,
+"caption": "A Raider wrapper from 1989, found as litter.",
+"date": "9 October 2020",
+"author": "Aquatic Ambiance",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Raider_wrapper_from_1989%2C_found_as_litter.jpg",
+"file": "twix-2.webp"
+}
+],
+"bigmac": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Big Mac with chips and a cola.",
+"date": "7 April 2009",
+"author": "Toddst2",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Big_Mac_combo_meal.jpg",
+"file": "bigmac.webp"
+},
+{
+"w": 960,
+"h": 669,
+"caption": "The McDonald's in Pennsylvania that houses the Big Mac Museum.",
+"date": "7 August 2014",
+"author": "Jgera5",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:BigMacMuseum.jpg",
+"file": "bigmac-2.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A Big Mac bought in Canberra, Australia.",
+"date": "27 August 2005",
+"author": "AYArktos",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Big_Mac_hamburger_-_Australia.jpg",
+"file": "bigmac-3.webp"
+}
+],
+"cheeseburger": [
+{
+"w": 960,
+"h": 640,
+"caption": "A cheeseburger.",
+"date": "1994",
+"author": "Renee Comet",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Cheeseburger.jpg",
+"file": "cheeseburger.webp"
+}
+],
+"ferrerorocher": [
+{
+"w": 960,
+"h": 495,
+"caption": "A Ferrero Rocher wrapped, unwrapped and cut open.",
+"date": "7 December 2023",
+"author": "Jacek Halicki",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2023_Ferrero_Rocher_%283%29.jpg",
+"file": "ferrerorocher.webp"
+},
+{
+"w": 960,
+"h": 239,
+"caption": "A Ferrero Rocher taken apart, layer by layer.",
+"date": "Date unknown",
+"author": "J.P.Lon",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Rocher-Layer-by-Layer.jpg",
+"file": "ferrerorocher-2.webp"
+}
+],
+"kindersurprise": [
+{
+"w": 960,
+"h": 634,
+"caption": "A Kinder Surprise with its yellow capsule and the toy from inside.",
+"date": "14 September 2005",
+"author": "United States Customs and Border Protection",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Kinder_Surprise_Egg.jpg",
+"file": "kindersurprise.webp"
+}
+],
+"burgerking": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A Whopper meal at Burger King.",
+"date": "17 January 2022",
+"author": "Tshidi912",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:A_big_whopper_meal_from_Burger_King.jpg",
+"file": "burgerking.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A modern Burger King restaurant.",
+"date": "29 June 2025",
+"author": "Harrison Keely",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:A_modern_Burger_King_fast_food_restaurant_in_Ooltewah%2C_Tennessee.jpg",
+"file": "burgerking-2.webp"
+}
+],
+"clubsandwich": [
+{
+"w": 960,
+"h": 720,
+"caption": "A club sandwich.",
+"date": "15 August 2019",
+"author": "JIP",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Club_sandwich_at_Caf%C3%A9_Picnic.jpg",
+"file": "clubsandwich.webp"
+}
+],
+"dominos": [
+{
+"w": 750,
+"h": 1000,
+"caption": "Making pizzas in the kitchen of a Domino's shop.",
+"date": "10 January 2009",
+"author": "Apatzi",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pizza_stol.jpg",
+"file": "dominos.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A Domino's shop in Virginia.",
+"date": "5 March 2020",
+"author": "Famartin",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2020-03-05_16_34_46_Dominos_at_the_McLearen_Square_Shopping_Center_in_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg",
+"file": "dominos-2.webp"
+}
+],
+"dunkin": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Dunkin' restaurant in Georgia, USA.",
+"date": "30 April 2024",
+"author": "Harrison Keely",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:A_Dunkin%27_Donuts_restaurant_in_Hiawassee%2C_Georgia%2C_United_States_01.jpg",
+"file": "dunkin.webp"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "The first Dunkin' Donuts, in Quincy, Massachusetts.",
+"date": "29 August 2016",
+"author": "Clayton Smalley",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Firstdunkin.jpg",
+"file": "dunkin-2.webp"
+}
+],
+"pizzahut": [
+{
+"w": 960,
+"h": 720,
+"caption": "The building that held the first Pizza Hut, in Wichita, Kansas.",
+"date": "25 December 2004",
+"author": "Sanjay Acharya",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:FirstPizzaHut.jpg",
+"file": "pizzahut.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A Pizza Hut in Blythe, California, with the red roof the chain is known for.",
+"date": "18 August 2005",
+"author": "Tom Arthur",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pizza_Hut%2C_Blythe%2C_California.jpg",
+"file": "pizzahut-2.webp"
+}
+],
+"starbucks": [
+{
+"w": 960,
+"h": 540,
+"caption": "A Starbucks sign at Fulham Broadway station, London.",
+"date": "11 September 2024",
+"author": "Colin McLaughlin",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Starbucks_signage_Fulham_Broadway_tube_station_%282%29.jpg",
+"file": "starbucks.webp"
+},
+{
+"w": 960,
+"h": 652,
+"caption": "Inside an early Starbucks at Pike Place Market, Seattle, with coffee beans for sale.",
+"date": "About 1977",
+"author": "Seattle Municipal Archives",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pike_Place_Market_-_Starbucks_circa_1977A.jpg",
+"file": "starbucks-2.webp"
+}
+],
+"subwayx": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Subway restaurant in the United States.",
+"date": "12 June 2025",
+"author": "Harrison Keely",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:A_Subway_restaurant_in_a_strip_mall_in_Franklin%2C_North_Carolina%2C_United_States.jpg",
+"file": "subwayx.webp"
+},
+{
+"w": 960,
+"h": 540,
+"caption": "A Subway shop in Deventer, the Netherlands.",
+"date": "12 August 2022",
+"author": "Donald Trung Quoc Don",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Subway%2C_Deventer_%282022%29_02.jpg",
+"file": "subwayx-2.webp"
+}
+],
+"tacobell": [
+{
+"w": 750,
+"h": 1000,
+"caption": "Glen Bell preparing Mexican food at home.",
+"date": "16 October 1968",
+"author": "Bakersfield Californian",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Glen_and_Martha_Bell_preparing_Mexican_food_at_their_home_%28cropped%29.jpg",
+"file": "tacobell.webp"
+},
+{
+"w": 960,
+"h": 719,
+"caption": "Tacos from Taco Bell.",
+"date": "10 February 2018",
+"author": "Mudwater",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Taco-Bell-menu-items-01.jpg",
+"file": "tacobell-2.webp"
+}
+],
+"cheese": [
+{
+"w": 960,
+"h": 640,
+"caption": "A platter of cheeses from several countries.",
+"date": "2012",
+"author": "Tim Reckmann",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:International_cheese_platters.jpg",
+"file": "cheese.webp"
+},
+{
+"w": 960,
+"h": 675,
+"caption": "Cheeses in a still life by Clara Peeters.",
+"date": "about 1615",
+"author": "Clara Peeters",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Clara_Peeters_-_Still_Life_with_Cheeses%2C_Almonds_and_Pretzels.jpg",
+"file": "cheese-2.webp"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "A tank of milk, set with rennet, being cut up to make Emmental cheese.",
+"date": "2005",
+"author": "Matthias Kabel",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Production_of_cheese_1.jpg",
+"file": "cheese-3.webp"
+}
+],
+"nachos": [
+{
+"w": 665,
+"h": 1000,
+"caption": "A plate of nachos with cheese and olives.",
+"date": "2008",
+"author": "chee.hong from Kuala Lumpur, Malaysia",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Nachos-cheese.jpg",
+"file": "nachos.webp"
+}
+],
+"fritos": [
+{
+"w": 960,
+"h": 745,
+"caption": "Fritos corn chips.",
+"date": "2017",
+"author": "Mx. Granger",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fritos_on_a_white_background.jpg",
+"file": "fritos.webp"
+}
+],
+"cheetos": [
+{
+"w": 960,
+"h": 592,
+"caption": "Cheetos on a plate.",
+"date": "",
+"author": "Scott Ehardt",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:CheetosCrop.jpg",
+"file": "cheetos.webp"
+}
+],
+"lays": [
+{
+"w": 960,
+"h": 720,
+"caption": "Lay's potato crisps, the thicker kettle cooked kind.",
+"date": "2020",
+"author": "Famartin",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2020-07-19_12_19_38_A_sample_of_Lay%27s_Kettle_Cooked_Original_potato_chips_in_the_Dulles_section_of_Sterling%2C_Loudoun_County%2C_Virginia.jpg",
+"file": "lays.webp"
+}
+],
+"doritos": [
+{
+"w": 960,
+"h": 720,
+"caption": "Doritos in the Cool Ranch flavour.",
+"date": "2019",
+"author": "Famartin",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2019-02-07_13_01_15_Cool_Ranch_Doritos_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg",
+"file": "doritos.webp"
+}
+],
+"gelato": [
+{
+"w": 960,
+"h": 960,
+"caption": "Tubs of gelato in a shop counter.",
+"date": "2016",
+"author": "EquipmentAndConcepts",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Delicious_Gelato_on_display.jpg",
+"file": "gelato.webp"
+}
+],
+"icecreammaker": [
+{
+"w": 742,
+"h": 1000,
+"caption": "A tall ice cream machine in a cafe.",
+"date": "2013",
+"author": "ACBahn",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:EismaschineBoku_%28cropped%29.JPG",
+"file": "icecreammaker.webp"
+}
+],
+"icecreamsandwich": [
+{
+"w": 960,
+"h": 611,
+"caption": "A vanilla ice cream sandwich.",
+"date": "1994",
+"author": "Renee Comet (photographer)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:IceCreamSandwich.jpg",
+"file": "icecreamsandwich.webp"
+}
+],
+"cornetto": [
+{
+"w": 960,
+"h": 960,
+"caption": "A Cornetto from Algida, one of the names it is sold under.",
+"date": "2012",
+"author": "Remy Sharp from Brighton, United Kingdom",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cornetto_Algida_Ice_Cream.jpg",
+"file": "cornetto.webp"
+}
+],
+"magnumice": [
+{
+"w": 960,
+"h": 421,
+"caption": "A Magnum with the wrapper off.",
+"date": "2007",
+"author": "User:Qz10",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Magnum_ice_cream.jpg",
+"file": "magnumice.webp"
+}
+],
+"viennetta": [
+{
+"w": 960,
+"h": 638,
+"caption": "A slice of Viennetta.",
+"date": "2012",
+"author": "cyclonebill from Copenhagen, Denmark",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Viennetta_%287123617743%29.jpg",
+"file": "viennetta.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The rippled layers of a Viennetta, close up.",
+"date": "2010",
+"author": "Juan Mejuto",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tarta_helada_Viennetta.jpg",
+"file": "viennetta-2.webp"
+}
+],
+"muesli": [
+{
+"w": 960,
+"h": 920,
+"caption": "Muesli with banana.",
+"date": "2006",
+"author": "VirtualSteve",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Muesli.jpg",
+"file": "muesli.webp"
+}
+],
+"poptarts": [
+{
+"w": 960,
+"h": 706,
+"caption": "Two strawberry Pop-Tarts with icing.",
+"date": "2005",
+"author": "Scott Ehardt",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Pop-Tarts_Frosted_Strawberry.jpg",
+"file": "poptarts.webp"
+},
+{
+"w": 960,
+"h": 459,
+"caption": "A strawberry Pop-Tart, with one broken to show the filling.",
+"date": "2011",
+"author": "Evan-Amos",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Strawberry-Pop-Tarts.jpg",
+"file": "poptarts-2.webp"
+}
+],
+"waffleiron": [
+{
+"w": 933,
+"h": 1000,
+"caption": "A modern electric waffle iron.",
+"date": "2021",
+"author": "Benoît Prieur",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Un_appareil_%C3%A9lectrique_%C3%A0_gaufres_en_France_en_d%C3%A9cembre_2021.jpg",
+"file": "waffleiron.webp"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "An old iron with patterned plates, in the Lorraine Museum in Nancy, France.",
+"date": "2012",
+"author": "Caroline Léna Becker",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Waffle_iron_Mus%C3%A9e_Lorrain_04.JPG",
+"file": "waffleiron-2.webp"
+},
+{
+"w": 960,
+"h": 565,
+"caption": "Waffles being cooked over an open fire, in a painting by Pieter Bruegel the Elder.",
+"date": "1559",
+"author": "Pieter Bruegel the Elder",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_waffle_iron.jpg",
+"file": "waffleiron-3.webp"
+}
+],
+"surimi": [
+{
+"w": 960,
+"h": 720,
+"caption": "Crab sticks, which are made from surimi.",
+"date": "2006",
+"author": "Natto at Japanese Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Kanikama.jpg",
+"file": "surimi.webp"
+},
+{
+"w": 960,
+"h": 846,
+"caption": "A tub of surimi before it is shaped.",
+"date": "2007",
+"author": "Sjschen",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:TubOfSurimi.jpg",
+"file": "surimi-2.webp"
+}
+],
+"californiaroll": [
+{
+"w": 960,
+"h": 640,
+"caption": "A California roll, with the rice on the outside.",
+"date": "2016",
+"author": "Tim Reckmann from Hamm, Deutschland",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:California_Sushi_%2826571101885%29.jpg",
+"file": "californiaroll.webp"
+}
+],
+"bagatelle": [
+{
+"w": 960,
+"h": 603,
+"caption": "A bagatelle game with wooden pins and red balls.",
+"date": "2007",
+"author": "Nikki Tysoe from London, UK",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bagatelle.jpg",
+"file": "bagatelle.webp"
+}
+],
+"crossword": [
+{
+"w": 488,
+"h": 1000,
+"caption": "A copy of the first crossword, by Arthur Wynne.",
+"date": "1913",
+"author": "Arthur Wynne",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:First_crossword.png",
+"file": "crossword.webp"
+},
+{
+"w": 889,
+"h": 1000,
+"caption": "A German style crossword, with the clues inside the grid.",
+"date": "2005",
+"author": "Michael Joachim Lucke",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Schwedenr%C3%A4tsel.jpg",
+"file": "crossword-2.webp"
+}
+],
+"nixietube": [
+{
+"w": 960,
+"h": 558,
+"caption": "A row of Nixie tubes showing numbers.",
+"date": "2007",
+"author": "Haseluenne",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Nixie_clock.jpg",
+"file": "nixietube.webp"
+},
+{
+"w": 550,
+"h": 1000,
+"caption": "One Nixie tube with the 4 lit up.",
+"date": "2006",
+"author": "Georg-Johann Lay with a slight edit by Richard Bartz",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:ZM1210-operating_edit2.jpg",
+"file": "nixietube-2.webp"
+}
+],
+"flipdot": [
+{
+"w": 960,
+"h": 504,
+"caption": "Two dots from a display, one flipped to its light side and one to its dark side.",
+"date": "2005",
+"author": "ratopi",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Bistabile_anzeigeelemente.jpg",
+"file": "flipdot.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A flip-dot sign on the front of a tram in the Czech Republic.",
+"date": "2010",
+"author": "ŠJů",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tatra_KT8D5.N2P%2C_%C4%8Deln%C3%AD_orientace%2C_9_Spojovac%C3%AD.jpg",
+"file": "flipdot-2.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
