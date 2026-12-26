@@ -55846,6 +55846,358 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"maizex": [
+[
+"Wikidata record Q11575",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11575",
+"Wikidata"
+]
+],
+"potatox": [
+[
+"Wikidata record Q10998",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q10998",
+"Wikidata"
+]
+],
+"tomatox": [
+[
+"Wikidata record Q23501",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q23501",
+"Wikidata"
+]
+],
+"wheatx": [
+[
+"Wikidata record Q15645384",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q15645384",
+"Wikidata"
+]
+],
+"barleyx": [
+[
+"Wikidata record Q11577",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11577",
+"Wikidata"
+]
+],
+"hydrogenperoxide": [
+[
+"Wikidata record Q171877",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q171877",
+"Wikidata"
+]
+],
+"acetonex": [
+[
+"Wikidata record Q49546",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q49546",
+"Wikidata"
+]
+],
+"benzenex": [
+[
+"Wikidata record Q2270",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2270",
+"Wikidata"
+]
+],
+"citricacid": [
+[
+"Wikidata record Q159683",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q159683",
+"Wikidata"
+]
+],
+"formaldehydex": [
+[
+"Wikidata record Q161210",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q161210",
+"Wikidata"
+]
+],
+"methanolx": [
+[
+"Wikidata record Q14982",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q14982",
+"Wikidata"
+]
+],
+"hydrochloric": [
+[
+"Wikidata record Q2409",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2409",
+"Wikidata"
+]
+],
+"naturalgasx": [
+[
+"Wikidata record Q40858",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q40858",
+"Wikidata"
+]
+],
+"petroleumx": [
+[
+"Wikidata record Q22656",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q22656",
+"Wikidata"
+]
+],
+"propanex": [
+[
+"Wikidata record Q131189",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q131189",
+"Wikidata"
+]
+],
+"nauticalmile": [
+[
+"Wikidata record Q93318",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q93318",
+"Wikidata"
+]
+],
+"machnum": [
+[
+"Wikidata record Q160669",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q160669",
+"Wikidata"
+]
+],
+"bytex": [
+[
+"Wikidata record Q8799",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q8799",
+"Wikidata"
+]
+],
+"halflifex": [
+[
+"Wikidata record Q47270",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q47270",
+"Wikidata"
+]
+],
+"amplifierx": [
+[
+"Wikidata record Q211554",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q211554",
+"Wikidata"
+]
+],
+"metadatax": [
+[
+"Wikidata record Q180160",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q180160",
+"Wikidata"
+]
+],
+"horsepowerx": [
+[
+"Wikidata record Q160857",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q160857",
+"Wikidata"
+]
+],
+"pixelx": [
+[
+"Wikidata record Q355198",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q355198",
+"Wikidata"
+]
+],
+"bugx": [
+[
+"Wikidata record Q179550",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q179550",
+"Wikidata"
+]
+],
+"christmasq": [
+[
+"Wikidata record Q19809",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q19809",
+"Wikidata"
+]
+],
+"easterq": [
+[
+"Wikidata record Q21196",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q21196",
+"Wikidata"
+]
+],
+"fluorescencex": [
+[
+"Wikidata record Q191807",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q191807",
+"Wikidata"
+]
+],
+"milkx": [
+[
+"Wikidata record Q8495",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q8495",
+"Wikidata"
+]
+],
+"honeyx": [
+[
+"Wikidata record Q10987",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q10987",
+"Wikidata"
+]
+],
+"cinnamonx": [
+[
+"Wikidata record Q28165",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q28165",
+"Wikidata"
+]
+],
+"vanillax": [
+[
+"Wikidata record Q13241",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13241",
+"Wikidata"
+]
+],
+"gingerx": [
+[
+"Wikidata record Q35625",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q35625",
+"Wikidata"
+]
+],
+"garlicx": [
+[
+"Wikidata record Q23400",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q23400",
+"Wikidata"
+]
+],
+"pepperx": [
+[
+"Wikidata record Q43084",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q43084",
+"Wikidata"
+]
+],
+"electronx": [
+[
+"Wikidata record Q2225",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2225",
+"Wikidata"
+]
+],
+"rnb": [
+[
+"Wikidata record Q45981",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q45981",
+"Wikidata"
+]
+],
+"bigbandx": [
+[
+"Wikidata record Q207378",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q207378",
+"Wikidata"
+]
+],
+"recyclingq": [
+[
+"Wikidata record Q132580",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q132580",
+"Wikidata"
+]
+],
+"osmotic": [
+[
+"Wikidata record Q272175",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q272175",
+"Wikidata"
+]
+],
+"potassiumx": [
+[
+"Wikidata record Q703",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q703",
+"Wikidata"
+]
+],
+"antimonyx": [
+[
+"Wikidata record Q1099",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1099",
+"Wikidata"
+]
+],
+"arsenicx": [
+[
+"Wikidata record Q871",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q871",
+"Wikidata"
+]
+],
+"rockmusic": [
+[
+"Wikidata record Q11399",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11399",
+"Wikidata"
+]
+],
+"webapp": [
+[
+"Wikidata record Q189210",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q189210",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
