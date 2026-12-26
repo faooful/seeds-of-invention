@@ -75582,6 +75582,816 @@
    "file": "variablepitch-3.webp"
   }
  ],
+ "shoex": [
+  {
+   "w": 519,
+   "h": 1000,
+   "caption": "The leather shoe found in the Areni-1 cave in Armenia, with a close view of its lace.",
+   "date": "2010",
+   "author": "Pinhasi R, Gasparian B, Areshian G, Zardaryan D, Smith A, et al. (authors of source article)",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Chalcolithic_leather_shoe_from_Areni-1_cave.jpg",
+   "file": "shoex.webp"
+  },
+  {
+   "w": 960,
+   "h": 722,
+   "caption": "A small embroidered Chinese shoe made for a bound foot, in a museum in Montreal.",
+   "date": "2016",
+   "author": "Daderot",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Woman%27s_shoe%2C_China%2C_possibly_Shanxi_or_Ningbo_style%2C_late_19th_to_early_20th_century%2C_satin%2C_silk%2C_cotton%2C_gold_thread%2C_velvet_-_Redpath_Museum_-_McGill_University_-_Montreal%2C_Canada_-_DSC08203.jpg",
+   "file": "shoex-2.webp"
+  }
+ ],
+ "hatx": [
+  {
+   "w": 653,
+   "h": 1000,
+   "caption": "Eight shapes of beaver felt hat, drawn for a book in 1892.",
+   "date": "1892",
+   "author": "Londres, E. Stanford",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Chapeaux_en_peau_de_castor.jpg",
+   "file": "hatx.webp"
+  },
+  {
+   "w": 960,
+   "h": 840,
+   "caption": "Two French dandies, one holding what may be the first top hat ever drawn, by Carle Vernet.",
+   "date": "1790s",
+   "author": "Carle Vernet",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Charles-vernet-top-hat.jpg",
+   "file": "hatx-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 714,
+   "caption": "A hat maker's shop in Paris, drawn by John James Chalon.",
+   "date": "1822",
+   "author": "John James Chalon",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:1822-Millinery-shop-Paris-Chalon.jpg",
+   "file": "hatx-3.webp"
+  }
+ ],
+ "sockx": [
+  {
+   "w": 960,
+   "h": 719,
+   "caption": "A hand-knitted lace sock of handspun wool.",
+   "date": "2007",
+   "author": "Loggie-log",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:HandKnittedWhiteLaceSock.jpg",
+   "file": "sockx.webp"
+  },
+  {
+   "w": 711,
+   "h": 1000,
+   "caption": "A pair of argyle socks.",
+   "date": "20th century",
+   "author": "Pearson Scott Foresman",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Argyle_%28PSF%29.png",
+   "file": "sockx-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Socks from the Han tombs at Mawangdui, Changsha, China.",
+   "date": "2010",
+   "author": "Gary Todd from Xinzheng, China",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mawangdui_Han_Socks_%2810113150686%29.jpg",
+   "file": "sockx-3.webp"
+  }
+ ],
+ "lensop": [
+  {
+   "w": 667,
+   "h": 1000,
+   "caption": "A large burning lens on a stand, in the science museum of the Zwinger, Dresden.",
+   "date": "2013",
+   "author": "Daderot",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Double-lens_burning_apparatus%2C_Ehrenfried_Walther_von_Tschirnhaus%2C_Kieslingswalde_%28today_Slawonice%2C_Poland%29%2C_c._1690_-_Mathematisch-Physikalischer_Salon%2C_Dresden_-_DSC08133.JPG",
+   "file": "lensop.webp"
+  },
+  {
+   "w": 960,
+   "h": 627,
+   "caption": "The first lens of the camera for the Rubin Observatory telescope, polished and coated.",
+   "date": "2018",
+   "author": "LSST",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:LSST_Telescope_-_L1_Lens_of_the_camera.jpg",
+   "file": "lensop-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 623,
+   "caption": "Rays of light brought together by a convex lens.",
+   "date": "2000s",
+   "author": "User Fir0002 on en.wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Large_convex_lens.jpg",
+   "file": "lensop-3.webp"
+  }
+ ],
+ "theatre": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "An actor playing the Monkey King in a Beijing opera.",
+   "date": "2006",
+   "author": "d'n'c from Beijing",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sun_Wukong_at_Beijing_opera_-_Journey_to_the_West.jpg",
+   "file": "theatre.webp"
+  },
+  {
+   "w": 960,
+   "h": 636,
+   "caption": "The ancient theatre at Epidaurus in Greece.",
+   "date": "2014",
+   "author": "Carole Raddato from FRANKFURT, Germany",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:The_great_theater_of_Epidaurus%2C_designed_by_Polykleitos_the_Younger_in_the_4th_century_BC%2C_Sanctuary_of_Asklepeios_at_Epidaurus%2C_Greece_%2814038572644%29.jpg",
+   "file": "theatre-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "The Roman theatre at Benevento, Italy.",
+   "date": "2015",
+   "author": "Ennio Silvestri",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Roman_Theater_terraces_and_stage.jpg",
+   "file": "theatre-3.webp"
+  }
+ ],
+ "handfan": [
+  {
+   "w": 960,
+   "h": 619,
+   "caption": "A folding fan of carved ivory sticks, made in China.",
+   "date": "about 1800",
+   "author": "Los Angeles County Museum of Art",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Brise_Fan_LACMA_M.78.108.10.jpg",
+   "file": "handfan.webp"
+  },
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A copy of a short-handled bamboo fan from a tomb of the Warring States period, China.",
+   "date": "2013",
+   "author": "猫猫的日记本",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Replica_of_a_Short-handled_Bamboo_Fan_Unearthed_in_No.1_Warring_States_Tomb_of_Mashan_Brickfield_in_Jiangling%2C_Hubei_Province_2013-07.JPG",
+   "file": "handfan-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 641,
+   "caption": "A painted folding fan in the Peabody Essex Museum, Salem, Massachusetts.",
+   "date": "2019",
+   "author": "Daderot",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Folding_fan_with_daylilies%2C_rocks%2C_and_a_poem%2C_painted_by_the_Qianlong_emperor_for_Empress_Dowager_Chongqing%2C_China%2C_1762_AD%2C_ink_and_color_on_paper%2C_bamboo_-_Peabody_Essex_Museum_-_DSC07993.jpg",
+   "file": "handfan-3.webp"
+  }
+ ],
+ "quipu": [
+  {
+   "w": 960,
+   "h": 584,
+   "caption": "An Inca quipu in the Larco Museum, Lima.",
+   "date": "2007",
+   "author": "Claus Ableiter nur hochgeladen aus enWiki",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Inca_Quipu.jpg",
+   "file": "quipu.webp"
+  },
+  {
+   "w": 960,
+   "h": 798,
+   "caption": "An Inca quipu of cotton and wool cords.",
+   "date": "1400 to 1532",
+   "author": "Cleveland Museum of Art",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Peru%2C_Inca_Period%2C_15th-16th_Century_-_Inka_Khipu_%28Fiber_Recording_Device%29_-_1940.469_-_Cleveland_Museum_of_Art.tif",
+   "file": "quipu-2.webp"
+  }
+ ],
+ "sweettrack": [
+  {
+   "w": 960,
+   "h": 639,
+   "caption": "Oak boards from the Somerset Levels trackway, dated to 3807 or 3806 BC, on show in a museum.",
+   "date": "2022",
+   "author": "Bob Harvey",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sweet_track.jpg",
+   "file": "sweettrack.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A copy of a short length of the Sweet Track, close to the line of the first one.",
+   "date": "2010",
+   "author": "Geof Sheppard",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sweet_Track_replica.jpg",
+   "file": "sweettrack-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 568,
+   "caption": "A computer picture of how the Sweet Track may have looked.",
+   "date": "2012",
+   "author": "Henry Rothwell",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Reconstruction_of_the_Sweet_Track.jpg",
+   "file": "sweettrack-3.webp"
+  }
+ ],
+ "cameralucida": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A camera lucida made to fit a microscope, for drawing what it shows.",
+   "date": "2018",
+   "author": "RIT RAJARSHI",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Camera_Lucida_or_Drawing_Prism_for_Microscopic_Drawing_3.jpg",
+   "file": "cameralucida.webp"
+  },
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A brass microscope fitted with a camera lucida.",
+   "date": "2018",
+   "author": "Rama",
+   "licence": "CC BY-SA 3.0 fr",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/fr/",
+   "page": "https://commons.wikimedia.org/wiki/File:Microscope_with_camera_lucida-MHS_462-IMG_3907-white.jpg",
+   "file": "cameralucida-2.webp"
+  }
+ ],
+ "linedpaper": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A notebook of lined paper held by rings.",
+   "date": "2016",
+   "author": "Ibu",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Cahier_Atoma_ouvert.jpg",
+   "file": "linedpaper.webp"
+  }
+ ],
+ "rolodex": [
+  {
+   "w": 773,
+   "h": 1000,
+   "caption": "A Rolodex card file used in the 1970s.",
+   "date": "2005",
+   "author": "ArnoldReinhold",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Rolodex.agr.jpg",
+   "file": "rolodex.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A later Rolodex card file, in use on a desk.",
+   "date": "2011",
+   "author": "Poolcode",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Rolodex%E2%84%A2_67236_Rotary_Business_Card_File.jpg",
+   "file": "rolodex-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 627,
+   "caption": "A small Rolodex card file that does not turn.",
+   "date": "2023",
+   "author": "PRR",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Rolodex-Linear.jpg",
+   "file": "rolodex-3.webp"
+  }
+ ],
+ "officechair": [
+  {
+   "w": 718,
+   "h": 1000,
+   "caption": "A turning chair on wheels, drawn in Germany about 1505, long before the office chair.",
+   "date": "about 1505",
+   "author": "Martin Löffelholz von Kolberg",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Kodex_L%C3%B6ffelholz_-_Biblioteka_Jagiello%C5%84ska_Ms_Berol_Germ_Qu_132_-_fol_10r.jpg",
+   "file": "officechair.webp"
+  },
+  {
+   "w": 744,
+   "h": 1000,
+   "caption": "Charles Darwin's chair on wheels, at Down House in Kent.",
+   "date": "date not given",
+   "author": "Wellcome Collection",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Charles_Darwin%27s_chair_Wellcome_M0003080.jpg",
+   "file": "officechair-2.webp"
+  },
+  {
+   "w": 713,
+   "h": 1000,
+   "caption": "An office chair by Frank Lloyd Wright for the Larkin building, 1904 to 1906.",
+   "date": "2009",
+   "author": "sailko",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ngv_design%2C_frank_lloyd_wright%2C_office_chair_larkin%2C_1904-06_02.JPG",
+   "file": "officechair-3.webp"
+  }
+ ],
+ "streetsweeper": [
+  {
+   "w": 960,
+   "h": 404,
+   "caption": "Joseph Whitworth's street sweeping machine, in a German magazine.",
+   "date": "1843",
+   "author": "Johann Jacob Weber (Hrsg.), 1803–1880",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Illustrirte_Zeitung_%281843%29_06_006_1_Whitworth%27s_Stra%C3%9Fenreinigungsmaschine.PNG",
+   "file": "streetsweeper.webp"
+  },
+  {
+   "w": 960,
+   "h": 837,
+   "caption": "John M. Murphy's street sweeper, in his United States patent drawing.",
+   "date": "1913",
+   "author": "John M. Murphy",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:John_M._Murphy_1913_patent_application_for_a_%22Street-sweeping_machine%22_US1239293%2C_page_2.png",
+   "file": "streetsweeper-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 808,
+   "caption": "A street sweeper at work in Cambridge, Massachusetts.",
+   "date": "2005",
+   "author": "JosephBarillari at English Wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Street_sweeping_machine.jpg",
+   "file": "streetsweeper-3.webp"
+  }
+ ],
+ "chlorine": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A US Army specialist checking the chlorine in drinking water.",
+   "date": "2019",
+   "author": "Staff Sgt. Eric Summers",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Young_Wong_Ham_checking_chlorine_level_of_local_water_source_in_La_Paz%2C_Honduras_%285421482%29.jpg",
+   "file": "chlorine.webp"
+  },
+  {
+   "w": 960,
+   "h": 973,
+   "caption": "A hand-set machine for adding chlorine to water, drawn for a book.",
+   "date": "1918",
+   "author": "JOSEPH RACE (Life time: Unknown)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Manual_Control_Chlorinator.jpg",
+   "file": "chlorine-2.webp"
+  }
+ ],
+ "swimsuit": [
+  {
+   "w": 960,
+   "h": 612,
+   "caption": "A woman's bathing suit on an American photo postcard.",
+   "date": "early 1920s",
+   "author": "Unknown author",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:BathingSuit1920s.jpg",
+   "file": "swimsuit.webp"
+  }
+ ],
+ "gondolalift": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Cabins of the lift at the Expo 2000 fair, Hanover, Germany.",
+   "date": "2000",
+   "author": "JuergenG",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Expo2000_seilbahn1.jpg",
+   "file": "gondolalift.webp"
+  },
+  {
+   "w": 960,
+   "h": 645,
+   "caption": "The gondola lift over the River Thames in London.",
+   "date": "2012",
+   "author": "Nick Cooper .",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Emirates_Air_Line_towers_24_May_2012.jpg",
+   "file": "gondolalift-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A station of the city gondola lift in La Paz, Bolivia.",
+   "date": "2018",
+   "author": "PsamatheM",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:14-Telef%C3%A9rico-La-Paz-nX-3.jpg",
+   "file": "gondolalift-3.webp"
+  }
+ ],
+ "barbital": [
+  {
+   "w": 726,
+   "h": 1000,
+   "caption": "A bottle of Veronal, the name barbital was sold under.",
+   "date": "1903 to 1950",
+   "author": "Wellcome Collection",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bottle_for_%27Veronal%27_crystals%2C_Germany%2C_1903-1950_Wellcome_L0057800.jpg",
+   "file": "barbital.webp"
+  },
+  {
+   "w": 960,
+   "h": 538,
+   "caption": "Glass tubes of Veronal tablets from Bayer, probably from about 1940.",
+   "date": "2023",
+   "author": "Lupus in Saxonia",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Veronal_from_Bayer_in_glass_tubes_with_cork_caps_-_10_tablets_probably_produced_around_1940_in_the_Third_Reich.jpg",
+   "file": "barbital-2.webp"
+  }
+ ],
+ "phenobarbital": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A bottle of the sodium salt of phenobarbital.",
+   "date": "2024",
+   "author": "CHCl3 Drinker (MieszkoM)",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Fenobarbital.jpg",
+   "file": "phenobarbital.webp"
+  }
+ ],
+ "diazepam": [
+  {
+   "w": 596,
+   "h": 1000,
+   "caption": "Valium tablets of three strengths.",
+   "date": "date not given",
+   "author": "United States Department of Justice",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Diazepam%28Valium%29_DOJ.jpg",
+   "file": "diazepam.webp"
+  }
+ ],
+ "quickrelease": [
+  {
+   "w": 960,
+   "h": 429,
+   "caption": "A quick release skewer from a bicycle wheel.",
+   "date": "2008",
+   "author": "AndrewDressel at en.wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Quick_release_scewer.JPG",
+   "file": "quickrelease.webp"
+  },
+  {
+   "w": 960,
+   "h": 721,
+   "caption": "The same kind of lever used to hold a bicycle seat post.",
+   "date": "2004",
+   "author": "Ralf Roletschek",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Schnellspanner.jpg",
+   "file": "quickrelease-2.webp"
+  }
+ ],
+ "lvad": [
+  {
+   "w": 355,
+   "h": 1000,
+   "caption": "A pump of 1966 by Michael DeBakey to help the heart's left side.",
+   "date": "2015",
+   "author": "Z22",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:1966_DeBakey_ventricular_assist_device.jpg",
+   "file": "lvad.webp"
+  },
+  {
+   "w": 800,
+   "h": 1000,
+   "caption": "A drawing of a pump joined to the left side of the heart.",
+   "date": "date not given",
+   "author": "Blausen Medical Communications, Inc.",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Blausen_0621_LVAD.png",
+   "file": "lvad-2.webp"
+  }
+ ],
+ "cottonswab": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A cotton swab.",
+   "date": "2005",
+   "author": "Aney",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:White_menbo.jpg",
+   "file": "cottonswab.webp"
+  },
+  {
+   "w": 843,
+   "h": 1000,
+   "caption": "A pack of Q-tips, the best known American brand.",
+   "date": "date not given",
+   "author": "Geographer, edited by HuttyMcphoo",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Q_Tips_plain_BG.jpg",
+   "file": "cottonswab-2.webp"
+  }
+ ],
+ "menstrualcup": [
+  {
+   "w": 960,
+   "h": 838,
+   "caption": "A menstrual cup, left, beside a menstrual disc.",
+   "date": "2022",
+   "author": "Witchox",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B5%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%B4%D0%B8%D1%81%D0%BA_%D0%B8_%D0%BC%D0%B5%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%87%D0%B0%D1%88%D0%B0_%28cropped%29.jpg",
+   "file": "menstrualcup.webp"
+  }
+ ],
+ "glowstick": [
+  {
+   "w": 898,
+   "h": 1000,
+   "caption": "Glow sticks bent into rings.",
+   "date": "2016",
+   "author": "domdomegg",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Various_glowsticks_on_a_black_background_in_rings.JPG",
+   "file": "glowstick.webp"
+  },
+  {
+   "w": 960,
+   "h": 268,
+   "caption": "A glow stick taken apart to show the liquids that light up when mixed.",
+   "date": "date not given",
+   "author": "Deglr6328",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Lightstick_disassembly.jpg",
+   "file": "glowstick-2.webp"
+  }
+ ],
+ "chickenwire": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Chicken wire on a coop.",
+   "date": "2006",
+   "author": "Yvonne Tsang",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Chicken_Wire_close-up.jpg",
+   "file": "chickenwire.webp"
+  },
+  {
+   "w": 960,
+   "h": 540,
+   "caption": "A hen run fenced with wire.",
+   "date": "2016",
+   "author": "GallRC",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:GallinerKikes.jpg",
+   "file": "chickenwire-2.webp"
+  }
+ ],
+ "murphybed": [
+  {
+   "w": 960,
+   "h": 863,
+   "caption": "An American folding bed of maple, older than the Murphy bed.",
+   "date": "1740 to 1790",
+   "author": "Metropolitan Museum of Art",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Folding_Bedstead_MET_33104.jpg",
+   "file": "murphybed.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Workmen putting in a wall bed.",
+   "date": "2021",
+   "author": "Whoisjohngalt",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Workmen_installing_a_wall_bed.jpg",
+   "file": "murphybed-2.webp"
+  }
+ ],
+ "cottonpicker": [
+  {
+   "w": 960,
+   "h": 997,
+   "caption": "A modern Case IH machine that picks cotton and packs it into blocks.",
+   "date": "2008",
+   "author": "Cgoodwin",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Module_Express.JPG",
+   "file": "cottonpicker.webp"
+  }
+ ],
+ "slotcar": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A modern slot car made by Carrera.",
+   "date": "date not given",
+   "author": "Agadez",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Carrera_slotcar_Audi_R8.JPG",
+   "file": "slotcar.webp"
+  },
+  {
+   "w": 960,
+   "h": 513,
+   "caption": "Two of the first Scalextric slot cars, with pressed steel bodies, about 1957.",
+   "date": "2008",
+   "author": "D.Helber",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Scalextric-Tin-Cars-restored.png",
+   "file": "slotcar-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 742,
+   "caption": "The working parts of an Aurora slot car of about 1963.",
+   "date": "2007",
+   "author": "User:D.Helber",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Aurora_tjet_chassis.jpg",
+   "file": "slotcar-3.webp"
+  }
+ ],
+ "oilpastel": [
+  {
+   "w": 711,
+   "h": 1000,
+   "caption": "A box of soft oil pastels by Caran d'Ache.",
+   "date": "2015",
+   "author": "Mk2010",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Caran_d%27Ache%27s_NEOPASTEL_12_colors.jpg",
+   "file": "oilpastel.webp"
+  },
+  {
+   "w": 960,
+   "h": 768,
+   "caption": "Oil pastel thinned and spread with mineral spirits.",
+   "date": "2006",
+   "author": "Graxe",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Blended_Oil_pastel.JPG",
+   "file": "oilpastel-2.webp"
+  }
+ ],
+ "earplug": [
+  {
+   "w": 960,
+   "h": 585,
+   "caption": "Foam, shaped and mouldable earplugs.",
+   "date": "2016",
+   "author": "Your Best Digs",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Types_of_Earplugs.jpg",
+   "file": "earplug.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Musicians' earplugs, which lower all sounds evenly.",
+   "date": "date not given",
+   "author": "w:User:Light current",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Musicians_earplugs.jpg",
+   "file": "earplug-2.webp"
+  }
+ ],
+ "granolabar": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "Granola with yogurt and fruit.",
+   "date": "2015",
+   "author": "Arnold Gatilao from Oakland, CA, USA",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Granola%2C_yogurt%2C_fruit._%2816696981528%29.jpg",
+   "file": "granolabar.webp"
+  },
+  {
+   "w": 960,
+   "h": 863,
+   "caption": "An advertisement for Granola from the Sanitarium Food Company of Battle Creek.",
+   "date": "about 1893",
+   "author": "Unknown author",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Granola_advertisement%2C_1893.png",
+   "file": "granolabar-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 248,
+   "caption": "A chewy granola bar with pieces of chocolate.",
+   "date": "2006",
+   "author": "en:User:Cburnett",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Granola_bar.jpg",
+   "file": "granolabar-3.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,

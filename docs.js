@@ -44800,6 +44800,254 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"shoex": [
+[
+"Wikidata record Q22676",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q22676",
+"Wikidata"
+]
+],
+"hatx": [
+[
+"Wikidata record Q80151",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q80151",
+"Wikidata"
+]
+],
+"sockx": [
+[
+"Wikidata record Q43663",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q43663",
+"Wikidata"
+]
+],
+"lensop": [
+[
+"Wikidata record Q768575",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q768575",
+"Wikidata"
+]
+],
+"theatre": [
+[
+"Wikidata record Q11635",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11635",
+"Wikidata"
+]
+],
+"handfan": [
+[
+"Wikidata record Q193220",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q193220",
+"Wikidata"
+]
+],
+"quipu": [
+[
+"Wikidata record Q185292",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q185292",
+"Wikidata"
+]
+],
+"sweettrack": [
+[
+"Wikidata record Q2736549",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2736549",
+"Wikidata"
+]
+],
+"cameralucida": [
+[
+"Wikidata record Q740662",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q740662",
+"Wikidata"
+]
+],
+"linedpaper": [
+[
+"Wikidata record Q785507",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q785507",
+"Wikidata"
+]
+],
+"rolodex": [
+[
+"Wikidata record Q1476656",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1476656",
+"Wikidata"
+]
+],
+"officechair": [
+[
+"Wikidata record Q1021686",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1021686",
+"Wikidata"
+]
+],
+"streetsweeper": [
+[
+"Wikidata record Q162193",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q162193",
+"Wikidata"
+]
+],
+"chlorine": [
+[
+"Wikidata record Q1075344",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1075344",
+"Wikidata"
+]
+],
+"swimsuit": [
+[
+"Wikidata record Q212989",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q212989",
+"Wikidata"
+]
+],
+"gondolalift": [
+[
+"Wikidata record Q1576693",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1576693",
+"Wikidata"
+]
+],
+"barbital": [
+[
+"Wikidata record Q412409",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q412409",
+"Wikidata"
+]
+],
+"phenobarbital": [
+[
+"Wikidata record Q407241",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q407241",
+"Wikidata"
+]
+],
+"diazepam": [
+[
+"Wikidata record Q210402",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q210402",
+"Wikidata"
+]
+],
+"quickrelease": [
+[
+"Wikidata record Q1460503",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1460503",
+"Wikidata"
+]
+],
+"lvad": [
+[
+"Wikidata record Q2897721",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2897721",
+"Wikidata"
+]
+],
+"cottonswab": [
+[
+"Wikidata record Q12201",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12201",
+"Wikidata"
+]
+],
+"menstrualcup": [
+[
+"Wikidata record Q216997",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q216997",
+"Wikidata"
+]
+],
+"glowstick": [
+[
+"Wikidata record Q691533",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q691533",
+"Wikidata"
+]
+],
+"chickenwire": [
+[
+"Wikidata record Q2797639",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2797639",
+"Wikidata"
+]
+],
+"murphybed": [
+[
+"Wikidata record Q2075823",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2075823",
+"Wikidata"
+]
+],
+"cottonpicker": [
+[
+"Wikidata record Q811644",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q811644",
+"Wikidata"
+]
+],
+"slotcar": [
+[
+"Wikidata record Q788537",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q788537",
+"Wikidata"
+]
+],
+"oilpastel": [
+[
+"Wikidata record Q297081",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q297081",
+"Wikidata"
+]
+],
+"earplug": [
+[
+"Wikidata record Q673782",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q673782",
+"Wikidata"
+]
+],
+"granolabar": [
+[
+"Wikidata record Q119203",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q119203",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
