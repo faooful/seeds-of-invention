@@ -41416,6 +41416,230 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"firepole": [
+[
+"Wikidata record Q380627",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q380627",
+"Wikidata"
+]
+],
+"coffeecupsleeve": [
+[
+"Wikidata record Q5140939",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5140939",
+"Wikidata"
+]
+],
+"pizzasaver": [
+[
+"Wikidata record Q7199988",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7199988",
+"Wikidata"
+]
+],
+"tetrabrik": [
+[
+"Wikidata record Q3822538",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3822538",
+"Wikidata"
+]
+],
+"weldinghelmet": [
+[
+"Wikidata record Q787354",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q787354",
+"Wikidata"
+]
+],
+"depthgauge": [
+[
+"Wikidata record Q1501807",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1501807",
+"Wikidata"
+]
+],
+"divecomputer": [
+[
+"Wikidata record Q1503438",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1503438",
+"Wikidata"
+]
+],
+"spinnaker": [
+[
+"Wikidata record Q1137340",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1137340",
+"Wikidata"
+]
+],
+"foldingkayak": [
+[
+"Wikidata record Q1900244",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1900244",
+"Wikidata"
+]
+],
+"bermudarig": [
+[
+"Wikidata record Q1548312",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1548312",
+"Wikidata"
+]
+],
+"bellbuoy": [
+[
+"Wikidata record Q12008089",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12008089",
+"Wikidata"
+]
+],
+"dustpan": [
+[
+"Wikidata record Q1128099",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1128099",
+"Wikidata"
+]
+],
+"infantformula": [
+[
+"Wikidata record Q2287198",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2287198",
+"Wikidata"
+]
+],
+"monkeywrench": [
+[
+"Wikidata record Q356776",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q356776",
+"Wikidata"
+]
+],
+"thermomix": [
+[
+"Wikidata record Q331001",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q331001",
+"Wikidata"
+]
+],
+"automatedexternalde": [
+[
+"Wikidata record Q787407",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q787407",
+"Wikidata"
+]
+],
+"oilwellq": [
+[
+"Wikidata record Q587682",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q587682",
+"Wikidata"
+]
+],
+"rollerchain": [
+[
+"Wikidata record Q9394185",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q9394185",
+"Wikidata"
+]
+],
+"grater": [
+[
+"Wikidata record Q192848",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q192848",
+"Wikidata"
+]
+],
+"coffeepercolator": [
+[
+"Wikidata record Q2342885",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2342885",
+"Wikidata"
+]
+],
+"samovar": [
+[
+"Wikidata record Q224418",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q224418",
+"Wikidata"
+]
+],
+"coffeevendingmachin": [
+[
+"Wikidata record Q4236463",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4236463",
+"Wikidata"
+]
+],
+"monoblocchair": [
+[
+"Wikidata record Q1944953",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1944953",
+"Wikidata"
+]
+],
+"squeegee": [
+[
+"Wikidata record Q1143580",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1143580",
+"Wikidata"
+]
+],
+"manglemachine": [
+[
+"Wikidata record Q856679",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q856679",
+"Wikidata"
+]
+],
+"rubberband": [
+[
+"Wikidata record Q256817",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q256817",
+"Wikidata"
+]
+],
+"fondue": [
+[
+"Wikidata record Q190531",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q190531",
+"Wikidata"
+]
+],
+"barbecuegrill": [
+[
+"Wikidata record Q853185",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q853185",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

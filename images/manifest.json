@@ -65187,6 +65187,612 @@
    "file": "harpm.webp"
   }
  ],
+ "firepole": [
+  {
+   "w": 956,
+   "h": 1000,
+   "caption": "A fireman slides down the pole at Fulham Fire Station, London.",
+   "date": "1942",
+   "author": "Ministry of Information Photo Division Photographer",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:A_fireman_of_the_National_Fire_Service_slides_down_the_fireman%27s_pole_at_Fulham_Fire_Station_during_a_large-scale_Civil_Defence_training_exercise_in_1942._D7887.jpg",
+   "file": "firepole.webp"
+  },
+  {
+   "w": 960,
+   "h": 970,
+   "caption": "Firefighters in Vancouver jump out of bed for an alarm. The pole is in the middle of the room.",
+   "date": "1910",
+   "author": "William J. Carpenter",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Vancouver_firemen_turning_out_for_a_fire_alarm_%28HS85-10-22257%29.jpg",
+   "file": "firepole-2.webp"
+  }
+ ],
+ "coffeecupsleeve": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A paper cup in its cardboard sleeve.",
+   "date": "2015",
+   "author": "Nirzar",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Coffee-cup-sleeve.jpg",
+   "file": "coffeecupsleeve.webp"
+  }
+ ],
+ "pizzasaver": [
+  {
+   "w": 960,
+   "h": 684,
+   "caption": "A plastic pizza saver.",
+   "date": "2009",
+   "author": "Glane23",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Pizza_saver.JPG",
+   "file": "pizzasaver.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A pizza saver at work in Germany.",
+   "date": "2011",
+   "author": "4028mdk09",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Pizza_Funghi_mit_Pizzahalter.JPG",
+   "file": "pizzasaver-2.webp"
+  }
+ ],
+ "tetrabrik": [
+  {
+   "w": 958,
+   "h": 1000,
+   "caption": "An early advertisement for the Tetra Brik, 1960s.",
+   "date": "",
+   "author": "Tetra Pak",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Tetra_Pak_Tetra_Brik_with_lady_1960s.jpg",
+   "file": "tetrabrik.webp"
+  }
+ ],
+ "weldinghelmet": [
+  {
+   "w": 958,
+   "h": 1000,
+   "caption": "Members of the Women's Royal Naval Service learning to weld.",
+   "date": "1943",
+   "author": "Ministry of Information Photo Division Photographer",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Members_of_the_Women%27s_Royal_Naval_Service_%28WRNS%29_practice_welding_at_a_Government_Training_Centre_as_part_of_their_training_to_become_Ship_Mechanics_in_1943._D17082.jpg",
+   "file": "weldinghelmet.webp"
+  },
+  {
+   "w": 751,
+   "h": 1000,
+   "caption": "A modern helmet whose window darkens by itself.",
+   "date": "2008",
+   "author": "Ergonomidesign",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Speedglas.jpg",
+   "file": "weldinghelmet-2.webp"
+  }
+ ],
+ "depthgauge": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A modern digital depth gauge for divers.",
+   "date": "2005",
+   "author": "Mark.murphy at English Wikipedia",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Depth_gauge.jpg",
+   "file": "depthgauge.webp"
+  }
+ ],
+ "divecomputer": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Three modern dive computers.",
+   "date": "2016",
+   "author": "Peter Southwood",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:3_dive_computers_P3160383.JPG",
+   "file": "divecomputer.webp"
+  },
+  {
+   "w": 960,
+   "h": 643,
+   "caption": "A modern dive computer on a diver's wrist.",
+   "date": "2010",
+   "author": "Thomei08 at German Wikipedia",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Tauchcomputer_Suunto_Vyper_Air.JPG",
+   "file": "divecomputer-2.webp"
+  }
+ ],
+ "spinnaker": [
+  {
+   "w": 866,
+   "h": 1000,
+   "caption": "The yacht Bear of Britain with its spinnaker up, in the Solent.",
+   "date": "2004",
+   "author": "Malcolm Morley",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Bear_of_Britain_spinnaker.jpg",
+   "file": "spinnaker.webp"
+  },
+  {
+   "w": 960,
+   "h": 666,
+   "caption": "A race of small dinghies with their spinnakers up, at Kiel Week in Germany.",
+   "date": "2005",
+   "author": "Soebe",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:420_Class_Dinghies_with_spinnakers.jpg",
+   "file": "spinnaker-2.webp"
+  }
+ ],
+ "foldingkayak": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A Klepper folding kayak in the Netherlands.",
+   "date": "2004",
+   "author": "Caseman at Dutch Wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Klepper_vouwkano.jpg",
+   "file": "foldingkayak.webp"
+  },
+  {
+   "w": 627,
+   "h": 1000,
+   "caption": "The wooden frame of an East German folding kayak, without its skin.",
+   "date": "2006",
+   "author": "Burts",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Faltboot_Geruest.jpg",
+   "file": "foldingkayak-2.webp"
+  }
+ ],
+ "bermudarig": [
+  {
+   "w": 960,
+   "h": 622,
+   "caption": "A Royal Navy sloop with a Bermuda rig, painted by John Lynn.",
+   "date": "1834",
+   "author": "John Lynn",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Royal_Navy_-_Bermuda_Sloop2.jpeg",
+   "file": "bermudarig.webp"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Spirit of Bermuda, a modern copy of a Bermuda sloop.",
+   "date": "2007",
+   "author": "Roger H. Goun from Brentwood, NH, USA",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Spirit_of_Bermuda.jpg",
+   "file": "bermudarig-2.webp"
+  }
+ ],
+ "bellbuoy": [
+  {
+   "w": 960,
+   "h": 775,
+   "caption": "A bell buoy near Kiel, Germany.",
+   "date": "2008",
+   "author": "Christian.Winterstein",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Glockentonne_Laboe_%28cropped%29.png",
+   "file": "bellbuoy.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The bell inside a buoy on Treasure Island, California.",
+   "date": "2008",
+   "author": "BrokenSphere",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bell_buoy%2C_Treasure_Island_2.JPG",
+   "file": "bellbuoy-2.webp"
+  }
+ ],
+ "dustpan": [
+  {
+   "w": 562,
+   "h": 1000,
+   "caption": "A plastic dustpan and a stiff broom in the Philippines.",
+   "date": "2016",
+   "author": "Bagoto",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Broom_and_dustpan.jpg",
+   "file": "dustpan.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A dustpan with its brush.",
+   "date": "2004",
+   "author": "M.Minderhoud",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Stofferenblik.jpg",
+   "file": "dustpan-2.webp"
+  }
+ ],
+ "monkeywrench": [
+  {
+   "w": 960,
+   "h": 390,
+   "caption": "A Coes monkey wrench, with patent dates of 1880 and 1884.",
+   "date": "2024",
+   "author": "Nowa",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Coes_monkey_wrench.jpg",
+   "file": "monkeywrench.webp"
+  },
+  {
+   "w": 559,
+   "h": 1000,
+   "caption": "A monkey wrench, left, and a pipe wrench in a machinist's book.",
+   "date": "1903",
+   "author": "William Rogers",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Monkey_and_Stillson_wrenches.png",
+   "file": "monkeywrench-2.webp"
+  }
+ ],
+ "thermomix": [
+  {
+   "w": 960,
+   "h": 975,
+   "caption": "A later model, the Thermomix 3300.",
+   "date": "2012",
+   "author": "Peter Potrowl",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Vorwerk_-_Thermomix_-_3300_-_1.jpg",
+   "file": "thermomix.webp"
+  },
+  {
+   "w": 800,
+   "h": 1000,
+   "caption": "A later Thermomix.",
+   "date": "2010",
+   "author": "edseloh",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Thermomix.jpg",
+   "file": "thermomix-2.webp"
+  }
+ ],
+ "automatedexternalde": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A modern defibrillator in its box on a wall.",
+   "date": "2025",
+   "author": "Chercher1105",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:AED_machine_medisource.jpg",
+   "file": "automatedexternalde.webp"
+  },
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A defibrillator at a railway station in Japan.",
+   "date": "2006",
+   "author": "ISAKA Yoji ( cory )",
+   "licence": "CC BY 2.1 jp",
+   "licence_url": "https://creativecommons.org/licenses/by/2.1/jp/",
+   "page": "https://commons.wikimedia.org/wiki/File:AED_Oimachi_06z1399sv.jpg",
+   "file": "automatedexternalde-2.webp"
+  }
+ ],
+ "oilwellq": [
+  {
+   "w": 960,
+   "h": 662,
+   "caption": "A postcard of oil wells in Galicia, a region now split between Poland and Ukraine.",
+   "date": "1881",
+   "author": "Silar (uploader)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Galicja1881.jpg",
+   "file": "oilwellq.webp"
+  }
+ ],
+ "rollerchain": [
+  {
+   "w": 960,
+   "h": 624,
+   "caption": "Leonardo da Vinci's sketches of chains.",
+   "date": "",
+   "author": "Namazu-tron",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:The_sketch_%28drawing%29_of_roller_chain%2C_Leonardo_da_Vinci.jpg",
+   "file": "rollerchain.webp"
+  },
+  {
+   "w": 960,
+   "h": 461,
+   "caption": "Modern roller chains in two sizes, for motorcycles and bicycles.",
+   "date": "",
+   "author": "Ralf Roletschek",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Kettenvergleich.jpg",
+   "file": "rollerchain-2.webp"
+  }
+ ],
+ "grater": [
+  {
+   "w": 960,
+   "h": 550,
+   "caption": "Two graters drawn in Bartolomeo Scappi's cookbook.",
+   "date": "1570",
+   "author": "Bartolomeo Scappi",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Bartolomeo_Scappi_Works_Grater.png",
+   "file": "grater.webp"
+  },
+  {
+   "w": 960,
+   "h": 738,
+   "caption": "A modern four-sided grater.",
+   "date": "",
+   "author": "Frank C. Müller",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Kuechenreibe_%28fcm%29.jpg",
+   "file": "grater-2.webp"
+  }
+ ],
+ "coffeepercolator": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A modern electric percolator.",
+   "date": "2008",
+   "author": "Andreaze",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Perkulator.jpg",
+   "file": "coffeepercolator.webp"
+  },
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A percolator with its coffee basket and lid taken out.",
+   "date": "2008",
+   "author": "Andreaze",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Perkulator2.jpg",
+   "file": "coffeepercolator-2.webp"
+  }
+ ],
+ "samovar": [
+  {
+   "w": 744,
+   "h": 1000,
+   "caption": "A Russian samovar from the Fomin factory.",
+   "date": "2010",
+   "author": "Benito bonito",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Fomin_samovar.jpg",
+   "file": "samovar.webp"
+  },
+  {
+   "w": 960,
+   "h": 1000,
+   "caption": "The Merchant's Wife, a painting by Boris Kustodiev, with a samovar behind.",
+   "date": "1918",
+   "author": "Boris Kustodiev",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Kustodiev_Merchants_Wife.jpg",
+   "file": "samovar-2.webp"
+  }
+ ],
+ "coffeevendingmachin": [
+  {
+   "w": 481,
+   "h": 1000,
+   "caption": "A modern coffee vending machine in Romania.",
+   "date": "2016",
+   "author": "Tiia Monto",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Coffee_vending_machine.jpg",
+   "file": "coffeevendingmachin.webp"
+  },
+  {
+   "w": 960,
+   "h": 739,
+   "caption": "Inside a coffee vending machine.",
+   "date": "2011",
+   "author": "Mark Turnauckas from Akron, Ohio, USA",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mechanisms_inside_a_coffee_vending_machine.jpg",
+   "file": "coffeevendingmachin-2.webp"
+  }
+ ],
+ "monoblocchair": [
+  {
+   "w": 777,
+   "h": 1000,
+   "caption": "A plastic garden chair.",
+   "date": "2012",
+   "author": "Seniju",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:White_Monobloc_chair.jpg",
+   "file": "monoblocchair.webp"
+  }
+ ],
+ "squeegee": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A window squeegee with a sponge.",
+   "date": "2005",
+   "author": "Rl",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:2005_squeegee_sponge_chalk.jpg",
+   "file": "squeegee.webp"
+  },
+  {
+   "w": 667,
+   "h": 1000,
+   "caption": "A modern squeegee for floors, in Vietnam.",
+   "date": "2025",
+   "author": "MinhVN123",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Floor_Squeegee.jpg",
+   "file": "squeegee-2.webp"
+  }
+ ],
+ "manglemachine": [
+  {
+   "w": 646,
+   "h": 1000,
+   "caption": "An old mangle with wooden rollers.",
+   "date": "",
+   "author": "Johan Palme",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mangle.jpg",
+   "file": "manglemachine.webp"
+  },
+  {
+   "w": 775,
+   "h": 1000,
+   "caption": "A mangle at Quarry Bank Mill, England.",
+   "date": "2007",
+   "author": "Black Stripe",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mangle_at_the_Apprentice_House%2C_Quarry_Bank_Mill.jpg",
+   "file": "manglemachine-2.webp"
+  }
+ ],
+ "rubberband": [
+  {
+   "w": 960,
+   "h": 868,
+   "caption": "Rubber bands.",
+   "date": "",
+   "author": "FML",
+   "licence": "CC BY-SA 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Rubber_bands.jpg",
+   "file": "rubberband.webp"
+  }
+ ],
+ "fondue": [
+  {
+   "w": 960,
+   "h": 671,
+   "caption": "A cheese fondue in Switzerland, with bread, pickles and fruit.",
+   "date": "2007",
+   "author": "EquatorialSky at English Wikipedia",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Full_cheese_fondue_set_-_in_Switzerland.JPG",
+   "file": "fondue.webp"
+  },
+  {
+   "w": 960,
+   "h": 578,
+   "caption": "The first known recipe, in a cookbook by Anna Margaretha Gessner-Kitt of Zurich.",
+   "date": "1699",
+   "author": "Anna Margaretha Gessner-Kitt",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Fonduerezept_1699.png",
+   "file": "fondue-2.webp"
+  }
+ ],
+ "barbecuegrill": [
+  {
+   "w": 667,
+   "h": 1000,
+   "caption": "A copy of the first Weber kettle barbecue of 1951.",
+   "date": "2008",
+   "author": "Jauerback",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Weber_1951_Kettle_Replica.jpg",
+   "file": "barbecuegrill.webp"
+  },
+  {
+   "w": 960,
+   "h": 970,
+   "caption": "An early portable gas grill by the LazyMan company.",
+   "date": "1954",
+   "author": "Ilovetogrill",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:LazyMan_inventor_gas_grill%2C_Model_AP_Summer_1954.jpg",
+   "file": "barbecuegrill-2.webp"
+  }
+ ],
+ "infantformula": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Modern powdered baby formula.",
+   "date": "2012",
+   "author": "국립국어원",
+   "licence": "CC BY-SA 2.0 kr",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/kr/",
+   "page": "https://commons.wikimedia.org/wiki/File:Infant_formula.jpg",
+   "file": "infantformula.webp"
+  },
+  {
+   "w": 753,
+   "h": 1000,
+   "caption": "Cans of modern formula made by Nestlé.",
+   "date": "2025",
+   "author": "ArgieHampiq",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:FormulaNidina.jpg",
+   "file": "infantformula-2.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,
