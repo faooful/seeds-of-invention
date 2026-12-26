@@ -64012,6 +64012,350 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"paraquat": [
+[
+"Wikidata record Q409669",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q409669",
+"Wikidata"
+]
+],
+"atrazine": [
+[
+"Wikidata record Q408652",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q408652",
+"Wikidata"
+]
+],
+"permethrin": [
+[
+"Wikidata record Q411635",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q411635",
+"Wikidata"
+]
+],
+"titaniumwhite": [
+[
+"Wikidata record Q193521",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q193521",
+"Wikidata"
+]
+],
+"cobaltblue": [
+[
+"Wikidata record Q425278",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q425278",
+"Wikidata"
+]
+],
+"yinmn": [
+[
+"Wikidata record Q25112525",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q25112525",
+"Wikidata"
+]
+],
+"vantablack": [
+[
+"Wikidata record Q17394326",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q17394326",
+"Wikidata"
+]
+],
+"congored": [
+[
+"Wikidata record Q114391",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q114391",
+"Wikidata"
+]
+],
+"gentianviolet": [
+[
+"Wikidata record Q420705",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q420705",
+"Wikidata"
+]
+],
+"cordite": [
+[
+"Wikidata record Q905964",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q905964",
+"Wikidata"
+]
+],
+"freon": [
+[
+"Wikidata record Q423021",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q423021",
+"Wikidata"
+]
+],
+"bunas": [
+[
+"Wikidata record Q146429",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q146429",
+"Wikidata"
+]
+],
+"nitrilerubber": [
+[
+"Wikidata record Q145246",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q145246",
+"Wikidata"
+]
+],
+"pom": [
+[
+"Wikidata record Q146139",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q146139",
+"Wikidata"
+]
+],
+"teargascs": [
+[
+"Wikidata record Q209357",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q209357",
+"Wikidata"
+]
+],
+"retort": [
+[
+"Wikidata record Q4393706",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4393706",
+"Wikidata"
+]
+],
+"transferprint": [
+[
+"Wikidata record Q954883",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q954883",
+"Wikidata"
+]
+],
+"calendering": [
+[
+"Wikidata record Q1365679",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1365679",
+"Wikidata"
+]
+],
+"spraydrying": [
+[
+"Wikidata record Q1066303",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1066303",
+"Wikidata"
+]
+],
+"slushcasting": [
+[
+"Wikidata record Q1778928",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1778928",
+"Wikidata"
+]
+],
+"electrospin": [
+[
+"Wikidata record Q1533542",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1533542",
+"Wikidata"
+]
+],
+"cromolyn": [
+[
+"Wikidata record Q416427",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q416427",
+"Wikidata"
+]
+],
+"loratadine": [
+[
+"Wikidata record Q424049",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q424049",
+"Wikidata"
+]
+],
+"buprenorphine": [
+[
+"Wikidata record Q407721",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q407721",
+"Wikidata"
+]
+],
+"hibvaccine": [
+[
+"Wikidata record Q368134",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q368134",
+"Wikidata"
+]
+],
+"lyocell": [
+[
+"Wikidata record Q899347",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q899347",
+"Wikidata"
+]
+],
+"disulfiram": [
+[
+"Wikidata record Q409665",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q409665",
+"Wikidata"
+]
+],
+"foodirradiation": [
+[
+"Wikidata record Q1330911",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1330911",
+"Wikidata"
+]
+],
+"asepticproc": [
+[
+"Wikidata record Q4071230",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4071230",
+"Wikidata"
+]
+],
+"galalith": [
+[
+"Wikidata record Q899368",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q899368",
+"Wikidata"
+]
+],
+"urea": [
+[
+"Wikidata record Q146537",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q146537",
+"Wikidata"
+]
+],
+"glassceramic": [
+[
+"Wikidata record Q13078381",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13078381",
+"Wikidata"
+]
+],
+"zerodur": [
+[
+"Wikidata record Q191967",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q191967",
+"Wikidata"
+]
+],
+"ulexglass": [
+[
+"Wikidata record Q7880497",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7880497",
+"Wikidata"
+]
+],
+"monel": [
+[
+"Wikidata record Q900175",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q900175",
+"Wikidata"
+]
+],
+"clausprocess": [
+[
+"Wikidata record Q905970",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q905970",
+"Wikidata"
+]
+],
+"deinking": [
+[
+"Wikidata record Q909938",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q909938",
+"Wikidata"
+]
+],
+"collotype": [
+[
+"Wikidata record Q1572315",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1572315",
+"Wikidata"
+]
+],
+"hydrogenationf": [
+[
+"Wikidata record Q214166",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q214166",
+"Wikidata"
+]
+],
+"interester": [
+[
+"Wikidata record Q5381537",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5381537",
+"Wikidata"
+]
+],
+"hpp": [
+[
+"Wikidata record Q1072850",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1072850",
+"Wikidata"
+]
+],
+"meltblown": [
+[
+"Wikidata record Q25325422",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q25325422",
+"Wikidata"
+]
+],
+"hydrothermal": [
+[
+"Wikidata record Q10861356",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q10861356",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

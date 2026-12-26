@@ -105943,6 +105943,409 @@
    "file": "floatzone.webp"
   }
  ],
+ "paraquat": [
+  {
+   "w": 960,
+   "h": 479,
+   "caption": "The paraquat molecule as a ball model.",
+   "date": "",
+   "author": "Benjah-bmm27",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Paraquat-3D-balls.png",
+   "file": "paraquat.webp"
+  }
+ ],
+ "permethrin": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A powder with half a percent of permethrin, sold to kill insects.",
+   "date": "2024",
+   "author": "Necatorina",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Permethrin_0.5%25.png",
+   "file": "permethrin.webp"
+  }
+ ],
+ "titaniumwhite": [
+  {
+   "w": 960,
+   "h": 701,
+   "caption": "Titanium dioxide, the powder behind titanium white paint.",
+   "date": "2005",
+   "author": "The original uploader was Walkerma at English Wikipedia .",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Titanium%28IV%29_oxide.jpg",
+   "file": "titaniumwhite.webp"
+  }
+ ],
+ "cobaltblue": [
+  {
+   "w": 960,
+   "h": 820,
+   "caption": "Cobalt blue pigment.",
+   "date": "2010",
+   "author": "FK1954",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Cobalt_Blue.JPG",
+   "file": "cobaltblue.webp"
+  }
+ ],
+ "yinmn": [
+  {
+   "w": 960,
+   "h": 802,
+   "caption": "YInMn Blue powder, photographed by its maker Mas Subramanian.",
+   "date": "2016",
+   "author": "Mas Subramanian",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:YInMn_Blue_-_cropped.jpg",
+   "file": "yinmn.webp"
+  }
+ ],
+ "vantablack": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Vantablack grown on tin foil: the crumpled foil looks like a flat black hole.",
+   "date": "2014",
+   "author": "Surrey NanoSystems",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Vantablack_02.JPG",
+   "file": "vantablack.webp"
+  }
+ ],
+ "congored": [
+  {
+   "w": 667,
+   "h": 1000,
+   "caption": "Congo red as a powder and dissolved in water.",
+   "date": "2022",
+   "author": "Ратислав",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BD%D0%B3%D0%BE_%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D1%8B%D0%B9.jpg",
+   "file": "congored.webp"
+  }
+ ],
+ "gentianviolet": [
+  {
+   "w": 960,
+   "h": 915,
+   "caption": "Crystal violet needles, grown from water.",
+   "date": "2018",
+   "author": "Onger137",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Kristallviolett_in_Nadelform.jpg",
+   "file": "gentianviolet.webp"
+  }
+ ],
+ "cordite": [
+  {
+   "w": 960,
+   "h": 231,
+   "caption": "A strip of cordite from the Second World War.",
+   "date": "2009",
+   "author": "Matthewoutram",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Cordite.jpg",
+   "file": "cordite.webp"
+  }
+ ],
+ "freon": [
+  {
+   "w": 621,
+   "h": 1000,
+   "caption": "A can of liquefied Freon-12.",
+   "date": "2026",
+   "author": "范皓程",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Freon-12.jpg",
+   "file": "freon.webp"
+  }
+ ],
+ "pom": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A fountain pen with a body and cap made of polyoxymethylene.",
+   "date": "2022",
+   "author": "AugusteBlanqui",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:A_polyoxmethylene_fountain_pen.jpg",
+   "file": "pom.webp"
+  }
+ ],
+ "teargascs": [
+  {
+   "w": 960,
+   "h": 512,
+   "caption": "A tear gas exercise, photographed by the US Navy.",
+   "date": "2010",
+   "author": "U.S. Navy photo by Mass Communication Specialist 2nd Class Bryan Niegel",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:US_Navy_101116-N-1786N-037_Construction_Mechanic_1st_Class_Aaron_Doolittle%2C_assigned_to_Amphibious_Construction_Battalion_%28ACB%29_1%2C_drops_a_chlorobe.jpg",
+   "file": "teargascs.webp"
+  }
+ ],
+ "transferprint": [
+  {
+   "w": 960,
+   "h": 915,
+   "caption": "A plate by Enoch Wood with two transfer prints, one pink and one green.",
+   "date": "2011",
+   "author": "Daderot",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:DAR_pot_-_IMG_8643_%28cropped%29.JPG",
+   "file": "transferprint.webp"
+  }
+ ],
+ "calendering": [
+  {
+   "w": 665,
+   "h": 1000,
+   "caption": "An old calender for smoothing board, in the Verla mill in Finland.",
+   "date": "2007",
+   "author": "Alexei Kouprianov",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Calender.jpg",
+   "file": "calendering.webp"
+  }
+ ],
+ "spraydrying": [
+  {
+   "w": 960,
+   "h": 874,
+   "caption": "Nozzles that spray the liquid inside a spray dryer.",
+   "date": "2006",
+   "author": "Grantcrawley",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:SDXFamily1.JPG",
+   "file": "spraydrying.webp"
+  }
+ ],
+ "slushcasting": [
+  {
+   "w": 283,
+   "h": 1000,
+   "caption": "Casting a tin soldier in a mould, step by step.",
+   "date": "2007",
+   "author": "Janke",
+   "licence": "CC BY-SA 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Castingtinsoldiers.jpg",
+   "file": "slushcasting.webp"
+  }
+ ],
+ "electrospin": [
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "A small electrospinning machine for laboratories.",
+   "date": "2008",
+   "author": "Robert Lamberts",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:ElectroSpinz_Doris.jpg",
+   "file": "electrospin.webp"
+  }
+ ],
+ "loratadine": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A loratadine tablet.",
+   "date": "",
+   "author": "Militaryace",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Loratadine10mg.png",
+   "file": "loratadine.webp"
+  }
+ ],
+ "buprenorphine": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Buprenorphine skin patches for pain.",
+   "date": "2014",
+   "author": "9ballguy",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Butrans10mcg.jpeg",
+   "file": "buprenorphine.webp"
+  }
+ ],
+ "hibvaccine": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A Hib vaccine, ready to mix and inject.",
+   "date": "2016",
+   "author": "melvil",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Act-HIb.jpg",
+   "file": "hibvaccine.webp"
+  }
+ ],
+ "lyocell": [
+  {
+   "w": 747,
+   "h": 1000,
+   "caption": "Cloth with lyocell fibres on a mattress cover.",
+   "date": "2011",
+   "author": "Dobrozhinetsky",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Lyocell_Vital_fabric.jpg",
+   "file": "lyocell.webp"
+  }
+ ],
+ "disulfiram": [
+  {
+   "w": 960,
+   "h": 635,
+   "caption": "The disulfiram molecule as a ball model.",
+   "date": "2020",
+   "author": "Ben Mills",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Disulfiram-from-xtal-Mercury-3D-bs.png",
+   "file": "disulfiram.webp"
+  }
+ ],
+ "foodirradiation": [
+  {
+   "w": 790,
+   "h": 1000,
+   "caption": "A food irradiator built into a trailer, being loaded and tested.",
+   "date": "",
+   "author": "ENERGY.GOV",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:HD.6B.452_%2811984638133%29.jpg",
+   "file": "foodirradiation.webp"
+  }
+ ],
+ "galalith": [
+  {
+   "w": 960,
+   "h": 806,
+   "caption": "Galalith buttons from the Australian air force, made before 1953.",
+   "date": "2010",
+   "author": "Tyranny Sue",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:White_casein_Australian_Royal_Airforce_pre-1953_buttons.jpg",
+   "file": "galalith.webp"
+  }
+ ],
+ "urea": [
+  {
+   "w": 960,
+   "h": 600,
+   "caption": "Objects made of urea-formaldehyde, showing the colours it can have.",
+   "date": "2011",
+   "author": "Geni",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:A_selection_of_urea_formaldehyde_objects_at_the_science_museum.JPG",
+   "file": "urea.webp"
+  }
+ ],
+ "glassceramic": [
+  {
+   "w": 960,
+   "h": 480,
+   "caption": "Corningware dishes made of glass-ceramic.",
+   "date": "2005",
+   "author": "User:Splarka",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Corningware_casserole_dishes.jpg",
+   "file": "glassceramic.webp"
+  }
+ ],
+ "zerodur": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The still glowing Zerodur blank for a mirror of the Extremely Large Telescope.",
+   "date": "2017",
+   "author": "SCHOTT/ESO",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:ELT_secondary_mirror_blank_successfully_cast.jpg",
+   "file": "zerodur.webp"
+  }
+ ],
+ "ulexglass": [
+  {
+   "w": 960,
+   "h": 768,
+   "caption": "Polishing the main mirror of the Hubble Space Telescope.",
+   "date": "1979",
+   "author": "NASA Marshall Space Flight Center",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Hubble_mirror_polishing.jpg",
+   "file": "ulexglass.webp"
+  }
+ ],
+ "monel": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A Monel gate inside the Guardian Building in Detroit.",
+   "date": "2018",
+   "author": "Mazin07",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Guardian_Building_Art_Deco_Gate%2C_Detroit.jpg",
+   "file": "monel.webp"
+  }
+ ],
+ "collotype": [
+  {
+   "w": 960,
+   "h": 662,
+   "caption": "A collotype of a baseball painting by Henry Sandham.",
+   "date": "1894",
+   "author": "Sandham, Henry, 1842-1910",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Baltimore_Orioles_and_New_York_Giants%2C_Temple_Cup_Series_-_DPLA_-_370417303719ed746ed249e88fa594d6.jpg",
+   "file": "collotype.webp"
+  }
+ ],
+ "meltblown": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The cloth of a medical face mask under a microscope.",
+   "date": "2020",
+   "author": "Alexander Klepnev",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BD%D0%B5%D1%88%D0%BD%D0%B8%D0%B9_%D1%81%D0%BB%D0%BE%D0%B9_%D0%BC%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B9_%D0%BC%D0%B0%D1%81%D0%BA%D0%B8_%28%D0%BF%D0%BE%D0%BB%D1%8F%D1%80%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%29.jpg",
+   "file": "meltblown.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,
