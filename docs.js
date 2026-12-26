@@ -45048,6 +45048,366 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"needlex": [
+[
+"Wikidata record Q142690",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q142690",
+"Wikidata"
+]
+],
+"tanning": [
+[
+"Wikidata record Q211578",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q211578",
+"Wikidata"
+]
+],
+"drumx": [
+[
+"Wikidata record Q11404",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11404",
+"Wikidata"
+]
+],
+"cymbal": [
+[
+"Wikidata record Q190172",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q190172",
+"Wikidata"
+]
+],
+"ring": [
+[
+"Wikidata record Q46847",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q46847",
+"Wikidata"
+]
+],
+"earring": [
+[
+"Wikidata record Q168456",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q168456",
+"Wikidata"
+]
+],
+"doll": [
+[
+"Wikidata record Q168658",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q168658",
+"Wikidata"
+]
+],
+"paddle": [
+[
+"Wikidata record Q599797",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q599797",
+"Wikidata"
+]
+],
+"mummy": [
+[
+"Wikidata record Q43616",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q43616",
+"Wikidata"
+]
+],
+"croprotation": [
+[
+"Wikidata record Q191258",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q191258",
+"Wikidata"
+]
+],
+"norag": [
+[
+"Wikidata record Q510812",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q510812",
+"Wikidata"
+]
+],
+"calendar": [
+[
+"Wikidata record Q12132",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12132",
+"Wikidata"
+]
+],
+"wagon": [
+[
+"Wikidata record Q859281",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q859281",
+"Wikidata"
+]
+],
+"bridgex": [
+[
+"Wikidata record Q12280",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12280",
+"Wikidata"
+]
+],
+"cistern": [
+[
+"Wikidata record Q838858",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q838858",
+"Wikidata"
+]
+],
+"eyeliner": [
+[
+"Wikidata record Q8243409",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q8243409",
+"Wikidata"
+]
+],
+"piggybank": [
+[
+"Wikidata record Q221994",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q221994",
+"Wikidata"
+]
+],
+"quill": [
+[
+"Wikidata record Q4063215",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4063215",
+"Wikidata"
+]
+],
+"cello": [
+[
+"Wikidata record Q8371",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q8371",
+"Wikidata"
+]
+],
+"viola": [
+[
+"Wikidata record Q80284",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q80284",
+"Wikidata"
+]
+],
+"doublebass": [
+[
+"Wikidata record Q80019",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q80019",
+"Wikidata"
+]
+],
+"lightship": [
+[
+"Wikidata record Q831515",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q831515",
+"Wikidata"
+]
+],
+"magazine": [
+[
+"Wikidata record Q41298",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q41298",
+"Wikidata"
+]
+],
+"paperboard": [
+[
+"Wikidata record Q14934005",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q14934005",
+"Wikidata"
+]
+],
+"blottingpaper": [
+[
+"Wikidata record Q19805",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q19805",
+"Wikidata"
+]
+],
+"gamelan": [
+[
+"Wikidata record Q194492",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q194492",
+"Wikidata"
+]
+],
+"huffman": [
+[
+"Wikidata record Q2647",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2647",
+"Wikidata"
+]
+],
+"lzw": [
+[
+"Wikidata record Q2681",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2681",
+"Wikidata"
+]
+],
+"dct": [
+[
+"Wikidata record Q2877",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2877",
+"Wikidata"
+]
+],
+"hospitalx": [
+[
+"Wikidata record Q16917",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q16917",
+"Wikidata"
+]
+],
+"knittingx": [
+[
+"Wikidata record Q193188",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q193188",
+"Wikidata"
+]
+],
+"milestone": [
+[
+"Wikidata record Q10145",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q10145",
+"Wikidata"
+]
+],
+"figurehead": [
+[
+"Wikidata record Q729329",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q729329",
+"Wikidata"
+]
+],
+"signet": [
+[
+"Wikidata record Q162919",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q162919",
+"Wikidata"
+]
+],
+"bookmark": [
+[
+"Wikidata record Q1065044",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1065044",
+"Wikidata"
+]
+],
+"basket": [
+[
+"Wikidata record Q373017",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q373017",
+"Wikidata"
+]
+],
+"waxtablet": [
+[
+"Wikidata record Q1428312",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1428312",
+"Wikidata"
+]
+],
+"pigment": [
+[
+"Wikidata record Q161179",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q161179",
+"Wikidata"
+]
+],
+"windshield": [
+[
+"Wikidata record Q13693",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13693",
+"Wikidata"
+]
+],
+"guitarx": [
+[
+"Wikidata record Q6607",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6607",
+"Wikidata"
+]
+],
+"biplane": [
+[
+"Wikidata record Q223818",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q223818",
+"Wikidata"
+]
+],
+"hourhand": [
+[
+"Wikidata record Q199301",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q199301",
+"Wikidata"
+]
+],
+"sealingwax": [
+[
+"Wikidata record Q1505624",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1505624",
+"Wikidata"
+]
+],
+"stylus": [
+[
+"Wikidata record Q2647209",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2647209",
+"Wikidata"
+]
+],
+"cockpit": [
+[
+"Wikidata record Q194156",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q194156",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
