@@ -116175,6 +116175,864 @@ window.PHOTOS={
 "file": "contactangle.webp"
 }
 ],
+"equalsign": [
+{
+"w": 960,
+"h": 380,
+"caption": "Robert Recorde's own explanation of the equals sign, printed in 1557.",
+"date": "1557",
+"author": "Robert Recorde",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Recorde_-_The_Whetstone_of_Witte_-_equals.jpg",
+"file": "equalsign.webp"
+}
+],
+"thonet14": [
+{
+"w": 740,
+"h": 1000,
+"caption": "A Thonet No. 14 chair.",
+"date": "1982",
+"author": "Holger.Ellgaard",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Michael_Thonet_14.jpg",
+"file": "thonet14.webp"
+}
+],
+"wassily": [
+{
+"w": 960,
+"h": 638,
+"caption": "Wassily chairs in the Bauhaus building, Dessau.",
+"date": "2008",
+"author": "Kai 'Oswald' Seidler from Berlin, Germany",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bauhaus_building_-_Wassily_Chairs_by_Marcel_Breuer_%281925_26%29_%283925088681%29.jpg",
+"file": "wassily.webp"
+}
+],
+"tiffanyl": [
+{
+"w": 867,
+"h": 1000,
+"caption": "A Wisteria lamp designed by Clara Driscoll for Tiffany Studios.",
+"date": "1905",
+"author": "Clara Driscoll / Tiffany Studios",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Clara_Driscoll%2C_%22Wisteria_table_lamp%22_2021_16v1_%28cropped%29.jpg",
+"file": "tiffanyl.webp"
+}
+],
+"operahat": [
+{
+"w": 960,
+"h": 822,
+"caption": "A folding top hat from about 1920, open and folded flat.",
+"date": "1920",
+"author": "Peng , edited, masked and converted to PNG by Wikipeder 2007-07-21",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Chapeauclaque.png",
+"file": "operahat.webp"
+}
+],
+"pidc": [
+{
+"w": 960,
+"h": 991,
+"caption": "A Siemens Telepneu controller, worked by air pressure.",
+"date": "2005",
+"author": "Snip3r at Dutch Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pneumatische_regelaar.jpg",
+"file": "pidc.webp"
+}
+],
+"hillshoist": [
+{
+"w": 960,
+"h": 728,
+"caption": "A Hills Hoist in a back garden in Balwyn, Melbourne.",
+"date": "2009",
+"author": "Nick carson at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hills_Hoist_Balwyn_Victoria.JPG",
+"file": "hillshoist.webp"
+}
+],
+"windsorchair": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A fan-backed Windsor chair made in Philadelphia in the 1760s.",
+"date": "1765",
+"author": "Daderot",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fan-Backed_Windsor_Chair%2C_1760-1770%2C_Philadelphia%2C_tulip%2C_maple%2C_hickory%2C_oak_-_Art_Institute_of_Chicago_-_DSC09911.JPG",
+"file": "windsorchair.webp"
+}
+],
+"panton": [
+{
+"w": 960,
+"h": 486,
+"caption": "A fibreglass Panton chair, seen from four sides.",
+"date": "2024",
+"author": "Robogate",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Esemplare_in_fibra_di_vetro_anni_60%27.png",
+"file": "panton.webp"
+}
+],
+"rumford": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Rumford fireplace in Falmouth, Maine.",
+"date": "2002",
+"author": "Alcinoe",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:RumfordFireplaceAlc1.jpg",
+"file": "rumford.webp"
+}
+],
+"uggboot": [
+{
+"w": 960,
+"h": 903,
+"caption": "A pair of men's ugg boots.",
+"date": "2006",
+"author": "SeanMack",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:UggBoots_SMC.JPG",
+"file": "uggboot.webp"
+}
+],
+"sashiko": [
+{
+"w": 960,
+"h": 640,
+"caption": "Sashiko squares sewn by volunteers in 2012, in the Textile Museum of Canada.",
+"date": "2013",
+"author": "Daderot",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sashiko_by_volunteers%2C_2012_-_Textile_Museum_of_Canada_-_DSC00807.JPG",
+"file": "sashiko.webp"
+}
+],
+"archdam": [
+{
+"w": 960,
+"h": 446,
+"caption": "A modern arch dam, the 185-metre Katse Dam in Lesotho.",
+"date": "2015",
+"author": "SkyPixels",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Katse_Dam.jpg",
+"file": "archdam.webp"
+}
+],
+"franklinstove": [
+{
+"w": 695,
+"h": 1000,
+"caption": "A French cutaway drawing of a stove whose smoke is led downwards, the idea behind Franklin's design.",
+"date": "1870",
+"author": "Louis Figuier",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:T4-_d259_-_Fig._154_%E2%80%94_Chemin%C3%A9e_%C3%A0_combustion_renvers%C3%A9e.png",
+"file": "franklinstove.webp"
+}
+],
+"cordura": [
+{
+"w": 960,
+"h": 720,
+"caption": "Blue Cordura fabric, close up.",
+"date": "2010",
+"author": "Apapadop",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Blue_cordura_garment.jpg",
+"file": "cordura.webp"
+}
+],
+"eggchair": [
+{
+"w": 721,
+"h": 1000,
+"caption": "A red Egg chair.",
+"date": "2006",
+"author": "Scott Anderson from Jakarta, Indonesia",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:The_Egg_Chair.jpg",
+"file": "eggchair.webp"
+}
+],
+"stringcheese": [
+{
+"w": 599,
+"h": 1000,
+"caption": "String cheese from the United States, made from mozzarella.",
+"date": "2012",
+"author": "Chris Hsia from United States",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:String_Cheese_%287973943306%29_%28cropped%29.jpg",
+"file": "stringcheese.webp"
+}
+],
+"lcms": [
+{
+"w": 960,
+"h": 640,
+"caption": "A modern LC–MS machine: mass spectrometer on the left, liquid chromatograph on the right.",
+"date": "2013",
+"author": "Kermit Murray",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bruker_Amazon_Speed_ETD.jpg",
+"file": "lcms.webp"
+}
+],
+"roofprism": [
+{
+"w": 960,
+"h": 647,
+"caption": "How light crosses a roof prism, with the coating shown as a dashed red line.",
+"date": "2014",
+"author": "Merlitz ( Diskussion )",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:P-belag.png",
+"file": "roofprism.webp"
+}
+],
+"postalsort": [
+{
+"w": 960,
+"h": 682,
+"caption": "Sorting letters by hand at a post office in Finland, the job these machines took over.",
+"date": "1972",
+"author": "Hannu Lindroos / Helsingin Sanomat",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Posti-Finland-assorting-1972.jpg",
+"file": "postalsort.webp"
+}
+],
+"crunchie": [
+{
+"w": 960,
+"h": 288,
+"caption": "A Crunchie bar split in half, showing the honeycomb.",
+"date": "2010",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Cadbury-Crunchie-Split.jpg",
+"file": "crunchie.webp"
+}
+],
+"navychair": [
+{
+"w": 588,
+"h": 1000,
+"caption": "An Emeco 1006, the Navy chair.",
+"date": "2015",
+"author": "Emeco",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Emeco_1006_navy_chair.png",
+"file": "navychair.webp"
+}
+],
+"lafrance": [
+{
+"w": 703,
+"h": 1000,
+"caption": "La France in its hangar.",
+"date": "1885",
+"author": "user:World Imaging",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:LaFranceAirship.jpg",
+"file": "lafrance.webp"
+}
+],
+"lvl": [
+{
+"w": 829,
+"h": 1000,
+"caption": "A piece of laminated veneer lumber, showing the layers.",
+"date": "2009",
+"author": "KLski",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Laminated_Veneer_Lumber.png",
+"file": "lvl.webp"
+}
+],
+"crocs": [
+{
+"w": 896,
+"h": 1000,
+"caption": "A pair of Crocs in American flag colours.",
+"date": "2021",
+"author": "Goodreg3",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:American_flag_crocs.jpg",
+"file": "crocs.webp"
+}
+],
+"ektachrome": [
+{
+"w": 960,
+"h": 960,
+"caption": "A box of High Speed Ektachrome from the 1970s.",
+"date": "2016",
+"author": "Thistle33",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:High_Speed_Ektachrome_1970s_35mm_Film.jpg",
+"file": "ektachrome.webp"
+}
+],
+"dinrail": [
+{
+"w": 960,
+"h": 640,
+"caption": "Electrical parts clipped to a DIN rail.",
+"date": "2008",
+"author": "Ulfbastel",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Din_rail.jpg",
+"file": "dinrail.webp"
+}
+],
+"hammerdrill": [
+{
+"w": 884,
+"h": 1000,
+"caption": "A hammer drill.",
+"date": "2005",
+"author": "Shakespeare at en.wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hammer_drill-1.jpg",
+"file": "hammerdrill.webp"
+}
+],
+"universalasynchron": [
+{
+"w": 960,
+"h": 720,
+"caption": "A small computer linked to a laptop by the three wires of a UART.",
+"date": "2018",
+"author": "Cirosantilli2",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_3_connected_to_Lenovo_ThinkPad_T430_via_DSD_TECH_UART_to_USB_adapter.jpg",
+"file": "universalasynchron.webp"
+}
+],
+"lazysusan": [
+{
+"w": 960,
+"h": 638,
+"caption": "A lazy Susan in a restaurant in China.",
+"date": "1987",
+"author": "GeorgeLouis",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Restaurant_serving_turntable_restaurant_in_China%2C_1987.jpg",
+"file": "lazysusan.webp"
+}
+],
+"sherbet": [
+{
+"w": 960,
+"h": 800,
+"caption": "Jars of sherbet powder in a sweet shop in Lincoln, England.",
+"date": "2009",
+"author": "Andy Dingley",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Jars_of_Kali_or_Sherbet_powder.jpg",
+"file": "sherbet.webp"
+}
+],
+"haytedder": [
+{
+"w": 960,
+"h": 630,
+"caption": "An old hay tedder with forks.",
+"date": "2007",
+"author": "Przykuta",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hay_tedder_p.jpg",
+"file": "haytedder.webp"
+}
+],
+"steenbeck": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Steenbeck in the archive of Denmark's national broadcaster.",
+"date": "2012",
+"author": "DRs Kulturarvsprojekt from Copenhagen, Danmark",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Steenbeck_16mm_flatbed_ST_921_%286498601571%29.jpg",
+"file": "steenbeck.webp"
+}
+],
+"strasbourgclock": [
+{
+"w": 608,
+"h": 1000,
+"caption": "The astronomical clock in Strasbourg cathedral.",
+"date": "2014",
+"author": "Diliff",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Strasbourg_Cathedral_Astronomical_Clock_-_Diliff.jpg",
+"file": "strasbourgclock.webp"
+}
+],
+"dutyfreeshop": [
+{
+"w": 960,
+"h": 637,
+"caption": "A duty-free shop at Zurich airport.",
+"date": "2005",
+"author": "Coolcaesar at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Zurich_Duty_Free_shop.jpg",
+"file": "dutyfreeshop.webp"
+}
+],
+"melodica": [
+{
+"w": 960,
+"h": 710,
+"caption": "One of the early Hohner melodicas, with its case.",
+"date": "2008",
+"author": "Impy4ever",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hohner_alto_melodica.jpg",
+"file": "melodica.webp"
+}
+],
+"donair": [
+{
+"w": 960,
+"h": 720,
+"caption": "A donair from Dartmouth, Nova Scotia.",
+"date": "2018",
+"author": "Paulo O from Halifax, Canada",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Donair_and_Poutine_%2843774635500%29.jpg",
+"file": "donair.webp"
+}
+],
+"haha": [
+{
+"w": 737,
+"h": 1000,
+"caption": "The ha-ha at the Queen's Hamlet, Versailles.",
+"date": "2011",
+"author": "Lomita",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ha-ha.jpg",
+"file": "haha.webp"
+}
+],
+"foveon": [
+{
+"w": 960,
+"h": 445,
+"caption": "How the three layers of a Foveon sensor each catch one colour.",
+"date": "2007",
+"author": "Anoneditor at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Absorption-X3.png",
+"file": "foveon.webp"
+}
+],
+"workmate": [
+{
+"w": 960,
+"h": 967,
+"caption": "An early Workmate from about 1969, in the Science Museum.",
+"date": "2008",
+"author": "Ged Carroll",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Early_Workmate_workbench_at_the_Science_Museum%2C_London_%28cropped%29.jpg",
+"file": "workmate.webp"
+}
+],
+"buckethat": [
+{
+"w": 960,
+"h": 720,
+"caption": "Bucket hats for sale in a shop in California.",
+"date": "2022",
+"author": "Missvain",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:IKEA_hats_-_December_2022_-_Sarah_Stierch.jpg",
+"file": "buckethat.webp"
+}
+],
+"steadicamm": [
+{
+"w": 960,
+"h": 720,
+"caption": "The camera of a Spidercam system.",
+"date": "2018",
+"author": "Testosterossa",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Newton_stabilized_remote_camera_head_on_Spidercam_3D_cable_cam_system.jpg",
+"file": "steadicamm.webp"
+}
+],
+"buchla": [
+{
+"w": 960,
+"h": 730,
+"caption": "A Buchla 100 at New York University.",
+"date": "2006",
+"author": "Buchla 100 series at NYU.jpg : Bennett derivative work: Clusternote",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Buchla_100_series_at_NYU_%28edit1%29.jpg",
+"file": "buchla.webp"
+}
+],
+"incline": [
+{
+"w": 802,
+"h": 1000,
+"caption": "The Monongahela Incline in about 1905.",
+"date": "1905",
+"author": "Detroit Publishing",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Monongahela_Incline_1905.jpg",
+"file": "incline.webp"
+}
+],
+"wedgeshoe": [
+{
+"w": 960,
+"h": 640,
+"caption": "A modern pair of wedge shoes.",
+"date": "2015",
+"author": "Jamie",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Light_Blue_Peeptoe_Wedges_%2821369846775%29.jpg",
+"file": "wedgeshoe.webp"
+}
+],
+"foxtrotx": [
+{
+"w": 768,
+"h": 1000,
+"caption": "Sheet music for a foxtrot, drawn by F. J. A. Forster in 1915.",
+"date": "1915",
+"author": "F. J. A. Forster",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Foxtrot.jpg",
+"file": "foxtrotx.webp"
+}
+],
+"ginrummy": [
+{
+"w": 960,
+"h": 653,
+"caption": "A finished hand of gin rummy, with three sets of matching cards.",
+"date": "2000",
+"author": "Roland Scheicher / Roland Scheicher at German Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Gin_Rummy_%28cropped%29.jpg",
+"file": "ginrummy.webp"
+}
+],
+"hexgame": [
+{
+"w": 960,
+"h": 643,
+"caption": "A Hex board of 11 by 11, with a winning chain for White.",
+"date": "2017",
+"author": "Exhibit made by Massami Takahashi, photo by Rodrigo.Argenton",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:HEX_11x11_%2847%29_flipped.jpg",
+"file": "hexgame.webp"
+}
+],
+"stauntonset": [
+{
+"w": 960,
+"h": 635,
+"caption": "A modern Staunton chess set.",
+"date": "2006",
+"author": "Snowmanradio at English Wikipedia ( Original text: snowmanradio )",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Chess_set_4o06.jpg",
+"file": "stauntonset.webp"
+}
+],
+"billexch": [
+{
+"w": 960,
+"h": 389,
+"caption": "A bill of exchange drawn on the Oriental Bank Corporation, with tax stamps, 1870.",
+"date": "1870",
+"author": "British Government & Oriental Bank Corporation",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:British_Foreign_Bill_stamps_on_1870_Oriental_Bank_Corporation_Bill_of_Exchange.jpg",
+"file": "billexch.webp"
+}
+],
+"lifeinsurance": [
+{
+"w": 960,
+"h": 651,
+"caption": "A certificate from the Yorkshire Fire and Life Insurance Company.",
+"date": "",
+"author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Life_insurance_certificate_issued_by_the_Yorkshire_Fire_%26_Life_Insurance_Company_to_Samuel_Holt%2C_Liverpool%2C_England%2C_1851._On_display_at_the_British_Museum_in_London.jpg",
+"file": "lifeinsurance.webp"
+}
+],
+"pulpmag": [
+{
+"w": 692,
+"h": 1000,
+"caption": "Planet Stories, a science fiction pulp, Fall 1940. Cover by Albert Drake.",
+"date": "1940",
+"author": "Albert Drake / Love Romances Publishing",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Planet_stories_1940fal.jpg",
+"file": "pulpmag.webp"
+}
+],
+"scovillex": [
+{
+"w": 960,
+"h": 720,
+"caption": "Hot peppers in a Houston shop, under a board explaining the Scoville scale.",
+"date": "",
+"author": "WhisperToMe",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:PepperswithscovilleCentralMarketHoustonTX.JPG",
+"file": "scovillex.webp"
+}
+],
+"montessorix": [
+{
+"w": 960,
+"h": 540,
+"caption": "Traditional Montessori teaching materials, shown in Milan.",
+"date": "2017",
+"author": "Nixdorf",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Traditional_Montessori_educational_materials.jpg",
+"file": "montessorix.webp"
+}
+],
+"parkingm": [
+{
+"w": 762,
+"h": 1000,
+"caption": "A parking ticket machine.",
+"date": "2009",
+"author": "H005",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Parkscheinautomat_Skidata.jpg",
+"file": "parkingm.webp"
+}
+],
+"openuni": [
+{
+"w": 960,
+"h": 640,
+"caption": "Walton Hall, on the Open University's campus in Milton Keynes.",
+"date": "2013",
+"author": "Chmee2",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Walton_Hall_at_Open_University_Campus_in_Milton_Keynes%2C_spring_2013_%282%29.JPG",
+"file": "openuni.webp"
+}
+],
+"cooker": [
+{
+"w": 960,
+"h": 720,
+"caption": "An AGA cooker in Ireland.",
+"date": "2014",
+"author": "WestportWiki",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:AGA%2C_Cooker%2C_Ireland_-_August_2014.jpg",
+"file": "cooker.webp"
+}
+],
+"condensermic": [
+{
+"w": 960,
+"h": 497,
+"caption": "An AKG C451 B, a slim modern condenser microphone.",
+"date": "2009",
+"author": "Harumphy at en.wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:AKG_C451B.jpg",
+"file": "condensermic.webp"
+}
+],
+"great_republic": [
+{
+"w": 960,
+"h": 728,
+"caption": "The Great Republic, painted by James E. Buttersworth around 1853.",
+"date": "1853",
+"author": "James E. Buttersworth",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:GreatRepublic_ca1853_byButtersworth_PEM.jpg",
+"file": "great_republic.webp"
+}
+],
+"oceanic": [
+{
+"w": 960,
+"h": 746,
+"caption": "Oceanic as it looked in 1871, painted by William Lionel Wyllie in 1895.",
+"date": "1895",
+"author": "William Lionel Wyllie",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:RMS_Oceanic_1895.jpg",
+"file": "oceanic.webp"
+}
+],
+"gotacanal": [
+{
+"w": 960,
+"h": 634,
+"caption": "The opening of the Göta Canal at Mem in 1832, painted later by Johan Kristian Berger.",
+"date": "1855",
+"author": "Johan Kristian Berger",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:G%C3%B6ta_kanals_%C3%B6ppnande_vid_Mem_1832.jpg",
+"file": "gotacanal.webp"
+}
+],
+"luna17": [
+{
+"w": 960,
+"h": 678,
+"caption": "A Soviet stamp of 1971 shows the Luna 17 lander, with its rover on top.",
+"date": "1971",
+"author": "Post of Soviet Union",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1971_CPA_3986_stamp_%28Luna_17_Module_on_Moon%29.jpg",
+"file": "luna17.webp"
+}
+],
+"hw": [
+{
+"w": 960,
+"h": 640,
+"caption": "An 1894 Hildebrand & Wolfmüller at the Barber museum in Alabama.",
+"date": "2016",
+"author": "DrReload",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1894HildebrandWolfmuller-Barber.jpg",
+"file": "hw.webp"
+}
+],
+"lotus": [
+{
+"w": 960,
+"h": 701,
+"caption": "A Lotus Seven Series 1.",
+"date": "2008",
+"author": "Brian Snelson",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Lotus7Series1.jpg",
+"file": "lotus.webp"
+}
+],
+"cabinetcard": [
+{
+"w": 960,
+"h": 606,
+"caption": "A cabinet card of a group of women, from Warner Gothard's studio in Yorkshire, about 1897.",
+"date": "1897",
+"author": "From the studio of Warner Gothard",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Hyde_Terrace%2C_Leeds%2C_c.1897.jpg",
+"file": "cabinetcard.webp"
+}
+],
+"buildingsoc": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Leeds branch of the Abbey National, a former building society that had become a bank.",
+"date": "2010",
+"author": "Mtaylor848",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Abbey_National_bank_on_Commercial_Street%2C_Leeds.jpg",
+"file": "buildingsoc.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
