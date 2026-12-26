@@ -50702,6 +50702,302 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"diplomacygame": [
+[
+"Wikidata record Q1871",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1871",
+"Wikidata"
+]
+],
+"pokemontcg": [
+[
+"Wikidata record Q1056309",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1056309",
+"Wikidata"
+]
+],
+"gooseq": [
+[
+"Wikidata record Q1548611",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1548611",
+"Wikidata"
+]
+],
+"senet": [
+[
+"Wikidata record Q582169",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q582169",
+"Wikidata"
+]
+],
+"knucklebones": [
+[
+"Wikidata record Q20452",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q20452",
+"Wikidata"
+]
+],
+"gomoku": [
+[
+"Wikidata record Q908381",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q908381",
+"Wikidata"
+]
+],
+"hangmang": [
+[
+"Wikidata record Q460875",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q460875",
+"Wikidata"
+]
+],
+"paperdoll": [
+[
+"Wikidata record Q2301335",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2301335",
+"Wikidata"
+]
+],
+"popup": [
+[
+"Wikidata record Q759769",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q759769",
+"Wikidata"
+]
+],
+"coloringbook": [
+[
+"Wikidata record Q497976",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q497976",
+"Wikidata"
+]
+],
+"stickerq": [
+[
+"Wikidata record Q2872553",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2872553",
+"Wikidata"
+]
+],
+"stampcollect": [
+[
+"Wikidata record Q856075",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q856075",
+"Wikidata"
+]
+],
+"tradingcard": [
+[
+"Wikidata record Q1067203",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1067203",
+"Wikidata"
+]
+],
+"papercraft": [
+[
+"Wikidata record Q929883",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q929883",
+"Wikidata"
+]
+],
+"collage": [
+[
+"Wikidata record Q170593",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q170593",
+"Wikidata"
+]
+],
+"tattooq": [
+[
+"Wikidata record Q43006",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q43006",
+"Wikidata"
+]
+],
+"henna": [
+[
+"Wikidata record Q10521987",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q10521987",
+"Wikidata"
+]
+],
+"barbershop": [
+[
+"Wikidata record Q107198",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q107198",
+"Wikidata"
+]
+],
+"bathhouse": [
+[
+"Wikidata record Q785952",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q785952",
+"Wikidata"
+]
+],
+"easteregg": [
+[
+"Wikidata record Q163886",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q163886",
+"Wikidata"
+]
+],
+"soapbubble": [
+[
+"Wikidata record Q76190",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q76190",
+"Wikidata"
+]
+],
+"paradefloat": [
+[
+"Wikidata record Q2529255",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2529255",
+"Wikidata"
+]
+],
+"teaset": [
+[
+"Wikidata record Q3408351",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3408351",
+"Wikidata"
+]
+],
+"horseracing": [
+[
+"Wikidata record Q187916",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q187916",
+"Wikidata"
+]
+],
+"petanque": [
+[
+"Wikidata record Q189317",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q189317",
+"Wikidata"
+]
+],
+"biathlon": [
+[
+"Wikidata record Q166788",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q166788",
+"Wikidata"
+]
+],
+"paintballq": [
+[
+"Wikidata record Q192832",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q192832",
+"Wikidata"
+]
+],
+"larp": [
+[
+"Wikidata record Q216749",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q216749",
+"Wikidata"
+]
+],
+"captureflag": [
+[
+"Wikidata record Q1035213",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1035213",
+"Wikidata"
+]
+],
+"falseeyelash": [
+[
+"Wikidata record Q2633526",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2633526",
+"Wikidata"
+]
+],
+"facepowder": [
+[
+"Wikidata record Q1160505",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1160505",
+"Wikidata"
+]
+],
+"weddingring": [
+[
+"Wikidata record Q842096",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q842096",
+"Wikidata"
+]
+],
+"weddingcake": [
+[
+"Wikidata record Q558133",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q558133",
+"Wikidata"
+]
+],
+"menuq": [
+[
+"Wikidata record Q658274",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q658274",
+"Wikidata"
+]
+],
+"coasterq": [
+[
+"Wikidata record Q14973",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q14973",
+"Wikidata"
+]
+],
+"ribbonloom": [
+[
+"Wikidata record Q6918773",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6918773",
+"Wikidata"
+]
+],
+"picnic": [
+[
+"Wikidata record Q506294",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q506294",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
