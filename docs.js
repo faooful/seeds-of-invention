@@ -58390,6 +58390,340 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"v12engine": [
+[
+"Wikidata record Q245272",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q245272",
+"Wikidata"
+]
+],
+"indexregister": [
+[
+"Wikidata record Q1661183",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1661183",
+"Wikidata"
+]
+],
+"conceptcar": [
+[
+"Wikidata record Q850270",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q850270",
+"Wikidata"
+]
+],
+"guitaramplifier": [
+[
+"Kay Musical Instrument Company",
+"Where the maker worked. Wikipedia",
+"https://en.wikipedia.org/wiki/Kay_Musical_Instrument_Company",
+"Wikipedia"
+],
+[
+"Wikidata record Q1339359",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1339359",
+"Wikidata"
+]
+],
+"variablefrequency": [
+[
+"Wikidata record Q6451709",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6451709",
+"Wikidata"
+]
+],
+"texteditor": [
+[
+"Wikidata record Q131212",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q131212",
+"Wikidata"
+]
+],
+"singleboardcomput": [
+[
+"Wikidata record Q944780",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q944780",
+"Wikidata"
+]
+],
+"nickelsilver": [
+[
+"Wikidata record Q203874",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q203874",
+"Wikidata"
+]
+],
+"film120": [
+[
+"Wikidata record Q3077349",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3077349",
+"Wikidata"
+]
+],
+"film110": [
+[
+"Wikidata record Q1148317",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1148317",
+"Wikidata"
+]
+],
+"keicar": [
+[
+"Wikidata record Q1059437",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1059437",
+"Wikidata"
+]
+],
+"flatengine": [
+[
+"Wikidata record Q678276",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q678276",
+"Wikidata"
+]
+],
+"transistorcomputer": [
+[
+"Wikidata record Q7834322",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7834322",
+"Wikidata"
+]
+],
+"facialrecognition": [
+[
+"Woody Bledsoe",
+"Who the inventor was. Wikipedia",
+"https://en.wikipedia.org/wiki/Woody_Bledsoe",
+"Wikipedia"
+],
+[
+"Wikidata record Q1192553",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1192553",
+"Wikidata"
+]
+],
+"clipboard": [
+[
+"Wikidata record Q204461",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q204461",
+"Wikidata"
+]
+],
+"cottoncandy": [
+[
+"Wikidata record Q49737",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q49737",
+"Wikidata"
+]
+],
+"bandaid": [
+[
+"Wikidata record Q2737652",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2737652",
+"Wikidata"
+]
+],
+"divingwatch": [
+[
+"Wikidata record Q678894",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q678894",
+"Wikidata"
+]
+],
+"eggslicer": [
+[
+"Wikidata record Q14909",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q14909",
+"Wikidata"
+]
+],
+"gardenhose": [
+[
+"Wikidata record Q2480927",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2480927",
+"Wikidata"
+]
+],
+"glassbottom": [
+[
+"Wikidata record Q2377938",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2377938",
+"Wikidata"
+]
+],
+"indexcard": [
+[
+"Carl Linnaeus",
+"Who the inventor was. Wikipedia",
+"https://en.wikipedia.org/wiki/Carl_Linnaeus",
+"Wikipedia"
+],
+[
+"Wikidata record Q1553001",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1553001",
+"Wikidata"
+]
+],
+"interrupt": [
+[
+"Wikidata record Q220764",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q220764",
+"Wikidata"
+]
+],
+"jigsawtool": [
+[
+"Wikidata record Q1140903",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1140903",
+"Wikidata"
+]
+],
+"joybuzzer": [
+[
+"Wikidata record Q15622974",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q15622974",
+"Wikidata"
+]
+],
+"laminateflooring": [
+[
+"Wikidata record Q2006908",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2006908",
+"Wikidata"
+]
+],
+"evacuationslide": [
+[
+"Inflatable escape chute assembly",
+"James F. Boyle's patent, filed in 1954. US patent 2,765,131",
+"https://patents.google.com/patent/US2765131A/en",
+"Wikipedia"
+],
+[
+"Wikidata record Q1419730",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1419730",
+"Wikidata"
+]
+],
+"mezzotint": [
+[
+"Wikidata record Q731980",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q731980",
+"Wikidata"
+]
+],
+"mosquitocoil": [
+[
+"Wikidata record Q552557",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q552557",
+"Wikidata"
+]
+],
+"nicolprism": [
+[
+"Wikidata record Q1343878",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1343878",
+"Wikidata"
+]
+],
+"papercutter": [
+[
+"Wikidata record Q2205714",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2205714",
+"Wikidata"
+]
+],
+"permwave": [
+[
+"Wikidata record Q869880",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q869880",
+"Wikidata"
+]
+],
+"crookesradiometer": [
+[
+"William Crookes",
+"Who the inventor was. Wikipedia",
+"https://en.wikipedia.org/wiki/William_Crookes",
+"Wikipedia"
+],
+[
+"Wikidata record Q1334758",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1334758",
+"Wikidata"
+]
+],
+"crossbarswitch": [
+[
+"Wikidata record Q1929149",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1929149",
+"Wikidata"
+]
+],
+"parkingsensor": [
+[
+"Wikidata record Q1308486",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1308486",
+"Wikidata"
+]
+],
+"micropipette": [
+[
+"Wikidata record Q163373",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q163373",
+"Wikidata"
+]
+],
+"propfan": [
+[
+"Wikidata record Q2634412",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2634412",
+"Wikidata"
+]
+],
+"puckle": [
+[
+"Wikidata record Q4789703",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4789703",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

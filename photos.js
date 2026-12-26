@@ -98025,6 +98025,422 @@ window.PHOTOS={
 "file": "firecontrolsystem.webp"
 }
 ],
+"facialrecognition": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A station gate in Osaka, Japan, that opens when it knows your face.",
+"date": "2019",
+"author": "Tokumeigakarinoaoshima",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Automatic_ticket_gate_with_face_recognition_system_in_Osaka_Metro_Morinomiya_Station.jpg",
+"file": "facialrecognition.webp"
+}
+],
+"film110": [
+{
+"w": 960,
+"h": 786,
+"caption": "110 film in its case, seen from the front and the back.",
+"date": "2005",
+"author": "Anonymus60 at de.wikipedia.org",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pocketfilm.jpg",
+"file": "film110.webp"
+}
+],
+"film120": [
+{
+"w": 960,
+"h": 996,
+"caption": "Spools for 120 film, old and new, and a roll that has been used.",
+"date": "2007",
+"author": "User:Caradea",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:120spools.jpg",
+"file": "film120.webp"
+}
+],
+"flatengine": [
+{
+"w": 960,
+"h": 720,
+"caption": "Karl Benz's flat engine, the Contra motor.",
+"date": "2023",
+"author": "Johannes Maximilian",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Benz_Contramotor_IMG_1343_2023-11-25_JM.jpg",
+"file": "flatengine.webp"
+}
+],
+"guitaramplifier": [
+{
+"w": 949,
+"h": 1000,
+"caption": "A Fender Deluxe guitar amplifier from 1953.",
+"date": "2014",
+"author": "Johnny Bgood123",
+"licence": "CC BY-SA 3.0 de",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+"page": "https://commons.wikimedia.org/wiki/File:Fender1953Deluxe.jpg",
+"file": "guitaramplifier.webp"
+}
+],
+"indexregister": [
+{
+"w": 960,
+"h": 720,
+"caption": "The lights of an IBM 7094 that showed what its index registers held.",
+"date": "2011",
+"author": "ArnoldReinhold",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:IBM_7094_console.agr.JPG",
+"file": "indexregister.webp"
+}
+],
+"keicar": [
+{
+"w": 960,
+"h": 643,
+"caption": "A Suzuki Suzulight, an early kei car from 1955.",
+"date": "2014",
+"author": "Rainmaker47",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Suzulight_ss_01.JPG",
+"file": "keicar.webp"
+}
+],
+"nickelsilver": [
+{
+"w": 960,
+"h": 547,
+"caption": "A nickel silver comb by the Pawnee artist Bruce Caesar.",
+"date": "1984",
+"author": "Uyvsdi",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Caeser_Bruce_silver_comb_1984_ohs.jpg",
+"file": "nickelsilver.webp"
+}
+],
+"singleboardcomput": [
+{
+"w": 960,
+"h": 720,
+"caption": "An Intel SIM8-01 single-board computer.",
+"date": "1972",
+"author": "James007Brown",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Intel_SIM8-01%2C_Dated_1972.jpg",
+"file": "singleboardcomput.webp"
+}
+],
+"v12engine": [
+{
+"w": 960,
+"h": 814,
+"caption": "The first V12, made for racing boats in 1904.",
+"date": "1904",
+"author": "Sebastian MP",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:V-12_D%C3%B6rwald_marine_motor.JPG",
+"file": "v12engine.webp"
+}
+],
+"variablefrequency": [
+{
+"w": 871,
+"h": 1000,
+"caption": "A small variable-frequency drive for a motor.",
+"date": "2005",
+"author": "C J Cowie",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Small_variable-frequency_drive.jpg",
+"file": "variablefrequency.webp"
+}
+],
+"clipboard": [
+{
+"w": 960,
+"h": 960,
+"caption": "An ordinary clipboard.",
+"date": "2010",
+"author": "Evan-amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Wood-clipboard.jpg",
+"file": "clipboard.webp"
+}
+],
+"cottoncandy": [
+{
+"w": 960,
+"h": 720,
+"caption": "Cotton candy being spun.",
+"date": "2007",
+"author": "FocalPoint",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cotton_candy_%CE%9C%CE%B1%CE%BB%CE%BB%CE%AF_%CF%84%CE%B7%CF%82_%CE%B3%CF%81%CE%B9%CE%AC%CF%82.JPG",
+"file": "cottoncandy.webp"
+}
+],
+"bandaid": [
+{
+"w": 960,
+"h": 535,
+"caption": "Band-Aid tins from 1942 and 1958, in the National Museum of American History.",
+"date": "1942, 1958",
+"author": "Votpuske",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Band-Aid_tins_%281942%2C_1958%29.jpg",
+"file": "bandaid.webp"
+}
+],
+"divingwatch": [
+{
+"w": 960,
+"h": 640,
+"caption": "A modern diving watch by Breitling.",
+"date": "2013",
+"author": "John Torcasio",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Breitling_avenger_seawolf.jpg",
+"file": "divingwatch.webp"
+}
+],
+"eggslicer": [
+{
+"w": 668,
+"h": 1000,
+"caption": "An egg slicer at work.",
+"date": "2014",
+"author": "Carol VanHook",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cooked_Boiled_Egg_Slice_Cutter_%2814811024733%29.jpg",
+"file": "eggslicer.webp"
+}
+],
+"evacuationslide": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A practice at Sheremetyevo airport, Moscow.",
+"date": "2008",
+"author": "Anton Denisov / Антон Денисов",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:RIAN_archive_344644_Emergency_drill_at_Sheremetyevo_airport.jpg",
+"file": "evacuationslide.webp"
+}
+],
+"gardenhose": [
+{
+"w": 960,
+"h": 733,
+"caption": "A garden hose in a newspaper comic, The Doings of the Van Loons.",
+"date": "1916",
+"author": "JPxG",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Garden_hose%2C_The_Washington_Herald%2C_1916-02-04.png",
+"file": "gardenhose.webp"
+}
+],
+"glassbottom": [
+{
+"w": 960,
+"h": 378,
+"caption": "A glass-bottomed boat from 1934 at Silver Springs, Florida.",
+"date": "1934",
+"author": "Aquahuntllc",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1934_glass_bottom_boat.jpg",
+"file": "glassbottom.webp"
+}
+],
+"jigsawtool": [
+{
+"w": 960,
+"h": 720,
+"caption": "A modern jigsaw with a battery, by Makita.",
+"date": "2016",
+"author": "Widar23",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Makita_DJV181.jpg",
+"file": "jigsawtool.webp"
+}
+],
+"laminateflooring": [
+{
+"w": 960,
+"h": 640,
+"caption": "Laying a laminate floor.",
+"date": "2015",
+"author": "Wasrts",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Laminate_flooring_assembly.JPG",
+"file": "laminateflooring.webp"
+}
+],
+"mezzotint": [
+{
+"w": 727,
+"h": 1000,
+"caption": "Saint Agnes, a mezzotint by John Smith after Godfrey Kneller.",
+"date": "1716",
+"author": "John Smith / After Godfrey Kneller",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Saint_Agnes._Mezzotint_by_J._Smith%2C_1716%2C_after_Sir_G._Knell_Wellcome_V0031505.jpg",
+"file": "mezzotint.webp"
+}
+],
+"micropipette": [
+{
+"w": 960,
+"h": 540,
+"caption": "A modern pipette that measures one millilitre.",
+"date": "2017",
+"author": "Wetitpig0",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:P1000_pipette.jpg",
+"file": "micropipette.webp"
+}
+],
+"mosquitocoil": [
+{
+"w": 960,
+"h": 765,
+"caption": "A mosquito coil burning.",
+"date": "2014",
+"author": "مانفی",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mosquito_coil.JPG",
+"file": "mosquitocoil.webp"
+}
+],
+"nicolprism": [
+{
+"w": 960,
+"h": 640,
+"caption": "Nicol prisms in a museum at the University of Bologna.",
+"date": "2023",
+"author": "Patafisik",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Museo_di_mineralogia_Luigi_Bombicci_%28Bologna%29_abc1_Prisma_di_Nicol.jpg",
+"file": "nicolprism.webp"
+}
+],
+"papercutter": [
+{
+"w": 902,
+"h": 1000,
+"caption": "An old paper cutter, engraved by George Baxter.",
+"date": "about 1820",
+"author": "George Baxter",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:1820s_paper_cutter%2C_woodcut_engraving_by_George_Baxter.jpg",
+"file": "papercutter.webp"
+}
+],
+"parkingsensor": [
+{
+"w": 960,
+"h": 721,
+"caption": "The round spot is a parking sensor, on a Volkswagen Golf.",
+"date": "2016",
+"author": "Basotxerri",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:VW_Golf_VII_-_Parking_sensor_02.jpg",
+"file": "parkingsensor.webp"
+}
+],
+"permwave": [
+{
+"w": 960,
+"h": 855,
+"caption": "Eugene Suter working on an early waving machine designed by Isidoro Calvete.",
+"date": "1920",
+"author": "Louis Calvete",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Eugene_shown_in_1920_advert.jpg",
+"file": "permwave.webp"
+}
+],
+"propfan": [
+{
+"w": 960,
+"h": 640,
+"caption": "A model of General Electric's propfan engine, in the Safran museum.",
+"date": "2015",
+"author": "Duch",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Maquette_UDF_-_Mus%C3%A9e_Safran_%28cropped%29.jpg",
+"file": "propfan.webp"
+}
+],
+"puckle": [
+{
+"w": 960,
+"h": 736,
+"caption": "A leaflet for James Puckle's gun.",
+"date": "about 1718",
+"author": "artist not identified",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Puckle_gun_advertisement.jpg",
+"file": "puckle.webp"
+}
+],
+"crossbarswitch": [
+{
+"w": 960,
+"h": 666,
+"caption": "The back of a crossbar switch.",
+"date": "2010",
+"author": "Jim.henderson",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:C_Xbr_sw_HON_jeh.jpg",
+"file": "crossbarswitch.webp"
+}
+],
+"crookesradiometer": [
+{
+"w": 768,
+"h": 1000,
+"caption": "A Crookes radiometer. The vanes turn in the light.",
+"date": "2005",
+"author": "The original uploader was Timeline at English Wikipedia .",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Crookes_radiometer.jpg",
+"file": "crookesradiometer.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
