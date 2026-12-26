@@ -65420,6 +65420,438 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"film70": [
+[
+"Wikidata record Q261242",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q261242",
+"Wikidata"
+]
+],
+"sixteenbolex": [
+[
+"Wikidata record Q689975",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q689975",
+"Wikidata"
+]
+],
+"mitchellcam": [
+[
+"Wikidata record Q6881173",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6881173",
+"Wikidata"
+]
+],
+"arriflex": [
+[
+"Wikidata record Q357874",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q357874",
+"Wikidata"
+]
+],
+"nagra": [
+[
+"Wikidata record Q586636",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q586636",
+"Wikidata"
+]
+],
+"slitscan": [
+[
+"Wikidata record Q119725",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q119725",
+"Wikidata"
+]
+],
+"gomotion": [
+[
+"Wikidata record Q1533348",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1533348",
+"Wikidata"
+]
+],
+"rotaryconv": [
+[
+"Wikidata record Q7370264",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7370264",
+"Wikidata"
+]
+],
+"rj45": [
+[
+"Wikidata record Q595851",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q595851",
+"Wikidata"
+]
+],
+"lightningc": [
+[
+"Wikidata record Q129052",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q129052",
+"Wikidata"
+]
+],
+"poodleskirt": [
+[
+"Wikidata record Q4120618",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4120618",
+"Wikidata"
+]
+],
+"jumpsuit": [
+[
+"Wikidata record Q16472452",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q16472452",
+"Wikidata"
+]
+],
+"varsity": [
+[
+"Wikidata record Q6533680",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6533680",
+"Wikidata"
+]
+],
+"cheongsam": [
+[
+"Wikidata record Q836934",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q836934",
+"Wikidata"
+]
+],
+"birkenstock": [
+[
+"Wikidata record Q648458",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q648458",
+"Wikidata"
+]
+],
+"stiletto": [
+[
+"Wikidata record Q257146",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q257146",
+"Wikidata"
+]
+],
+"hikingboot": [
+[
+"Wikidata record Q1756271",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1756271",
+"Wikidata"
+]
+],
+"airjordan": [
+[
+"Wikidata record Q420953",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q420953",
+"Wikidata"
+]
+],
+"nikeair": [
+[
+"Wikidata record Q1152291",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1152291",
+"Wikidata"
+]
+],
+"adidassuperstar": [
+[
+"Wikidata record Q357048",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q357048",
+"Wikidata"
+]
+],
+"aviators": [
+[
+"Wikidata record Q962355",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q962355",
+"Wikidata"
+]
+],
+"wayfarer": [
+[
+"Wikidata record Q2487557",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2487557",
+"Wikidata"
+]
+],
+"moodring": [
+[
+"Wikidata record Q2668301",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2668301",
+"Wikidata"
+]
+],
+"slipmat": [
+[
+"Wikidata record Q1252693",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1252693",
+"Wikidata"
+]
+],
+"dectape": [
+[
+"Wikidata record Q568702",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q568702",
+"Wikidata"
+]
+],
+"microcassettex": [
+[
+"Wikidata record Q1509636",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1509636",
+"Wikidata"
+]
+],
+"svhs": [
+[
+"Wikidata record Q1050875",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1050875",
+"Wikidata"
+]
+],
+"umatic": [
+[
+"Wikidata record Q278080",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q278080",
+"Wikidata"
+]
+],
+"film16": [
+[
+"Wikidata record Q194383",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q194383",
+"Wikidata"
+]
+],
+"schufftan": [
+[
+"Wikidata record Q1935866",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1935866",
+"Wikidata"
+]
+],
+"dmx512": [
+[
+"Wikidata record Q644612",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q644612",
+"Wikidata"
+]
+],
+"pinscreen": [
+[
+"Wikidata record Q2381394",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2381394",
+"Wikidata"
+]
+],
+"ondioline": [
+[
+"Wikidata record Q490054",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q490054",
+"Wikidata"
+]
+],
+"novachord": [
+[
+"Wikidata record Q1545241",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1545241",
+"Wikidata"
+]
+],
+"pickupg": [
+[
+"Wikidata record Q572648",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q572648",
+"Wikidata"
+]
+],
+"floydrose": [
+[
+"Wikidata record Q1430413",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1430413",
+"Wikidata"
+]
+],
+"tubescreamer": [
+[
+"Wikidata record Q1761195",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1761195",
+"Wikidata"
+]
+],
+"drummach": [
+[
+"Wikidata record Q927078",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q927078",
+"Wikidata"
+]
+],
+"basssclar": [
+[
+"Wikidata record Q8345",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q8345",
+"Wikidata"
+]
+],
+"boehmsys": [
+[
+"Wikidata record Q1051832",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1051832",
+"Wikidata"
+]
+],
+"pedalsteel": [
+[
+"Wikidata record Q587027",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q587027",
+"Wikidata"
+]
+],
+"linnstrument": [
+[
+"Wikidata record Q1129025",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1129025",
+"Wikidata"
+]
+],
+"laserlevel": [
+[
+"Wikidata record Q3441395",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3441395",
+"Wikidata"
+]
+],
+"bernoullibox": [
+[
+"Wikidata record Q2755266",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2755266",
+"Wikidata"
+]
+],
+"syquest": [
+[
+"Wikidata record Q388927",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q388927",
+"Wikidata"
+]
+],
+"playtape": [
+[
+"Wikidata record Q7202981",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7202981",
+"Wikidata"
+]
+],
+"motioncontrolp": [
+[
+"Wikidata record Q1751327",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1751327",
+"Wikidata"
+]
+],
+"mattepaint": [
+[
+"Wikidata record Q1753854",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1753854",
+"Wikidata"
+]
+],
+"pianoroll": [
+[
+"Wikidata record Q1142040",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1142040",
+"Wikidata"
+]
+],
+"resonator": [
+[
+"Wikidata record Q1051615",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1051615",
+"Wikidata"
+]
+],
+"cdj": [
+[
+"Wikidata record Q2249095",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2249095",
+"Wikidata"
+]
+],
+"wirelessmic": [
+[
+"Wikidata record Q3123407",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3123407",
+"Wikidata"
+]
+],
+"synclavier": [
+[
+"Wikidata record Q1557633",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1557633",
+"Wikidata"
+]
+],
+"surfaceplate": [
+[
+"Wikidata record Q2634225",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2634225",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

@@ -107413,19 +107413,6 @@ window.PHOTOS={
 "file": "brushless.webp"
 }
 ],
-"liebigcond": [
-{
-"w": 960,
-"h": 569,
-"caption": "Distilling with a Liebig condenser, the sloping tube.",
-"date": "2012",
-"author": "Distillation_2.jpg : Arlen derivative work: Mario Link",
-"licence": "CC BY 2.0",
-"licence_url": "https://creativecommons.org/licenses/by/2.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Distillation_2-3.jpg",
-"file": "liebigcond.webp"
-}
-],
 "buchnerflask": [
 {
 "w": 644,
@@ -107736,6 +107723,591 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Baha_implant_in_hand.jpg",
 "file": "bahaid.webp"
+}
+],
+"film70": [
+{
+"w": 535,
+"h": 1000,
+"caption": "A strip of 70 mm film with its magnetic sound stripes.",
+"date": "2012",
+"author": "Gmhofmann",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:70mm-Film.jpg",
+"file": "film70.webp"
+}
+],
+"sixteenbolex": [
+{
+"w": 905,
+"h": 1000,
+"caption": "A Bolex 16 mm camera.",
+"date": "2005",
+"author": "User:Janke",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:BolexH16.jpg",
+"file": "sixteenbolex.webp"
+}
+],
+"mitchellcam": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A Mitchell Standard 35 mm film camera.",
+"date": "2023",
+"author": "GBS2",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mitchell_STD_%28c1930s%29.jpg",
+"file": "mitchellcam.webp"
+}
+],
+"arriflex": [
+{
+"w": 960,
+"h": 720,
+"caption": "An Arriflex 35 IIB with three lenses.",
+"date": "2012",
+"author": "User:Janke",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Arri35_IIb.jpg",
+"file": "arriflex.webp"
+}
+],
+"nagra": [
+{
+"w": 960,
+"h": 540,
+"caption": "Inside a Nagra IV-STC stereo recorder.",
+"date": "2008",
+"author": "Anthony P. Kuzub",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Nagra_IV-STC_internal.jpg",
+"file": "nagra.webp"
+}
+],
+"rotaryconv": [
+{
+"w": 960,
+"h": 970,
+"caption": "A large Westinghouse rotary converter, drawn in 1909.",
+"date": "1909",
+"author": "Andy Dingley (scanner)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:500kW_Westinghouse_rotary_converter_%28Rankin_Kennedy%2C_Electrical_Installations%2C_Vol_II%2C_1909%29.jpg",
+"file": "rotaryconv.webp"
+}
+],
+"rj45": [
+{
+"w": 960,
+"h": 598,
+"caption": "Modular plugs in several sizes, from network cable to telephone.",
+"date": "2003",
+"author": "Andrewa at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Rjxx.jpg",
+"file": "rj45.webp"
+}
+],
+"lightningc": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Lightning plug.",
+"date": "2012",
+"author": "randychiu",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Lightning_connector.jpg",
+"file": "lightningc.webp"
+}
+],
+"birkenstock": [
+{
+"w": 960,
+"h": 639,
+"caption": "Birkenstock Arizona sandals.",
+"date": "2022",
+"author": "Phiarc",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Birkenstock_Arizona_ESD.jpg",
+"file": "birkenstock.webp"
+}
+],
+"stiletto": [
+{
+"w": 728,
+"h": 1000,
+"caption": "Boots with stiletto heels.",
+"date": "2008",
+"author": "Sasy1",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Stiefelwiki1e.jpg",
+"file": "stiletto.webp"
+}
+],
+"hikingboot": [
+{
+"w": 960,
+"h": 720,
+"caption": "A walking shoe with a lugged rubber sole.",
+"date": "2007",
+"author": "Childzy at en.wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Karrimor.JPG",
+"file": "hikingboot.webp"
+}
+],
+"airjordan": [
+{
+"w": 960,
+"h": 801,
+"caption": "An Air Jordan 1.",
+"date": "2026",
+"author": "Osyffar",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Nike_Air_Jordan_I.jpg",
+"file": "airjordan.webp"
+}
+],
+"nikeair": [
+{
+"w": 960,
+"h": 667,
+"caption": "The Nike Air Max 1, with its air bag showing in the heel.",
+"date": "2015",
+"author": "Footshop",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Nike_Air_Max_1.png",
+"file": "nikeair.webp"
+}
+],
+"adidassuperstar": [
+{
+"w": 960,
+"h": 640,
+"caption": "Adidas Superstars with their rubber shell toes.",
+"date": "2008",
+"author": "Yahoo! Blog from Sunnyvale, California, USA",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Adidas_Superstar_shoes_pair.jpg",
+"file": "adidassuperstar.webp"
+}
+],
+"aviators": [
+{
+"w": 960,
+"h": 540,
+"caption": "Military AN6531 sunglasses from the 1930s or 1940s.",
+"date": "2014",
+"author": "Карма2",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:American_Optical_AN6531_Sunglasses.jpg",
+"file": "aviators.webp"
+}
+],
+"wayfarer": [
+{
+"w": 960,
+"h": 720,
+"caption": "An early pair of Ray-Ban Wayfarers.",
+"date": "2009",
+"author": "Starman1984",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:RayBanWayfarer5022sunglasses.JPG",
+"file": "wayfarer.webp"
+}
+],
+"moodring": [
+{
+"w": 960,
+"h": 755,
+"caption": "An original mood ring from 1975.",
+"date": "1975",
+"author": "Moodman001",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Original_Mood_Stone_ring.jpg",
+"file": "moodring.webp"
+}
+],
+"slipmat": [
+{
+"w": 960,
+"h": 720,
+"caption": "A slipmat on a Technics turntable.",
+"date": "2005",
+"author": "jayniebell from UK",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Technics_SL-1210Mk2.jpg",
+"file": "slipmat.webp"
+}
+],
+"dectape": [
+{
+"w": 960,
+"h": 855,
+"caption": "DECtape reels beside the later DECtape II cartridge.",
+"date": "2004",
+"author": "ArnoldReinhold at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:DECtape.jpg",
+"file": "dectape.webp"
+}
+],
+"microcassettex": [
+{
+"w": 960,
+"h": 624,
+"caption": "A microcassette in front of a full-size compact cassette.",
+"date": "2005",
+"author": "Malcolm Tyrrell",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:CassetteAndMicrocassette.jpg",
+"file": "microcassettex.webp"
+}
+],
+"svhs": [
+{
+"w": 960,
+"h": 640,
+"caption": "An S-VHS video cassette.",
+"date": "2006",
+"author": "阪神強いな",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Victor_XG180_S-VHS_videocassette.jpg",
+"file": "svhs.webp"
+}
+],
+"umatic": [
+{
+"w": 960,
+"h": 720,
+"caption": "A U-matic video cassette.",
+"date": "2005",
+"author": "No machine-readable author provided. Grm wnr assumed (based on copyright claims).",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:U-matic.jpg",
+"file": "umatic.webp"
+}
+],
+"film16": [
+{
+"w": 960,
+"h": 714,
+"caption": "Members of the British ATS learning to run film projectors.",
+"date": "1941",
+"author": "Ministry of Information Photo Division Photographer",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:ATS_Cine_Projector_Operators%2C_Aldershot%2C_Hampshire%2C_England%2C_UK%2C_1941_D5503.jpg",
+"file": "film16.webp"
+}
+],
+"schufftan": [
+{
+"w": 960,
+"h": 720,
+"caption": "A drawing of the mirror trick: the actor and the model seen together by the camera.",
+"date": "2005",
+"author": "Sebbelbabba",
+"licence": "Free to use",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sch%C3%BCfftan1.jpg",
+"file": "schufftan.webp"
+}
+],
+"dmx512": [
+{
+"w": 750,
+"h": 1000,
+"caption": "The five-pin plugs of a DMX lighting cable.",
+"date": "2011",
+"author": "DJSparky",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:DMX_Cable.jpg",
+"file": "dmx512.webp"
+}
+],
+"pinscreen": [
+{
+"w": 960,
+"h": 636,
+"caption": "A small pinscreen, where the shadows of the pins make the picture.",
+"date": "2017",
+"author": "Lëa-Kim Châteauneuf",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:%C3%89cran_d%27%C3%A9pingles_Baby_Screen_%28de_face%29_%28cropped%29.jpg",
+"file": "pinscreen.webp"
+}
+],
+"ondioline": [
+{
+"w": 960,
+"h": 960,
+"caption": "An Ondioline from the 1950s or early 1960s.",
+"date": "2025",
+"author": "ForgottenFuturesBB",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Classic50sModelOndioline-1-A6A1448-Cleaned--Sam-Valle-Retouch.jpg",
+"file": "ondioline.webp"
+}
+],
+"novachord": [
+{
+"w": 960,
+"h": 753,
+"caption": "A Hammond Novachord.",
+"date": "2009",
+"author": "Original uploader was Hollow Sun",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Novachord_frontS.jpg",
+"file": "novachord.webp"
+}
+],
+"pickupg": [
+{
+"w": 960,
+"h": 522,
+"caption": "The pickups of a Fender Jazz Bass.",
+"date": "2009",
+"author": "ReignMan",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Splitpoles.jpg",
+"file": "pickupg.webp"
+}
+],
+"floydrose": [
+{
+"w": 960,
+"h": 706,
+"caption": "A Floyd Rose Pro bridge with its tremolo arm.",
+"date": "2005",
+"author": "user:GreyCat",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Floyd_rose_pro.jpg",
+"file": "floydrose.webp"
+}
+],
+"tubescreamer": [
+{
+"w": 656,
+"h": 1000,
+"caption": "An Ibanez TS808 Tube Screamer pedal.",
+"date": "2019",
+"author": "Guitar Chalk",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ibanez_TS808_Tube_Screamer_%2848588080527%29_%28cropped%29.jpg",
+"file": "tubescreamer.webp"
+}
+],
+"basssclar": [
+{
+"w": 613,
+"h": 1000,
+"caption": "Two short bass clarinets from the 1800s.",
+"date": "2021",
+"author": "Museum für Musikinstrumente der Universität Leipzig",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2_kurze_Basskl._hist.jpg",
+"file": "basssclar.webp"
+}
+],
+"pedalsteel": [
+{
+"w": 960,
+"h": 726,
+"caption": "A Bigsby pedal steel guitar.",
+"date": "2012",
+"author": "Patlaff",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bigsby_steel.jpg",
+"file": "pedalsteel.webp"
+}
+],
+"laserlevel": [
+{
+"w": 720,
+"h": 1000,
+"caption": "A laser level used on building sites.",
+"date": "2008",
+"author": "Jensens",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Construction_laser.jpg",
+"file": "laserlevel.webp"
+}
+],
+"crimper": [
+{
+"w": 960,
+"h": 721,
+"caption": "A crimping tool closing a connector around a wire.",
+"date": "2012",
+"author": "Hundehalter",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Crimping_tool_04.jpg",
+"file": "crimper.webp"
+}
+],
+"claymation": [
+{
+"w": 960,
+"h": 737,
+"caption": "A clay hen from a Finnish animation.",
+"date": "2006",
+"author": "User Janke on en.wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Claychick.jpg",
+"file": "claymation.webp"
+}
+],
+"bernoullibox": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A 20 MB Bernoulli disk cartridge made by Iomega.",
+"date": "2008",
+"author": "Junglecat",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:20_MB_Bernoulli_disk_cartridge.jpg",
+"file": "bernoullibox.webp"
+}
+],
+"syquest": [
+{
+"w": 960,
+"h": 773,
+"caption": "A 44 MB SyQuest removable cartridge.",
+"date": "2016",
+"author": "Johng6991",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:44mbdrive.jpg",
+"file": "syquest.webp"
+}
+],
+"playtape": [
+{
+"w": 825,
+"h": 1000,
+"caption": "A PlayTape player, model 1604.",
+"date": "2020",
+"author": "Bob Hazleton 18201",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Playtape1604.jpg",
+"file": "playtape.webp"
+}
+],
+"motioncontrolp": [
+{
+"w": 960,
+"h": 636,
+"caption": "A small motor-driven camera dolly of today.",
+"date": "2011",
+"author": "Justin Jensen",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:CineMoco_Motor_Control_Camera_Dolly.jpg",
+"file": "motioncontrolp.webp"
+}
+],
+"pianoroll": [
+{
+"w": 960,
+"h": 720,
+"caption": "A paper roll being played in a player piano.",
+"date": "2019",
+"author": "Draconichiaro",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:PlayerPianoRoll.jpg",
+"file": "pianoroll.webp"
+}
+],
+"resonator": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A National resonator guitar from 1926 or 1927.",
+"date": "2012",
+"author": "doryfour",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1926-7_1st_National_Resophonic_guitar%2C_Museum_of_Making_Music.jpg",
+"file": "resonator.webp"
+}
+],
+"cdj": [
+{
+"w": 960,
+"h": 887,
+"caption": "A Pioneer CDJ-1000MK3 deck.",
+"date": "2006",
+"author": "Dj oggy",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:CDJ1000MK3-20060820-OGGY.jpg",
+"file": "cdj.webp"
+}
+],
+"synclavier": [
+{
+"w": 784,
+"h": 1000,
+"caption": "The electronics of a first Synclavier.",
+"date": "2005",
+"author": "Jean-Bernard EMOND",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Synclavier1_JB.jpg",
+"file": "synclavier.webp"
+}
+],
+"surfaceplate": [
+{
+"w": 960,
+"h": 449,
+"caption": "A small iron surface plate.",
+"date": "2011",
+"author": "Rrudzik",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Surface_plate.jpg",
+"file": "surfaceplate.webp"
 }
 ],
 "flyingboat": [
