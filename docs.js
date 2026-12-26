@@ -36914,6 +36914,342 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"paddlesteamer": [
+[
+"Wikidata record Q1121471",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1121471",
+"Wikidata"
+]
+],
+"stackoverflow": [
+[
+"Wikidata record Q549037",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q549037",
+"Wikidata"
+]
+],
+"mcdonalds": [
+[
+"Wikidata record Q38076",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q38076",
+"Wikidata"
+]
+],
+"whitecastle": [
+[
+"Wikidata record Q1244034",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1244034",
+"Wikidata"
+]
+],
+"tuxedo": [
+[
+"Wikidata record Q4668625",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4668625",
+"Wikidata"
+]
+],
+"digestive": [
+[
+"Wikidata record Q1247120",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1247120",
+"Wikidata"
+]
+],
+"corrugatedboard": [
+[
+"Wikidata record Q7463524",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7463524",
+"Wikidata"
+]
+],
+"clothespin": [
+[
+"Wikidata record Q267290",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q267290",
+"Wikidata"
+]
+],
+"zhaozhou": [
+[
+"Wikidata record Q551446",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q551446",
+"Wikidata"
+]
+],
+"calypso": [
+[
+"Wikidata record Q1027849",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1027849",
+"Wikidata"
+]
+],
+"pykrete": [
+[
+"Wikidata record Q1128830",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1128830",
+"Wikidata"
+]
+],
+"gotthardroad": [
+[
+"Wikidata record Q684927",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q684927",
+"Wikidata"
+]
+],
+"antihist": [
+[
+"Wikidata record Q324089",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q324089",
+"Wikidata"
+]
+],
+"londoncablecar": [
+[
+"Wikidata record Q1337798",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1337798",
+"Wikidata"
+]
+],
+"banjo": [
+[
+"Wikidata record Q258896",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q258896",
+"Wikidata"
+]
+],
+"suttonhoo": [
+[
+"Wikidata record Q503256",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q503256",
+"Wikidata"
+]
+],
+"bookofkells": [
+[
+"Wikidata record Q204221",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q204221",
+"Wikidata"
+]
+],
+"legalpad": [
+[
+"Wikidata record Q43013",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q43013",
+"Wikidata"
+]
+],
+"sm58": [
+[
+"Wikidata record Q2362503",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2362503",
+"Wikidata"
+]
+],
+"bypass": [
+[
+"Wikidata record Q186020",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q186020",
+"Wikidata"
+]
+],
+"vajont": [
+[
+"Wikidata record Q22335",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q22335",
+"Wikidata"
+]
+],
+"wetterhorn": [
+[
+"Wikidata record Q1606097",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1606097",
+"Wikidata"
+]
+],
+"varieze": [
+[
+"Wikidata record Q370967",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q370967",
+"Wikidata"
+]
+],
+"optogenetics": [
+[
+"Wikidata record Q781492",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q781492",
+"Wikidata"
+]
+],
+"pinlock": [
+[
+"Wikidata record Q2281304",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2281304",
+"Wikidata"
+]
+],
+"cheugugi": [
+[
+"Wikidata record Q190052",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q190052",
+"Wikidata"
+]
+],
+"snowchains": [
+[
+"Wikidata record Q747361",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q747361",
+"Wikidata"
+]
+],
+"coolwhip": [
+[
+"Wikidata record Q5167367",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5167367",
+"Wikidata"
+]
+],
+"broadstreet": [
+[
+"Wikidata record Q2035019",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2035019",
+"Wikidata"
+]
+],
+"atlatl": [
+[
+"Wikidata record Q492883",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q492883",
+"Wikidata"
+]
+],
+"vitamix": [
+[
+"Wikidata record Q17091082",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q17091082",
+"Wikidata"
+]
+],
+"livejournal": [
+[
+"Wikidata record Q219523",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q219523",
+"Wikidata"
+]
+],
+"electromyography": [
+[
+"Wikidata record Q507369",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q507369",
+"Wikidata"
+]
+],
+"bell206": [
+[
+"Wikidata record Q660969",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q660969",
+"Wikidata"
+]
+],
+"aurora7": [
+[
+"Wikidata record Q498680",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q498680",
+"Wikidata"
+]
+],
+"germtheory": [
+[
+"Wikidata record Q1425837",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1425837",
+"Wikidata"
+]
+],
+"electrolux": [
+[
+"Wikidata record Q505922",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q505922",
+"Wikidata"
+]
+],
+"drax": [
+[
+"Wikidata record Q1629859",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1629859",
+"Wikidata"
+]
+],
+"nightdriver": [
+[
+"Wikidata record Q474102",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q474102",
+"Wikidata"
+]
+],
+"shinglesvac": [
+[
+"Wikidata record Q8074572",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q8074572",
+"Wikidata"
+]
+],
+"cimetidine": [
+[
+"Wikidata record Q409492",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q409492",
+"Wikidata"
+]
+],
+"ohioclass": [
+[
+"Wikidata record Q389149",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q389149",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

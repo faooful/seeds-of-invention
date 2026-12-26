@@ -56180,6 +56180,505 @@ window.PHOTOS={
 "file": "soundcloud.webp"
 }
 ],
+"paddlesteamer": [
+{
+"w": 960,
+"h": 342,
+"caption": "A model of Jouffroy's steamboat, made for the French Academy of Sciences.",
+"date": "1784",
+"author": "Claude-François-Dorothée, marquis de Jouffroy d'Abbans",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:D%27AbbansSteamshipModel.jpg",
+"file": "paddlesteamer.webp"
+},
+{
+"w": 960,
+"h": 600,
+"caption": "La Suisse, a 1910 paddle steamer on Lake Geneva.",
+"date": "16 August 2015",
+"author": "JoachimKohlerB-HB",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:DS_%22La_Suisse%22_vor_Lausanne-Ouchy.jpg",
+"file": "paddlesteamer-2.webp"
+}
+],
+"mcdonalds": [
+{
+"w": 960,
+"h": 640,
+"caption": "The oldest McDonald's still open, from 1953, in Downey, California.",
+"date": "20 March 2007",
+"author": "Photo by Bryan Hong ( Brybry26 )",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:DowneyMcdonalds.jpg",
+"file": "mcdonalds.webp"
+},
+{
+"w": 960,
+"h": 662,
+"caption": "A modern McDonald's in Franklin, North Carolina.",
+"date": "19 April 2024",
+"author": "Harrison Keely",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:A_modern_McDonald%27s_restaurant_in_Franklin%2C_North_Carolina.jpg",
+"file": "mcdonalds-2.webp"
+}
+],
+"whitecastle": [
+{
+"w": 960,
+"h": 700,
+"caption": "An old White Castle building in Minneapolis.",
+"date": "24 June 2006",
+"author": "Todd Murray",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:White_Castle_Building_8.jpg",
+"file": "whitecastle.webp"
+}
+],
+"tuxedo": [
+{
+"w": 378,
+"h": 1000,
+"caption": "An American drawing of a dinner jacket.",
+"date": "1888",
+"author": "(Charles Clucas)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Tuxedo_or_Dinner_Jacket%2C_1888.JPG",
+"file": "tuxedo.webp"
+}
+],
+"digestive": [
+{
+"w": 960,
+"h": 632,
+"caption": "Two digestive biscuits.",
+"date": "13 October 2005",
+"author": "User:Caesura",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Digestive_biscuits.jpg",
+"file": "digestive.webp"
+}
+],
+"corrugatedboard": [
+{
+"w": 960,
+"h": 720,
+"caption": "Corrugated cardboard, with its wavy middle layer.",
+"date": "24 November 2006",
+"author": "Richard Wheeler ( Zephyris )",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Corrugated_Cardboard.JPG",
+"file": "corrugatedboard.webp"
+}
+],
+"clothespin": [
+{
+"w": 407,
+"h": 1000,
+"caption": "The spring clothespin in David Smith's patent.",
+"date": "1853",
+"author": "David M. Smith",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Clothespin_%28US_Patent_10%2C163%29.png",
+"file": "clothespin.webp"
+},
+{
+"w": 960,
+"h": 672,
+"caption": "Handmade wooden clothes pegs from the 1940s.",
+"date": "13 April 2011",
+"author": "Oxfordian Kissuth",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Clothes_pegs.jpg",
+"file": "clothespin-2.webp"
+}
+],
+"zhaozhou": [
+{
+"w": 960,
+"h": 641,
+"caption": "The Zhaozhou Bridge in northern China.",
+"date": "6 September 2020",
+"author": "Siyuwj",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Anji_Bridge%2C_Zhao_County%2C_2020-09-06_05.jpg",
+"file": "zhaozhou.webp"
+}
+],
+"calypso": [
+{
+"w": 960,
+"h": 634,
+"caption": "Calypso arriving in Montreal.",
+"date": "30 August 1980",
+"author": "René Beauchamp Description Canadian",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:%22Calypso%22_-_Montreal%2C_1980.jpg",
+"file": "calypso.webp"
+}
+],
+"pykrete": [
+{
+"w": 960,
+"h": 719,
+"caption": "A block of pykrete, half of it shredded wood, after being shot with a rifle.",
+"date": "2 October 2005",
+"author": "Charles Nichols (uploader)",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Block_of_pykrete.jpg",
+"file": "pykrete.webp"
+}
+],
+"gotthardroad": [
+{
+"w": 960,
+"h": 696,
+"caption": "The southern entrance of the tunnel, at Airolo.",
+"date": "19 July 2007",
+"author": "Grzegorz Święch",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Gotthard_Road_Tunnel_Switzerland.jpg",
+"file": "gotthardroad.webp"
+}
+],
+"londoncablecar": [
+{
+"w": 960,
+"h": 720,
+"caption": "The cable car crossing the Thames.",
+"date": "5 August 2012",
+"author": "PaddyBriggs",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Emirates_Air_Line_Cable_Car.JPG",
+"file": "londoncablecar.webp"
+}
+],
+"suttonhoo": [
+{
+"w": 960,
+"h": 288,
+"caption": "A museum model of the Sutton Hoo ship.",
+"date": "1954",
+"author": "Sjöhistoriska museet",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sutton_Hoo_ship_model_%28cropped%29.jpg",
+"file": "suttonhoo.webp"
+}
+],
+"legalpad": [
+{
+"w": 960,
+"h": 720,
+"caption": "A yellow legal pad and a pencil.",
+"date": "5 December 2017",
+"author": "Jonas Petersson (UU)",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Legal_pad_and_pencil.jpg",
+"file": "legalpad.webp"
+}
+],
+"sm58": [
+{
+"w": 347,
+"h": 1000,
+"caption": "A Shure SM58 microphone.",
+"date": "6 April 2011",
+"author": "SM58&Beta58a.jpg : Iain Fergusson - Iainf 06:42, 24 June 2006 (UTC) derivative work: Binksternet",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Shure_SM58.jpg",
+"file": "sm58.webp"
+}
+],
+"vajont": [
+{
+"w": 691,
+"h": 1000,
+"caption": "The Vajont Dam, still standing.",
+"date": "2002",
+"author": "Sebi1",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:VajontDiga.jpg",
+"file": "vajont.webp"
+}
+],
+"optogenetics": [
+{
+"w": 960,
+"h": 638,
+"caption": "Cages with blue lights for studying brain cells with light.",
+"date": "28 November 2015",
+"author": "Bd008",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Optogenetics_imetronic.JPG",
+"file": "optogenetics.webp"
+}
+],
+"pinlock": [
+{
+"w": 764,
+"h": 1000,
+"caption": "A common European pin tumbler lock.",
+"date": "8 March 2016",
+"author": "Willh26",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Unbranded_Pin_Tumbler_Euro_cylinder_%28cropped%29.jpg",
+"file": "pinlock.webp"
+}
+],
+"snowchains": [
+{
+"w": 960,
+"h": 720,
+"caption": "A snow chain on a front wheel.",
+"date": "29 January 2007",
+"author": "The original uploader was Domitori at English Wikipedia .",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Snow_Chain_Honda.jpg",
+"file": "snowchains.webp"
+}
+],
+"coolwhip": [
+{
+"w": 960,
+"h": 646,
+"caption": "Pumpkin pie with Cool Whip on top.",
+"date": "19 November 2007",
+"author": "Doug Waldron",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pumpkin_pie_with_Cool_Whip_on_top.jpg",
+"file": "coolwhip.webp"
+}
+],
+"broadstreet": [
+{
+"w": 960,
+"h": 901,
+"caption": "John Snow's own map, with cholera deaths marked in black.",
+"date": "1854",
+"author": "John Snow",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Snow-cholera-map-1.jpg",
+"file": "broadstreet.webp"
+}
+],
+"atlatl": [
+{
+"w": 960,
+"h": 385,
+"caption": "A metal spear thrower made by the Chimú of Peru.",
+"date": "12th to 15th century",
+"author": "Metropolitan Museum of Art",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Silver_Atlatl_Spear_Thrower_MET_VS1987_394_244.jpeg",
+"file": "atlatl.webp"
+}
+],
+"vitamix": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A Vitamix blender on a kitchen counter.",
+"date": "1 March 2014",
+"author": "Didriks",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Vitamix_Blender.jpg",
+"file": "vitamix.webp"
+}
+],
+"cheugugi": [
+{
+"w": 562,
+"h": 1000,
+"caption": "A rain gauge on its stone stand, in a science garden in Busan.",
+"date": "6 November 2013",
+"author": "Steve46814",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Jang_Yeong-sil_Science_Garden-Rain_Gauges_13-11789_Busan%2C_South_Korea_03.JPG",
+"file": "cheugugi.webp"
+}
+],
+"livejournal": [
+{
+"w": 960,
+"h": 787,
+"caption": "Brad Fitzpatrick, who started LiveJournal.",
+"date": "9 March 2008",
+"author": "Anton Nosik",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Brad_Fitzpatrick_by_Anton_Nossik_cropped.jpg",
+"file": "livejournal.webp"
+}
+],
+"bell206": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Los Angeles police Bell 206.",
+"date": "20 October 2006",
+"author": "Mfield - Matthew Field, http://www.photography.mattfield.com",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:LAPD_Bell_206_Jetranger.jpg",
+"file": "bell206.webp"
+}
+],
+"aurora7": [
+{
+"w": 898,
+"h": 1000,
+"caption": "Scott Carpenter climbs into Aurora 7.",
+"date": "24 May 1962",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Carpenter_aurora_7.jpg",
+"file": "aurora7.webp"
+}
+],
+"germtheory": [
+{
+"w": 960,
+"h": 719,
+"caption": "A drawing of Pasteur's test with swan-necked flasks.",
+"date": "25 February 2010",
+"author": "Carmel830",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Experiment_Pasteur_English.jpg",
+"file": "germtheory.webp"
+}
+],
+"drax": [
+{
+"w": 960,
+"h": 632,
+"caption": "Cooling towers at Drax.",
+"date": "2 October 2007",
+"author": "James Brownbridge",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Drax_Power_Station_-_geograph.org.uk_-_865344.jpg",
+"file": "drax.webp"
+}
+],
+"nightdriver": [
+{
+"w": 960,
+"h": 949,
+"caption": "A sit-down Night Driver machine.",
+"date": "August 2021",
+"author": "Geni",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Night_driver_arcade_machine.JPG",
+"file": "nightdriver.webp"
+}
+],
+"shinglesvac": [
+{
+"w": 960,
+"h": 475,
+"caption": "A box and two vials of Shingrix.",
+"date": "22 September 2021",
+"author": "Whispyhistory",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Shingrix.jpg",
+"file": "shinglesvac.webp"
+}
+],
+"ohioclass": [
+{
+"w": 960,
+"h": 636,
+"caption": "USS Ohio on the day it joined the Navy.",
+"date": "11 November 1981",
+"author": "PH1 James Preston",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Good_Luck_Ohio.JPEG",
+"file": "ohioclass.webp"
+}
+],
+"wetterhorn": [
+{
+"w": 960,
+"h": 634,
+"caption": "The old upper station still clings to the cliff.",
+"date": "23 August 2003",
+"author": "Falk2",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:X1.34_Wetterhornaufzug%2C_Bergstation_Enge.jpg",
+"file": "wetterhorn.webp"
+}
+],
+"bookofkells": [
+{
+"w": 755,
+"h": 1000,
+"caption": "A portrait page from the Book of Kells.",
+"date": "Date unknown",
+"author": "Abbey of Kells",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Book_of_Kells_fol_32v_-_Faksimile_Verlag.jpg",
+"file": "bookofkells.webp"
+}
+],
+"bypass": [
+{
+"w": 960,
+"h": 658,
+"caption": "A drawing of a leg vein used to bypass a blocked heart artery.",
+"date": "Date unknown",
+"author": "Blausen Medical Communications, Inc.",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Blausen_0466_Heart_Bypass_Surgery.png",
+"file": "bypass.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A drawing of the finished bypass.",
+"date": "7 December 2022",
+"author": "BruceBlaus",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Coronary_Artery_Bypass_Surgery.jpg",
+"file": "bypass-2.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
