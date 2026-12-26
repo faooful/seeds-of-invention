@@ -4316,5 +4316,21 @@ window.WHEN={
 "hottub":{"name": "Hot tub", "year": 1945, "shown": "1940s", "who": "Not known", "people": [], "precision": "approximate", "source": "https://en.wikipedia.org/wiki/Hot tub"},
 "bustle":{"name": "Bustle", "year": 1870, "shown": "about 1870", "who": "Not known", "people": [], "precision": "approximate", "source": "https://en.wikipedia.org/wiki/Bustle"},
 "tambourine":{"name": "Tambourine", "year": -1700, "shown": "By 1700 BC", "who": "Not known", "people": [], "precision": "approximate", "source": "https://en.wikipedia.org/wiki/Tambourine"},
-"brass":{"name": "Brass", "year": -2500, "shown": "From between 3000 and 2000 BC", "who": "Not known", "people": [], "precision": "approximate", "source": "https://en.wikipedia.org/wiki/Brass"}
+"brass":{"name": "Brass", "year": -2500, "shown": "From between 3000 and 2000 BC", "who": "Not known", "people": [], "precision": "approximate", "source": "https://en.wikipedia.org/wiki/Brass"},
+"rugbyball":{"name": "Rugby ball", "year": 1870, "shown": "1870", "who": "Richard Lindon and William Gilbert", "people": ["Richard Lindon", "William Gilbert"], "precision": "year", "source": "https://en.wikipedia.org/wiki/Rugby ball"},
+"billiardball":{"name": "Plastic billiard ball", "year": 1869, "shown": "patented 4 May 1869", "who": "John Wesley Hyatt", "people": ["John Wesley Hyatt"], "date": "1869-05-04", "precision": "day", "event": "The patent was granted", "source": "https://en.wikipedia.org/wiki/Billiard ball"},
+"leverm":{"name": "Lever", "year": -5000, "shown": "About 5000 BC in Egypt", "who": "Not known", "people": [], "precision": "approximate", "source": "https://en.wikipedia.org/wiki/Lever"},
+"coalbrookdale":{"name": "Coalbrookdale ironworks", "year": 1709, "shown": "1709", "who": "Abraham Darby", "people": ["Abraham Darby"], "precision": "year", "source": "https://en.wikipedia.org/wiki/Coalbrookdale"},
+"longboard":{"name": "Longboard", "year": 1959, "shown": "1940s and 1950s, sold from 1959", "who": "Preston Nichols made early ones", "people": ["Preston Nichols"], "precision": "approximate", "source": "https://en.wikipedia.org/wiki/Longboard (skateboard)"},
+"plasticbottle":{"name": "Plastic bottle", "year": 1947, "shown": "1947", "who": "Not known", "people": [], "precision": "year", "source": "https://en.wikipedia.org/wiki/Plastic bottle"},
+"rowingmachine":{"name": "Rowing machine", "year": -350, "shown": "300s BC", "who": "Chabrias, an Athenian admiral", "people": ["Chabrias"], "precision": "approximate", "source": "https://en.wikipedia.org/wiki/Indoor rower"},
+"brooch":{"name": "Brooch", "year": -1300, "shown": "Between about 1400 and 1200 BC", "who": "The Mycenaeans", "people": [], "precision": "approximate", "source": "https://en.wikipedia.org/wiki/Brooch"},
+"paint":{"name": "Paint", "year": -38000, "shown": "About 40,000 years ago", "who": "Not known", "people": [], "precision": "approximate", "source": "https://en.wikipedia.org/wiki/Paint"},
+"lasso":{"name": "Lasso", "year": -1280, "shown": "By about 1280 BC", "who": "Not known", "people": [], "precision": "approximate", "source": "https://en.wikipedia.org/wiki/Lasso"},
+"beehive":{"name": "Beehive", "year": -2422, "shown": "Before 2422 BC", "who": "Not known", "people": [], "precision": "approximate", "source": "https://en.wikipedia.org/wiki/Beehive"},
+"langstroth":{"name": "Langstroth hive", "year": 1852, "shown": "patented in 1852", "who": "Lorenzo Langstroth", "people": ["Lorenzo Langstroth"], "precision": "approximate", "source": "https://en.wikipedia.org/wiki/Langstroth hive"},
+"beesmoker":{"name": "Bee smoker", "year": 1873, "shown": "1873", "who": "Moses Quinby", "people": ["Moses Quinby"], "precision": "year", "source": "https://en.wikipedia.org/wiki/Bee smoker"},
+"honeyextractor":{"name": "Honey extractor", "year": 1865, "shown": "summer of 1865", "who": "Franz Hruschka", "people": ["Franz Hruschka"], "precision": "approximate", "source": "https://en.wikipedia.org/wiki/Honey extractor"},
+"incubatoregg":{"name": "Egg incubator", "year": -400, "shown": "About 400 BC", "who": "Not known", "people": [], "precision": "approximate", "source": "https://en.wikipedia.org/wiki/Incubator (egg)"},
+"wardiancase":{"name": "Wardian case", "year": 1833, "shown": "first tested in July 1833", "who": "Nathaniel Bagshaw Ward", "people": ["Nathaniel Bagshaw Ward"], "date": "1833-07", "precision": "month", "event": "The first cases were shipped to Sydney", "source": "https://en.wikipedia.org/wiki/Wardian case"}
 };

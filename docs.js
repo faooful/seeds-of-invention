@@ -43920,6 +43920,134 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"rugbyball": [
+[
+"Wikidata record Q2881344",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2881344",
+"Wikidata"
+]
+],
+"billiardball": [
+[
+"Wikidata record Q862747",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q862747",
+"Wikidata"
+]
+],
+"leverm": [
+[
+"Wikidata record Q40164",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q40164",
+"Wikidata"
+]
+],
+"coalbrookdale": [
+[
+"Wikidata record Q1104283",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1104283",
+"Wikidata"
+]
+],
+"longboard": [
+[
+"Wikidata record Q1332016",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1332016",
+"Wikidata"
+]
+],
+"plasticbottle": [
+[
+"Wikidata record Q1757946",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1757946",
+"Wikidata"
+]
+],
+"rowingmachine": [
+[
+"Wikidata record Q1542861",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1542861",
+"Wikidata"
+]
+],
+"brooch": [
+[
+"Wikidata record Q499916",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q499916",
+"Wikidata"
+]
+],
+"paint": [
+[
+"Wikidata record Q174219",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q174219",
+"Wikidata"
+]
+],
+"lasso": [
+[
+"Wikidata record Q840507",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q840507",
+"Wikidata"
+]
+],
+"beehive": [
+[
+"Wikidata record Q165107",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q165107",
+"Wikidata"
+]
+],
+"langstroth": [
+[
+"Wikidata record Q466313",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q466313",
+"Wikidata"
+]
+],
+"beesmoker": [
+[
+"Wikidata record Q591805",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q591805",
+"Wikidata"
+]
+],
+"honeyextractor": [
+[
+"Wikidata record Q1540282",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1540282",
+"Wikidata"
+]
+],
+"incubatoregg": [
+[
+"Wikidata record Q640719",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q640719",
+"Wikidata"
+]
+],
+"wardiancase": [
+[
+"Wikidata record Q2779805",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2779805",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

@@ -4317,7 +4317,23 @@ window.NODES=[
 ["hottub","Hot tub",1945,"1940s","Not known","A big tub of hot water for soaking, often with several people."],
 ["bustle","Bustle",1870,"about 1870","Not known","A pad or wire frame that held out the back of a dress."],
 ["tambourine","Tambourine",-1700,"By 1700 BC","Not known","A small hand drum with metal jingles in its frame."],
-["brass","Brass",-2500,"From between 3000 and 2000 BC","Not known","A golden metal made by mixing copper and zinc."]
+["brass","Brass",-2500,"From between 3000 and 2000 BC","Not known","A golden metal made by mixing copper and zinc."],
+["rugbyball","Rugby ball",1870,"1870","Richard Lindon and William Gilbert","An egg-shaped ball with a rubber tube inside."],
+["billiardball","Plastic billiard ball",1869,"patented 4 May 1869","John Wesley Hyatt","A ball made to take the place of elephant ivory."],
+["leverm","Lever",-5000,"About 5000 BC in Egypt","Not known","A bar that turns on a point, so a small push can lift a big weight."],
+["coalbrookdale","Coalbrookdale ironworks",1709,"1709","Abraham Darby","The works where iron was first smelted with coke."],
+["longboard","Longboard",1959,"1940s and 1950s, sold from 1959","Preston Nichols made early ones","A longer skateboard for cruising and wide turns."],
+["plasticbottle","Plastic bottle",1947,"1947","Not known","A light bottle that doesn't shatter."],
+["rowingmachine","Rowing machine",-350,"300s BC","Chabrias, an Athenian admiral","A frame for practising rowing on dry land."],
+["brooch","Brooch",-1300,"Between about 1400 and 1200 BC","The Mycenaeans","A pin with a catch that holds clothes together."],
+["paint","Paint",-38000,"About 40,000 years ago","Not known","Colour mixed with something that makes it stick."],
+["lasso","Lasso",-1280,"By about 1280 BC","Not known","A loop of rope thrown around an animal and pulled tight."],
+["beehive","Beehive",-2422,"Before 2422 BC","Not known","A home made for bees, so people can collect the honey."],
+["langstroth","Langstroth hive",1852,"patented in 1852","Lorenzo Langstroth","A wooden hive with frames that lift out without harming the bees."],
+["beesmoker","Bee smoker",1873,"1873","Moses Quinby","A small can with bellows that puffs smoke to calm bees."],
+["honeyextractor","Honey extractor",1865,"summer of 1865","Franz Hruschka","A drum that spins honey out of the comb."],
+["incubatoregg","Egg incubator",-400,"About 400 BC","Not known","A warm oven or box that hatches eggs without a hen."],
+["wardiancase","Wardian case",1833,"first tested in July 1833","Nathaniel Bagshaw Ward","A sealed glass case that keeps plants alive on long sea trips."]
 ].map(([id,name,year,date,who,line])=>({id,name,year,date,who,line}));
 // from, to, kind, what happened, Wikipedia page checked in Dec 2026
 window.EDGES=[
@@ -10601,7 +10617,33 @@ window.EDGES=[
 ["crinoline","bustle","grew","The bustle took over from the crinoline.","Bustle"],
 ["tambourine","drumkit","part","A drum kit sometimes has a tambourine.","Drum kit"],
 ["brass","trombone","part","The trombone is one of the brass instruments.","Brass"],
-["brass","zip","part","Brass is used to make zippers.","Brass"]
+["brass","zip","part","Brass is used to make zippers.","Brass"],
+["rubber","rugbyball","part","A rubber tube replaced the pig's bladder inside.","Rugby ball"],
+["guncotton","billiardball","part","The new ball was made with nitrocellulose, which is guncotton.","Billiard ball"],
+["billiardball","celluloid","grew","Hyatt went on from billiard balls to celluloid.","Billiard ball"],
+["leverm","shadoof","part","The shadoof lifts water with a lever.","Lever"],
+["leverm","loom","part","A foot pedal, a kind of lever, worked an early Egyptian loom.","Lever"],
+["coalbrookdale","newcomen","made","The works cast cylinders for Newcomen engines.","Coalbrookdale"],
+["coalbrookdale","ironbridge","made","Abraham Darby III, the ironmaster there, built the bridge.","Coalbrookdale"],
+["cokeiron","coalbrookdale","made","Darby smelted iron with coke here.","Coalbrookdale"],
+["skateboard","longboard","grew","A longboard is a longer kind of skateboard.","Longboard (skateboard)"],
+["surfboard","longboard","idea","Early longboards copied the design of surfboards.","Longboard (skateboard)"],
+["polyurethane","longboard","part","Almost all longboard wheels are made of urethane.","Longboard (skateboard)"],
+["blowmold","plasticbottle","made","Plastic bottles are made by blow moulding.","Blow molding"],
+["plasticbottle","petbottle","grew","The PET bottle made plastic bottles practical for fizzy drinks.","Plastic bottle"],
+["oar","rowingmachine","need","New rowers had to learn to work an oar in time with the others.","Indoor rower"],
+["brooch","safetypin","grew","The fibula, an early brooch, is seen as the forerunner of the safety pin.","Safety pin"],
+["paint","oilpaint","grew","Oil paint is paint made with a drying oil.","Oil paint"],
+["paint","acrylicpaint","grew","Acrylic paint is a fast-drying paint made with plastic.","Acrylic paint"],
+["paint","aerosolpaint","part","A spray can holds paint under pressure.","Spray paint"],
+["rope","lasso","part","A lasso is a loop of rope.","Lasso"],
+["beehive","langstroth","grew","Langstroth's hive replaced straw baskets and hollow logs.","Langstroth hive"],
+["beehive","beesmoker","need","Smoke calms the bees when a hive is opened.","Bee smoker"],
+["bellows","beesmoker","part","Bellows on the side blow air over the slow fire.","Bee smoker"],
+["langstroth","honeyextractor","need","The extractor spins the frames that lift out of the hive.","Honey extractor"],
+["brick","incubatoregg","part","Egyptian egg ovens were built of brick.","Incubator (egg)"],
+["incubatoregg","incubator","grew","The first baby incubators were based on those used for chicken eggs.","Neonatal intensive care unit#Incubator"],
+["glass","wardiancase","part","The case has glass sides.","Wardian case"]
 ].map(([from,to,kind,text,page])=>({from,to,kind,text,src:"https://en.wikipedia.org/wiki/"+page}));
 // the same kinds worded for the page of one invention ("this"), looking back or forward ("it")
 window.KIND_TEXT={
