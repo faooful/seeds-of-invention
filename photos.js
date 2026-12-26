@@ -79512,6 +79512,772 @@ window.PHOTOS={
 "file": "cookieq-2.webp"
 }
 ],
+"flour": [
+{
+"w": 960,
+"h": 640,
+"caption": "White wheat flour in a glass bowl.",
+"date": "2009",
+"author": "Veganbaking.net from USA",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:All-Purpose_Flour_%284107895947%29.jpg",
+"file": "flour.webp"
+}
+],
+"oliveoil": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Roman olive mill in Pompeii. The round stones crushed the olives.",
+"date": "2008",
+"author": "Heinz-Josef Lücking",
+"licence": "CC BY-SA 3.0 de",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+"page": "https://commons.wikimedia.org/wiki/File:Olive_Press_in_Pompeji.JPG",
+"file": "oliveoil.webp"
+},
+{
+"w": 760,
+"h": 1000,
+"caption": "Making olive oil in the 16th century, with a horse turning the mill. Drawn by Jost Amman.",
+"date": "1500s",
+"author": "Spedona",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:The_Manufacture_of_Oil_drawn_and_engraved_by_J_Amman_in_the_Sixteenth_Century.png",
+"file": "oliveoil-2.webp"
+}
+],
+"hinge": [
+{
+"w": 960,
+"h": 838,
+"caption": "A very old kind of hinge: a wooden post turning in a stone, near Bignasco in Switzerland.",
+"date": "",
+"author": "Audrius Meskauskas",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:HingesOldB.jpg",
+"file": "hinge.webp"
+},
+{
+"w": 960,
+"h": 783,
+"caption": "A two-part iron hinge on a wooden door.",
+"date": "",
+"author": "Audrius Meskauskas",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hinge2P3.jpg",
+"file": "hinge-2.webp"
+}
+],
+"parchment": [
+{
+"w": 750,
+"h": 1000,
+"caption": "Goatskin stretched on a frame to make parchment.",
+"date": "2007",
+"author": "Michal Maňas",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Parchment_from_goatskin.jpg",
+"file": "parchment.webp"
+}
+],
+"sidewalk": [
+{
+"w": 960,
+"h": 720,
+"caption": "A raised pavement beside a Roman street in Pompeii, with stepping stones across the road.",
+"date": "2018",
+"author": "Tanya Dedyukhina",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pompei_-_panoramio_%2826%29.jpg",
+"file": "sidewalk.webp"
+}
+],
+"algebra": [
+{
+"w": 632,
+"h": 1000,
+"caption": "A page from al-Khwarizmi's book on algebra.",
+"date": "",
+"author": "Muḥammad ibn Musa al-Khwarizmi",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Image-Al-Kit%C4%81b_al-mu%E1%B8%ABta%E1%B9%A3ar_f%C4%AB_%E1%B8%A5is%C4%81b_al-%C4%9Fabr_wa-l-muq%C4%81bala.jpg",
+"file": "algebra.webp"
+}
+],
+"historysugar": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A sugar loaf in its paper, from Finland. Sugar was sold in cones like this for centuries.",
+"date": "1987",
+"author": "Motopark",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sokeritoppa.jpg",
+"file": "historysugar.webp"
+},
+{
+"w": 960,
+"h": 728,
+"caption": "Enslaved people cutting sugar cane on a plantation, while a European overseer watches. Drawn by Théodore Bray.",
+"date": "1850",
+"author": "Théodore Bray, Tropenmuseum",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tropenmuseum_Royal_Tropical_Institute_Objectnumber_3581-33h_Ingekleurde_litho_voorstellende_de_oo.jpg",
+"file": "historysugar-2.webp"
+}
+],
+"mozzarella": [
+{
+"w": 960,
+"h": 720,
+"caption": "Mozzarella made from buffalo milk.",
+"date": "2016",
+"author": "Popo le Chien",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mozzarella_di_bufala3.jpg",
+"file": "mozzarella.webp"
+}
+],
+"parmesan": [
+{
+"w": 960,
+"h": 987,
+"caption": "A wheel of Parmigiano Reggiano, with its name pressed into the rind.",
+"date": "2023",
+"author": "Naturpuur",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Parmigiano_Reggiano%2C_Italien%2C_Europ%C3%A4ische_Union.jpg",
+"file": "parmesan.webp"
+}
+],
+"bluecheese": [
+{
+"w": 960,
+"h": 632,
+"caption": "Gorgonzola, a blue cheese from Italy.",
+"date": "2014",
+"author": "CostaPPPR",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:GorgonzolaDSC4233.jpg",
+"file": "bluecheese.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Bleu de Gex, a blue cheese from the Jura mountains in France.",
+"date": "2010",
+"author": "Myrabella",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bleu_de_Gex.jpg",
+"file": "bluecheese-2.webp"
+}
+],
+"whippedcream": [
+{
+"w": 960,
+"h": 960,
+"caption": "Whipped cream piped on a dessert.",
+"date": "2006",
+"author": "Paul Downey",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cr%C3%A8me_Chantilly.jpg",
+"file": "whippedcream.webp"
+}
+],
+"jelloq": [
+{
+"w": 960,
+"h": 778,
+"caption": "Orange jellies in striped quarters, from Eliza Acton's cookbook of 1845.",
+"date": "1845",
+"author": "Eliza Acton",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Eliza_Acton_Orange_Jellies_1845.jpg",
+"file": "jelloq.webp"
+}
+],
+"psaltery": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A Spanish psaltery from the 18th century, in the Museum of Music in Barcelona.",
+"date": "2021",
+"author": "Mooonswimmer",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:18th_century_psaltery.jpg",
+"file": "psaltery.webp"
+}
+],
+"virginals": [
+{
+"w": 960,
+"h": 720,
+"caption": "A virginal made by Hans Ruckers in 1583, now in Paris.",
+"date": "1583",
+"author": "Gérard Janot",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Virginal.jpg",
+"file": "virginals.webp"
+}
+],
+"aulos": [
+{
+"w": 727,
+"h": 1000,
+"caption": "A Roman mosaic from Pompeii with a player of the double pipes among actors.",
+"date": "",
+"author": "WolfgangRieger",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Pompeii_-_Casa_del_Poeta_Tragico_-_Theater_1.jpg",
+"file": "aulos.webp"
+}
+],
+"spaghetti": [
+{
+"w": 960,
+"h": 720,
+"caption": "Spaghetti hung up to dry at a factory in Gragnano, Italy.",
+"date": "2012",
+"author": "Italy's Best Foods : Pasta Faella",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Drying_Spaghetti_in_Gragnano.jpg",
+"file": "spaghetti.webp"
+}
+],
+"gnocchi": [
+{
+"w": 664,
+"h": 1000,
+"caption": "Gnocchi made with ricotta cheese.",
+"date": "2008",
+"author": "Paoletta S.",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Gnocchi_di_ricotta_burro_e_salvia.jpg",
+"file": "gnocchi.webp"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "Gnocchi rolled over a board to give them ridges.",
+"date": "2020",
+"author": "Bonniebartilomo",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Creazione_gnocchi.jpg",
+"file": "gnocchi-2.webp"
+}
+],
+"kombucha": [
+{
+"w": 675,
+"h": 1000,
+"caption": "A jar of kombucha with the living layer floating on top.",
+"date": "2007",
+"author": "Mgarten at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Kombucha_Mature.jpg",
+"file": "kombucha.webp"
+}
+],
+"omelette": [
+{
+"w": 960,
+"h": 907,
+"caption": "A folded omelette.",
+"date": "1994",
+"author": "Renee Comet (photographer)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:FoodOmelete.jpg",
+"file": "omelette.webp"
+}
+],
+"minaret": [
+{
+"w": 619,
+"h": 1000,
+"caption": "The Minaret of Qaitbay at the Umayyad Mosque in Damascus.",
+"date": "2010",
+"author": "Bernard Gagnon",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Minaret_of_Qayt_Bey%2C_Umayyad_Mosque.jpg",
+"file": "minaret.webp"
+},
+{
+"w": 960,
+"h": 713,
+"caption": "Carved stone on the Qutb Minar in Delhi.",
+"date": "",
+"author": "Yann",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Details_of_Qutab_Minar%2C_Delhi%2C_India_01.jpg",
+"file": "minaret-2.webp"
+}
+],
+"dome": [
+{
+"w": 960,
+"h": 623,
+"caption": "The great thatched dome of the mosque at Dinguiraye in Guinea, about 1900.",
+"date": "1900",
+"author": "Lucien Famechon",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Mosqu%C3%A9e_de_Dinguiraye.jpg",
+"file": "dome.webp"
+},
+{
+"w": 960,
+"h": 970,
+"caption": "The dome of the Taj Mahal in Agra, India.",
+"date": "2018",
+"author": "Rabe!",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_2018-01-02zze_%28cropped%29.jpg",
+"file": "dome-2.webp"
+}
+],
+"wall": [
+{
+"w": 960,
+"h": 638,
+"caption": "The old city wall of Pingyao in China.",
+"date": "2007",
+"author": "Peellden",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:PingYaoCityWall.jpg",
+"file": "wall.webp"
+},
+{
+"w": 960,
+"h": 540,
+"caption": "A restored part of the walls of Constantinople, now Istanbul.",
+"date": "2006",
+"author": "en:User:Bigdaddy1204",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Walls_of_Constantinople.JPG",
+"file": "wall-2.webp"
+}
+],
+"kitchen": [
+{
+"w": 960,
+"h": 636,
+"caption": "A Roman kitchen, rebuilt in the Museum of London.",
+"date": "2014",
+"author": "Carole Raddato from FRANKFURT, Germany",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Reconstructed_Roman_kitchen_%28culina%29%2C_Museum_of_London_%2814855574970%29.jpg",
+"file": "kitchen.webp"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "The Frankfurt kitchen of 1926, rebuilt in a museum in Vienna.",
+"date": "2008",
+"author": "Christos Vittoratos",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Frankfurter-kueche-vienna.JPG",
+"file": "kitchen-2.webp"
+}
+],
+"rafter": [
+{
+"w": 960,
+"h": 720,
+"caption": "A timber-framed house in Weobley, England. Curved beams hold up its end wall.",
+"date": "2004",
+"author": "Doug Elliot",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cruck_Building%2C_Weobley%2C_Herefordshire_-_geograph.org.uk_-_12580.jpg",
+"file": "rafter.webp"
+}
+],
+"rushlight": [
+{
+"w": 650,
+"h": 1000,
+"caption": "Holders for rushlights and candles, from a book by Gertrude Jekyll.",
+"date": "1904",
+"author": "Jekyll, Gertrude",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Old_west_Surrey_%28Page_104%29_BHL41412815.jpg",
+"file": "rushlight.webp"
+}
+],
+"streetlight": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A street lamp in Paris.",
+"date": "2014",
+"author": "Victor Grigas",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Lamp_in_Paris.jpg",
+"file": "streetlight.webp"
+},
+{
+"w": 748,
+"h": 1000,
+"caption": "A woman cleaning and lighting a gas street lamp during the First World War.",
+"date": "1914-1918",
+"author": "George P. Lewis",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:The_Employmentof_Women_on_the_Home_Front%2C_1914-1918_Q28030.jpg",
+"file": "streetlight-2.webp"
+}
+],
+"diary": [
+{
+"w": 850,
+"h": 1000,
+"caption": "Samuel Pepys, whose diary is one of the most famous. Painted by John Hayls in 1666.",
+"date": "1666",
+"author": "John Hayls",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Samuel_Pepys.jpg",
+"file": "diary.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A pocket diary for 1860, printed in Massachusetts.",
+"date": "1860",
+"author": "DMWBBA",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pocket_diary_1860.jpg",
+"file": "diary-2.webp"
+}
+],
+"groma": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A model of a groma in a museum in Borgoricco, Italy.",
+"date": "2019",
+"author": "Threecharlie",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Museo_della_centuriazione_romana_%28Borgoricco%29_02.jpg",
+"file": "groma.webp"
+},
+{
+"w": 826,
+"h": 1000,
+"caption": "A Roman plumb bob found in Aquincum, now Budapest. Weights like this hung from the groma.",
+"date": "2015",
+"author": "Bjoertvedt",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Aquinqum_BHM_IMG_0663_land_surveyor_equipment.jpg",
+"file": "groma-2.webp"
+}
+],
+"quadrant": [
+{
+"w": 788,
+"h": 1000,
+"caption": "A large bronze quadrant at the Ancient Observatory in Beijing.",
+"date": "2006",
+"author": "user:kallgan",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ancient_Beijing_observatory_14.jpg",
+"file": "quadrant.webp"
+},
+{
+"w": 887,
+"h": 1000,
+"caption": "A paper quadrant for telling the time from the sun, in an old print.",
+"date": "",
+"author": "George Fisher",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Horary-quadrant.jpg",
+"file": "quadrant-2.webp"
+}
+],
+"soundingline": [
+{
+"w": 960,
+"h": 518,
+"caption": "Two kinds of sounding lead. The hollow or cup brought up a sample of the sea bed.",
+"date": "1905",
+"author": "Samuel Hill Lea",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sounding_leads.jpg",
+"file": "soundingline.webp"
+},
+{
+"w": 960,
+"h": 443,
+"caption": "A sailor measuring the depth as the ship nears the coast. From a book by Olaus Magnus, 1555.",
+"date": "1555",
+"author": "Olaus Magnus",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Olaus_Magnus_-_On_the_Vast_Depths_of_the_Norwegian_Coasts.jpg",
+"file": "soundingline-2.webp"
+}
+],
+"anchorq": [
+{
+"w": 960,
+"h": 720,
+"caption": "The anchor of the oil tanker Amoco Cadiz, on shore in France.",
+"date": "2004",
+"author": "Zubro",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Amoco_Cadiz_anchor.jpg",
+"file": "anchorq.webp"
+}
+],
+"carrack": [
+{
+"w": 960,
+"h": 720,
+"caption": "A modern replica of a carrack at Dubrovnik, Croatia.",
+"date": "2010",
+"author": "Pudelek (Marcin Szala)",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Trading_ship_in_Dubrovnik.JPG",
+"file": "carrack.webp"
+}
+],
+"frigate": [
+{
+"w": 960,
+"h": 720,
+"caption": "HMS Trincomalee, a frigate launched in 1817, at Hartlepool.",
+"date": "2005",
+"author": "David Manley at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:HMS_Trincomalee.jpg",
+"file": "frigate.webp"
+},
+{
+"w": 960,
+"h": 685,
+"caption": "A light French frigate of about 1675 to 1680.",
+"date": "1675",
+"author": "Chabert",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Fregate-a-la-voile.jpg",
+"file": "frigate-2.webp"
+}
+],
+"fireship": [
+{
+"w": 960,
+"h": 556,
+"caption": "British fire ships attacking the French ship Régulus in 1809. Painted by Louis-Philippe Crépin.",
+"date": "1809",
+"author": "Louis-Philippe Crépin",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Regulus_under_attack_by_British_fireships_August_11_1809.jpg",
+"file": "fireship.webp"
+},
+{
+"w": 698,
+"h": 1000,
+"caption": "Fire ships in a Chinese army handbook of the Song dynasty.",
+"date": "1044",
+"author": "Zeng Gongliang and Ding Du",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:%E6%AD%A6%E7%BB%8F%E6%80%BB%E8%A6%81_%E6%9B%BE%E5%85%AC%E4%BA%AE%E5%92%8C%E4%B8%81%E5%BA%A6_%E5%AE%8B%E6%9C%9D_%E4%BA%8C_35.jpg",
+"file": "fireship-2.webp"
+}
+],
+"stagecoachq": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Royal Mail coach in the Science Museum in London.",
+"date": "2016",
+"author": "Jonathan Cardy",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Royal_Mail_coach_in_the_Science_Museum_%28London%29_02.jpg",
+"file": "stagecoachq.webp"
+}
+],
+"stationwagon": [
+{
+"w": 960,
+"h": 638,
+"caption": "A Mercury Colony Park station wagon with wood-look sides.",
+"date": "2010",
+"author": "TheMercMan",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1984_Mercury_Colony_Park%2C_rear_right_%28high%29.jpg",
+"file": "stationwagon.webp"
+},
+{
+"w": 960,
+"h": 639,
+"caption": "A station wagon with its back open, at a car show in Minnesota.",
+"date": "2012",
+"author": "Greg Gjerdingen from Willmar, USA",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Flickr_-_DVS1mn_-_58_Chevrolet_Brookwood_%286%29.jpg",
+"file": "stationwagon-2.webp"
+}
+],
+"pickup": [
+{
+"w": 960,
+"h": 624,
+"caption": "A Ford Model T pickup from 1922.",
+"date": "1922",
+"author": "Lars-Göran Lindgren Sweden",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1922_Ford_Model_T_Pickup_2.jpg",
+"file": "pickup.webp"
+},
+{
+"w": 960,
+"h": 466,
+"caption": "An International Harvester pickup, the first with four doors.",
+"date": "2011",
+"author": "Ssadams7700",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1961_International_C-120_4x4_%28cropped%29.JPG",
+"file": "pickup-2.webp"
+}
+],
+"suv": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Lada Niva, a small Russian car built for rough ground.",
+"date": "2006",
+"author": "Flominator",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:LADA_NIVA_4x4_7832.jpg",
+"file": "suv.webp"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "A GAZ-M-72, a Soviet car from the 1950s with four-wheel drive.",
+"date": "2014",
+"author": "Andshel",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%90%D0%97_%D0%9C-72_%D0%A5%D0%B0%D0%B1%D0%B0%D1%80%D0%BE%D0%B2%D1%81%D0%BA_%D0%94%D0%B5%D0%BD%D1%8C_%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B0.JPG",
+"file": "suv-2.webp"
+}
+],
+"sportscar": [
+{
+"w": 960,
+"h": 665,
+"caption": "A 1912 Vauxhall Prince Henry.",
+"date": "1912",
+"author": "Herranderssvensson",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1912_Vauxhall_Prince_Henry.jpg",
+"file": "sportscar.webp"
+}
+],
+"croquet": [
+{
+"w": 960,
+"h": 640,
+"caption": "A croquet mallet, balls and hoop.",
+"date": "2008",
+"author": "Winnywinn",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Modern_croquet_equipment.JPG",
+"file": "croquet.webp"
+}
+],
+"bowling": [
+{
+"w": 960,
+"h": 518,
+"caption": "A set of skittles and balls found in an Egyptian grave, drawn in 1896.",
+"date": "1896",
+"author": "William Matthew Flinders Petrie and James Edward Quibell, archeologists in 1895",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:1895_-_Skittles_bowling_game_-_Naqada%2C_Egypt_-_1895_archeologist_drawing.jpg",
+"file": "bowling.webp"
+},
+{
+"w": 784,
+"h": 1000,
+"caption": "A diagram of the ten pins on a bowling lane.",
+"date": "2018",
+"author": "RCraig09",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:20181230_Bowling_ball_at_board_17.5_with_pins.png",
+"file": "bowling-2.webp"
+}
+],
+"scroll": [
+{
+"w": 960,
+"h": 720,
+"caption": "The Joshua Roll, a picture scroll made about the 10th century.",
+"date": "900s",
+"author": "University of Arizona",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Joshua_Roll.jpg",
+"file": "scroll.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,

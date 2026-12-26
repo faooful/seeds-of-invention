@@ -45960,6 +45960,358 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"flour": [
+[
+"Wikidata record Q36465",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q36465",
+"Wikidata"
+]
+],
+"oliveoil": [
+[
+"Wikidata record Q93165",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q93165",
+"Wikidata"
+]
+],
+"hinge": [
+[
+"Wikidata record Q244330",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q244330",
+"Wikidata"
+]
+],
+"parchment": [
+[
+"Wikidata record Q226697",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q226697",
+"Wikidata"
+]
+],
+"sidewalk": [
+[
+"Wikidata record Q177749",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q177749",
+"Wikidata"
+]
+],
+"scroll": [
+[
+"Wikidata record Q720106",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q720106",
+"Wikidata"
+]
+],
+"algebra": [
+[
+"Wikidata record Q3968",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3968",
+"Wikidata"
+]
+],
+"historysugar": [
+[
+"Wikidata record Q12453731",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12453731",
+"Wikidata"
+]
+],
+"mozzarella": [
+[
+"Wikidata record Q14088",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q14088",
+"Wikidata"
+]
+],
+"parmesan": [
+[
+"Wikidata record Q155922",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q155922",
+"Wikidata"
+]
+],
+"bluecheese": [
+[
+"Wikidata record Q746471",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q746471",
+"Wikidata"
+]
+],
+"whippedcream": [
+[
+"Wikidata record Q625957",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q625957",
+"Wikidata"
+]
+],
+"jelloq": [
+[
+"Wikidata record Q4545971",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4545971",
+"Wikidata"
+]
+],
+"psaltery": [
+[
+"Wikidata record Q1044408",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1044408",
+"Wikidata"
+]
+],
+"virginals": [
+[
+"Wikidata record Q922337",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q922337",
+"Wikidata"
+]
+],
+"aulos": [
+[
+"Wikidata record Q324299",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q324299",
+"Wikidata"
+]
+],
+"spaghetti": [
+[
+"Wikidata record Q20026",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q20026",
+"Wikidata"
+]
+],
+"gnocchi": [
+[
+"Wikidata record Q20063",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q20063",
+"Wikidata"
+]
+],
+"kombucha": [
+[
+"Wikidata record Q657032",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q657032",
+"Wikidata"
+]
+],
+"omelette": [
+[
+"Wikidata record Q20129",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q20129",
+"Wikidata"
+]
+],
+"minaret": [
+[
+"Wikidata record Q48356",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q48356",
+"Wikidata"
+]
+],
+"dome": [
+[
+"Wikidata record Q12493",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12493",
+"Wikidata"
+]
+],
+"wall": [
+[
+"Wikidata record Q57346",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q57346",
+"Wikidata"
+]
+],
+"kitchen": [
+[
+"Wikidata record Q43164",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q43164",
+"Wikidata"
+]
+],
+"rafter": [
+[
+"Wikidata record Q629000",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q629000",
+"Wikidata"
+]
+],
+"rushlight": [
+[
+"Wikidata record Q56651",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q56651",
+"Wikidata"
+]
+],
+"streetlight": [
+[
+"Wikidata record Q503958",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q503958",
+"Wikidata"
+]
+],
+"diary": [
+[
+"Wikidata record Q185598",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q185598",
+"Wikidata"
+]
+],
+"groma": [
+[
+"Wikidata record Q643950",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q643950",
+"Wikidata"
+]
+],
+"quadrant": [
+[
+"Wikidata record Q841280",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q841280",
+"Wikidata"
+]
+],
+"logline": [
+[
+"Wikidata record Q638004",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q638004",
+"Wikidata"
+]
+],
+"soundingline": [
+[
+"Wikidata record Q115691024",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q115691024",
+"Wikidata"
+]
+],
+"mastq": [
+[
+"Wikidata record Q331744",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q331744",
+"Wikidata"
+]
+],
+"anchorq": [
+[
+"Wikidata record Q168432",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q168432",
+"Wikidata"
+]
+],
+"carrack": [
+[
+"Wikidata record Q220635",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q220635",
+"Wikidata"
+]
+],
+"frigate": [
+[
+"Wikidata record Q161705",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q161705",
+"Wikidata"
+]
+],
+"fireship": [
+[
+"Wikidata record Q897986",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q897986",
+"Wikidata"
+]
+],
+"stagecoachq": [
+[
+"Wikidata record Q4655519",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4655519",
+"Wikidata"
+]
+],
+"stationwagon": [
+[
+"Wikidata record Q188886",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q188886",
+"Wikidata"
+]
+],
+"pickup": [
+[
+"Wikidata record Q215601",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q215601",
+"Wikidata"
+]
+],
+"suv": [
+[
+"Wikidata record Q192152",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q192152",
+"Wikidata"
+]
+],
+"sportscar": [
+[
+"Wikidata record Q274586",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q274586",
+"Wikidata"
+]
+],
+"croquet": [
+[
+"Wikidata record Q193387",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q193387",
+"Wikidata"
+]
+],
+"bowling": [
+[
+"Wikidata record Q3177899",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3177899",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
