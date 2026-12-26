@@ -47216,6 +47216,254 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"skatepark": [
+[
+"Wikidata record Q909906",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q909906",
+"Wikidata"
+]
+],
+"icerink": [
+[
+"Wikidata record Q1282870",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1282870",
+"Wikidata"
+]
+],
+"casino": [
+[
+"Wikidata record Q133215",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q133215",
+"Wikidata"
+]
+],
+"tavern": [
+[
+"Wikidata record Q154250",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q154250",
+"Wikidata"
+]
+],
+"bakery": [
+[
+"Wikidata record Q274393",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q274393",
+"Wikidata"
+]
+],
+"butcher": [
+[
+"Wikidata record Q899260",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q899260",
+"Wikidata"
+]
+],
+"laundromat": [
+[
+"Wikidata record Q1143034",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1143034",
+"Wikidata"
+]
+],
+"hostel": [
+[
+"Wikidata record Q654772",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q654772",
+"Wikidata"
+]
+],
+"caravanpark": [
+[
+"Wikidata record Q1434998",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1434998",
+"Wikidata"
+]
+],
+"netball": [
+[
+"Wikidata record Q231200",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q231200",
+"Wikidata"
+]
+],
+"skippingrope": [
+[
+"Wikidata record Q244158",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q244158",
+"Wikidata"
+]
+],
+"baseballglove": [
+[
+"Wikidata record Q809894",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q809894",
+"Wikidata"
+]
+],
+"baseballbat": [
+[
+"Wikidata record Q809910",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q809910",
+"Wikidata"
+]
+],
+"boxingglove": [
+[
+"Wikidata record Q895679",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q895679",
+"Wikidata"
+]
+],
+"footballboot": [
+[
+"Wikidata record Q512804",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q512804",
+"Wikidata"
+]
+],
+"teacosy": [
+[
+"Wikidata record Q2067066",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2067066",
+"Wikidata"
+]
+],
+"bingo": [
+[
+"Wikidata record Q878160",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q878160",
+"Wikidata"
+]
+],
+"gymnasium": [
+[
+"Wikidata record Q504400",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q504400",
+"Wikidata"
+]
+],
+"toiletseat": [
+[
+"Wikidata record Q116191",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q116191",
+"Wikidata"
+]
+],
+"espadrille": [
+[
+"Wikidata record Q781636",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q781636",
+"Wikidata"
+]
+],
+"cardigan": [
+[
+"Wikidata record Q877140",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q877140",
+"Wikidata"
+]
+],
+"galoshes": [
+[
+"Wikidata record Q853832",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q853832",
+"Wikidata"
+]
+],
+"stevensonscreen": [
+[
+"Wikidata record Q1811579",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1811579",
+"Wikidata"
+]
+],
+"taser": [
+[
+"Wikidata record Q9137247",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q9137247",
+"Wikidata"
+]
+],
+"mugshot": [
+[
+"Wikidata record Q33582",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q33582",
+"Wikidata"
+]
+],
+"handkerchief": [
+[
+"Wikidata record Q192411",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q192411",
+"Wikidata"
+]
+],
+"cocktailshaker": [
+[
+"Wikidata record Q1105339",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1105339",
+"Wikidata"
+]
+],
+"hipflask": [
+[
+"Wikidata record Q23680",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q23680",
+"Wikidata"
+]
+],
+"golfcourse": [
+[
+"Wikidata record Q1048525",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1048525",
+"Wikidata"
+]
+],
+"sandbag": [
+[
+"Wikidata record Q91398",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q91398",
+"Wikidata"
+]
+],
+"rotisserie": [
+[
+"Wikidata record Q22847",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q22847",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

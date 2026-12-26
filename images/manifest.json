@@ -82151,6 +82151,486 @@
    "file": "fishfarm.webp"
   }
  ],
+ "skatepark": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A concrete skatepark in Tampere, Finland.",
+   "date": "2015",
+   "author": "Leo-setä",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Iso-Vilunen_Skatepark_%2820767168976%29.jpg",
+   "file": "skatepark.webp"
+  }
+ ],
+ "icerink": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The ice rink at the Rockefeller Center, New York.",
+   "date": "2004",
+   "author": "Bruin from Columbus, Ohio, U.S.A.",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Rockefeller-ice.jpg",
+   "file": "icerink.webp"
+  }
+ ],
+ "casino": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "The casino of Monte Carlo, Monaco.",
+   "date": "2009",
+   "author": "Piponwa",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Casino_de_Monte-Carlo.jpg",
+   "file": "casino.webp"
+  }
+ ],
+ "tavern": [
+  {
+   "w": 960,
+   "h": 695,
+   "caption": "A tavern painted by David Teniers the Younger.",
+   "date": "1658",
+   "author": "David Teniers the Younger",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Tavern_Scene-1658-David_Teniers_II.jpg",
+   "file": "tavern.webp"
+  }
+ ],
+ "bakery": [
+  {
+   "w": 960,
+   "h": 636,
+   "caption": "A bakery in Paris.",
+   "date": "2008",
+   "author": "THOR",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bakery_sales_counter_in_Paris.jpg",
+   "file": "bakery.webp"
+  },
+  {
+   "w": 960,
+   "h": 811,
+   "caption": "A model of a baking scene from ancient Egypt.",
+   "date": "2018",
+   "author": "Wolfgang Sauber",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Paneum_-_%C3%84gypten_B%C3%A4ckerszene_1.jpg",
+   "file": "bakery-2.webp"
+  }
+ ],
+ "butcher": [
+  {
+   "w": 867,
+   "h": 1000,
+   "caption": "A hand-cranked meat grinder at work.",
+   "date": "2007",
+   "author": "FotoosVanRobin from Netherlands",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Meat_Mincer.jpg",
+   "file": "butcher.webp"
+  }
+ ],
+ "laundromat": [
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "A launderette in Brixton, London.",
+   "date": "2011",
+   "author": "Christopher Hilton",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Launderette_on_Brixton_Road_-_geograph.org.uk_-_2485586.jpg",
+   "file": "laundromat.webp"
+  }
+ ],
+ "hostel": [
+  {
+   "w": 960,
+   "h": 721,
+   "caption": "A shared room in a hostel in Taiwan.",
+   "date": "2008",
+   "author": "Let99",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Hostel_Dormitory.jpg",
+   "file": "hostel.webp"
+  }
+ ],
+ "caravanpark": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A modern mobile home with a garage, in Wisconsin.",
+   "date": "2023",
+   "author": "Wikideas1",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mobile_home_with_garage.jpg",
+   "file": "caravanpark.webp"
+  }
+ ],
+ "netball": [
+  {
+   "w": 564,
+   "h": 1000,
+   "caption": "Malawi playing Fiji at the Commonwealth Games.",
+   "date": "2006",
+   "author": "Grant Williamson",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:MalawiFijiNetball.jpg",
+   "file": "netball.webp"
+  }
+ ],
+ "skippingrope": [
+  {
+   "w": 714,
+   "h": 1000,
+   "caption": "A US Navy airman skipping on a ship.",
+   "date": "2010",
+   "author": "U.S. Navy",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:US_Navy_101004-N-6427M-149_Airman_David_Hall%2C_from_Buffalo%2C_N.Y.%2C_jumps_rope_during_a_training_session_in_the_hangar_bay_aboard_the_aircraft_carrie.jpg",
+   "file": "skippingrope.webp"
+  }
+ ],
+ "baseballglove": [
+  {
+   "w": 707,
+   "h": 1000,
+   "caption": "George Rawlings's patent for a padded baseball glove.",
+   "date": "1885",
+   "author": "George H. Rawlings",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Glove_patent.jpg",
+   "file": "baseballglove.webp"
+  }
+ ],
+ "baseballbat": [
+  {
+   "w": 620,
+   "h": 1000,
+   "caption": "Four famous bats. Babe Ruth hit a 60th home run with the first one in 1927.",
+   "date": "2006",
+   "author": "The original uploader was Anetode at English Wikipedia .",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Fourbats.jpg",
+   "file": "baseballbat.webp"
+  }
+ ],
+ "boxingglove": [
+  {
+   "w": 960,
+   "h": 554,
+   "caption": "Leather straps around the hand of an ancient Greek statue from the Antikythera shipwreck.",
+   "date": "2018",
+   "author": "RickyBennison",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Leather_wraps%2C_Ancient_Greece%2C_boxing_gloves.png",
+   "file": "boxingglove.webp"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Modern lace-up boxing gloves.",
+   "date": "2018",
+   "author": "Danielaarceo123",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Lace_Up_Boxing_Gloves.jpg",
+   "file": "boxingglove-2.webp"
+  }
+ ],
+ "footballboot": [
+  {
+   "w": 960,
+   "h": 760,
+   "caption": "An Adidas football boot from 1990.",
+   "date": "1990",
+   "author": "RapidAssistant",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:AdidasEtruscoBoot.jpg",
+   "file": "footballboot.webp"
+  }
+ ],
+ "teacosy": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "An old German tea cosy.",
+   "date": "2010",
+   "author": "Traumrune",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Teewaermer-06.JPG",
+   "file": "teacosy.webp"
+  },
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "A knitted tea cosy in the shape of a sheep.",
+   "date": "2010",
+   "author": "Dirk Ingo Franke",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Tea_pot_with_knitted_tea_cosy_sheep.JPG",
+   "file": "teacosy-2.webp"
+  }
+ ],
+ "bingo": [
+  {
+   "w": 764,
+   "h": 1000,
+   "caption": "A bingo card.",
+   "date": "2008",
+   "author": "Abbey Hendrickson",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bingo_card_-_02.jpg",
+   "file": "bingo.webp"
+  }
+ ],
+ "gymnasium": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The ruins of the gymnasium at Sardis, now in Turkey.",
+   "date": "2018",
+   "author": "Raicem",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Greek_gymnasium_in_Sardes_from_the_side.jpg",
+   "file": "gymnasium.webp"
+  }
+ ],
+ "toiletseat": [
+  {
+   "w": 603,
+   "h": 1000,
+   "caption": "An ordinary toilet seat, without a heater.",
+   "date": "2003",
+   "author": "Rfc1394",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Toilet_seat_600x980.jpg",
+   "file": "toiletseat.webp"
+  }
+ ],
+ "espadrille": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A pair of modern Spanish espadrilles.",
+   "date": "2017",
+   "author": "ElArtesano1891",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Alpargatas_%28Espadrilles%29_01.jpg",
+   "file": "espadrille.webp"
+  }
+ ],
+ "cardigan": [
+  {
+   "w": 749,
+   "h": 1000,
+   "caption": "A cardigan in a Swedish fashion photograph.",
+   "date": "1947",
+   "author": "Erik Holmén",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:NMA.0038588%2C_Fashion_Photo_by_Erik_Holm%C3%A9n_1947.jpg",
+   "file": "cardigan.webp"
+  }
+ ],
+ "galoshes": [
+  {
+   "w": 856,
+   "h": 1000,
+   "caption": "Modern rubber galoshes.",
+   "date": "2020",
+   "author": "Astgabel23 ( Diskussion )",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Latex_Gummi_%C3%9Cberschuhe.jpeg",
+   "file": "galoshes.webp"
+  }
+ ],
+ "stevensonscreen": [
+  {
+   "w": 755,
+   "h": 1000,
+   "caption": "A Stevenson screen in northern Canada.",
+   "date": "",
+   "author": "CambridgeBayWeather",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Stevenson_screen_exterior.JPG",
+   "file": "stevensonscreen.webp"
+  },
+  {
+   "w": 960,
+   "h": 725,
+   "caption": "Weather instruments inside a Stevenson screen.",
+   "date": "2005",
+   "author": "CambridgeBayWeather",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Stevenson_screen_interior.JPG",
+   "file": "stevensonscreen-2.webp"
+  }
+ ],
+ "taser": [
+  {
+   "w": 960,
+   "h": 444,
+   "caption": "A Taser X26, a later model used by police.",
+   "date": "2008",
+   "author": "Junglecat",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Police_issue_X26_TASER-white.jpg",
+   "file": "taser.webp"
+  }
+ ],
+ "mugshot": [
+  {
+   "w": 960,
+   "h": 885,
+   "caption": "A camera for mug shots, used at Alcatraz prison.",
+   "date": "2004",
+   "author": "National Park Service",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Mug_shot_camera%2C_Alcatraz.jpg",
+   "file": "mugshot.webp"
+  },
+  {
+   "w": 960,
+   "h": 613,
+   "caption": "Alphonse Bertillon's mug shot of Alphonse Bertillon.",
+   "date": "1900",
+   "author": "Alphonse Bertillon",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Bertillon_selfportrait.jpg",
+   "file": "mugshot-2.webp"
+  }
+ ],
+ "handkerchief": [
+  {
+   "w": 960,
+   "h": 867,
+   "caption": "A linen handkerchief.",
+   "date": "2007",
+   "author": "PKM",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Handkerchief.jpg",
+   "file": "handkerchief.webp"
+  }
+ ],
+ "cocktailshaker": [
+  {
+   "w": 920,
+   "h": 1000,
+   "caption": "A modern three-part cocktail shaker.",
+   "date": "2013",
+   "author": "Clément Bucco-Lechat",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Shaker_-_2.jpg",
+   "file": "cocktailshaker.webp"
+  },
+  {
+   "w": 884,
+   "h": 1000,
+   "caption": "Two glass cocktail shakers from the 1950s.",
+   "date": "2009",
+   "author": "Marshmallowbunnywabbit",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Shakers1950s.jpg",
+   "file": "cocktailshaker-2.webp"
+  }
+ ],
+ "hipflask": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A modern metal hip flask.",
+   "date": "2020",
+   "author": "Ashley Pomeroy",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Hip_Flask_7985.jpg",
+   "file": "hipflask.webp"
+  }
+ ],
+ "golfcourse": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The 18th hole at the Old Head links in Kinsale, Ireland.",
+   "date": "2004",
+   "author": "tiarescott",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:OldHeadGolfLinks18thHole.jpg",
+   "file": "golfcourse.webp"
+  }
+ ],
+ "sandbag": [
+  {
+   "w": 960,
+   "h": 686,
+   "caption": "Soldiers in Georgia, USA filling sandbags before a flood.",
+   "date": "2015",
+   "author": "The National Guard",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Georgia_National_Guard_filling_sandbags.jpg",
+   "file": "sandbag.webp"
+  },
+  {
+   "w": 960,
+   "h": 729,
+   "caption": "British soldiers building a wall of sandbags in London.",
+   "date": "1940",
+   "author": "Console (Capt), War Office official photographer",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Troops_from_the_Grenadier_Guards_constructing_sandbag_defences_around_government_buildings_in_Birdcage_Walk%2C_London%2C_May_1940._H1584.jpg",
+   "file": "sandbag-2.webp"
+  }
+ ],
+ "rotisserie": [
+  {
+   "w": 960,
+   "h": 609,
+   "caption": "A chicken turning on a gas grill.",
+   "date": "2008",
+   "author": "Joe Schneid, Louisville, KY",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:RotisserieChicken.jpg",
+   "file": "rotisserie.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,
