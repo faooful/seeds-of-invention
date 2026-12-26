@@ -92675,19 +92675,6 @@ window.PHOTOS={
 "file": "martialmma.webp"
 }
 ],
-"airraidshelter": [
-{
-"w": 960,
-"h": 647,
-"caption": "Inside a deep shelter from the Second World War in London, now used as a store.",
-"date": "2004",
-"author": "Secretlondon",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-"page": "https://commons.wikimedia.org/wiki/File:Belsize_Park_deep_level_shelter_1.jpg",
-"file": "airraidshelter.webp"
-}
-],
 "landmine": [
 {
 "w": 669,
@@ -93037,6 +93024,858 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Japanese_Wallet.JPG",
 "file": "wallet.webp"
+}
+],
+"stonehenge": [
+{
+"w": 960,
+"h": 720,
+"caption": "Stonehenge in July 2007.",
+"date": "2007",
+"author": "garethwiscombe",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Stonehenge2007_07_30.jpg",
+"file": "stonehenge.webp"
+}
+],
+"steelguitar": [
+{
+"w": 959,
+"h": 1000,
+"caption": "Three kinds of steel guitar: with a metal cone, on the lap and on legs with pedals.",
+"date": "2012",
+"author": "Patlaff",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Steel_guitar.jpg",
+"file": "steelguitar.webp"
+}
+],
+"squashracket": [
+{
+"w": 960,
+"h": 720,
+"caption": "A glass court at the US Open squash championships.",
+"date": "2011",
+"author": "Ameykhanolkar",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:US_Open_Squash_Championship_2011_Drexel_University.jpg",
+"file": "squashracket.webp"
+}
+],
+"parliament": [
+{
+"w": 960,
+"h": 720,
+"caption": "The chamber of Japan's parliament, the National Diet.",
+"date": "2006",
+"author": "Kimtaro",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Chamber_of_the_House_of_Representatives_of_Japan.jpg",
+"file": "parliament.webp"
+}
+],
+"panopticon": [
+{
+"w": 907,
+"h": 1000,
+"caption": "Jeremy Bentham's plan for the round prison.",
+"date": "1843",
+"author": "Jeremy Bentham",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Panopticon.jpg",
+"file": "panopticon.webp"
+}
+],
+"juryt": [
+{
+"w": 960,
+"h": 544,
+"caption": "The Jury, painted by John Morgan.",
+"date": "1861",
+"author": "John Morgan",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:The_Jury_by_John_Morgan.jpg",
+"file": "juryt.webp"
+}
+],
+"hoodie": [
+{
+"w": 960,
+"h": 720,
+"caption": "Hoodies for sale near the White House.",
+"date": "2011",
+"author": "Ben Schumin from Montgomery Village, Maryland, USA",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Souvenir_hoodies_%2850756064511%29.png",
+"file": "hoodie.webp"
+}
+],
+"hzmb": [
+{
+"w": 960,
+"h": 625,
+"caption": "Part of the bridge seen from a ferry near Macau.",
+"date": "2018",
+"author": "N509FZ",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:West_section_of_Hong_Kong-Zhuhai-Macau_Bridge_%2820180902174105%29.jpg",
+"file": "hzmb.webp"
+}
+],
+"orchestraq": [
+{
+"w": 960,
+"h": 320,
+"caption": "A symphony orchestra on stage at a festival in Spain.",
+"date": "2017",
+"author": "Quincena Musical",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cincinnati_Symphony_Orchestra_Wikivoyage_FTT.jpg",
+"file": "orchestraq.webp"
+}
+],
+"shotgun": [
+{
+"w": 960,
+"h": 203,
+"caption": "A repeating shotgun in the Royal Armoury, Stockholm.",
+"date": "about 1900",
+"author": "Jens Mohr",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Repeterhagelgev%C3%A4r_-_Livrustkammaren_-_98434_%28cropped%29.jpg",
+"file": "shotgun.webp"
+}
+],
+"musicstand": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A tall metal music stand.",
+"date": "2015",
+"author": "Jacek Halicki",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2016_Stojak_na_nuty.jpg",
+"file": "musicstand.webp"
+}
+],
+"comicconv": [
+{
+"w": 960,
+"h": 640,
+"caption": "Fans at the Phoenix Comicon.",
+"date": "2017",
+"author": "Gage Skidmore from Peoria, AZ, United States of America",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Phoenix_Comicon_attendees_%2834895948835%29.jpg",
+"file": "comicconv.webp"
+}
+],
+"caving": [
+{
+"w": 960,
+"h": 720,
+"caption": "A caver crawls through mud in Black Chasm Cavern, California.",
+"date": "2006",
+"author": "Original uploader was Dave Bunnell at en.wikipedia",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Caving2.jpg",
+"file": "caving.webp"
+}
+],
+"bullfight": [
+{
+"w": 960,
+"h": 700,
+"caption": "A bullfight in Barcelona.",
+"date": "1890 to 1900",
+"author": "Photochrom Print Collection",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:A_bull_fight%2C_Barcelona%2C_Spain-LCCN2001699358.jpg",
+"file": "bullfight.webp"
+}
+],
+"boycott": [
+{
+"w": 543,
+"h": 1000,
+"caption": "Captain Charles Boycott, drawn by Leslie Ward.",
+"date": "1881",
+"author": "Leslie Ward",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Charles_Cunningham_Boycott_%28Vanity_Fair%29_crop.jpg",
+"file": "boycott.webp"
+}
+],
+"yogamat": [
+{
+"w": 960,
+"h": 641,
+"caption": "Rubber carpet underlay, the stuff that the first yoga mats were cut from.",
+"date": "2020",
+"author": "Ian Alexander",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Yoga_Mat_Made_of_Carpet_Underlay.jpg",
+"file": "yogamat.webp"
+}
+],
+"whitechocolate": [
+{
+"w": 953,
+"h": 1000,
+"caption": "White chocolate, chopped for cooking.",
+"date": "2009",
+"author": "Mixy Lorenzo",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Chopped_white_chocolate_chunks.jpg",
+"file": "whitechocolate.webp"
+}
+],
+"ussyorktown": [
+{
+"w": 960,
+"h": 738,
+"caption": "USS Yorktown at sea in its first year.",
+"date": "1937",
+"author": "U.S. Navy photo 19-N-17424",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:USS_Yorktown_%28CV-5%29_Jul1937.jpg",
+"file": "ussyorktown.webp"
+}
+],
+"uluburun": [
+{
+"w": 960,
+"h": 773,
+"caption": "A wooden model of the ship.",
+"date": "2006",
+"author": "Martin Bahmann",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Uluburun1.jpg",
+"file": "uluburun.webp"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "The cargo as it lay on the seabed, shown again in the museum at Bodrum.",
+"date": "2004",
+"author": "Georges Jansoone ( Jojan",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Turkey.Bodrum092.jpg",
+"file": "uluburun-2.webp"
+}
+],
+"trifle": [
+{
+"w": 817,
+"h": 1000,
+"caption": "A trifle in a glass bowl, with its layers.",
+"date": "2009",
+"author": "Dlublink",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Trifle_4layer.jpg",
+"file": "trifle.webp"
+}
+],
+"tweed": [
+{
+"w": 960,
+"h": 708,
+"caption": "Harris Tweed with a herringbone pattern.",
+"date": "2007",
+"author": "PKM",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Harris_tweed.jpg",
+"file": "tweed.webp"
+}
+],
+"trophy": [
+{
+"w": 750,
+"h": 1000,
+"caption": "The gold cup of the Melbourne Cup, a horse race.",
+"date": "1934",
+"author": "Made by James Steeth for William Drummond Co",
+"licence": "CC BY 3.0 au",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/au/",
+"page": "https://commons.wikimedia.org/wiki/File:1934_Melbourne_Cup%2C_National_Museum_of_Australia.jpg",
+"file": "trophy.webp"
+}
+],
+"tracingpaper": [
+{
+"w": 960,
+"h": 540,
+"caption": "Looking down a roll of tracing paper.",
+"date": "2006",
+"author": "Archomat",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Traceroll.JPG",
+"file": "tracingpaper.webp"
+}
+],
+"tradeunion": [
+{
+"w": 960,
+"h": 679,
+"caption": "Clothing workers on strike in New York.",
+"date": "about 1913",
+"author": "Glasshouse Images",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Garment_Workers_on_Strike%2C_New_York_City_circa_1913.jpg",
+"file": "tradeunion.webp"
+}
+],
+"tootsieroll": [
+{
+"w": 960,
+"h": 332,
+"caption": "A Tootsie Roll, with and without its wrapper.",
+"date": "2012",
+"author": "Evan-Amos",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tootsie-Roll-WU.jpg",
+"file": "tootsieroll.webp"
+}
+],
+"tiedye": [
+{
+"w": 960,
+"h": 803,
+"caption": "A tie-dyed T-shirt with a spiral.",
+"date": "2005",
+"author": "The original uploader was MpegMan at English Wikipedia .",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:TieDyeShirtMpegMan.jpg",
+"file": "tiedye.webp"
+}
+],
+"sweatpants": [
+{
+"w": 812,
+"h": 1000,
+"caption": "Three runners in sweatpants.",
+"date": "2006",
+"author": "Punkt 8 at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sweatpants.jpg",
+"file": "sweatpants.webp"
+}
+],
+"sunbathing": [
+{
+"w": 960,
+"h": 478,
+"caption": "An arm tanned by the sun.",
+"date": "2007",
+"author": "Original uploader was Onetwo1 at en.wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Skin_tanning.JPG",
+"file": "sunbathing.webp"
+}
+],
+"sugarloaf": [
+{
+"w": 960,
+"h": 641,
+"caption": "A car on its way up, over the bay.",
+"date": "2016",
+"author": "Donatas Dabravolskas",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cable_Car_Coming_Up_to_the_Sugarloaf_Mountain.jpg",
+"file": "sugarloaf.webp"
+},
+{
+"w": 960,
+"h": 645,
+"caption": "Work on an earlier cable car.",
+"date": "1940 to 1950",
+"author": "André Koehne (after Luiz Otto Rodrigues Lima Koehne)",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bondinho_Rio_1940.jpg",
+"file": "sugarloaf-2.webp"
+}
+],
+"stradivari": [
+{
+"w": 358,
+"h": 1000,
+"caption": "A violin that Antonio Stradivari made in 1703.",
+"date": "2006",
+"author": "User:Husky",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Stradivarius_violin_front.jpg",
+"file": "stradivari.webp"
+}
+],
+"stout": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A pint of stout in Devon.",
+"date": "2026",
+"author": "55belgianbeerfan",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:A_Pint_of_English_Imperial_Stout.png",
+"file": "stout.webp"
+}
+],
+"taxq": [
+{
+"w": 960,
+"h": 332,
+"caption": "Farmers seized for not paying their tax, from an Egyptian tomb. A drawing in a book by H. G. Wells.",
+"date": "1920",
+"author": "H. G Wells",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Wells_egyptian_peasants_taxes.jpg",
+"file": "taxq.webp"
+}
+],
+"vat": [
+{
+"w": 960,
+"h": 988,
+"caption": "An Italian shop receipt. The IVA column is the tax.",
+"date": "2023",
+"author": "Sgroey",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Italian_supermarket_receipt_showing_value-added_tax_%28IVA%29_categories.jpg",
+"file": "vat.webp"
+}
+],
+"splitflap": [
+{
+"w": 960,
+"h": 720,
+"caption": "Part of the board at Frankfurt station.",
+"date": "2005",
+"author": "Ratopi",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fallblattanzeigetafel_ausschnitt_ffm_hbf.jpg",
+"file": "splitflap.webp"
+},
+{
+"w": 960,
+"h": 601,
+"caption": "A small Solari flip clock designed by Gino Valle. It uses the same flaps.",
+"date": "",
+"author": "Paolo Monti",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cifra_5_digital_flip_clock_designed_by_Gino_Valle_%281957%29.jpg",
+"file": "splitflap-2.webp"
+}
+],
+"sequin": [
+{
+"w": 750,
+"h": 1000,
+"caption": "An evening dress with sequins.",
+"date": "1890 to 1895",
+"author": "Metropolitan Museum of Art",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Evening_ensemble_MET_41.898a-b_front_CP4.jpg",
+"file": "sequin.webp"
+}
+],
+"seashanty": [
+{
+"w": 960,
+"h": 701,
+"caption": "Sailors pull a rope together, drawn for an article about shanties.",
+"date": "1900",
+"author": "Illustration by W. Symons.",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Halyard_illustration.tiff",
+"file": "seashanty.webp"
+}
+],
+"scientificjournal": [
+{
+"w": 960,
+"h": 720,
+"caption": "New journals on a library shelf in Spain.",
+"date": "2007",
+"author": "Vmenkov",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Vitoria-University-Library-food-science-journals-4489.jpg",
+"file": "scientificjournal.webp"
+}
+],
+"salami": [
+{
+"w": 960,
+"h": 720,
+"caption": "Salami from Sauris, in northern Italy.",
+"date": "2016",
+"author": "Petar43",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Salame_di_Sauris.jpg",
+"file": "salami.webp"
+}
+],
+"safetycar": [
+{
+"w": 960,
+"h": 335,
+"caption": "The safety car of the German touring car races.",
+"date": "2006",
+"author": "Alexander Jones",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:2006FOS_DTMSafetyCar.jpg",
+"file": "safetycar.webp"
+}
+],
+"remdesivir": [
+{
+"w": 960,
+"h": 817,
+"caption": "A model of the remdesivir molecule.",
+"date": "2020",
+"author": "Ben Mills",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Remdesivir-from-xtal-Mercury-3D-ball-and-stick-with-bond-orders.png",
+"file": "remdesivir.webp"
+}
+],
+"rockinghorse": [
+{
+"w": 960,
+"h": 720,
+"caption": "A rocking horse in a museum in Indianapolis.",
+"date": "about 1980",
+"author": "The Children's Museum of Indianapolis",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:The_Childrens_Museum_of_Indianapolis_-_Rocking_Horse.jpg",
+"file": "rockinghorse.webp"
+}
+],
+"sloppyjoe": [
+{
+"w": 960,
+"h": 720,
+"caption": "A homemade sloppy joe with coleslaw.",
+"date": "2007",
+"author": "Buck Blues",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sloppy_Joe_%22homemade%22.jpg",
+"file": "sloppyjoe.webp"
+}
+],
+"statisticsq": [
+{
+"w": 785,
+"h": 1000,
+"caption": "Carl Friedrich Gauss, who worked out how to deal with errors in measurements.",
+"date": "1840",
+"author": "Christian Albrecht Jensen",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Carl_Friedrich_Gauss_1840_by_Jensen.jpg",
+"file": "statisticsq.webp"
+}
+],
+"sash": [
+{
+"w": 637,
+"h": 1000,
+"caption": "George Washington with a blue sash, painted by Charles Willson Peale.",
+"date": "1779",
+"author": "Charles Willson Peale",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:George_Washington_at_Princeton-PAFA.jpg",
+"file": "sash.webp"
+}
+],
+"stormdrain": [
+{
+"w": 960,
+"h": 960,
+"caption": "A storm drain dug up during roadworks in Sweden.",
+"date": "2014",
+"author": "Anonimski",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Storm_drain_pipe_%28crop%29.JPG",
+"file": "stormdrain.webp"
+}
+],
+"redvelvet": [
+{
+"w": 960,
+"h": 640,
+"caption": "A slice of red velvet cake made by the Waldorf Astoria hotel in New York.",
+"date": "2013",
+"author": "Hennem08",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Red_Velvet_Cake_Waldorf_Astoria.jpg",
+"file": "redvelvet.webp"
+}
+],
+"rallycar": [
+{
+"w": 960,
+"h": 640,
+"caption": "A rally car in the air over a bump at the Rally de Portugal.",
+"date": "2018",
+"author": "Francois Baudin",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2018_Rally_de_Portugal_-_Hyundai_i20_Coupe_WRC.jpg",
+"file": "rallycar.webp"
+}
+],
+"rainbowwarrior": [
+{
+"w": 960,
+"h": 637,
+"caption": "The first Rainbow Warrior in Amsterdam harbour, before it left for Newfoundland.",
+"date": "1981",
+"author": "Hans van Dijk for Anefo",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:RainbowWarriorAmsterdam1981.jpg",
+"file": "rainbowwarrior.webp"
+}
+],
+"pubquiz": [
+{
+"w": 960,
+"h": 720,
+"caption": "The Finnish pub quiz championships in Vantaa.",
+"date": "2019",
+"author": "JIP",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pub_quiz_Finnish_championships_2019.jpg",
+"file": "pubquiz.webp"
+}
+],
+"powerlifting": [
+{
+"w": 797,
+"h": 1000,
+"caption": "Dean Bowring lifting at the Commonwealth Powerlifting Championships.",
+"date": "2005",
+"author": "www.LiftingPictures.com",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:IPF_World_Champion_Dean_Bowring_performing_the_three_Powerlifting_moves.jpg",
+"file": "powerlifting.webp"
+}
+],
+"poncho": [
+{
+"w": 867,
+"h": 1000,
+"caption": "People of Chile in ponchos, in a book by Albert Racinet.",
+"date": "1876",
+"author": "Albert Racinet",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Chile%2C_Araucanian_Indians_and_gauchos_-_Racinet_%2870086930%29.jpg",
+"file": "poncho.webp"
+}
+],
+"polder": [
+{
+"w": 960,
+"h": 771,
+"caption": "The Noordoostpolder in the Netherlands, once under the sea, seen from space.",
+"date": "2018",
+"author": "Copernicus Sentinel-2, ESA",
+"licence": "CC BY-SA 3.0 igo",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+"page": "https://commons.wikimedia.org/wiki/File:Noordoostpolder_by_Sentinel-2%2C_2018-06-30.jpg",
+"file": "polder.webp"
+}
+],
+"ploughmans": [
+{
+"w": 960,
+"h": 720,
+"caption": "A ploughman's lunch with bread, cheese, a pork pie and chutney.",
+"date": "2018",
+"author": "Glammmur",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:An_Elsecar_Ploughman%27s_Lunch.jpg",
+"file": "ploughmans.webp"
+}
+],
+"pfizer": [
+{
+"w": 649,
+"h": 1000,
+"caption": "A vial of the Pfizer and BioNTech vaccine.",
+"date": "2020",
+"author": "Arne Müseler",
+"licence": "CC BY-SA 3.0 de",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+"page": "https://commons.wikimedia.org/wiki/File:Covid19_vaccine_biontech_pfizer_3.jpg",
+"file": "pfizer.webp"
+}
+],
+"pez": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A wall of Pez dispensers in a collection.",
+"date": "2005",
+"author": "Karen from Renton, WA, USA",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pez_Collection_-_Flickr_-_karen.tkr.jpg",
+"file": "pez.webp"
+}
+],
+"pemmican": [
+{
+"w": 960,
+"h": 720,
+"caption": "A modern serving of pemmican.",
+"date": "2013",
+"author": "Jen Arrr",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pemmican_ball.jpg",
+"file": "pemmican.webp"
+}
+],
+"pastel": [
+{
+"w": 500,
+"h": 616,
+"caption": "A dancer drawn in pastel by Edgar Degas.",
+"date": "1877",
+"author": "Edgar DEGAS",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Edgar_DEGAS_La_Danseuse_Rose%2C_Pastel_on_canvas.jpg",
+"file": "pastel.webp"
+}
+],
+"parallelbars": [
+{
+"w": 669,
+"h": 1000,
+"caption": "A handstand on the parallel bars at a World Cup meeting in Cottbus, Germany.",
+"date": "2006",
+"author": "Pavel Ryčl",
+"licence": "Free to use with credit",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Gymnasta.jpg",
+"file": "parallelbars.webp"
+}
+],
+"pancake": [
+{
+"w": 800,
+"h": 1000,
+"caption": "A stack of American pancakes with walnuts and honey.",
+"date": "2019",
+"author": "Mae Mu",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg",
+"file": "pancake.webp"
+}
+],
+"pagoda": [
+{
+"w": 960,
+"h": 720,
+"caption": "The Giant Wild Goose Pagoda in Xi'an, China.",
+"date": "2006",
+"author": "Alex Kwok",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Giant_Wild_Goose_Pagoda.jpg",
+"file": "pagoda.webp"
+}
+],
+"pompidou": [
+{
+"w": 960,
+"h": 719,
+"caption": "Inside the Pompidou Centre in Paris.",
+"date": "1986",
+"author": "Jean-Pol GRANDMONT",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:0_Centre_Georges-Pompidou_-_1986_Paris.JPG",
+"file": "pompidou.webp"
+}
+],
+"nutritionlabel": [
+{
+"w": 960,
+"h": 720,
+"caption": "A nutrition label on a pack of oranges.",
+"date": "2014",
+"author": "Chianti",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Nutri_info_naranjas_eu.jpg",
+"file": "nutritionlabel.webp"
+}
+],
+"nutella": [
+{
+"w": 960,
+"h": 644,
+"caption": "Nutella on two slices of bread.",
+"date": "2008",
+"author": "Janine from South Korea, United States",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Nutella_for_breakfast_-_Flickr_-_love.jsc.jpg",
+"file": "nutella.webp"
 }
 ],
 "flyingboat": [
