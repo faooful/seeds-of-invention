@@ -36634,6 +36634,286 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"challengerexp": [
+[
+"Wikidata record Q644521",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q644521",
+"Wikidata"
+]
+],
+"redbull": [
+[
+"Wikidata record Q51482",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q51482",
+"Wikidata"
+]
+],
+"minox": [
+[
+"Wikidata record Q688121",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q688121",
+"Wikidata"
+]
+],
+"harmonicam": [
+[
+"Wikidata record Q51290",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q51290",
+"Wikidata"
+]
+],
+"fryingpan": [
+[
+"Wikidata record Q127666",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q127666",
+"Wikidata"
+]
+],
+"friendster": [
+[
+"Wikidata record Q1347103",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1347103",
+"Wikidata"
+]
+],
+"fcc": [
+[
+"Wikidata record Q900812",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q900812",
+"Wikidata"
+]
+],
+"zeolite": [
+[
+"Wikidata record Q181332",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q181332",
+"Wikidata"
+]
+],
+"endeavour": [
+[
+"Wikidata record Q312224",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q312224",
+"Wikidata"
+]
+],
+"soundcloud": [
+[
+"Wikidata record Q568769",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q568769",
+"Wikidata"
+]
+],
+"tapemeasure": [
+[
+"Wikidata record Q214649",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q214649",
+"Wikidata"
+]
+],
+"pregnancytest": [
+[
+"Wikidata record Q1135142",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1135142",
+"Wikidata"
+]
+],
+"paperbag": [
+[
+"Wikidata record Q379754",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q379754",
+"Wikidata"
+]
+],
+"orientexpress": [
+[
+"Wikidata record Q191985",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q191985",
+"Wikidata"
+]
+],
+"nescafe": [
+[
+"Wikidata record Q503191",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q503191",
+"Wikidata"
+]
+],
+"mumbles": [
+[
+"Wikidata record Q2383838",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2383838",
+"Wikidata"
+]
+],
+"milleruriey": [
+[
+"Wikidata record Q208625",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q208625",
+"Wikidata"
+]
+],
+"mersey": [
+[
+"Wikidata record Q12061715",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12061715",
+"Wikidata"
+]
+],
+"kaleidoscope": [
+[
+"Wikidata record Q180049",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q180049",
+"Wikidata"
+]
+],
+"incubator": [
+[
+"Wikidata record Q9008292",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q9008292",
+"Wikidata"
+]
+],
+"gateshead": [
+[
+"Wikidata record Q1930127",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1930127",
+"Wikidata"
+]
+],
+"gasstove": [
+[
+"Wikidata record Q1667685",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1667685",
+"Wikidata"
+]
+],
+"foleycatheter": [
+[
+"Wikidata record Q3663556",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3663556",
+"Wikidata"
+]
+],
+"flotation": [
+[
+"Wikidata record Q898459",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q898459",
+"Wikidata"
+]
+],
+"erythromycin": [
+[
+"Wikidata record Q213511",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q213511",
+"Wikidata"
+]
+],
+"corinth": [
+[
+"Wikidata record Q182873",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q182873",
+"Wikidata"
+]
+],
+"comb": [
+[
+"Wikidata record Q23834",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q23834",
+"Wikidata"
+]
+],
+"cisplatin": [
+[
+"Wikidata record Q412415",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q412415",
+"Wikidata"
+]
+],
+"cat": [
+[
+"Wikidata record Q1050732",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1050732",
+"Wikidata"
+]
+],
+"aspartame": [
+[
+"Wikidata record Q182040",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q182040",
+"Wikidata"
+]
+],
+"bowlerhat": [
+[
+"Wikidata record Q650570",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q650570",
+"Wikidata"
+]
+],
+"anik": [
+[
+"Wikidata record Q546687",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q546687",
+"Wikidata"
+]
+],
+"zhenghe": [
+[
+"Wikidata record Q702138",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q702138",
+"Wikidata"
+]
+],
+"kitchenstove": [
+[
+"Wikidata record Q182995",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q182995",
+"Wikidata"
+]
+],
+"kontiki": [
+[
+"Wikidata record Q66666935",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q66666935",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

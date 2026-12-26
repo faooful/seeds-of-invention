@@ -55768,6 +55768,418 @@ window.PHOTOS={
 "file": "widia.webp"
 }
 ],
+"challengerexp": [
+{
+"w": 960,
+"h": 658,
+"caption": "HMS Challenger, drawn as she got ready for the voyage.",
+"date": "14 December 1872",
+"author": "The Illustrated London News",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:HMS_Challenger_%281858%29.jpg",
+"file": "challengerexp.webp"
+}
+],
+"redbull": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Red Bull car in Cape Town with a giant can on its back.",
+"date": "24 April 2026",
+"author": "Axxter99",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Red_Bull_Mini%2C_Cape_Town.jpg",
+"file": "redbull.webp"
+}
+],
+"minox": [
+{
+"w": 960,
+"h": 532,
+"caption": "A Minox made in Riga in 1939.",
+"date": "27 August 2013",
+"author": "Dnalor 01",
+"licence": "CC BY-SA 3.0 at",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/",
+"page": "https://commons.wikimedia.org/wiki/File:Minox_Riga_with_Minostigmat_3%2C5_F%3D15_lens.jpg",
+"file": "minox.webp"
+}
+],
+"harmonicam": [
+{
+"w": 960,
+"h": 724,
+"caption": "A large chromatic harmonica and a small ten-hole one.",
+"date": "Date unknown",
+"author": "George Leung",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:16-hole_chrom_10-hole_diatonic.jpg",
+"file": "harmonicam.webp"
+}
+],
+"fryingpan": [
+{
+"w": 960,
+"h": 638,
+"caption": "Sausages in a non-stick pan.",
+"date": "12 July 2008",
+"author": "Rene Ehrhardt",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pan_frying_sausages.jpg",
+"file": "fryingpan.webp"
+}
+],
+"zeolite": [
+{
+"w": 960,
+"h": 758,
+"caption": "Pellets of synthetic zeolite.",
+"date": "22 April 2010",
+"author": "Seaterror",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ceolite_nax.JPG",
+"file": "zeolite.webp"
+}
+],
+"endeavour": [
+{
+"w": 960,
+"h": 514,
+"caption": "A painting by Thomas Luny of the ship leaving Whitby in 1768.",
+"date": "1790",
+"author": "Thomas Luny",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:The_Bark%2C_Earl_of_Pembroke%2C_later_Endeavour%2C_leaving_Whitby_Harbour_in_1768_%28cropped%29.jpg",
+"file": "endeavour.webp"
+},
+{
+"w": 960,
+"h": 691,
+"caption": "Endeavour off the coast of Australia, painted by Samuel Atkins.",
+"date": "1794",
+"author": "Samuel Atkins (c.1760-1810)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:HMS_Endeavour_off_the_coast_of_New_Holland%2C_by_Samuel_Atkins_c.1794.jpg",
+"file": "endeavour-2.webp"
+}
+],
+"tapemeasure": [
+{
+"w": 960,
+"h": 720,
+"caption": "A tape measure made by James Chesterman in 1829.",
+"date": "1829",
+"author": "James Chesterman",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Chesterman_Tape_Measure.jpg",
+"file": "tapemeasure.webp"
+}
+],
+"pregnancytest": [
+{
+"w": 960,
+"h": 724,
+"caption": "A later pregnancy test, with a test strip inside. This one did not work properly.",
+"date": "18 March 2005",
+"author": "Bobjgalindo",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Negative_Pregnancy_Test.JPG",
+"file": "pregnancytest.webp"
+}
+],
+"paperbag": [
+{
+"w": 895,
+"h": 1000,
+"caption": "Two small paper bags.",
+"date": "9 February 2010",
+"author": "Rlsheehan",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Two_paper_bags.jpg",
+"file": "paperbag.webp"
+}
+],
+"nescafe": [
+{
+"w": 844,
+"h": 1000,
+"caption": "An old Nescafé tin.",
+"date": "21 November 2009",
+"author": "Albertyanks Albert Jankowski",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Tinned_Nescaf%C3%A9.jpg",
+"file": "nescafe.webp"
+}
+],
+"mersey": [
+{
+"w": 727,
+"h": 1000,
+"caption": "The opening of the Mersey Railway, in the Illustrated London News.",
+"date": "30 January 1886",
+"author": "The Illustrated London News",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Mersey_Railway_opening_illustration.jpg",
+"file": "mersey.webp"
+}
+],
+"kaleidoscope": [
+{
+"w": 960,
+"h": 269,
+"caption": "Two ways to set the mirrors, from Brewster's patent.",
+"date": "10 July 1817",
+"author": "David Brewster",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:1817_brewster_-_kaleidoscope_patent_fig_4-5.jpg",
+"file": "kaleidoscope.webp"
+}
+],
+"incubator": [
+{
+"w": 713,
+"h": 1000,
+"caption": "Stéphane Tarnier, the doctor who first used the incubator.",
+"date": "Date unknown",
+"author": "Pierre Lanith Petit",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:St%C3%A9phane_Tarnier.jpg",
+"file": "incubator.webp"
+}
+],
+"milleruriey": [
+{
+"w": 677,
+"h": 1000,
+"caption": "Stanley Miller with a copy of the experiment.",
+"date": "1999",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Miller1999.jpg",
+"file": "milleruriey.webp"
+}
+],
+"gateshead": [
+{
+"w": 960,
+"h": 640,
+"caption": "The bridge tilted open for ships.",
+"date": "13 September 2003",
+"author": "Mike1024",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Gateshead_millennium_bridge_open.jpg",
+"file": "gateshead.webp"
+}
+],
+"gasstove": [
+{
+"w": 960,
+"h": 662,
+"caption": "A gas stove from 1851, in Mrs Beeton's cookbook.",
+"date": "1904",
+"author": "Mrs Beeton (Life time: 19th cent)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Gas_stove_1851.jpg",
+"file": "gasstove.webp"
+}
+],
+"foleycatheter": [
+{
+"w": 960,
+"h": 181,
+"caption": "The tip of a Foley catheter cut in half, with a burst balloon.",
+"date": "21 July 2016",
+"author": "Dagzah",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Section_cut_-_Foley_cath.jpg",
+"file": "foleycatheter.webp"
+}
+],
+"flotation": [
+{
+"w": 960,
+"h": 637,
+"caption": "Froth flotation cells at a copper and nickel plant in Falconbridge, Ontario.",
+"date": "March 1973",
+"author": "Plazak",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:FlotationFalconbridgeOnt.jpg",
+"file": "flotation.webp"
+}
+],
+"erythromycin": [
+{
+"w": 960,
+"h": 685,
+"caption": "Erythromycin capsules, 250 mg each.",
+"date": "2011",
+"author": "NLM",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:000719lg_Enteric_coated_erythomycin.jpg",
+"file": "erythromycin.webp"
+}
+],
+"corinth": [
+{
+"w": 750,
+"h": 1000,
+"caption": "The Corinth Canal, cut straight down through the rock.",
+"date": "15 June 2023",
+"author": "Winston Cooke",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Corinth_Canal_in_Greece.jpg",
+"file": "corinth.webp"
+},
+{
+"w": 946,
+"h": 1000,
+"caption": "A share certificate from the company that began digging the canal.",
+"date": "20 April 1882",
+"author": "Edhac-Edham",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Canal_Maritime_de_Corinthe_1882.JPG",
+"file": "corinth-2.webp"
+}
+],
+"comb": [
+{
+"w": 960,
+"h": 640,
+"caption": "A carved comb in the jade gallery of the Shanghai Museum.",
+"date": "16 September 2010",
+"author": "Gary Todd",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Shang_Jade_Comb.jpg",
+"file": "comb.webp"
+}
+],
+"cat": [
+{
+"w": 960,
+"h": 642,
+"caption": "A Caterpillar D9 bulldozer on Fairy Meadow Beach, Australia.",
+"date": "24 August 2017",
+"author": "Tinny186",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Caterpillar_D9N.jpg",
+"file": "cat.webp"
+}
+],
+"aspartame": [
+{
+"w": 960,
+"h": 710,
+"caption": "A sample of aspartame powder.",
+"date": "2 March 2012",
+"author": "LHcheM",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Aspartame_sample_recrystallised.jpg",
+"file": "aspartame.webp"
+}
+],
+"bowlerhat": [
+{
+"w": 960,
+"h": 720,
+"caption": "A black bowler hat from Vienna, in a Greek museum collection.",
+"date": "Date unknown",
+"author": "Peloponnesian Folklore Foundation",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bowler_hat%2C_Vienna%2C_mid-20th_century.jpg",
+"file": "bowlerhat.webp"
+}
+],
+"anik": [
+{
+"w": 749,
+"h": 1000,
+"caption": "The launch of a later satellite in the series, Anik B1.",
+"date": "16 December 1978",
+"author": "San Diego Air & Space Museum",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Anik_B1_launch.jpg",
+"file": "anik.webp"
+}
+],
+"zhenghe": [
+{
+"w": 960,
+"h": 720,
+"caption": "A modern full-size model of one of Zheng He's middle-sized ships, in Nanjing.",
+"date": "12 February 2011",
+"author": "User:Vmenkov",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Nanjing_Treasure_Boat_-_P1070978.JPG",
+"file": "zhenghe.webp"
+}
+],
+"kitchenstove": [
+{
+"w": 960,
+"h": 720,
+"caption": "An old blue kitchen stove in Rocky Mountain National Park.",
+"date": "30 July 2010",
+"author": "Billy Hathorn",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Holzwarth_Ranch_stove%2C_RMNP%2C_CO_IMG_5350.JPG",
+"file": "kitchenstove.webp"
+}
+],
+"kontiki": [
+{
+"w": 801,
+"h": 1000,
+"caption": "The Kon-Tiki itself, in its museum in Oslo.",
+"date": "30 August 2019",
+"author": "Bahnfrend",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Kon-Tiki%2C_Kon-Tiki_Museum%2C_2019_%2802%29.jpg",
+"file": "kontiki.webp"
+}
+],
+"soundcloud": [
+{
+"w": 725,
+"h": 1000,
+"caption": "Eric Wahlforss, one of the two founders of SoundCloud.",
+"date": "6 November 2014",
+"author": "Web Summit",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Eric_Wahlforss.jpg",
+"file": "soundcloud.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
