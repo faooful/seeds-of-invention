@@ -54677,6 +54677,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:IKAROS_solar_sail.jpg",
 "file": "ikaros.webp"
+},
+{
+"w": 960,
+"h": 811,
+"caption": "A model of IKAROS with its sail open.",
+"date": "1 October 2010",
+"author": "Pavel Hrdlička (Czech Wikipedia user Packa )",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:IKAROS_IAC_2010.jpg",
+"file": "ikaros-2.webp"
 }
 ],
 "curvedpump": [
@@ -54794,6 +54805,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by/4.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Bosphorus_Bridge_%281973%29_in_Istanbul.jpg",
 "file": "bosphorus.webp"
+},
+{
+"w": 960,
+"h": 544,
+"caption": "The Bosphorus Bridge after sunset.",
+"date": "2008",
+"author": "Jorge1767",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Bosphorus_Bridge.jpg",
+"file": "bosphorus-2.webp"
 }
 ],
 "singermachine": [
@@ -54807,6 +54829,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Singer_Sewing_Machine_Patent_Model%2C_No._8%2C294%2C_1851.jpg",
 "file": "singermachine.webp"
+},
+{
+"w": 890,
+"h": 1000,
+"caption": "An engraving of Singer's machine in Scientific American.",
+"date": "1 November 1851",
+"author": "Scientific American",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Singer_Sewing_Machine_1851.jpg",
+"file": "singermachine-2.webp"
 }
 ],
 "horizonadams": [
@@ -54833,6 +54866,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Two_Guy_Derricks_at_a_Granite_Quarry.jpg",
 "file": "derrick.webp"
+},
+{
+"w": 778,
+"h": 1000,
+"caption": "A wooden oil derrick from 1917, at a museum in Kern County, California.",
+"date": "22 February 2009",
+"author": "Konrad Summers from Santa Clarita (Valencia) , California, USA",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Wooden_Derick_-_Kern_West_Oil_Museum_%283355730344%29.jpg",
+"file": "derrick-2.webp"
 }
 ],
 "dolly": [
@@ -54859,6 +54903,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Water_tap_two_way.jpg",
 "file": "tap.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A modern bathroom tap.",
+"date": "2 July 2004",
+"author": "Matthew Bowden www.digitallyrefreshing.com",
+"licence": "Free to use with credit",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Wasserhahn.jpg",
+"file": "tap-2.webp"
 }
 ],
 "sandwich": [
@@ -54909,6 +54964,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Magic_Roundabout_in_Hemel_Hempstead.JPG",
 "file": "roundabout.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A small roundabout in Barzio, Italy.",
+"date": "Date unknown",
+"author": "Triante2009",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Pacionfi.JPG",
+"file": "roundabout-2.webp"
 }
 ],
 "corset": [
@@ -54922,6 +54988,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:A_pair_of_stays.JPG",
 "file": "corset.webp"
+},
+{
+"w": 705,
+"h": 1000,
+"caption": "A cotton corset cover, worn over a corset.",
+"date": "1887",
+"author": "Metropolitan Museum of Art",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Corset_cover_MET_CI46.27.16_F.jpg",
+"file": "corset-2.webp"
 }
 ],
 "padlock": [
@@ -54974,6 +55051,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:IHSquareBalerJuly2004.jpg",
 "file": "haybaler.webp"
+},
+{
+"w": 960,
+"h": 644,
+"caption": "A tractor pulls a hay baler, with a fresh bale behind it.",
+"date": "July 1975",
+"author": "Al Stephenson Alternative names Richard Alan Stephenson; Richard Alan \"Big Al\" Stephenson",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:HAY_BALING_MACHINE_OPERATED_ON_THE_JOSEPH_KIMSEY_FARM_AT_ROBERTSTOWN%2C_GEORGIA%2C_WHICH_IS_A_MILE_NORTHEAST_OF_HELEN_ON..._-_NARA_-_557753.jpg",
+"file": "haybaler-2.webp"
 }
 ],
 "kitchenaid": [
@@ -54987,6 +55075,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by/2.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Antique_KitchenAid.jpg",
 "file": "kitchenaid.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A KitchenAid Model K mixer with an old advertisement.",
+"date": "27 July 2007",
+"author": "Cindy Funk",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:KitchenAid_Model_K.jpg",
+"file": "kitchenaid-2.webp"
 }
 ],
 "corolla": [
@@ -55000,6 +55099,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
 "page": "https://commons.wikimedia.org/wiki/File:1968_Toyota_Corolla_1100_Deluxe.jpg",
 "file": "corolla.webp"
+},
+{
+"w": 960,
+"h": 485,
+"caption": "A much later Corolla, a hybrid.",
+"date": "24 May 2021",
+"author": "Alexander Migl",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Hybrid_%28E210%29_IMG_4338.jpg",
+"file": "corolla-2.webp"
 }
 ],
 "cragside": [
@@ -55013,6 +55123,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Cragside3.jpg",
 "file": "cragside.webp"
+},
+{
+"w": 960,
+"h": 675,
+"caption": "A picture gallery on the top floor of Cragside.",
+"date": "17 May 2017",
+"author": "Chris Down",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cragside_house_top_floor_corridor.jpg",
+"file": "cragside-2.webp"
 }
 ],
 "hydroponics": [
@@ -55026,6 +55147,17 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Hydroponic_onions%2C_NASA_--_17_June_2004.jpg",
 "file": "hydroponics.webp"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "Lettuce grown without soil on a farm in the United States.",
+"date": "23 February 2021",
+"author": "Preston Keres/USDA/FPAC",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Hydroponic_farming%2C_USA_%289386%29.jpg",
+"file": "hydroponics-2.webp"
 }
 ],
 "fermilab": [
@@ -55039,6 +55171,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by/4.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Fermilab_Robert_Rathbun_Wilson_Hall_2011.jpg",
 "file": "fermilab.webp"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "Fermilab's rings from the air.",
+"date": "13 July 2020",
+"author": "formulanone",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fermilab_Tevatron_Aerial.jpg",
+"file": "fermilab-2.webp"
 }
 ],
 "tournapull": [
@@ -55078,6 +55221,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Old_tablet_press.jpg",
 "file": "tablet.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Round white tablets.",
+"date": "20 March 2016",
+"author": "David Richfield",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:FlattenedRoundPills.jpg",
+"file": "tablet-2.webp"
 }
 ],
 "edm": [
@@ -55117,6 +55271,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
 "page": "https://commons.wikimedia.org/wiki/File:DDT_Powder.jpg",
 "file": "ddt.webp"
+},
+{
+"w": 810,
+"h": 1000,
+"caption": "An American soldier shows how DDT was sprayed by hand onto clothes.",
+"date": "Date unknown",
+"author": "CDC",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:DDT_WWII_soldier.jpg",
+"file": "ddt-2.webp"
 }
 ],
 "kamiokande": [
@@ -55143,6 +55308,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Spanish_button_ca._1650-75_12mm_f%26b.jpg",
 "file": "button.webp"
+},
+{
+"w": 960,
+"h": 439,
+"caption": "Modern buttons in plastic and cloth.",
+"date": "2007",
+"author": "Richard Wheeler (Zephyris)",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Plastic_%26_fabric_buttons_showing_holes_%26_shank.jpg",
+"file": "button-2.webp"
 }
 ],
 "toothpaste": [
@@ -55156,6 +55332,17 @@ window.PHOTOS={
 "licence_url": "https://creativecommons.org/licenses/by/4.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Show_card_advertising_%22Kolynos%22_Dental_Cream_Wellcome_L0040561.jpg",
 "file": "toothpaste.webp"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "Toothpaste on a toothbrush.",
+"date": "6 September 2008",
+"author": "Thegreenj",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Toothpasteonbrush.jpg",
+"file": "toothpaste-2.webp"
 }
 ],
 "superglue": [
@@ -55182,6 +55369,403 @@ window.PHOTOS={
 "licence_url": "",
 "page": "https://commons.wikimedia.org/wiki/File:Cataract_surgery.jpg",
 "file": "cataractop.webp"
+}
+],
+"kfc": [
+{
+"w": 960,
+"h": 720,
+"caption": "A KFC restaurant in Tallulah, Louisiana.",
+"date": "18 May 2026",
+"author": "Ktkvtsh",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Kentucky_Fried_Chicken_%28Tallulah%2C_Louisiana%29_01.jpg",
+"file": "kfc.webp"
+}
+],
+"ladder": [
+{
+"w": 960,
+"h": 720,
+"caption": "The joint of a bamboo ladder in Haikou, China.",
+"date": "21 April 2013",
+"author": "Anna Frodesiak",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bamboo_ladder_in_Hainan_-_02.JPG",
+"file": "ladder.webp"
+}
+],
+"paperclip": [
+{
+"w": 960,
+"h": 381,
+"caption": "Paper clips in several shapes.",
+"date": "7 July 2018",
+"author": "User:HarJIT",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Assorted_paperclips_together.jpg",
+"file": "paperclip.webp"
+}
+],
+"pizza": [
+{
+"w": 960,
+"h": 649,
+"caption": "Lombardi's, a pizzeria in New York.",
+"date": "5 February 2013",
+"author": "Beyond My Ken",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Lombardi%27s_Pizza.jpg",
+"file": "pizza.webp"
+}
+],
+"electriciron": [
+{
+"w": 960,
+"h": 720,
+"caption": "A modern electric iron with a dial for heat.",
+"date": "3 March 2024",
+"author": "Nafis Fuad Ayon",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Walton_electric_iron.jpg",
+"file": "electriciron.webp"
+}
+],
+"amphora": [
+{
+"w": 960,
+"h": 970,
+"caption": "Copies of amphorae, stacked as they might have been in a ship.",
+"date": "July 2008",
+"author": "Ad Meskens",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Amphorae_stacking.jpg",
+"file": "amphora.webp"
+}
+],
+"bidet": [
+{
+"w": 748,
+"h": 1000,
+"caption": "A French painting by Louis-Léopold Boilly of a woman on a bidet.",
+"date": "1790",
+"author": "Louis-Léopold Boilly",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Boilly_La_Toilette_intime_ou_la_Rose_effeuill%C3%A9eFXD.jpg",
+"file": "bidet.webp"
+}
+],
+"dentures": [
+{
+"w": 960,
+"h": 562,
+"caption": "A set of false teeth from the 1700s.",
+"date": "1700s",
+"author": "Wellcome Collection",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Carved_ivory_upper_and_lower_denture_Wellcome_L0003910.jpg",
+"file": "dentures.webp"
+}
+],
+"iud": [
+{
+"w": 960,
+"h": 720,
+"caption": "A modern hormonal IUD.",
+"date": "8 December 2016",
+"author": "Sarahmirk",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mirena_IUD_with_hand.jpg",
+"file": "iud.webp"
+}
+],
+"sleepingcar": [
+{
+"w": 960,
+"h": 339,
+"caption": "An early American sleeping car.",
+"date": "9 December 1924",
+"author": "The Pullman Company, Chicago-imprint on lower left front of photo.",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Pullman_sleeping_car_circa_1860s.JPG",
+"file": "sleepingcar.webp"
+}
+],
+"tuberculin": [
+{
+"w": 960,
+"h": 630,
+"caption": "Tuberculin goes just under the skin of the forearm to test for tuberculosis.",
+"date": "2004",
+"author": "Greg Knobloch",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Mantoux_tuberculin_skin_test.jpg",
+"file": "tuberculin.webp"
+}
+],
+"champagne": [
+{
+"w": 721,
+"h": 1000,
+"caption": "An engraving of a man turning champagne bottles in a rack.",
+"date": "1889",
+"author": "The original uploader was Lordprice at English Wikipedia .",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Champagne-Remuer.jpg",
+"file": "champagne.webp"
+}
+],
+"hamburger": [
+{
+"w": 960,
+"h": 720,
+"caption": "A cheeseburger on toast at Louis' Lunch in New Haven, Connecticut.",
+"date": "3 October 2019",
+"author": "Zheng Zhou",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cheeseburger_at_Louis%27_Lunch%2C_New_Haven.jpg",
+"file": "hamburger.webp"
+}
+],
+"frenchfries": [
+{
+"w": 960,
+"h": 642,
+"caption": "French fries with coarse salt.",
+"date": "18 November 2014",
+"author": "StockSnap",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:French_Fries.JPG",
+"file": "frenchfries.webp"
+}
+],
+"nightvision": [
+{
+"w": 960,
+"h": 637,
+"caption": "AN/PVS-7 night vision goggles.",
+"date": "8 April 1988",
+"author": "U.S. Department of Defense",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:AN_PVS-7_Cyclops.JPG",
+"file": "nightvision.webp"
+},
+{
+"w": 960,
+"h": 686,
+"caption": "A pilot's night vision goggles in use.",
+"date": "3 July 2006",
+"author": "Photo Courtesy of PEO Soldier. Original uploader was Koalorka at en.wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:PEO_ANAVS-6_NVG.jpg",
+"file": "nightvision-2.webp"
+}
+],
+"snowblower": [
+{
+"w": 960,
+"h": 679,
+"caption": "A snow blower clears a road in Rocky Mountain National Park.",
+"date": "About 1933",
+"author": "Photographer: w:George A. Grant ; Photo courtesy of the US National Park Service, Historic Photograph Collection.",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Snow_blower_1933.jpg",
+"file": "snowblower.webp"
+}
+],
+"romanroad": [
+{
+"w": 960,
+"h": 638,
+"caption": "The Appian Way, near Rome.",
+"date": "7 August 2014",
+"author": "Livioandronico2013",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Appian_Way.jpg",
+"file": "romanroad.webp"
+},
+{
+"w": 960,
+"h": 594,
+"caption": "A dug-out piece of a Roman road, the Fosse Way, at Radstock in England.",
+"date": "1904",
+"author": "James McMurtrie",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Fosse_way_excavation_1903.jpg",
+"file": "romanroad-2.webp"
+}
+],
+"spear": [
+{
+"w": 777,
+"h": 1000,
+"caption": "The wooden spears and pointed sticks from Schöningen.",
+"date": "2024",
+"author": "Matthias Vogel",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sch%C3%B6ningen_wooden_artifacts_Lower_Palaeolithic.jpg",
+"file": "spear.webp"
+},
+{
+"w": 960,
+"h": 762,
+"caption": "The Clacton Spear, a wooden point about 400,000 years old.",
+"date": "13 December 2016",
+"author": "Chemical Engineer",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Clacton_Spear_02.jpg",
+"file": "spear-2.webp"
+}
+],
+"soysauce": [
+{
+"w": 960,
+"h": 804,
+"caption": "A bowl of soy sauce.",
+"date": "16 November 2010",
+"author": "국립국어원",
+"licence": "CC BY-SA 2.0 kr",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/kr/",
+"page": "https://commons.wikimedia.org/wiki/File:Soy_sauce_2.jpg",
+"file": "soysauce.webp"
+}
+],
+"blocksignalling": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A Midland Railway block instrument in a signal box at Castleton, England.",
+"date": "23 June 2008",
+"author": "David Ingham",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Block_instrument.jpg",
+"file": "blocksignalling.webp"
+}
+],
+"tortilla": [
+{
+"w": 960,
+"h": 540,
+"caption": "Flour tortillas on the left and corn tortillas on the right.",
+"date": "28 May 2026",
+"author": "Vigilantcosmicpenguin",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Stacks_of_corn_tortillas_and_flour_tortillas%2C_with_the_top_one_rolled%2C_side_view_%282%29.jpg",
+"file": "tortilla.webp"
+}
+],
+"catamaran": [
+{
+"w": 960,
+"h": 640,
+"caption": "The Hōkūleʻa, a Hawaiian sailing canoe with two hulls, arrives in Honolulu from Tahiti.",
+"date": "1976",
+"author": "Phil Uhl",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hokule%27a.jpg",
+"file": "catamaran.webp"
+}
+],
+"paracetamol": [
+{
+"w": 960,
+"h": 640,
+"caption": "Crystals of paracetamol, seen in polarised light.",
+"date": "26 January 2019",
+"author": "Alexander Klepnev",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D1%80%D0%B0%D1%86%D0%B5%D1%82%D0%B0%D0%BC%D0%BE%D0%BB_9.jpg",
+"file": "paracetamol.webp"
+}
+],
+"avroarrow": [
+{
+"w": 960,
+"h": 720,
+"caption": "A full-size replica of the Avro Arrow in Toronto.",
+"date": "21 July 2010",
+"author": "Balcer",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Avro_Arrow_Replica_CanadianAirAndSpaceMuseum_Toronto.jpg",
+"file": "avroarrow.webp"
+}
+],
+"basketball": [
+{
+"w": 809,
+"h": 1000,
+"caption": "James Naismith, who invented basketball.",
+"date": "About 1920",
+"author": "Springfield College (Courtesy of Springfield College, Babson Library, Archives and Special Collections).",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:James_Naismith_at_Springfield_College_circa_1920.jpg",
+"file": "basketball.webp"
+}
+],
+"blimp": [
+{
+"w": 960,
+"h": 716,
+"caption": "A United States Navy blimp.",
+"date": "Date unknown",
+"author": "U.S. Navy",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:B_class_blimp.jpg",
+"file": "blimp.webp"
+}
+],
+"lighter": [
+{
+"w": 960,
+"h": 580,
+"caption": "Two later lighters, both Zippos.",
+"date": "22 March 2008",
+"author": "Zippo at Romanian Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Zippo_1.jpg",
+"file": "lighter.webp"
+}
+],
+"widia": [
+{
+"w": 960,
+"h": 779,
+"caption": "A circular saw blade with Widia tips.",
+"date": "2003",
+"author": "Basilicofresco",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Inserti_widia.jpg",
+"file": "widia.webp"
 }
 ],
 "flyingboat": [

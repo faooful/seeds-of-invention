@@ -36434,6 +36434,206 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"jackuprig": [
+[
+"Wikidata record Q1571437",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1571437",
+"Wikidata"
+]
+],
+"kfc": [
+[
+"Wikidata record Q524757",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q524757",
+"Wikidata"
+]
+],
+"ladder": [
+[
+"Wikidata record Q168639",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q168639",
+"Wikidata"
+]
+],
+"paperclip": [
+[
+"Wikidata record Q8353",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q8353",
+"Wikidata"
+]
+],
+"pizza": [
+[
+"Wikidata record Q177",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q177",
+"Wikidata"
+]
+],
+"electriciron": [
+[
+"Wikidata record Q483634",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q483634",
+"Wikidata"
+]
+],
+"amphora": [
+[
+"Wikidata record Q178401",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q178401",
+"Wikidata"
+]
+],
+"bidet": [
+[
+"Wikidata record Q371213",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q371213",
+"Wikidata"
+]
+],
+"dentures": [
+[
+"Wikidata record Q143567",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q143567",
+"Wikidata"
+]
+],
+"iud": [
+[
+"Wikidata record Q899868",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q899868",
+"Wikidata"
+]
+],
+"sleepingcar": [
+[
+"Wikidata record Q830565",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q830565",
+"Wikidata"
+]
+],
+"tuberculin": [
+[
+"Wikidata record Q29505",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q29505",
+"Wikidata"
+]
+],
+"champagne": [
+[
+"Wikidata record Q134862",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q134862",
+"Wikidata"
+]
+],
+"hamburger": [
+[
+"Wikidata record Q6663",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6663",
+"Wikidata"
+]
+],
+"frenchfries": [
+[
+"Wikidata record Q152088",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q152088",
+"Wikidata"
+]
+],
+"nightvision": [
+[
+"Wikidata record Q328989",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q328989",
+"Wikidata"
+]
+],
+"methotrexate": [
+[
+"Wikidata record Q422232",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q422232",
+"Wikidata"
+]
+],
+"snowblower": [
+[
+"Wikidata record Q1351693",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1351693",
+"Wikidata"
+]
+],
+"romanroad": [
+[
+"Wikidata record Q194029",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q194029",
+"Wikidata"
+]
+],
+"spear": [
+[
+"Wikidata record Q44475",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q44475",
+"Wikidata"
+]
+],
+"soysauce": [
+[
+"Wikidata record Q229385",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q229385",
+"Wikidata"
+]
+],
+"blocksignalling": [
+[
+"Wikidata record Q855591",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q855591",
+"Wikidata"
+]
+],
+"tortilla": [
+[
+"Wikidata record Q55642411",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q55642411",
+"Wikidata"
+]
+],
+"catamaran": [
+[
+"Wikidata record Q190403",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q190403",
+"Wikidata"
+]
+],
+"paracetamol": [
+[
+"Wikidata record Q57055",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q57055",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
