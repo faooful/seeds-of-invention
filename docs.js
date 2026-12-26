@@ -44472,6 +44472,214 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"wellx": [
+[
+"Wikidata record Q43483",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q43483",
+"Wikidata"
+]
+],
+"pillow": [
+[
+"Wikidata record Q99895",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q99895",
+"Wikidata"
+]
+],
+"pickle": [
+[
+"Wikidata record Q1503967",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1503967",
+"Wikidata"
+]
+],
+"postoffice": [
+[
+"Wikidata record Q49845",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q49845",
+"Wikidata"
+]
+],
+"tapestry": [
+[
+"Wikidata record Q184296",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q184296",
+"Wikidata"
+]
+],
+"embroidery": [
+[
+"Wikidata record Q18281",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q18281",
+"Wikidata"
+]
+],
+"dredger": [
+[
+"Wikidata record Q852170",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q852170",
+"Wikidata"
+]
+],
+"lottery": [
+[
+"Wikidata record Q189409",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q189409",
+"Wikidata"
+]
+],
+"winnowfan": [
+[
+"Wikidata record Q961751",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q961751",
+"Wikidata"
+]
+],
+"hurdygurdy": [
+[
+"Wikidata record Q207821",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q207821",
+"Wikidata"
+]
+],
+"chimney": [
+[
+"Wikidata record Q170477",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q170477",
+"Wikidata"
+]
+],
+"woodcut": [
+[
+"Wikidata record Q173242",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q173242",
+"Wikidata"
+]
+],
+"shipswheel": [
+[
+"Wikidata record Q1980202",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1980202",
+"Wikidata"
+]
+],
+"cornsyrup": [
+[
+"Wikidata record Q618739",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q618739",
+"Wikidata"
+]
+],
+"slipway": [
+[
+"Wikidata record Q361945",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q361945",
+"Wikidata"
+]
+],
+"flare": [
+[
+"Wikidata record Q628261",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q628261",
+"Wikidata"
+]
+],
+"modelrailway": [
+[
+"Wikidata record Q623272",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q623272",
+"Wikidata"
+]
+],
+"creamcheese": [
+[
+"Wikidata record Q426337",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q426337",
+"Wikidata"
+]
+],
+"rootbeer": [
+[
+"Wikidata record Q36275",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q36275",
+"Wikidata"
+]
+],
+"liferaft": [
+[
+"Wikidata record Q1746393",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1746393",
+"Wikidata"
+]
+],
+"variablevalvetimin": [
+[
+"Wikidata record Q1077779",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1077779",
+"Wikidata"
+]
+],
+"hazmatsuit": [
+[
+"Wikidata record Q1641373",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1641373",
+"Wikidata"
+]
+],
+"glidebomb": [
+[
+"Wikidata record Q680879",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q680879",
+"Wikidata"
+]
+],
+"peoplemover": [
+[
+"Wikidata record Q639030",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q639030",
+"Wikidata"
+]
+],
+"autodocking": [
+[
+"Wikidata record Q557450",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q557450",
+"Wikidata"
+]
+],
+"desktopmetaphor": [
+[
+"Wikidata record Q1048818",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1048818",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

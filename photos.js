@@ -74381,6 +74381,795 @@ window.PHOTOS={
 "file": "road-2.webp"
 }
 ],
+"wellx": [
+{
+"w": 960,
+"h": 720,
+"caption": "Water being lifted from an old well with a bucket in Kerala, India.",
+"date": "2006",
+"author": "MANOJTV at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Traditional_Well-Kerala.JPG",
+"file": "wellx.webp"
+},
+{
+"w": 667,
+"h": 1000,
+"caption": "Timbers from a well about 7,300 years old, found at Kückhoven in Germany.",
+"date": "2010",
+"author": "HOWI - Horsch, Willy",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:K%C3%BCckhoven_%28Erkelenz%29%2C_Brunnenbaureste_um_5300_v._Ch._.jpg",
+"file": "wellx-2.webp"
+},
+{
+"w": 695,
+"h": 1000,
+"caption": "A pottery model of a well with a pulley, from a Han dynasty tomb in China.",
+"date": "2014",
+"author": "Daderot",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Model_well%2C_burial_find%2C_China%2C_Han_dynasty%2C_206_BC_to_220_AD%2C_earthenware_-_%C3%96stasiatiska_museet%2C_Stockholm_-_DSC09578.JPG",
+"file": "wellx-3.webp"
+}
+],
+"pillow": [
+{
+"w": 960,
+"h": 720,
+"caption": "A modern pillow.",
+"date": "2019",
+"author": "Itrytohelp32",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Average_White_Pillow.jpg",
+"file": "pillow.webp"
+},
+{
+"w": 960,
+"h": 824,
+"caption": "An Egyptian wooden headrest that belonged to a king's doctor.",
+"date": "",
+"author": "Wellcome Collection",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Egyptian_wooden_pillow_with_inscription_on_base_Wellcome_L0006750.jpg",
+"file": "pillow-2.webp"
+},
+{
+"w": 960,
+"h": 504,
+"caption": "A porcelain pillow from China, made between 1115 and 1234.",
+"date": "2011",
+"author": "John Hill",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Porcelain_pillow._Huangling_county%2C_China._Jin_period_%281115_-_1234_CE.jpg",
+"file": "pillow-3.webp"
+}
+],
+"pickle": [
+{
+"w": 960,
+"h": 720,
+"caption": "Pickled gherkins and onions in a London chip shop.",
+"date": "2009",
+"author": "Liz Sullivan",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Gherkins_and_Onions.JPG",
+"file": "pickle.webp"
+},
+{
+"w": 960,
+"h": 634,
+"caption": "Jars of pickles on sale in Istanbul.",
+"date": "2000",
+"author": "Nevit Dilmen",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tursucu_Sahne_sokak_beyoglu_Istanbul_0644.jpg",
+"file": "pickle-2.webp"
+},
+{
+"w": 960,
+"h": 948,
+"caption": "Mixed Indian pickle.",
+"date": "2010",
+"author": "FiveRings at English Wikipedia",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Indian-pickle.jpg",
+"file": "pickle-3.webp"
+}
+],
+"postoffice": [
+{
+"w": 960,
+"h": 720,
+"caption": "A postal worker collecting letters in Hong Kong.",
+"date": "2008",
+"author": "Chong Fat",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:HK_Postman_Collect_Letters.JPG",
+"file": "postoffice.webp"
+},
+{
+"w": 937,
+"h": 1000,
+"caption": "A Scinde Dawk of 1852, a postage stamp made of red sealing wax, from British India.",
+"date": "1852",
+"author": "Sir Bartle Frere, of the British East India Company, the Chief Commissioner of Sindh",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Red_Scinde_Dawk_stamp.jpg",
+"file": "postoffice-2.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A postal worker delivering by bicycle in Cologne, Germany.",
+"date": "2008",
+"author": "ProfDEH , en.wikipedia.org",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Post-cycle-Cologne-508.jpg",
+"file": "postoffice-3.webp"
+}
+],
+"tapestry": [
+{
+"w": 750,
+"h": 1000,
+"caption": "An upright tapestry loom at the Gobelins works in Paris.",
+"date": "2004",
+"author": "No machine-readable author provided. David.Monniaux assumed (based on copyright claims).",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Loom_haute_lisse_DSC08774.jpg",
+"file": "tapestry.webp"
+},
+{
+"w": 960,
+"h": 886,
+"caption": "The Return from the Hunt, a Flemish tapestry from the 16th century.",
+"date": "before 1550",
+"author": "design and cartoon Flemish 16th Century, probably Tournai; woven in Tournai in an undetermined workshop",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Flemish_16th_Century%2C_The_Return_from_the_Hunt%2C_c._1525-1550%2C_NGA_46096.jpg",
+"file": "tapestry-2.webp"
+}
+],
+"embroidery": [
+{
+"w": 705,
+"h": 1000,
+"caption": "Count Eustace of Boulogne in the Bayeux Tapestry, stitched in wool on linen in the 1070s.",
+"date": "1070s",
+"author": "Myrabella",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_scene55_Eustach.jpg",
+"file": "embroidery.webp"
+},
+{
+"w": 950,
+"h": 1000,
+"caption": "Embroidered silk from a Chinese tomb of the 4th century BC.",
+"date": "4th century BC",
+"author": "PericlesofAthens",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Chinese_silk%2C_4th_Century_BC.JPG",
+"file": "embroidery-2.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Cross-stitch on the border of a Hungarian tea cloth.",
+"date": "2005",
+"author": "User PKM on en.wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cross_stitch_embroidery.jpg",
+"file": "embroidery-3.webp"
+}
+],
+"dredger": [
+{
+"w": 960,
+"h": 639,
+"caption": "A model of a mud dredger drawn by Leonardo da Vinci.",
+"date": "2009",
+"author": "Alessandro Nassiri",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Draga_cavafango_Leonardo_-_Museo_scienza_e_tecnologia_Milano.jpg",
+"file": "dredger.webp"
+},
+{
+"w": 960,
+"h": 619,
+"caption": "A digger on a float dredging a harbour in Estonia.",
+"date": "2023",
+"author": "Sillerkiil",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Excavator_dredger_in_Neeme_harbour%2C_Estonia_%282023_April%29.jpg",
+"file": "dredger-2.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The dredging ship Geopotes 14.",
+"date": "",
+"author": "HdeK",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Geopotes_14.jpg",
+"file": "dredger-3.webp"
+}
+],
+"lottery": [
+{
+"w": 960,
+"h": 747,
+"caption": "A lottery being drawn in Coopers' Hall, London.",
+"date": "1809",
+"author": "Thomas Rowlandson and Augustus Charles Pugin (after) John Bluck (fl. 1791–1819), Joseph Constantine Stadler (fl. 1780–1812), Thomas Sutherland, J. Hill, and Harraden (aquatint engravers) [1]",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_053_-_Lottery_Drawing%2C_Cooper%27s_Hall.jpg",
+"file": "lottery.webp"
+},
+{
+"w": 960,
+"h": 412,
+"caption": "A ticket for the English State Lottery of 1814.",
+"date": "1814",
+"author": "I took a photograph of this lottery document I own",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1814_English_State_Lottery_Ticket.jpg",
+"file": "lottery-2.webp"
+},
+{
+"w": 960,
+"h": 382,
+"caption": "A United States Lottery ticket from 1776.",
+"date": "1776",
+"author": "Ronshelley",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1776_Continental_Congress_Lottery_Ticket_001.jpg",
+"file": "lottery-3.webp"
+}
+],
+"winnowfan": [
+{
+"w": 620,
+"h": 1000,
+"caption": "A cranked winnowing fan in a Chinese book of the 17th century.",
+"date": "",
+"author": "PericlesofAthens",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Winnowing_machine.jpg",
+"file": "winnowfan.webp"
+},
+{
+"w": 743,
+"h": 1000,
+"caption": "The Winnower, by Jean-François Millet. He tosses the grain in a basket.",
+"date": "1847",
+"author": "Jean-François Millet",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Le_vanneur_%281846-47%29.jpg",
+"file": "winnowfan-2.webp"
+},
+{
+"w": 960,
+"h": 730,
+"caption": "A German winnowing machine turned by hand, from 1839.",
+"date": "2009",
+"author": "Rasbak",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Wanmolen_Duitsland.jpg",
+"file": "winnowfan-3.webp"
+}
+],
+"hurdygurdy": [
+{
+"w": 960,
+"h": 640,
+"caption": "The strings and keys of a hurdy-gurdy.",
+"date": "2013",
+"author": "ca:user:amadalvarez",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:MuseuMusicaBCN_8963.jpg",
+"file": "hurdygurdy.webp"
+},
+{
+"w": 960,
+"h": 605,
+"caption": "A French hurdy-gurdy in the style of about 1780.",
+"date": "2005",
+"author": "Frinck51",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Louvet_Drehleier.JPG",
+"file": "hurdygurdy-2.webp"
+},
+{
+"w": 806,
+"h": 1000,
+"caption": "Two people playing one organistrum, carved on the cathedral at Santiago de Compostela in the 12th century.",
+"date": "2006",
+"author": "A. Poves",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Organistrumsantiago20060414.jpg",
+"file": "hurdygurdy-3.webp"
+}
+],
+"chimney": [
+{
+"w": 960,
+"h": 611,
+"caption": "Chimney pots in London.",
+"date": "2005",
+"author": "Adrian Pingstone",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Chimney.stack.london.arp.jpg",
+"file": "chimney.webp"
+},
+{
+"w": 960,
+"h": 642,
+"caption": "Chimney pots with a gull at Clovelly in Devon, England.",
+"date": "2018",
+"author": "Dietmar Rabich",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Clovelly_%28Devon%2C_UK%29_--_2013_--_1349.jpg",
+"file": "chimney-2.webp"
+},
+{
+"w": 595,
+"h": 1000,
+"caption": "Seven flues inside one chimney, drawn by the chimney sweep Joseph Glass.",
+"date": "1834",
+"author": "Joseph Glass",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Seven-flue_Stack_1834.png",
+"file": "chimney-3.webp"
+}
+],
+"woodcut": [
+{
+"w": 727,
+"h": 1000,
+"caption": "The Four Horsemen of the Apocalypse, a woodcut by Albrecht Dürer from about 1498.",
+"date": "about 1498",
+"author": "Albrecht Dürer",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer%2C_The_Four_Horsemen%2C_probably_c._1496-1498%2C_NGA_57123.jpg",
+"file": "woodcut.webp"
+},
+{
+"w": 960,
+"h": 639,
+"caption": "Cutting a woodcut design into plywood with a gouge.",
+"date": "2013",
+"author": "Zephyris",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Preparing_a_Woodcut_Design.jpg",
+"file": "woodcut-2.webp"
+}
+],
+"shipswheel": [
+{
+"w": 960,
+"h": 720,
+"caption": "A ship's wheel used as a table at the Britannia Yacht Club in Ottawa.",
+"date": "2012",
+"author": "Victoriaedwards",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Britannia_Yacht_Club_Commodore_Boardroom.jpg",
+"file": "shipswheel.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A ship's wheel and an engine order telegraph on USS LST-325.",
+"date": "2008",
+"author": "Feddacheenee",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Annunciator.jpg",
+"file": "shipswheel-2.webp"
+}
+],
+"cornsyrup": [
+{
+"w": 960,
+"h": 386,
+"caption": "Corn syrup dripping from a toothpick.",
+"date": "2009",
+"author": "Malinaccier",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Corn_syrup.jpg",
+"file": "cornsyrup.webp"
+},
+{
+"w": 960,
+"h": 756,
+"caption": "Dock workers in New York loading barrels of corn syrup.",
+"date": "1912",
+"author": "Lewis Hine",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Stevedores_ny_1912.jpg",
+"file": "cornsyrup-2.webp"
+},
+{
+"w": 828,
+"h": 1000,
+"caption": "A newspaper advertisement for Karo corn syrup.",
+"date": "1917",
+"author": "The Sun",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Karoadvert-1917.jpg",
+"file": "cornsyrup-3.webp"
+}
+],
+"slipway": [
+{
+"w": 960,
+"h": 656,
+"caption": "A ship on the patent slip at Evans Bay in Wellington, New Zealand.",
+"date": "1927",
+"author": "Smith, Sydney Charles, 1888-1972",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Vessel_on_the_patent_slip_at_Evans_Bay%2C_Wellington.jpg",
+"file": "slipway.webp"
+},
+{
+"w": 960,
+"h": 644,
+"caption": "A three-masted ship on the marine railway at Gloucester, Massachusetts, painted by Fitz Henry Lane.",
+"date": "1857",
+"author": "Fitz Henry Lane",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Three_Master_on_the_Gloucester_Railways%2C_by_Fitz_Henry_Lane%2C_1857%2C_oil_on_canvas_-_Cape_Ann_Museum_-_Gloucester%2C_MA_-_DSC01056.jpg",
+"file": "slipway-2.webp"
+}
+],
+"flare": [
+{
+"w": 960,
+"h": 465,
+"caption": "Flares lighting up ships of the Indian Navy.",
+"date": "2016",
+"author": "Indian Navy",
+"licence": "GODL-India",
+"licence_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+"page": "https://commons.wikimedia.org/wiki/File:Flares_being_fired_from_illuminated_ships_during_International_Fleet_Review_2016.jpg",
+"file": "flare.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A modern flare gun.",
+"date": "2017",
+"author": "Krispyap",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:26.5mm_Flare_Gun.jpg",
+"file": "flare-2.webp"
+},
+{
+"w": 694,
+"h": 1000,
+"caption": "A British observer setting up signal rockets in 1943.",
+"date": "1943",
+"author": "War Office official photographer",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:The_Royal_Observer_Corps_in_Britain%2C_1943_TR1444.jpg",
+"file": "flare-3.webp"
+}
+],
+"modelrailway": [
+{
+"w": 960,
+"h": 606,
+"caption": "A tiny model tram line built in Japan.",
+"date": "2007",
+"author": "Yoji Tabuchi",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:H0e_layout2.png",
+"file": "modelrailway.webp"
+},
+{
+"w": 960,
+"h": 567,
+"caption": "A model wheat train on an Australian club layout, Brisbane.",
+"date": "2006",
+"author": "John Catsoulis",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:ExeterBank_modelrailway.JPG",
+"file": "modelrailway-2.webp"
+},
+{
+"w": 960,
+"h": 688,
+"caption": "A model turntable and yard with a steam locomotive being turned.",
+"date": "2006",
+"author": "Jeffrey MacHan",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:VECRR-VEEturntable.jpg",
+"file": "modelrailway-3.webp"
+}
+],
+"creamcheese": [
+{
+"w": 960,
+"h": 640,
+"caption": "A tub of soft Philadelphia cream cheese.",
+"date": "1994",
+"author": "Renee Comet (photographer)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Philly_cream_cheese.jpg",
+"file": "creamcheese.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A bagel with cream cheese, salmon and vegetables.",
+"date": "2021",
+"author": "Missvain",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bagel_with_cream_cheese%2C_salmon_and_vegetables_-_Sarah_Stierch.jpg",
+"file": "creamcheese-2.webp"
+}
+],
+"rootbeer": [
+{
+"w": 960,
+"h": 720,
+"caption": "A freshly poured mug of root beer.",
+"date": "2016",
+"author": "Markmark28",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Root_beer_in_glass_mug.jpg",
+"file": "rootbeer.webp"
+}
+],
+"liferaft": [
+{
+"w": 960,
+"h": 640,
+"caption": "An inflatable life raft packed in its canister on a former Belgian trawler.",
+"date": "2006",
+"author": "Georges Jansoone",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Amandine33.jpg",
+"file": "liferaft.webp"
+},
+{
+"w": 960,
+"h": 960,
+"caption": "A small covered lifeboat of a type that can be sailed to safety.",
+"date": "2006",
+"author": "Poe artist",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Portland_Pudgy_proactive_lifeboat.jpg",
+"file": "liferaft-2.webp"
+},
+{
+"w": 960,
+"h": 651,
+"caption": "The last collapsible lifeboat launched from the Titanic, seen from the Carpathia.",
+"date": "1912",
+"author": "Louis Ogden",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Titanic_lifeboat.jpg",
+"file": "liferaft-3.webp"
+}
+],
+"variablevalvetimin": [
+{
+"w": 960,
+"h": 640,
+"caption": "Cutaway of a Hyundai engine showing the units that shift the timing of its camshafts.",
+"date": "2012",
+"author": "DmitryKo",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Vane_phasers_T-GDI.JPG",
+"file": "variablevalvetimin.webp"
+},
+{
+"w": 960,
+"h": 460,
+"caption": "Drawing of a camshaft inside a camshaft, one way to vary valve timing.",
+"date": "2025",
+"author": "Wikiwayman",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cam_in_cam_for_variable_valve_timing.png",
+"file": "variablevalvetimin-2.webp"
+},
+{
+"w": 960,
+"h": 505,
+"caption": "The cylinder head of a Honda K20 engine with i-VTEC variable valve timing.",
+"date": "",
+"author": "Joe Flores",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:K20_head.jpg",
+"file": "variablevalvetimin-3.webp"
+}
+],
+"hazmatsuit": [
+{
+"w": 526,
+"h": 1000,
+"caption": "An X-ray operator in protective clothing in France in the First World War, painted by H. J. Hickman.",
+"date": "about 1918",
+"author": "H. J. Hickman",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hazmat_suit_c1918.jpg",
+"file": "hazmatsuit.webp"
+},
+{
+"w": 960,
+"h": 636,
+"caption": "American drug agents in protective suits.",
+"date": "2021",
+"author": "justice.gov",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Hazmat_DEA.jpg",
+"file": "hazmatsuit-2.webp"
+},
+{
+"w": 960,
+"h": 707,
+"caption": "NASA rescue workers in sealed suits with their own air supply.",
+"date": "2002",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:NASA_SCAPE_protective_suits.jpg",
+"file": "hazmatsuit-3.webp"
+}
+],
+"glidebomb": [
+{
+"w": 960,
+"h": 625,
+"caption": "A modern satellite-guided bomb dropped from an F-16.",
+"date": "2004",
+"author": "MSgt Michael Ammons (US Air Force)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:AGM-154_03.jpg",
+"file": "glidebomb.webp"
+}
+],
+"peoplemover": [
+{
+"w": 960,
+"h": 720,
+"caption": "A car of the Morgantown people mover in West Virginia.",
+"date": "2003",
+"author": "Brian M. Powell ( talk · contribs )",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Morgantown_PRT_-_Beechurst_Station.jpg",
+"file": "peoplemover.webp"
+},
+{
+"w": 960,
+"h": 568,
+"caption": "The Pisa Mover in Italy.",
+"date": "2018",
+"author": "AndrPr",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pisa_Mover.jpg",
+"file": "peoplemover-2.webp"
+},
+{
+"w": 960,
+"h": 724,
+"caption": "The automated train at Phoenix Sky Harbor airport.",
+"date": "2013",
+"author": "SYSComms",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:PHX_SKY_TRAIN.jpg",
+"file": "peoplemover-3.webp"
+}
+],
+"autodocking": [
+{
+"w": 960,
+"h": 799,
+"caption": "An uncrewed Progress supply ship nearing the International Space Station.",
+"date": "2010",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Progress_M-05M_docking.jpg",
+"file": "autodocking.webp"
+},
+{
+"w": 960,
+"h": 401,
+"caption": "Drawing of the probe and cone that joined the first Soyuz spacecraft.",
+"date": "",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Soyuz_7K-OK_docking_system_drawing.png",
+"file": "autodocking-2.webp"
+},
+{
+"w": 960,
+"h": 685,
+"caption": "Drawing of the Gemini docking mechanism, front to front with its target.",
+"date": "",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Gemini_Docking_Mechanism_diagram_view2.png",
+"file": "autodocking-3.webp"
+}
+],
+"desktopmetaphor": [
+{
+"w": 960,
+"h": 540,
+"caption": "A modern Linux desktop with folders, menus and windows.",
+"date": "2012",
+"author": "Freebiekr",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mate_DE_on_Debian.png",
+"file": "desktopmetaphor.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
