@@ -62900,6 +62900,184 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"boundarymic": [
+[
+"Crown International",
+"The firm that first sold one. Wikipedia",
+"https://en.wikipedia.org/wiki/Crown_International",
+"Wikipedia"
+],
+[
+"Wikidata record Q1412023",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1412023",
+"Wikidata"
+]
+],
+"plato": [
+[
+"Wikidata record Q1755406",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1755406",
+"Wikidata"
+]
+],
+"soundcard": [
+[
+"PLATO",
+"The computer it was made for. Wikipedia",
+"https://en.wikipedia.org/wiki/PLATO_(computer_system)",
+"Wikipedia"
+],
+[
+"Wikidata record Q4343",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4343",
+"Wikidata"
+]
+],
+"elliptical": [
+[
+"Wikidata record Q1141557",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1141557",
+"Wikidata"
+]
+],
+"oysterpail": [
+[
+"Wikidata record Q7116369",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7116369",
+"Wikidata"
+]
+],
+"snowmaking": [
+[
+"Wikidata record Q720493",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q720493",
+"Wikidata"
+]
+],
+"tacan": [
+[
+"Wikidata record Q1332749",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1332749",
+"Wikidata"
+]
+],
+"westoncell": [
+[
+"Edward Weston",
+"The life of its inventor. Wikipedia",
+"https://en.wikipedia.org/wiki/Edward_Weston_(chemist)",
+"Wikipedia"
+],
+[
+"Wikidata record Q907929",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q907929",
+"Wikidata"
+]
+],
+"wingedkeel": [
+[
+"Wikidata record Q8025176",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q8025176",
+"Wikidata"
+]
+],
+"twisttie": [
+[
+"Wikidata record Q7858487",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7858487",
+"Wikidata"
+]
+],
+"airsickbag": [
+[
+"Wikidata record Q1554177",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1554177",
+"Wikidata"
+]
+],
+"alohashirt": [
+[
+"Wikidata record Q1145477",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1145477",
+"Wikidata"
+]
+],
+"battinghelmet": [
+[
+"Wikidata record Q1060624",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1060624",
+"Wikidata"
+]
+],
+"bbgun": [
+[
+"Wikidata record Q3273295",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3273295",
+"Wikidata"
+]
+],
+"windowenvelope": [
+[
+"Wikidata record Q8024376",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q8024376",
+"Wikidata"
+]
+],
+"cpapmachine": [
+[
+"Wikidata record Q5165502",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5165502",
+"Wikidata"
+]
+],
+"pillcamera": [
+[
+"Wikidata record Q116753",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q116753",
+"Wikidata"
+]
+],
+"minieball": [
+[
+"Wikidata record Q1937271",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1937271",
+"Wikidata"
+]
+],
+"handdryer": [
+[
+"Wikidata record Q535923",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q535923",
+"Wikidata"
+]
+],
+"detachcollar": [
+[
+"Wikidata record Q358689",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q358689",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
