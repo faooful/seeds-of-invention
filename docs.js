@@ -38626,6 +38626,174 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"christmaslights": [
+[
+"Wikidata record Q1653073",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1653073",
+"Wikidata"
+]
+],
+"neonsign": [
+[
+"Wikidata record Q6006",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6006",
+"Wikidata"
+]
+],
+"blacklight": [
+[
+"Wikidata record Q961734",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q961734",
+"Wikidata"
+]
+],
+"flashx": [
+[
+"Wikidata record Q221836",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q221836",
+"Wikidata"
+]
+],
+"searchlight": [
+[
+"Wikidata record Q946042",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q946042",
+"Wikidata"
+]
+],
+"selfiestick": [
+[
+"Wikidata record Q18387942",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q18387942",
+"Wikidata"
+]
+],
+"enlarger": [
+[
+"Wikidata record Q474642",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q474642",
+"Wikidata"
+]
+],
+"panoramicphotograp": [
+[
+"Wikidata record Q12014476",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12014476",
+"Wikidata"
+]
+],
+"photobooth": [
+[
+"Wikidata record Q494312",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q494312",
+"Wikidata"
+]
+],
+"thaumatrope": [
+[
+"Wikidata record Q279956",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q279956",
+"Wikidata"
+]
+],
+"flipbook": [
+[
+"Wikidata record Q1172965",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1172965",
+"Wikidata"
+]
+],
+"lenticularprinting": [
+[
+"Wikidata record Q356186",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q356186",
+"Wikidata"
+]
+],
+"multiplanecamera": [
+[
+"Wikidata record Q533863",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q533863",
+"Wikidata"
+]
+],
+"rotoscoping": [
+[
+"Wikidata record Q1046057",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1046057",
+"Wikidata"
+]
+],
+"chromakey": [
+[
+"Wikidata record Q262155",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q262155",
+"Wikidata"
+]
+],
+"autostereogram": [
+[
+"Wikidata record Q29589",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q29589",
+"Wikidata"
+]
+],
+"teleprompter": [
+[
+"Wikidata record Q770692",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q770692",
+"Wikidata"
+]
+],
+"closedcaptioning": [
+[
+"Wikidata record Q2367247",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2367247",
+"Wikidata"
+]
+],
+"laughtrack": [
+[
+"Wikidata record Q1427463",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1427463",
+"Wikidata"
+]
+],
+"motioncapture": [
+[
+"Wikidata record Q676252",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q676252",
+"Wikidata"
+]
+],
+"bullettime": [
+[
+"Wikidata record Q1004422",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1004422",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

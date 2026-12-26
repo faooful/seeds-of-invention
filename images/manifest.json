@@ -58926,6 +58926,260 @@
    "file": "plasmaglobe.webp"
   }
  ],
+ "christmaslights": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "The tree at Rockefeller Center in New York, covered in electric lights.",
+   "date": "4 January 2002",
+   "author": "Lechhansl",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Rockefeller_Center_christmas_tree.jpg",
+   "file": "christmaslights.webp"
+  }
+ ],
+ "neonsign": [
+  {
+   "w": 667,
+   "h": 1000,
+   "caption": "The neon sign of the State Theater in Auburn, California. The theatre dates from 1937 and the sign was rebuilt in 2008.",
+   "date": "12 April 2009",
+   "author": "Nick Ares",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:StateTheaterAuburnCA.jpg",
+   "file": "neonsign.webp"
+  }
+ ],
+ "blacklight": [
+  {
+   "w": 960,
+   "h": 529,
+   "caption": "Two black light tubes switched on.",
+   "date": "27 October 2011",
+   "author": "Chetvorno",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Two_black_light_lamps.jpg",
+   "file": "blacklight.webp"
+  }
+ ],
+ "flashx": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A flash lamp of 1909 being fired beside a camera of 1903.",
+   "date": "4 January 2009",
+   "author": "Race Gentry",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:1909_Victor_Flash_Lamp.jpg",
+   "file": "flashx.webp"
+  },
+  {
+   "w": 960,
+   "h": 819,
+   "caption": "An AG-1 flashbulb, a type sold from 1958.",
+   "date": "21 October 2014",
+   "author": "Gotanero",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:AG-1_Flashbulb.jpg",
+   "file": "flashx-2.webp"
+  }
+ ],
+ "searchlight": [
+  {
+   "w": 960,
+   "h": 667,
+   "caption": "Searchlights over Gibraltar during an air-raid practice.",
+   "date": "20 November 1942",
+   "author": "War Office official photographer, Dallinson G W (Lieut)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Searchlights_pierce_the_night_sky_during_an_air-raid_practice_on_Gibraltar%2C_20_November_1942._GM1852.jpg",
+   "file": "searchlight.webp"
+  }
+ ],
+ "selfiestick": [
+  {
+   "w": 616,
+   "h": 1000,
+   "caption": "A visitor using a selfie stick at the Pyramid of the Sun in Teotihuacan, Mexico.",
+   "date": "20 July 2015",
+   "author": "Daniel Case",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Tourist_taking_selfie_with_stick_atop_Pyramid_of_the_Sun%2C_Teotihuac%C3%A1n.jpg",
+   "file": "selfiestick.webp"
+  }
+ ],
+ "panoramicphotograp": [
+  {
+   "w": 960,
+   "h": 166,
+   "caption": "A panoramic photograph of Philadelphia.",
+   "date": "1913",
+   "author": "Library of Congress, panoramic photographs collection",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Downtown_Philadelphia_Pano_1913.jpg",
+   "file": "panoramicphotograp.webp"
+  }
+ ],
+ "photobooth": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A photo booth in Bicester, England.",
+   "date": "November 2001",
+   "author": "Paste Talk",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Photobooth_in_Bicester_2001.JPG",
+   "file": "photobooth.webp"
+  }
+ ],
+ "flipbook": [
+  {
+   "w": 805,
+   "h": 1000,
+   "caption": "The flip book in John Barnes Linnett's patent. Linnett called it a kineograph.",
+   "date": "18 March 1868",
+   "author": "John Barnes Linnett",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:1868_linett_kineograph_patent_fig._III.jpg",
+   "file": "flipbook.webp"
+  }
+ ],
+ "lenticularprinting": [
+  {
+   "w": 960,
+   "h": 471,
+   "caption": "The ridged surface of a lenticular print, seen close up.",
+   "date": "2009",
+   "author": "World Imaging",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Close_up_of_the_surface_of_a_lenticular_print.jpg",
+   "file": "lenticularprinting.webp"
+  }
+ ],
+ "multiplanecamera": [
+  {
+   "w": 677,
+   "h": 1000,
+   "caption": "The multiplane camera built for Disney's Snow White in 1937.",
+   "date": "13 August 2014",
+   "author": "HarshLight from San Jose, CA, USA",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Disney_1937_multiplane_camera.jpg",
+   "file": "multiplanecamera.webp"
+  },
+  {
+   "w": 520,
+   "h": 1000,
+   "caption": "A multiplane camera built by an animation hobbyist.",
+   "date": "1972",
+   "author": "User en:User:Janke",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Multiplane_camera.jpg",
+   "file": "multiplanecamera-2.webp"
+  }
+ ],
+ "rotoscoping": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "Max Fleischer's rotoscope, from the patent.",
+   "date": "1915",
+   "author": "Patent by Max Fleischer, artist Unknown author cropped/retouched by Rl",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:US_patent_1242674_figure_3.png",
+   "file": "rotoscoping.webp"
+  }
+ ],
+ "chromakey": [
+  {
+   "w": 791,
+   "h": 1000,
+   "caption": "The actor Iman Crosson in front of a green screen, and the finished scene below.",
+   "date": "24 May 2011",
+   "author": "Iman Crosson",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Green_screens_compare_with_Iman_Crosson_20110524.png",
+   "file": "chromakey.webp"
+  }
+ ],
+ "autostereogram": [
+  {
+   "w": 960,
+   "h": 480,
+   "caption": "A picture of random dots that hides a shark. Look through the page to see it.",
+   "date": "14 March 2005",
+   "author": "Fred Hsu",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Stereogram_Tut_Random_Dot_Shark.png",
+   "file": "autostereogram.webp"
+  }
+ ],
+ "teleprompter": [
+  {
+   "w": 681,
+   "h": 1000,
+   "caption": "Preparing the text for a teleprompter at WCCO-TV.",
+   "date": "9 August 1976",
+   "author": "Thomas J. O'Halloran",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Man_preparing_a_text_for_a_teleprompter.jpg",
+   "file": "teleprompter.webp"
+  },
+  {
+   "w": 667,
+   "h": 1000,
+   "caption": "A teleprompter on a camera at an Austrian television station.",
+   "date": "29 September 2017",
+   "author": "Karl Gruber",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Teleprompter_3716.JPG",
+   "file": "teleprompter-2.webp"
+  }
+ ],
+ "closedcaptioning": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Captions shown on a Felix the Cat cartoon of 1936.",
+   "date": "Date unknown",
+   "author": "Original cartoon created by Van Beuren Studios, captioning created and added by the uploader Torindkflt",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Closed_Caption_Demonstration_Still-Felix.png",
+   "file": "closedcaptioning.webp"
+  }
+ ],
+ "motioncapture": [
+  {
+   "w": 960,
+   "h": 643,
+   "caption": "Actors in a motion capture studio, with their movements on the screen.",
+   "date": "18 January 2011",
+   "author": "Raíssa Ruschel",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Body_Motion_Capture.jpg",
+   "file": "motioncapture.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,
