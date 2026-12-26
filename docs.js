@@ -51734,6 +51734,214 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"terracef": [
+[
+"Wikidata record Q838625",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q838625",
+"Wikidata"
+]
+],
+"beekeep": [
+[
+"Wikidata record Q176353",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q176353",
+"Wikidata"
+]
+],
+"branding": [
+[
+"Wikidata record Q898443",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q898443",
+"Wikidata"
+]
+],
+"hedge": [
+[
+"Wikidata record Q235779",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q235779",
+"Wikidata"
+]
+],
+"wattle": [
+[
+"Wikidata record Q1368940",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1368940",
+"Wikidata"
+]
+],
+"groinvault": [
+[
+"Wikidata record Q14089752",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q14089752",
+"Wikidata"
+]
+],
+"ribvault": [
+[
+"Wikidata record Q935723",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q935723",
+"Wikidata"
+]
+],
+"spire": [
+[
+"Wikidata record Q852590",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q852590",
+"Wikidata"
+]
+],
+"belltower": [
+[
+"Wikidata record Q200334",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q200334",
+"Wikidata"
+]
+],
+"trench": [
+[
+"Wikidata record Q241059",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q241059",
+"Wikidata"
+]
+],
+"conservatory": [
+[
+"Wikidata record Q20077174",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q20077174",
+"Wikidata"
+]
+],
+"silage": [
+[
+"Wikidata record Q660071",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q660071",
+"Wikidata"
+]
+],
+"nursingq": [
+[
+"Wikidata record Q121176",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q121176",
+"Wikidata"
+]
+],
+"arcade": [
+[
+"Wikidata record Q186637",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q186637",
+"Wikidata"
+]
+],
+"centralbank": [
+[
+"Wikidata record Q66344",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q66344",
+"Wikidata"
+]
+],
+"goldstd": [
+[
+"Wikidata record Q173509",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q173509",
+"Wikidata"
+]
+],
+"copyrightq": [
+[
+"Wikidata record Q1297822",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1297822",
+"Wikidata"
+]
+],
+"jointstock": [
+[
+"Wikidata record Q134161",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q134161",
+"Wikidata"
+]
+],
+"franchise": [
+[
+"Wikidata record Q171947",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q171947",
+"Wikidata"
+]
+],
+"subwaymap": [
+[
+"Wikidata record Q1826720",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1826720",
+"Wikidata"
+]
+],
+"contourl": [
+[
+"Wikidata record Q6653802",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6653802",
+"Wikidata"
+]
+],
+"fujita": [
+[
+"Wikidata record Q380770",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q380770",
+"Wikidata"
+]
+],
+"phscale": [
+[
+"Wikidata record Q40936",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q40936",
+"Wikidata"
+]
+],
+"ambulanceq": [
+[
+"Wikidata record Q860447",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q860447",
+"Wikidata"
+]
+],
+"rct": [
+[
+"Wikidata record Q1436668",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1436668",
+"Wikidata"
+]
+],
+"psychoan": [
+[
+"Wikidata record Q41630",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q41630",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

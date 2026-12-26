@@ -89360,6 +89360,292 @@ window.PHOTOS={
 "file": "fieldhockey.webp"
 }
 ],
+"terracef": [
+{
+"w": 960,
+"h": 640,
+"caption": "Terraced rice fields in Vietnam.",
+"date": "2009",
+"author": "Jeff Caylor",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:RiceTerracesVietnam.jpg",
+"file": "terracef.webp"
+}
+],
+"beekeep": [
+{
+"w": 934,
+"h": 1000,
+"caption": "A beekeeper holding a frame of honeycomb.",
+"date": "2017",
+"author": "Ich",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Beekeeper_with_moveable_comb_hive.jpg",
+"file": "beekeep.webp"
+}
+],
+"branding": [
+{
+"w": 960,
+"h": 535,
+"caption": "Cowboys branding calves in Colorado.",
+"date": "About 1900",
+"author": "Detroit Photographic Co.",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Colorado_-_Branding_Calves_c._1900.jpg",
+"file": "branding.webp"
+}
+],
+"hedge": [
+{
+"w": 748,
+"h": 1000,
+"caption": "A beech hedge with an oak tree growing in it.",
+"date": "2007",
+"author": "Tom Hynes",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Oak_and_beech_hedgerow.jpg",
+"file": "hedge.webp"
+}
+],
+"wattle": [
+{
+"w": 960,
+"h": 863,
+"caption": "A house wall of wattle and daub in Heiligenstadt, Germany.",
+"date": "2005",
+"author": "Immanuel Giel",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:HeiligenstadtFachwerk.JPG",
+"file": "wattle.webp"
+}
+],
+"groinvault": [
+{
+"w": 667,
+"h": 1000,
+"caption": "Groin vaults in the church of Santa Maria dei Carmini, Venice.",
+"date": "2017",
+"author": "Didier Descouens",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Santa_Maria_dei_Carmini_%28Venice%29_-_Volta_a_crociera.jpg",
+"file": "groinvault.webp"
+}
+],
+"ribvault": [
+{
+"w": 750,
+"h": 1000,
+"caption": "Rib vaults in Peterborough Cathedral, England.",
+"date": "2019",
+"author": "Poliphilo",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Peterborough_Cathedral%2C_south_aisle_01.jpg",
+"file": "ribvault.webp"
+}
+],
+"spire": [
+{
+"w": 960,
+"h": 792,
+"caption": "The spire of Salisbury Cathedral, England.",
+"date": "2016",
+"author": "Antony McCallum: Who is the uploader, photographer, full copyright owner and proprietor of WyrdLight.com",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:SalisburyCathedral-wyrdlight-EastExt.jpg",
+"file": "spire.webp"
+}
+],
+"belltower": [
+{
+"w": 717,
+"h": 1000,
+"caption": "The Leaning Tower of Pisa, the bell tower of the cathedral.",
+"date": "2022",
+"author": "Arne Müseler",
+"licence": "CC BY-SA 3.0 de",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+"page": "https://commons.wikimedia.org/wiki/File:Italy_-_Pisa_-_Leaning_Tower.jpg",
+"file": "belltower.webp"
+}
+],
+"trench": [
+{
+"w": 960,
+"h": 733,
+"caption": "British soldiers in a captured German trench on the Somme.",
+"date": "July 1916",
+"author": "John Warwick Brooke",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Cheshire_Regiment_trench_Somme_1916.jpg",
+"file": "trench.webp"
+}
+],
+"conservatory": [
+{
+"w": 960,
+"h": 850,
+"caption": "The conservatory at the Horniman Museum in London.",
+"date": "2007",
+"author": "Peter Trimming",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Horniman_Museum_-_geograph.org.uk_-_1160684.jpg",
+"file": "conservatory.webp"
+}
+],
+"silage": [
+{
+"w": 960,
+"h": 720,
+"caption": "Cattle eating at a barn in Germany.",
+"date": "2009",
+"author": "Franzfoto",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Winterstettenstadt_-_Stallrinder_bei_F%C3%BCtterung_02.jpg",
+"file": "silage.webp"
+}
+],
+"nursingq": [
+{
+"w": 720,
+"h": 1000,
+"caption": "Florence Nightingale, photographed by Henry Hering.",
+"date": "About 1860",
+"author": "Henry Hering",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Florence_Nightingale_%28H_Hering_NPG_x82368%29.jpg",
+"file": "nursingq.webp"
+}
+],
+"centralbank": [
+{
+"w": 960,
+"h": 674,
+"caption": "The Bank of England, drawn by Thomas Malton.",
+"date": "Undated",
+"author": "Thomas Malton",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Thomas_Malton_after_Sir_Robert_Taylor_PrincipalFront_ofBankofEngland1791.jpg",
+"file": "centralbank.webp"
+}
+],
+"goldstd": [
+{
+"w": 960,
+"h": 845,
+"caption": "An American note that could be exchanged for 100 dollars in gold coin.",
+"date": "1882",
+"author": "National Museum of American History",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:US-%24100-GC-1882-Fr.1207.jpg",
+"file": "goldstd.webp"
+}
+],
+"copyrightq": [
+{
+"w": 541,
+"h": 1000,
+"caption": "The Statute of Anne, the first copyright law.",
+"date": "1710",
+"author": "Parliament of Great Britain",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Statute_of_anne.jpg",
+"file": "copyrightq.webp"
+}
+],
+"jointstock": [
+{
+"w": 960,
+"h": 699,
+"caption": "A share in the Dutch East India Company.",
+"date": "1606",
+"author": "Dutch East India Company (VOC)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:VOC_aandeel_9_september_1606.jpg",
+"file": "jointstock.webp"
+}
+],
+"franchise": [
+{
+"w": 960,
+"h": 766,
+"caption": "A McDonald's restaurant in Moncton, Canada.",
+"date": "2008",
+"author": "Stu pendousmat",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:McDonalds_in_Moncton.jpg",
+"file": "franchise.webp"
+}
+],
+"contourl": [
+{
+"w": 803,
+"h": 1000,
+"caption": "Edmond Halley's chart, with lines joining places where a compass strays by the same amount.",
+"date": "1702",
+"author": "Edmond Halley",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Halley_compass_variations_1702.jpg",
+"file": "contourl.webp"
+}
+],
+"fujita": [
+{
+"w": 960,
+"h": 730,
+"caption": "Damage rated F4 on the Fujita scale at Moore, Oklahoma.",
+"date": "1999",
+"author": "Mike Branick",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:F4_tornado_damage_example.jpg",
+"file": "fujita.webp"
+}
+],
+"phscale": [
+{
+"w": 960,
+"h": 720,
+"caption": "Test tubes of liquids coloured by an indicator to show their pH.",
+"date": "2018",
+"author": "Alvy16",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:PH_scale_3.jpg",
+"file": "phscale.webp"
+}
+],
+"psychoan": [
+{
+"w": 960,
+"h": 754,
+"caption": "Sigmund Freud's couch, now in London.",
+"date": "2004",
+"author": "ROBERT HUFFSTUTTER",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Freud%27s_couch%2C_London%2C_2004_%282%29.jpeg",
+"file": "psychoan.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
