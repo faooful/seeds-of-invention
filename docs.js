@@ -41640,6 +41640,190 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"gameofur": [
+[
+"Wikidata record Q937315",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q937315",
+"Wikidata"
+]
+],
+"portablestove": [
+[
+"Wikidata record Q616204",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q616204",
+"Wikidata"
+]
+],
+"solderingiron": [
+[
+"Wikidata record Q623402",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q623402",
+"Wikidata"
+]
+],
+"awning": [
+[
+"Wikidata record Q29053350",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q29053350",
+"Wikidata"
+]
+],
+"reefer": [
+[
+"Wikidata record Q1504307",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1504307",
+"Wikidata"
+]
+],
+"karaoke": [
+[
+"Wikidata record Q229345",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q229345",
+"Wikidata"
+]
+],
+"clawmachine": [
+[
+"Wikidata record Q598812",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q598812",
+"Wikidata"
+]
+],
+"discoball": [
+[
+"Wikidata record Q1192656",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1192656",
+"Wikidata"
+]
+],
+"merrygoround": [
+[
+"Wikidata record Q208322",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q208322",
+"Wikidata"
+]
+],
+"tractioncontrolsys": [
+[
+"Wikidata record Q433478",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q433478",
+"Wikidata"
+]
+],
+"myspace": [
+[
+"Wikidata record Q40629",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q40629",
+"Wikidata"
+]
+],
+"azt": [
+[
+"Wikidata record Q198504",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q198504",
+"Wikidata"
+]
+],
+"omeprazole": [
+[
+"Wikidata record Q422210",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q422210",
+"Wikidata"
+]
+],
+"hospitalbed": [
+[
+"Wikidata record Q142259",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q142259",
+"Wikidata"
+]
+],
+"sevenup": [
+[
+"Wikidata record Q270059",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q270059",
+"Wikidata"
+]
+],
+"hungryhungryhippos": [
+[
+"Wikidata record Q5943523",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5943523",
+"Wikidata"
+]
+],
+"wakeboarding": [
+[
+"Wikidata record Q376040",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q376040",
+"Wikidata"
+]
+],
+"thermoelectriccool": [
+[
+"Wikidata record Q135350207",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q135350207",
+"Wikidata"
+]
+],
+"fisheyelens": [
+[
+"Wikidata record Q121567",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q121567",
+"Wikidata"
+]
+],
+"microfilm": [
+[
+"Wikidata record Q830450",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q830450",
+"Wikidata"
+]
+],
+"zoomlens": [
+[
+"Wikidata record Q220310",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q220310",
+"Wikidata"
+]
+],
+"cameracrane": [
+[
+"Wikidata record Q1723013",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1723013",
+"Wikidata"
+]
+],
+"ocarina": [
+[
+"Wikidata record Q187780",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q187780",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

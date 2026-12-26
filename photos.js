@@ -65794,6 +65794,521 @@ window.PHOTOS={
 "file": "infantformula-2.webp"
 }
 ],
+"gameofur": [
+{
+"w": 960,
+"h": 765,
+"caption": "One of the boards found in the graves at Ur, now in the British Museum.",
+"date": "2010",
+"author": "BabelStone",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:British_Museum_Royal_Game_of_Ur.jpg",
+"file": "gameofur.webp"
+},
+{
+"w": 960,
+"h": 371,
+"caption": "The board scratched as graffiti into a colossal Assyrian statue.",
+"date": "2008",
+"author": "Jack1956 at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bm-royalgame.jpg",
+"file": "gameofur-2.webp"
+}
+],
+"portablestove": [
+{
+"w": 960,
+"h": 663,
+"caption": "A modern gas camping stove. It is much smaller than Soyer's.",
+"date": "2004",
+"author": "en.wikipedia.org/wiki/User:Duk",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Portable_stove.jpg",
+"file": "portablestove.webp"
+},
+{
+"w": 960,
+"h": 597,
+"caption": "Soyer's Magic Stove, drawn in 1851, cooking on a tablecloth.",
+"date": "1851",
+"author": "Alexis Soyer",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Soyer_Stove.png",
+"file": "portablestove-2.webp"
+}
+],
+"solderingiron": [
+{
+"w": 960,
+"h": 720,
+"caption": "A modern electric soldering iron.",
+"date": "2005",
+"author": "Arne Nordmann",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Soldering_gun.jpg",
+"file": "solderingiron.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Older irons, with the blowlamps that heated them.",
+"date": "2011",
+"author": "M_H.DE",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Benzinl%C3%B6tlampen_und_L%C3%B6tkolben.jpg",
+"file": "solderingiron-2.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A simple electric iron that plugs into the wall.",
+"date": "2015",
+"author": "Александр Александрович Москвин",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Electric_soldering_iron.jpg",
+"file": "solderingiron-3.webp"
+}
+],
+"awning": [
+{
+"w": 960,
+"h": 720,
+"caption": "A modern awning over the bandstand at Baden-Baden, Germany.",
+"date": "2015",
+"author": "Ikar.us",
+"licence": "CC BY 3.0 de",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/de/",
+"page": "https://commons.wikimedia.org/wiki/File:Baden-Baden_Kurmuschel.jpg",
+"file": "awning.webp"
+},
+{
+"w": 960,
+"h": 653,
+"caption": "Red awnings on the emperor's hall in the Red Fort, Delhi, painted by Ghulam Ali Khan.",
+"date": "1817",
+"author": "Ghulam 'Ali Khan (fl.1817-1852)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Diwan-i-Khas%2C_Red_Fort%2C_Delhi_with_red_awnings_or_shamianas%2C_in_1817.jpg",
+"file": "awning-2.webp"
+}
+],
+"reefer": [
+{
+"w": 960,
+"h": 408,
+"caption": "A modern refrigerated ship, the Salica Frigo.",
+"date": "2006",
+"author": "clipper",
+"licence": "CC BY 2.5",
+"licence_url": "https://creativecommons.org/licenses/by/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Salica_Frigo_cropped.jpg",
+"file": "reefer.webp"
+},
+{
+"w": 960,
+"h": 634,
+"caption": "The Dunedin, which took frozen meat from New Zealand to Britain in 1882. Painted by Frederick Tudgay.",
+"date": "1875",
+"author": "Frederick Tudgay",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:SS_Dunedin_by_Frederick_Tudgay.JPG",
+"file": "reefer-2.webp"
+}
+],
+"karaoke": [
+{
+"w": 960,
+"h": 720,
+"caption": "Karaoke booths in a shopping centre in the Philippines.",
+"date": "2009",
+"author": "w:User:FoxLad",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Karaoke_Booth.jpg",
+"file": "karaoke.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "A karaoke house in Wuhan, China.",
+"date": "2008",
+"author": "User:Vmenkov",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Wuhan-LuoyuDongLu-karaoke-4108.jpg",
+"file": "karaoke-2.webp"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "Karaoke night in a pub in Hamburg, Germany.",
+"date": "date not given",
+"author": "Hinnerk R, Hinnerk Rümenapf",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Karaoke-irish-pub.jpg",
+"file": "karaoke-3.webp"
+}
+],
+"clawmachine": [
+{
+"w": 600,
+"h": 1000,
+"caption": "A modern claw machine in Ustroń, Poland.",
+"date": "2017",
+"author": "MichalPL",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Claw_crane_in_Ustro%C5%84%2C_Poland_2017.jpg",
+"file": "clawmachine.webp"
+},
+{
+"w": 698,
+"h": 1000,
+"caption": "The Erie Digger, in an advertisement from 1927.",
+"date": "1927",
+"author": "R.S. Littleford, Jr., W.D. Littleford",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Erie_Digger_ad_illustration.png",
+"file": "clawmachine-2.webp"
+},
+{
+"w": 960,
+"h": 960,
+"caption": "Claw machines full of soft toys in Akihabara, Tokyo.",
+"date": "2019",
+"author": "Basile Morin",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Claw_cranes_with_kawaii_stuffed_mascots_and_a_woman_playing%2C_Akihabara%2C_Chiyoda%2C_Tokyo%2C_Japan.jpg",
+"file": "clawmachine-3.webp"
+}
+],
+"discoball": [
+{
+"w": 960,
+"h": 640,
+"caption": "A mirror ball in a student hall at Harvard.",
+"date": "2012",
+"author": "Tbuckley89",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Disco_Ball.JPG",
+"file": "discoball.webp"
+}
+],
+"merrygoround": [
+{
+"w": 960,
+"h": 720,
+"caption": "A French two-storey roundabout in La Rochelle.",
+"date": "2010",
+"author": "Jebulon",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Man%C3%A8geLR1.jpg",
+"file": "merrygoround.webp"
+},
+{
+"w": 960,
+"h": 699,
+"caption": "Before the ride: knights at the Grand Carrousel of Louis XIV in Paris, painted by Henri de Gissey.",
+"date": "1662",
+"author": "Henri de Gissey",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Carrousel-LouisXIV-1662.jpg",
+"file": "merrygoround-2.webp"
+},
+{
+"w": 960,
+"h": 641,
+"caption": "A horse carved by Marcus Illions for Coney Island, New York, in 1909.",
+"date": "2014",
+"author": "Peter Greenberg",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Coney_Illions_004.JPG",
+"file": "merrygoround-3.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The old carousel at Wilhelmsbad, Germany.",
+"date": "2018",
+"author": "Muck",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Karussell_Wilhelmsbad.jpg",
+"file": "merrygoround-4.webp"
+}
+],
+"myspace": [
+{
+"w": 960,
+"h": 742,
+"caption": "The offices near Beverly Hills where Myspace once had its home.",
+"date": "2007",
+"author": "Coolcaesar",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Foxinteractivemediaheadquarters.jpg",
+"file": "myspace.webp"
+}
+],
+"azt": [
+{
+"w": 960,
+"h": 636,
+"caption": "Bottles, capsules and vials of AZT.",
+"date": "date not given",
+"author": "US National Institutes of Health",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Azt_pills.JPG",
+"file": "azt.webp"
+},
+{
+"w": 960,
+"h": 683,
+"caption": "A crystal of AZT seen under a microscope in polarised light.",
+"date": "date not given",
+"author": "US National Institutes of Health",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Azt_crystal.JPG",
+"file": "azt-2.webp"
+}
+],
+"omeprazole": [
+{
+"w": 749,
+"h": 1000,
+"caption": "Omeprazole from another maker, with a capsule opened to show the grains.",
+"date": "2017",
+"author": "W.carter",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Omeprazol_Activis_bottle.jpg",
+"file": "omeprazole.webp"
+}
+],
+"hospitalbed": [
+{
+"w": 960,
+"h": 720,
+"caption": "A modern hospital bed in Hong Kong.",
+"date": "2023",
+"author": "Peachyeung316",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:A_Modern_Hospital_Bed_in_Pok_Oi_Hospital.jpg",
+"file": "hospitalbed.webp"
+}
+],
+"sevenup": [
+{
+"w": 692,
+"h": 1000,
+"caption": "A 7 Up bottling plant in Portland, Oregon.",
+"date": "1976",
+"author": "John Margolies",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:7-Up_Bottling_Company%2C_central_vertical_view%2C_NE_14_%26_Sandy_Boulevard%2C_Portland%2C_Oregon_%28LOC%29.jpg",
+"file": "sevenup.webp"
+},
+{
+"w": 960,
+"h": 960,
+"caption": "A bottle cap from the days of Lithiated Lemon Soda.",
+"date": "2026",
+"author": "P3829",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:7up_lithiated_lemon_soda_bottle_cap.jpg",
+"file": "sevenup-2.webp"
+}
+],
+"wakeboarding": [
+{
+"w": 960,
+"h": 540,
+"caption": "A wakeboarder in the air at Zug, Switzerland.",
+"date": "2008",
+"author": "Roy Egloff",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:CH.ZG.Zug_Boardstock_2008-07-27_Wakeboarder_27_16x9-R_4K.jpg",
+"file": "wakeboarding.webp"
+}
+],
+"thermoelectriccool": [
+{
+"w": 960,
+"h": 710,
+"caption": "A little drink cooler that runs from a USB plug.",
+"date": "date not given",
+"author": "Hustvedt",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:USB_Beverage_Cooler.jpg",
+"file": "thermoelectriccool.webp"
+}
+],
+"fisheyelens": [
+{
+"w": 960,
+"h": 959,
+"caption": "A Nikon fisheye lens, made much later than Hill's.",
+"date": "2023",
+"author": "Mliu92",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fisheye-Nikkor_Auto_8mm_1-2.8.jpg",
+"file": "fisheyelens.webp"
+},
+{
+"w": 960,
+"h": 952,
+"caption": "Amsterdam through a fisheye lens.",
+"date": "2014",
+"author": "Danielteolijr",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Circular_fisheye_view_of_Oude_Kerk_Amsterdam_Daniel_D._Teoli_Jr..jpg",
+"file": "fisheyelens-2.webp"
+},
+{
+"w": 960,
+"h": 1000,
+"caption": "One of Robert W. Wood's first fish-eye pictures, taken through a pail of water.",
+"date": "1906",
+"author": "Robert W. Wood",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Wood-1906_-_Fig_2.jpg",
+"file": "fisheyelens-3.webp"
+}
+],
+"microfilm": [
+{
+"w": 960,
+"h": 720,
+"caption": "A roll of microfilm holding patent reports from 1991.",
+"date": "2025",
+"author": "Hym3242",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:16mm_silver_microfilm_reel_of_Patent_Search_Reports_from_1991.jpg",
+"file": "microfilm.webp"
+},
+{
+"w": 960,
+"h": 424,
+"caption": "A punched card with a tiny picture of a document set into it.",
+"date": "2007",
+"author": "Ianaré Sévi for Lorien Technologies",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Aperture_card.JPG",
+"file": "microfilm-2.webp"
+},
+{
+"w": 960,
+"h": 680,
+"caption": "A microfiche: one small sheet with dozens of pages on it.",
+"date": "2007",
+"author": "Ianaré Sévi for Lorien Technologies",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:Microfiche_card.JPG",
+"file": "microfilm-3.webp"
+}
+],
+"zoomlens": [
+{
+"w": 666,
+"h": 1000,
+"caption": "The Zoomar lens, for ordinary 35 mm cameras.",
+"date": "date not given",
+"author": "Rama",
+"licence": "CC BY-SA 2.0 fr",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/",
+"page": "https://commons.wikimedia.org/wiki/File:Zoomar_MG_1895a.jpg",
+"file": "zoomlens.webp"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "A modern zoom lens cut in half to show the moving parts.",
+"date": "2016",
+"author": "Morio",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fujinon_XF100-400mm_F4.5-5.6_R_LM_OIS_WR_cutaway_2016_China_P%26E.jpg",
+"file": "zoomlens-2.webp"
+}
+],
+"cameracrane": [
+{
+"w": 745,
+"h": 1000,
+"caption": "Eiji Tsuburaya on the iron camera crane, in 1934.",
+"date": "1934",
+"author": "National Film Archive Collection (2/9)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Eiji_Tsuburaya_1934.jpg",
+"file": "cameracrane.webp"
+},
+{
+"w": 750,
+"h": 1000,
+"caption": "A film crew with a crane at Humayun's Tomb in Delhi.",
+"date": "2010",
+"author": "Vssun",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Film_Shooting_From_a_Crane.jpg",
+"file": "cameracrane-2.webp"
+}
+],
+"ocarina": [
+{
+"w": 960,
+"h": 640,
+"caption": "A modern ocarina with 12 holes.",
+"date": "2016",
+"author": "0x010C",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2016-01_Ocarina_front.jpg",
+"file": "ocarina.webp"
+},
+{
+"w": 960,
+"h": 643,
+"caption": "A metal ocarina from 1875.",
+"date": "2013",
+"author": "Patian",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ocarina_2.JPG",
+"file": "ocarina-2.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
