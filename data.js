@@ -4076,7 +4076,23 @@ window.NODES=[
 ["paperplane","Paper plane",1864,"by 1864","Not known","A sheet of paper folded so that it glides."],
 ["skipole","Aluminium ski pole",1959,"1959","Edward L. Scott","A light, stiff metal pole that helps skiers balance and push."],
 ["skiboot","Plastic ski boot",1964,"1964","Bob Lange","A stiff boot that holds a skier's ankle firmly."],
-["stilts","Stilts",-800,"800s to 600s BC","Not known","Tall poles with footrests, for walking high above the ground."]
+["stilts","Stilts",-800,"800s to 600s BC","Not known","Tall poles with footrests, for walking high above the ground."],
+["skibinding","Cable ski binding",1929,"1929","Guido Reuge","A steel cable and clips that hold the boot to the ski."],
+["bobsleigh","Bobsleigh",1880,"late 1800s","British tourists in St. Moritz","A sledge with room for a team, for racing down an icy track."],
+["fishingrod","Split-cane fishing rod",1846,"1846","Samuel Phillippe","A light, bendy rod made of strips of bamboo glued together."],
+["wheeliebin","Household rubbish bin",1883,"1883","Eugène Poubelle","A box with a lid for each home's rubbish, emptied for you."],
+["ironingboard","Ironing board",1858,"1858","W. Vandenburg and J. Harvey","A long padded table for pressing clothes flat."],
+["tourniquet","Screw tourniquet",1718,"1718","Jean Louis Petit","A strap with a screw that squeezes an arm or leg to stop bleeding."],
+["deckchair","Deckchair",1860,"1860s","Not known","A folding chair with a cloth or cane seat, for sitting out on a ship's deck."],
+["hammock","Hammock",1492,"by 1492","Peoples of the Caribbean","A bed of net or cloth, hung between two trees."],
+["recliner","Reclining chair",1959,"1959","Daniel F. Caldemeyer","A soft chair that tips back and lifts your feet."],
+["sugarcubes","Sugar cube",1843,"1843","Jakub Kryštof Rad","Damp sugar pressed into small blocks, so nobody has to chop it."],
+["doughnut","Ring doughnut",1847,"1847","Hanson Gregory","Fried sweet dough with a hole in the middle, so it cooks right through."],
+["bungeejumping","Bungee jumping",1979,"April 1, 1979","David Kirke and friends","Leaping from a height, tied to a stretchy rope."],
+["golfclub","Steel golf club",1910,"1910","Not known","A golf club with a steel shaft instead of a wooden one."],
+["chlorpromazine","Chlorpromazine",1950,"1950","Rhône-Poulenc","The first medicine that calmed people with severe mental illness."],
+["fluoxetine","Prozac",1972,"1972","Eli Lilly","A medicine for depression, also called fluoxetine."],
+["sudoku","Sudoku",1979,"1979","Howard Garns","A puzzle where each row, column and box must hold the numbers 1 to 9."]
 ].map(([id,name,year,date,who,line])=>({id,name,year,date,who,line}));
 // from, to, kind, what happened, Wikipedia page checked in Dec 2026
 window.EDGES=[
@@ -9973,7 +9989,26 @@ window.EDGES=[
 ["skis","skiboot","need","A boot fixes the skier to the ski.","Ski boot"],
 ["polyurethane","skiboot","made","Lange's boot was made of this plastic.","Ski boot"],
 ["skiboot","inlineskates","idea","Hard skate boots were based on plastic ski boots.","Inline skates"],
-["stilts","pogostick","grew","Stilts with springs came before the pogo stick.","Stilts"]
+["stilts","pogostick","grew","Stilts with springs came before the pogo stick.","Stilts"],
+["skibinding","skiboot","need","Boots and bindings are made to fit each other.","Ski boot"],
+["sled","bobsleigh","grew","The first ones were made from smaller sledges.","Bobsleigh"],
+["bobsleigh","matterhorn","idea","The ride's cars are made to look like bobsleds.","Matterhorn Bobsleds"],
+["fishingreel","fishingrod","part","The line is wound on a reel fixed to the rod.","Fishing rod"],
+["wheeliebin","garbagetruck","need","Bins at each home are emptied into a lorry.","Waste container"],
+["wheeliebin","binbag","need","Many bins are lined with a bag.","Waste container"],
+["ironingboard","electriciron","need","Clothes are ironed on it.","Ironing#Iron"],
+["windlass","tourniquet","idea","A stick twists the strap tight, like a small windlass.","Windlass"],
+["deckchair","titanic","part","Passengers sat in them on deck.","Deckchair"],
+["loom","hammock","made","Maya hammocks are made on a loom.","Hammock"],
+["recliner","gemini","part","The spacecraft's seats used the design of this chair.","Recliner"],
+["sugarcubes","polio","part","Drops of the vaccine were given on a sugar cube.","Polio vaccine"],
+["doughnut","dunkin","made","The chain began by selling doughnuts and coffee.","Dunkin' Donuts"],
+["climbingharness","bungeejumping","part","The body harness comes from climbing.","Bungee jumping"],
+["golfclub","skipole","idea","Scott's ski pole was modelled on golf club shafts.","Ski pole"],
+["cliftonbridge","bungeejumping","part","The first modern jumps were made from this bridge.","Bungee jumping"],
+["antihist","chlorpromazine","grew","It came out of a search for new antihistamines.","Chlorpromazine"],
+["antihist","fluoxetine","grew","Chemists began with an antihistamine that seemed to lift the mood.","Fluoxetine"],
+["crossword","sudoku","idea","It was offered to newspapers that already printed crosswords.","Sudoku"]
 ].map(([from,to,kind,text,page])=>({from,to,kind,text,src:"https://en.wikipedia.org/wiki/"+page}));
 // the same kinds worded for the page of one invention ("this"), looking back or forward ("it")
 window.KIND_TEXT={

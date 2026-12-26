@@ -4075,5 +4075,21 @@ window.WHEN={
 "paperplane":{"name": "Paper plane", "year": 1864, "shown": "by 1864", "who": "Not known", "people": [], "precision": "approximate", "source": "https://en.wikipedia.org/wiki/Paper plane"},
 "skipole":{"name": "Aluminium ski pole", "year": 1959, "shown": "1959", "who": "Edward L. Scott", "people": ["Edward L. Scott"], "precision": "year", "source": "https://en.wikipedia.org/wiki/Ski pole"},
 "skiboot":{"name": "Plastic ski boot", "year": 1964, "shown": "1964", "who": "Bob Lange", "people": ["Bob Lange"], "precision": "year", "source": "https://en.wikipedia.org/wiki/Ski boot"},
-"stilts":{"name": "Stilts", "year": -800, "shown": "800s to 600s BC", "who": "Not known", "people": [], "precision": "approximate", "source": "https://en.wikipedia.org/wiki/Stilts"}
+"stilts":{"name": "Stilts", "year": -800, "shown": "800s to 600s BC", "who": "Not known", "people": [], "precision": "approximate", "source": "https://en.wikipedia.org/wiki/Stilts"},
+"skibinding":{"name": "Cable ski binding", "year": 1929, "shown": "1929", "who": "Guido Reuge", "people": ["Guido Reuge"], "precision": "year", "source": "https://en.wikipedia.org/wiki/Ski binding"},
+"bobsleigh":{"name": "Bobsleigh", "year": 1880, "shown": "late 1800s", "who": "British tourists in St. Moritz", "people": [], "precision": "approximate", "source": "https://en.wikipedia.org/wiki/Bobsleigh"},
+"fishingrod":{"name": "Split-cane fishing rod", "year": 1846, "shown": "1846", "who": "Samuel Phillippe", "people": ["Samuel Phillippe"], "precision": "year", "source": "https://en.wikipedia.org/wiki/Fishing rod"},
+"wheeliebin":{"name": "Household rubbish bin", "year": 1883, "shown": "1883", "who": "Eugène Poubelle", "people": ["Eugène Poubelle"], "precision": "year", "source": "https://en.wikipedia.org/wiki/Waste container"},
+"ironingboard":{"name": "Ironing board", "year": 1858, "shown": "1858", "who": "W. Vandenburg and J. Harvey", "people": ["W. Vandenburg", "J. Harvey"], "precision": "year", "source": "https://en.wikipedia.org/wiki/Ironing#Iron"},
+"tourniquet":{"name": "Screw tourniquet", "year": 1718, "shown": "1718", "who": "Jean Louis Petit", "people": ["Jean Louis Petit"], "precision": "year", "source": "https://en.wikipedia.org/wiki/Tourniquet"},
+"deckchair":{"name": "Deckchair", "year": 1860, "shown": "1860s", "who": "Not known", "people": [], "precision": "approximate", "source": "https://en.wikipedia.org/wiki/Deckchair"},
+"hammock":{"name": "Hammock", "year": 1492, "shown": "by 1492", "who": "Peoples of the Caribbean", "people": [], "precision": "approximate", "source": "https://en.wikipedia.org/wiki/Hammock"},
+"recliner":{"name": "Reclining chair", "year": 1959, "shown": "1959", "who": "Daniel F. Caldemeyer", "people": ["Daniel F. Caldemeyer"], "precision": "year", "source": "https://en.wikipedia.org/wiki/Recliner"},
+"sugarcubes":{"name": "Sugar cube", "year": 1843, "shown": "1843", "who": "Jakub Kryštof Rad", "people": ["Jakub Kryštof Rad"], "precision": "year", "source": "https://en.wikipedia.org/wiki/Sugar cube"},
+"doughnut":{"name": "Ring doughnut", "year": 1847, "shown": "1847", "who": "Hanson Gregory", "people": ["Hanson Gregory"], "precision": "year", "source": "https://en.wikipedia.org/wiki/Doughnut"},
+"bungeejumping":{"name": "Bungee jumping", "year": 1979, "shown": "April 1, 1979", "who": "David Kirke and friends", "people": ["David Kirke"], "date": "1979-04-01", "precision": "day", "event": "The first modern bungee jumps were made in Bristol", "source": "https://en.wikipedia.org/wiki/Bungee jumping"},
+"golfclub":{"name": "Steel golf club", "year": 1910, "shown": "1910", "who": "Not known", "people": [], "precision": "year", "source": "https://en.wikipedia.org/wiki/Golf club"},
+"chlorpromazine":{"name": "Chlorpromazine", "year": 1950, "shown": "1950", "who": "Rhône-Poulenc", "people": [], "precision": "year", "source": "https://en.wikipedia.org/wiki/Chlorpromazine"},
+"fluoxetine":{"name": "Prozac", "year": 1972, "shown": "1972", "who": "Eli Lilly", "people": [], "precision": "year", "source": "https://en.wikipedia.org/wiki/Fluoxetine"},
+"sudoku":{"name": "Sudoku", "year": 1979, "shown": "1979", "who": "Howard Garns", "people": ["Howard Garns"], "precision": "year", "source": "https://en.wikipedia.org/wiki/Sudoku"}
 };

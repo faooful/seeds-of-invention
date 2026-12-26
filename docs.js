@@ -41992,6 +41992,134 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"skibinding": [
+[
+"Wikidata record Q1892020",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1892020",
+"Wikidata"
+]
+],
+"bobsleigh": [
+[
+"Wikidata record Q177275",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q177275",
+"Wikidata"
+]
+],
+"fishingrod": [
+[
+"Wikidata record Q37152",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q37152",
+"Wikidata"
+]
+],
+"wheeliebin": [
+[
+"Wikidata record Q216530",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q216530",
+"Wikidata"
+]
+],
+"ironingboard": [
+[
+"Wikidata record Q1650142",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1650142",
+"Wikidata"
+]
+],
+"tourniquet": [
+[
+"Wikidata record Q1132870",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1132870",
+"Wikidata"
+]
+],
+"deckchair": [
+[
+"Wikidata record Q1824203",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1824203",
+"Wikidata"
+]
+],
+"hammock": [
+[
+"Wikidata record Q193823",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q193823",
+"Wikidata"
+]
+],
+"recliner": [
+[
+"Wikidata record Q3067542",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3067542",
+"Wikidata"
+]
+],
+"sugarcubes": [
+[
+"Wikidata record Q1042920",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1042920",
+"Wikidata"
+]
+],
+"doughnut": [
+[
+"Wikidata record Q192783",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q192783",
+"Wikidata"
+]
+],
+"bungeejumping": [
+[
+"Wikidata record Q193847",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q193847",
+"Wikidata"
+]
+],
+"golfclub": [
+[
+"Wikidata record Q1054671",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1054671",
+"Wikidata"
+]
+],
+"chlorpromazine": [
+[
+"Wikidata record Q407972",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q407972",
+"Wikidata"
+]
+],
+"fluoxetine": [
+[
+"Wikidata record Q422244",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q422244",
+"Wikidata"
+]
+],
+"sudoku": [
+[
+"Wikidata record Q44914",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q44914",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
