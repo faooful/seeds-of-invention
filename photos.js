@@ -78965,6 +78965,553 @@ window.PHOTOS={
 "file": "jellybean-2.webp"
 }
 ],
+"coffeehouse": [
+{
+"w": 960,
+"h": 647,
+"caption": "Men drink and smoke in a Cairo coffee house, in a colour print.",
+"date": "About 1871",
+"author": "G. W. Seitz",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:1004-CoffeeSceneCairo18th.jpg",
+"file": "coffeehouse.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The Café de Flore in Paris.",
+"date": "2008",
+"author": "Arnaud 25",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_de_Flore.jpg",
+"file": "coffeehouse-2.webp"
+}
+],
+"restaurant": [
+{
+"w": 960,
+"h": 759,
+"caption": "A food counter in Pompeii, with holes for pots and a painted shrine behind.",
+"date": "Before AD 79",
+"author": "Daniele Florio from Rome, ITALY",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ancient_Bar%2C_Pompeii.jpg",
+"file": "restaurant.webp"
+},
+{
+"w": 960,
+"h": 638,
+"caption": "The kitchen of a restaurant in London.",
+"date": "2011",
+"author": "Nick Webb",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Petrus_%28London%29_Kitchen.jpg",
+"file": "restaurant-2.webp"
+}
+],
+"hotel": [
+{
+"w": 960,
+"h": 776,
+"caption": "The Tremont House hotel in Boston, painted by James Bennett.",
+"date": "About 1830",
+"author": "James Bennett",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:TremontHouse_ca1830s_byJamesBennett_Boston_SimonsUPNE.png",
+"file": "hotel.webp"
+}
+],
+"departmentstore": [
+{
+"w": 750,
+"h": 1000,
+"caption": "Inside Le Bon Marché in Paris.",
+"date": "2008",
+"author": "Daderot",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Bon_March%C3%A9%2C_Paris_-_interior_view.JPG",
+"file": "departmentstore.webp"
+}
+],
+"postofficeq": [
+{
+"w": 960,
+"h": 719,
+"caption": "Clerks sort letters in London's General Post Office.",
+"date": "1809",
+"author": "Thomas Rowlandson and Augustus Pugin",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_063_-_The_Post_Office.jpg",
+"file": "postofficeq.webp"
+},
+{
+"w": 960,
+"h": 643,
+"caption": "A small post office in Edithburgh, South Australia.",
+"date": "2010",
+"author": "Mattinbgn",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:EdithburghPostOffice.JPG",
+"file": "postofficeq-2.webp"
+}
+],
+"tramq": [
+{
+"w": 960,
+"h": 640,
+"caption": "Later electric trams with two decks in Hong Kong.",
+"date": "2017",
+"author": "km30192002",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Tram_%2832999512881%29.jpg",
+"file": "tramq.webp"
+}
+],
+"yacht": [
+{
+"w": 799,
+"h": 1000,
+"caption": "A Dutch yacht, painted by Jacob van Strij.",
+"date": "1790",
+"author": "Jacob van Strij",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Jacob_van_Strij_-_Het_Jacht_van_de_kamer_Rotterdam.jpg",
+"file": "yacht.webp"
+},
+{
+"w": 960,
+"h": 710,
+"caption": "Two yachts race for the America's Cup.",
+"date": "1893",
+"author": "Fred Cozzens",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:America%27s_Cup_Racing%2C_1893-Fred_S._Cozzens-IMG_5974.JPG",
+"file": "yacht-2.webp"
+}
+],
+"ziggurat": [
+{
+"w": 960,
+"h": 720,
+"caption": "The ziggurat of Ur in Iraq, partly rebuilt.",
+"date": "2005",
+"author": "Hardnfast",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ancient_ziggurat_at_Ali_Air_Base_Iraq_2005.jpg",
+"file": "ziggurat.webp"
+},
+{
+"w": 960,
+"h": 693,
+"caption": "A model of the ziggurat at Chogha Zanbil in Iran.",
+"date": "2021",
+"author": "Jona Lendering",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Chogha_Zanbil%2C_Ziggurat_%28model%29.jpg",
+"file": "ziggurat-2.webp"
+}
+],
+"pyramid": [
+{
+"w": 960,
+"h": 633,
+"caption": "The pyramids of Giza from the air.",
+"date": "2008",
+"author": "Robster1983",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Giza-pyramids.JPG",
+"file": "pyramid.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "The stepped pyramid at Koh Ker in Cambodia.",
+"date": "2007",
+"author": "thomaswanhoff",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Koh_Ker_temple%282007%29.jpg",
+"file": "pyramid-2.webp"
+}
+],
+"gargoyle": [
+{
+"w": 741,
+"h": 1000,
+"caption": "Rows of gargoyles on Notre-Dame in Paris.",
+"date": "2011",
+"author": "Krzysztof Mizera",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Notre-Dame_Rzygacze.JPG",
+"file": "gargoyle.webp"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "A gargoyle on the Sacré-Cœur in Paris, with its water channel in view.",
+"date": "2004",
+"author": "MykReeve",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Gargoyle_Sacre_Coeur.jpg",
+"file": "gargoyle-2.webp"
+}
+],
+"obelisk": [
+{
+"w": 666,
+"h": 1000,
+"caption": "The obelisk of Senusret I at Heliopolis, now in Cairo.",
+"date": "2011",
+"author": "Héliopolis200501.JPG : user:Neithsabes derivative work: JMCC1",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Heliopolis200501.JPG",
+"file": "obelisk.webp"
+},
+{
+"w": 749,
+"h": 1000,
+"caption": "An unfinished obelisk, still in the quarry at Aswan.",
+"date": "2010",
+"author": "Gérard Ducher",
+"licence": "CC BY-SA 2.5",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+"page": "https://commons.wikimedia.org/wiki/File:GD-EG-Assouan-Ob%C3%A9lisque_inachev%C3%A9-2.JPG",
+"file": "obelisk-2.webp"
+}
+],
+"kora": [
+{
+"w": 663,
+"h": 1000,
+"caption": "A kora with its 21 strings.",
+"date": "2012",
+"author": "KannanShanmugamstudio,Main Road,Kollam",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Kora_DSC_0355.JPG",
+"file": "kora.webp"
+},
+{
+"w": 960,
+"h": 640,
+"caption": "Jali Fily Sissokho plays the kora.",
+"date": "2008",
+"author": "kevinzim",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Kora-Player2.jpg",
+"file": "kora-2.webp"
+}
+],
+"bulkcarrier": [
+{
+"w": 960,
+"h": 627,
+"caption": "The bulk carrier Sabrina I.",
+"date": "2006",
+"author": "Nsandel at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sabrina_I_cropped.jpg",
+"file": "bulkcarrier.webp"
+},
+{
+"w": 960,
+"h": 637,
+"caption": "The Federal Margaree on the St. Lawrence Seaway.",
+"date": "2005",
+"author": "Niels Johannes",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Federal_Margaree_%282005%29.jpg",
+"file": "bulkcarrier-2.webp"
+}
+],
+"cruiseship": [
+{
+"w": 960,
+"h": 810,
+"caption": "The Prinzessin Victoria Luise of 1900, the first ship built only for cruises.",
+"date": "About 1901",
+"author": "Detroit Publishing Company",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Prinzessin_Victoria_Luise_LOC_det.4a15439.jpg",
+"file": "cruiseship.webp"
+},
+{
+"w": 960,
+"h": 540,
+"caption": "Icon of the Seas, one of the largest cruise ships.",
+"date": "2025",
+"author": "Corey Seeman",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Icon_of_the_Seas_Puerto_Rico_2025_%28cropped%29.jpg",
+"file": "cruiseship-2.webp"
+}
+],
+"pontoonbridge": [
+{
+"w": 960,
+"h": 533,
+"caption": "Roman soldiers cross the Danube on a bridge of boats, on Trajan's Column.",
+"date": "113",
+"author": "Conrad Cichorius",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:007_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_VII.jpg",
+"file": "pontoonbridge.webp"
+}
+],
+"grindstone": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A grindstone turned by a water wheel, at Finch Foundry in Devon.",
+"date": "2011",
+"author": "Rwendland",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Finch_Foundry%2C_grindstone.jpg",
+"file": "grindstone.webp"
+},
+{
+"w": 733,
+"h": 1000,
+"caption": "The Knife Grinder, painted by Francisco Goya.",
+"date": "1808 to 1812",
+"author": "Francisco Goya",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Francisco_de_Goya_y_Lucientes_-_Knife_Grinder_-_WGA10060.jpg",
+"file": "grindstone-2.webp"
+}
+],
+"oceanliner": [
+{
+"w": 960,
+"h": 243,
+"caption": "The Lusitania arrives in New York after a record voyage.",
+"date": "1907",
+"author": "N. W. Penfield",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:The_Lusitania_at_end_of_record_voyage_1907_LC-USZ62-64956.jpg",
+"file": "oceanliner.webp"
+},
+{
+"w": 960,
+"h": 718,
+"caption": "The Queen Mary, now kept at Long Beach in California.",
+"date": "2018",
+"author": "Thcipriani",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:RMS_Queen_Mary.jpg",
+"file": "oceanliner-2.webp"
+}
+],
+"dhow": [
+{
+"w": 960,
+"h": 537,
+"caption": "A dhow in the Indian Ocean.",
+"date": "2009",
+"author": "SajjadF",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Another_Dhow.JPG",
+"file": "dhow.webp"
+}
+],
+"waffle": [
+{
+"w": 960,
+"h": 720,
+"caption": "A pile of waffles in a painting from the circle of Georg Flegel.",
+"date": "17th century",
+"author": "Circle of Georg Flegel",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Circle_of_Georg_Flegel_Still_life_with_waffles.jpg",
+"file": "waffle.webp"
+},
+{
+"w": 960,
+"h": 638,
+"caption": "Fresh waffles on an electric waffle iron.",
+"date": "2008",
+"author": "James Starmer",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fresh_waffles_still_on_the_iron.jpg",
+"file": "waffle-2.webp"
+}
+],
+"cake": [
+{
+"w": 960,
+"h": 746,
+"caption": "A layered pound cake with jam and lemon curd.",
+"date": "2008",
+"author": "Scheinwerfermann",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Pound_layer_cake.jpg",
+"file": "cake.webp"
+},
+{
+"w": 710,
+"h": 1000,
+"caption": "Baking flat cakes, painted by Bartolomé Esteban Murillo.",
+"date": "1645 to 1650",
+"author": "Bartolomé Esteban Murillo",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Bartolom%C3%A9_Esteban_Perez_Murillo_-_Baking_of_Flat_Cakes_-_WGA16350.jpg",
+"file": "cake-2.webp"
+}
+],
+"pie": [
+{
+"w": 830,
+"h": 1000,
+"caption": "A cut pie on a rich table, painted by Pieter Claesz.",
+"date": "1627",
+"author": "Pieter Claesz",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Pieter_Claesz._-_Still-life_with_Turkey-Pie_%28detail%29_-_WGA4972.jpg",
+"file": "pie.webp"
+},
+{
+"w": 960,
+"h": 582,
+"caption": "A slice of pecan pie.",
+"date": "2006",
+"author": "Stu Spivack ( Flickr account )",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pecan_pie_slice_%28cropped%29.jpg",
+"file": "pie-2.webp"
+}
+],
+"hotchocolate": [
+{
+"w": 926,
+"h": 1000,
+"caption": "A French porcelain cup made for drinking chocolate.",
+"date": "18th century",
+"author": "World Imaging",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Chocolate_cup_Chantilly_porcelain_18th_century.jpg",
+"file": "hotchocolate.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Hot chocolate with marshmallows, in Dublin.",
+"date": "2012",
+"author": "|| UggBoy♥UggGirl || PHOTO || WORLD || TRAVEL ||",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:After_The_St._Patrick%27s_Parade_Late_Lunch_%40_Lemon%2C_Dawson_Street%2C_Dublin%2C_Rep._Of_Ireland_A_Fine_Tradition%21_%286992614913%29.jpg",
+"file": "hotchocolate-2.webp"
+}
+],
+"lollipop": [
+{
+"w": 562,
+"h": 1000,
+"caption": "A twisted rainbow lollipop.",
+"date": "2015",
+"author": "AntanO",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Rainbow-spiral_lollipop.JPG",
+"file": "lollipop.webp"
+}
+],
+"crochet": [
+{
+"w": 868,
+"h": 1000,
+"caption": "A crocheted purse in the Dutch magazine Penélopé, which printed early instructions.",
+"date": "1824",
+"author": "A. B. van Meerten",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Illustration_of_a_crocheted_purse_in_the_Dutch_monthly_publication%2C_%22Pen%C3%A9lop%C3%A9%22%2C_from_1824.png",
+"file": "crochet.webp"
+},
+{
+"w": 960,
+"h": 838,
+"caption": "Irish crochet lace.",
+"date": "19th century",
+"author": "Alexa Bender",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Irish_crochet.jpg",
+"file": "crochet-2.webp"
+}
+],
+"pharos": [
+{
+"w": 960,
+"h": 797,
+"caption": "The lighthouse as Philip Galle imagined it, long after it had gone.",
+"date": "1572",
+"author": "Philip Galle",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Philip_Galle_-_Lighthouse_of_Alexandria_%28Pharos_of_Alexandria%29_-_1572.jpg",
+"file": "pharos.webp"
+}
+],
+"cookieq": [
+{
+"w": 960,
+"h": 720,
+"caption": "A bowl of Czech Christmas cookies.",
+"date": "2009",
+"author": "Dezidor",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:R%C5%AFzn%C3%A9_druhy_cukrov%C3%AD_%282%29.jpg",
+"file": "cookieq.webp"
+},
+{
+"w": 960,
+"h": 720,
+"caption": "Two kinds of home-made cookies.",
+"date": "2005",
+"author": "kinggrl",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Maple_spice_cookies_and_thumbprint_cookies.jpg",
+"file": "cookieq-2.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,

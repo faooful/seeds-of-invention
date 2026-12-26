@@ -45752,6 +45752,214 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"coffeehouse": [
+[
+"Wikidata record Q30022",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q30022",
+"Wikidata"
+]
+],
+"restaurant": [
+[
+"Wikidata record Q11707",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11707",
+"Wikidata"
+]
+],
+"hotel": [
+[
+"Wikidata record Q27686",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q27686",
+"Wikidata"
+]
+],
+"departmentstore": [
+[
+"Wikidata record Q216107",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q216107",
+"Wikidata"
+]
+],
+"postofficeq": [
+[
+"Wikidata record Q35054",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q35054",
+"Wikidata"
+]
+],
+"tramq": [
+[
+"Wikidata record Q3407658",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3407658",
+"Wikidata"
+]
+],
+"yacht": [
+[
+"Wikidata record Q170173",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q170173",
+"Wikidata"
+]
+],
+"ziggurat": [
+[
+"Wikidata record Q170153",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q170153",
+"Wikidata"
+]
+],
+"pyramid": [
+[
+"Wikidata record Q12516",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q12516",
+"Wikidata"
+]
+],
+"gargoyle": [
+[
+"Wikidata record Q215194",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q215194",
+"Wikidata"
+]
+],
+"obelisk": [
+[
+"Wikidata record Q170980",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q170980",
+"Wikidata"
+]
+],
+"kora": [
+[
+"Wikidata record Q585969",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q585969",
+"Wikidata"
+]
+],
+"bulkcarrier": [
+[
+"Wikidata record Q15276",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q15276",
+"Wikidata"
+]
+],
+"cruiseship": [
+[
+"Wikidata record Q39804",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q39804",
+"Wikidata"
+]
+],
+"pontoonbridge": [
+[
+"Wikidata record Q2104072",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2104072",
+"Wikidata"
+]
+],
+"grindstone": [
+[
+"Wikidata record Q4990615",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4990615",
+"Wikidata"
+]
+],
+"oceanliner": [
+[
+"Wikidata record Q697196",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q697196",
+"Wikidata"
+]
+],
+"dhow": [
+[
+"Wikidata record Q171799",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q171799",
+"Wikidata"
+]
+],
+"waffle": [
+[
+"Wikidata record Q375",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q375",
+"Wikidata"
+]
+],
+"cookieq": [
+[
+"Wikidata record Q13266",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13266",
+"Wikidata"
+]
+],
+"cake": [
+[
+"Wikidata record Q13276",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13276",
+"Wikidata"
+]
+],
+"pie": [
+[
+"Wikidata record Q13360264",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13360264",
+"Wikidata"
+]
+],
+"hotchocolate": [
+[
+"Wikidata record Q13261",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q13261",
+"Wikidata"
+]
+],
+"lollipop": [
+[
+"Wikidata record Q217446",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q217446",
+"Wikidata"
+]
+],
+"crochet": [
+[
+"Wikidata record Q208386",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q208386",
+"Wikidata"
+]
+],
+"pharos": [
+[
+"Wikidata record Q43244",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q43244",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
