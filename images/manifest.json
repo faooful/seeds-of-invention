@@ -115732,6 +115732,448 @@
    "file": "abletonl.webp"
   }
  ],
+ "teelines": [
+  {
+   "w": 915,
+   "h": 1000,
+   "caption": "The Teeline alphabet.",
+   "date": "",
+   "author": "Teeline Partnership",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Teeline-alphabet.jpg",
+   "file": "teelines.webp"
+  }
+ ],
+ "mastermindg": [
+  {
+   "w": 942,
+   "h": 1000,
+   "caption": "A game of Mastermind in progress.",
+   "date": "",
+   "author": "Photo taken by User:ZeroOne",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mastermind.jpg",
+   "file": "mastermindg.webp"
+  }
+ ],
+ "twelvetone": [
+  {
+   "w": 960,
+   "h": 479,
+   "caption": "A row of twelve notes used by Schoenberg in a piano piece.",
+   "date": "",
+   "author": ". The original uploader was Hyacinth at English Wikipedia .",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Schoenberg_-_Piano_Piece_op.33a_tone_row.png",
+   "file": "twelvetone.webp"
+  }
+ ],
+ "readymade": [
+  {
+   "w": 766,
+   "h": 1000,
+   "caption": "Duchamp's Fountain, photographed by Alfred Stieglitz.",
+   "date": "1917",
+   "author": "Marcel Duchamp / Alfred Stieglitz",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcel_Duchamp%2C_1917%2C_Fountain%2C_photograph_by_Alfred_Stieglitz.jpg",
+   "file": "readymade.webp"
+  }
+ ],
+ "nurbs": [
+  {
+   "w": 960,
+   "h": 607,
+   "caption": "A smooth NURBS surface and the points that pull it into shape.",
+   "date": "2007",
+   "author": "chrschn",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:NURBS_surface.png",
+   "file": "nurbs.webp"
+  }
+ ],
+ "pitman": [
+  {
+   "w": 960,
+   "h": 242,
+   "caption": "A page of Pitman's shorthand printed in 1897.",
+   "date": "1897",
+   "author": "Cross",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Pitman.png",
+   "file": "pitman.webp"
+  }
+ ],
+ "adirondack": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "An Adirondack chair in Ohio.",
+   "date": "2010",
+   "author": "Greg Hume",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Typical_Adirondack_chair_in_eastern_Ohio.jpg",
+   "file": "adirondack.webp"
+  }
+ ],
+ "bankerlamp": [
+  {
+   "w": 960,
+   "h": 826,
+   "caption": "A banker's lamp with its green shade and pull chain.",
+   "date": "2022",
+   "author": "VSchagow",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bankerslamp_mit_Pentax_18-250_mm_2022.jpg",
+   "file": "bankerlamp.webp"
+  }
+ ],
+ "barcelonac": [
+  {
+   "w": 960,
+   "h": 570,
+   "caption": "A Barcelona chair with its footstool.",
+   "date": "2007",
+   "author": "moDecor Furniture Pvt Ltd",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mies-Barcelona-Chair-and-Ottoman.jpg",
+   "file": "barcelonac.webp"
+  }
+ ],
+ "trouserpress": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A Corby trouser press on a wall, opened.",
+   "date": "2014",
+   "author": "Avron",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Corby_electric_trouser_press_open.JPG",
+   "file": "trouserpress.webp"
+  }
+ ],
+ "eameslounge": [
+  {
+   "w": 960,
+   "h": 684,
+   "caption": "An Eames lounge chair and its footstool.",
+   "date": "",
+   "author": "The original uploader was Sonett72 at English Wikipedia .",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Eameslounch.jpg",
+   "file": "eameslounge.webp"
+  }
+ ],
+ "foodmill": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A food mill marked Moulin Légumes No. 2.",
+   "date": "2013",
+   "author": "Ralf Roletschek",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:13-09-01-kochtreffen-wien-RalfR-09.jpg",
+   "file": "foodmill.webp"
+  }
+ ],
+ "gridironp": [
+  {
+   "w": 304,
+   "h": 1000,
+   "caption": "A gridiron pendulum, drawn in a Danish book on the measuring of time.",
+   "date": "1903",
+   "author": "Morten Bisgaard",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Tidens_naturl%C3%A6re_fig22.png",
+   "file": "gridironp.webp"
+  }
+ ],
+ "karlfischer": [
+  {
+   "w": 960,
+   "h": 757,
+   "caption": "A Karl Fischer titrator made by Metrohm.",
+   "date": "",
+   "author": "Datamax",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:KF_Titrator.jpg",
+   "file": "karlfischer.webp"
+  }
+ ],
+ "keratometer": [
+  {
+   "w": 751,
+   "h": 1000,
+   "caption": "A modern Shin-Nippon keratometer with its back covers off, showing the optics.",
+   "date": "2023",
+   "author": "Binarysequence",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Shin_Nippon_Nvision_K-5001_Refkeratometer.jpg",
+   "file": "keratometer.webp"
+  }
+ ],
+ "pattinson": [
+  {
+   "w": 960,
+   "h": 313,
+   "caption": "The row of pots used to refine silver-bearing lead by Pattinson's process.",
+   "date": "1864",
+   "author": "Robert Hunt",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Pattinson_process_Lead_pots_arrangement.png",
+   "file": "pattinson.webp"
+  }
+ ],
+ "peek": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "Granules of PEEK resin.",
+   "date": "2026",
+   "author": "Acheolg",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:PEEK_resin.jpg",
+   "file": "peek.webp"
+  }
+ ],
+ "planarlens": [
+  {
+   "w": 960,
+   "h": 847,
+   "caption": "Two Zeiss Planar lenses, a 50 mm f/1.4 and a 50 mm f/1.7.",
+   "date": "2011",
+   "author": "Ashley Pomeroy",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Planar_lenses_7050.jpg",
+   "file": "planarlens.webp"
+  }
+ ],
+ "ward": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Ward Leonard motor and generator sets in the engine room of the Winterslag coal mine, Belgium.",
+   "date": "2024",
+   "author": "Eebie",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Machinekamer_Ward-Leonardgroepen_Hulpmotoren_Koolmijn_Winterslag_Genk_%28B%29.jpg",
+   "file": "ward.webp"
+  }
+ ],
+ "kerplunk": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "The original British version of KerPlunk.",
+   "date": "2011",
+   "author": "Londonclanger at English Wikipedia",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:KerPlunk.jpg",
+   "file": "kerplunk.webp"
+  }
+ ],
+ "milo": [
+  {
+   "w": 702,
+   "h": 1000,
+   "caption": "A tin of Milo from the 1940s.",
+   "date": "2009",
+   "author": "Bidgee",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:1940s_Nestl%C3%A9_Milo_tin.jpg",
+   "file": "milo.webp"
+  }
+ ],
+ "moniac": [
+  {
+   "w": 683,
+   "h": 1000,
+   "caption": "A Phillips machine in the Science Museum, London.",
+   "date": "2018",
+   "author": "Tiia Monto",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:MONIAC_computer.jpg",
+   "file": "moniac.webp"
+  }
+ ],
+ "koolaid": [
+  {
+   "w": 960,
+   "h": 632,
+   "caption": "The building in Hastings, Nebraska, where Edwin Perkins invented Kool-Aid.",
+   "date": "2000",
+   "author": "Father of Nehrams2020",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Koolaidstart.jpg",
+   "file": "koolaid.webp"
+  }
+ ],
+ "ramair": [
+  {
+   "w": 960,
+   "h": 800,
+   "caption": "Domina Jalbert's patent drawing for the parafoil, filed in 1964.",
+   "date": "1966",
+   "author": "Domina C. Jalbert",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Jalbert2_01.jpg",
+   "file": "ramair.webp"
+  }
+ ],
+ "spot": [
+  {
+   "w": 960,
+   "h": 707,
+   "caption": "Two BigDog robots walking beside a US Marine Corps aircraft.",
+   "date": "2006",
+   "author": "U.S. Marine Corps photo by Lance Cpl. M. L. Meier.",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Big_dog_military_robots.jpg",
+   "file": "spot.webp"
+  }
+ ],
+ "alcolock": [
+  {
+   "w": 646,
+   "h": 1000,
+   "caption": "An alcohol interlock made by Guardian Interlock Systems.",
+   "date": "",
+   "author": "Rsheram",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Guardian_Interlock_AMS2000_Device.jpg",
+   "file": "alcolock.webp"
+  }
+ ],
+ "pepper": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A Pepper robot on show in Japan.",
+   "date": "2014",
+   "author": "Tokumeigakarinoaoshima",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:SoftBank_pepper.JPG",
+   "file": "pepper.webp"
+  }
+ ],
+ "flexatone": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A flexatone.",
+   "date": "2005",
+   "author": "The original uploader was Jcsutton at English Wikipedia .",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Flexatone_2005.jpg",
+   "file": "flexatone.webp"
+  }
+ ],
+ "sharrow": [
+  {
+   "w": 960,
+   "h": 609,
+   "caption": "Shared lane markings on Harbord Street, Toronto.",
+   "date": "2011",
+   "author": "Dylan Passmore from Toronto, Canada",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sharrows_Toronto_2011.jpg",
+   "file": "sharrow.webp"
+  }
+ ],
+ "typhoidvac": [
+  {
+   "w": 541,
+   "h": 1000,
+   "caption": "A modern typhoid vaccine, ready to inject.",
+   "date": "2021",
+   "author": "Whispyhistory",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Typhim.jpg",
+   "file": "typhoidvac.webp"
+  }
+ ],
+ "dehumidifier": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A Maytag dehumidifier for the home.",
+   "date": "2007",
+   "author": "Dchristle at English Wikipedia",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Maytag_dehumidifier1.jpg",
+   "file": "dehumidifier.webp"
+  }
+ ],
+ "chupachups": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Giant Chupa Chups lollipops on a market stall.",
+   "date": "2006",
+   "author": "Mstroeck at English Wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Giant_Lollipop.JPG",
+   "file": "chupachups.webp"
+  }
+ ],
+ "bestfriend": [
+  {
+   "w": 960,
+   "h": 739,
+   "caption": "The Best Friend of Charleston, from a book of 1878.",
+   "date": "1878",
+   "author": "Robert Henry Thurston, author.",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:PSM_V12_D284_The_best_friend_1830.jpg",
+   "file": "bestfriend.webp"
+  }
+ ],
+ "contactangle": [
+  {
+   "w": 960,
+   "h": 804,
+   "caption": "A drawing of a du Noüy ring tensiometer by the chemist Harry Holmes, dated 1922.",
+   "date": "1922",
+   "author": "Harry Nicholls Holmes",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Du_Nouy_tensiometer.jpg",
+   "file": "contactangle.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,

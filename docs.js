@@ -72258,6 +72258,524 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"md5": [
+[
+"Wikidata record Q185235",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q185235",
+"Wikidata"
+]
+],
+"viterbi": [
+[
+"Andrew Viterbi",
+"Who proposed it. Wikipedia",
+"https://en.wikipedia.org/wiki/Andrew_Viterbi",
+"Wikipedia"
+],
+[
+"Wikidata record Q83886",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q83886",
+"Wikidata"
+]
+],
+"teelines": [
+[
+"Wikidata record Q4354372",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4354372",
+"Wikidata"
+]
+],
+"mastermindg": [
+[
+"Mordecai Meirowitz",
+"Who invented it and how it sold. Wikipedia",
+"https://en.wikipedia.org/wiki/Mordecai_Meirowitz",
+"Wikipedia"
+],
+[
+"Wikidata record Q17286",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q17286",
+"Wikidata"
+]
+],
+"twelvetone": [
+[
+"Wikidata record Q221686",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q221686",
+"Wikidata"
+]
+],
+"readymade": [
+[
+"Wikidata record Q572916",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q572916",
+"Wikidata"
+]
+],
+"hmac": [
+[
+"Wikidata record Q1669397",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1669397",
+"Wikidata"
+]
+],
+"shellsort": [
+[
+"Donald Shell",
+"Who invented it, and when. Wikipedia",
+"https://en.wikipedia.org/wiki/Donald_Shell",
+"Wikipedia"
+],
+[
+"Wikidata record Q848955",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q848955",
+"Wikidata"
+]
+],
+"redblack": [
+[
+"Rudolf Bayer",
+"Where the first version was made. Wikipedia",
+"https://en.wikipedia.org/wiki/Rudolf_Bayer",
+"Wikipedia"
+],
+[
+"Wikidata record Q506496",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q506496",
+"Wikidata"
+]
+],
+"avl": [
+[
+"Wikidata record Q300159",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q300159",
+"Wikidata"
+]
+],
+"skiplist": [
+[
+"Wikidata record Q2005893",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2005893",
+"Wikidata"
+]
+],
+"kmeans": [
+[
+"Wikidata record Q310401",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q310401",
+"Wikidata"
+]
+],
+"chacha": [
+[
+"Daniel J. Bernstein",
+"Who made it. Wikipedia",
+"https://en.wikipedia.org/wiki/Daniel_J._Bernstein",
+"Wikipedia"
+],
+[
+"Wikidata record Q2563030",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2563030",
+"Wikidata"
+]
+],
+"twofish": [
+[
+"Bruce Schneier",
+"Who led the team. Wikipedia",
+"https://en.wikipedia.org/wiki/Bruce_Schneier",
+"Wikipedia"
+],
+[
+"Wikidata record Q747320",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q747320",
+"Wikidata"
+]
+],
+"stlx": [
+[
+"3D Systems",
+"The firm it was made for. Wikipedia",
+"https://en.wikipedia.org/wiki/3D_Systems",
+"Wikipedia"
+],
+[
+"Wikidata record Q1238229",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1238229",
+"Wikidata"
+]
+],
+"svnx": [
+[
+"CollabNet",
+"The company behind it. Wikipedia",
+"https://en.wikipedia.org/wiki/CollabNet",
+"Wikipedia"
+],
+[
+"Wikidata record Q46794",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q46794",
+"Wikidata"
+]
+],
+"slackwarex": [
+[
+"Wikidata record Q58436",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q58436",
+"Wikidata"
+]
+],
+"pitman": [
+[
+"Isaac Pitman",
+"Who invented it. Wikipedia",
+"https://en.wikipedia.org/wiki/Isaac_Pitman",
+"Wikipedia"
+],
+[
+"Wikidata record Q3534236",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3534236",
+"Wikidata"
+]
+],
+"nurbs": [
+[
+"Wikidata record Q734737",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q734737",
+"Wikidata"
+]
+],
+"maxwellbr": [
+[
+"Wikidata record Q1538586",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1538586",
+"Wikidata"
+]
+],
+"adirondack": [
+[
+"Wikidata record Q357530",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q357530",
+"Wikidata"
+]
+],
+"bankerlamp": [
+[
+"Wikidata record Q806734",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q806734",
+"Wikidata"
+]
+],
+"barcelonac": [
+[
+"Wikidata record Q733154",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q733154",
+"Wikidata"
+]
+],
+"monokini": [
+[
+"Wikidata record Q1462535",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1462535",
+"Wikidata"
+]
+],
+"trouserpress": [
+[
+"Wikidata record Q7846571",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7846571",
+"Wikidata"
+]
+],
+"eameslounge": [
+[
+"Wikidata record Q1143069",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1143069",
+"Wikidata"
+]
+],
+"foodmill": [
+[
+"Wikidata record Q1430265",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1430265",
+"Wikidata"
+]
+],
+"gridironp": [
+[
+"Wikidata record Q1780820",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1780820",
+"Wikidata"
+]
+],
+"karlfischer": [
+[
+"Wikidata record Q899728",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q899728",
+"Wikidata"
+]
+],
+"keratometer": [
+[
+"Wikidata record Q1758711",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1758711",
+"Wikidata"
+]
+],
+"pattinson": [
+[
+"Hugh Lee Pattinson",
+"Who invented it. Wikipedia",
+"https://en.wikipedia.org/wiki/Hugh_Lee_Pattinson",
+"Wikipedia"
+],
+[
+"Wikidata record Q7148595",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7148595",
+"Wikidata"
+]
+],
+"parkesproc": [
+[
+"Wikidata record Q2052689",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2052689",
+"Wikidata"
+]
+],
+"peek": [
+[
+"Wikidata record Q145387",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q145387",
+"Wikidata"
+]
+],
+"planarlens": [
+[
+"Wikidata record Q1373471",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1373471",
+"Wikidata"
+]
+],
+"sixsigma": [
+[
+"Wikidata record Q236908",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q236908",
+"Wikidata"
+]
+],
+"stickle": [
+[
+"Denys Fisher",
+"Who invented them. Wikipedia",
+"https://en.wikipedia.org/wiki/Denys_Fisher",
+"Wikipedia"
+],
+[
+"Wikidata record Q2817317",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2817317",
+"Wikidata"
+]
+],
+"ward": [
+[
+"Wikidata record Q899241",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q899241",
+"Wikidata"
+]
+],
+"kerplunk": [
+[
+"Wikidata record Q6393266",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6393266",
+"Wikidata"
+]
+],
+"milo": [
+[
+"Wikidata record Q1204628",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1204628",
+"Wikidata"
+]
+],
+"moniac": [
+[
+"Wikidata record Q1161046",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1161046",
+"Wikidata"
+]
+],
+"koolaid": [
+[
+"Wikidata record Q1531983",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1531983",
+"Wikidata"
+]
+],
+"ramair": [
+[
+"Wikidata record Q769299",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q769299",
+"Wikidata"
+]
+],
+"spot": [
+[
+"Wikidata record Q858422",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q858422",
+"Wikidata"
+]
+],
+"alcolock": [
+[
+"Wikidata record Q1416572",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1416572",
+"Wikidata"
+]
+],
+"pepper": [
+[
+"Wikidata record Q17190252",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q17190252",
+"Wikidata"
+]
+],
+"towerhanoi": [
+[
+"Wikidata record Q213593",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q213593",
+"Wikidata"
+]
+],
+"vibraslap": [
+[
+"Martin Cohen",
+"Who invented it. Wikipedia",
+"https://en.wikipedia.org/wiki/Martin_Cohen_(entrepreneur)",
+"Wikipedia"
+],
+[
+"Wikidata record Q390110",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q390110",
+"Wikidata"
+]
+],
+"flexatone": [
+[
+"Wikidata record Q1426827",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1426827",
+"Wikidata"
+]
+],
+"sharrow": [
+[
+"Wikidata record Q6397638",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6397638",
+"Wikidata"
+]
+],
+"typhoidvac": [
+[
+"Almroth Wright",
+"One of its makers. Wikipedia",
+"https://en.wikipedia.org/wiki/Almroth_Wright",
+"Wikipedia"
+],
+[
+"Wikidata record Q7861081",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7861081",
+"Wikidata"
+]
+],
+"vectran": [
+[
+"Wikidata record Q7917865",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7917865",
+"Wikidata"
+]
+],
+"dehumidifier": [
+[
+"Wikidata record Q1146526",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1146526",
+"Wikidata"
+]
+],
+"chupachups": [
+[
+"Wikidata record Q938535",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q938535",
+"Wikidata"
+]
+],
+"bestfriend": [
+[
+"Wikidata record Q11854181",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11854181",
+"Wikidata"
+]
+],
+"contactangle": [
+[
+"Wikidata record Q5310063",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5310063",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
