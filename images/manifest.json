@@ -83546,30 +83546,6 @@
    "file": "landau.webp"
   }
  ],
- "interchange": [
-  {
-   "w": 960,
-   "h": 702,
-   "caption": "A cloverleaf seen from the air in Cleveland, Tennessee.",
-   "date": "2014",
-   "author": "Bmag32",
-   "licence": "CC BY-SA 3.0",
-   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-   "page": "https://commons.wikimedia.org/wiki/File:APD-40cloverleaf.jpg",
-   "file": "interchange.webp"
-  },
-  {
-   "w": 750,
-   "h": 1000,
-   "caption": "The High Five interchange in Dallas, a much bigger kind of crossing.",
-   "date": "2008",
-   "author": "austrini",
-   "licence": "CC BY 2.0",
-   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
-   "page": "https://commons.wikimedia.org/wiki/File:High_Five.jpg",
-   "file": "interchange-2.webp"
-  }
- ],
  "carsatnav": [
   {
    "w": 960,
@@ -83681,6 +83657,266 @@
    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
    "page": "https://commons.wikimedia.org/wiki/File:Austrian_Crew_-_8961564592.jpg",
    "file": "flightattendant-2.webp"
+  }
+ ],
+ "armchair": [
+  {
+   "w": 685,
+   "h": 1000,
+   "caption": "An American wing chair at the Winterthur Museum in Delaware.",
+   "date": "2013",
+   "author": "Daderot",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Easy_chair%2C_probably_Boston%2C_Massachusetts%2C_1760-1780%2C_mahogany%2C_soft_maple%2C_reproduction_wool_upholstery_-_Winterthur_Museum_-_DSC01384.JPG",
+   "file": "armchair.webp"
+  }
+ ],
+ "balaclava": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A modern knitted balaclava with three holes.",
+   "date": "2014",
+   "author": "Tobias \"ToMar\" Maier",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Balaclava_3_hole_black.jpg",
+   "file": "balaclava.webp"
+  }
+ ],
+ "blazer": [
+  {
+   "w": 960,
+   "h": 816,
+   "caption": "A navy blazer with brass buttons.",
+   "date": "2004",
+   "author": "Dr. Meierhofer",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Blazer.JPG",
+   "file": "blazer.webp"
+  }
+ ],
+ "coatrack": [
+  {
+   "w": 518,
+   "h": 1000,
+   "caption": "A hall tree for hats and coats in the Dorr House, Pensacola, Florida.",
+   "date": "2008",
+   "author": "Infrogmation of New Orleans",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:DorrHouseAug2008HatTree_%28cropped%29.jpg",
+   "file": "coatrack.webp"
+  }
+ ],
+ "dressmaker": [
+  {
+   "w": 960,
+   "h": 944,
+   "caption": "Mannequins in a shop in Montreal.",
+   "date": "2007",
+   "author": "Colin Rose",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Holt_Renfrew_Mannequins.jpg",
+   "file": "dressmaker.webp"
+  }
+ ],
+ "duffel": [
+  {
+   "w": 714,
+   "h": 1000,
+   "caption": "Marines' duffel bags being tied down, 2011.",
+   "date": "2011",
+   "author": "U.S. Navy photo by Mass Communication Specialist 2nd Class Casey H. Kyhl",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:US_Navy_110208-N-5538K-073_A_Marine_ties_down_sea_bags_during_exercise_Cobra_Gold_2011.jpg",
+   "file": "duffel.webp"
+  }
+ ],
+ "dutchoven": [
+  {
+   "w": 960,
+   "h": 704,
+   "caption": "Two cast-iron Dutch ovens, one plain and one enamelled.",
+   "date": "2007",
+   "author": "FiveRings at English Wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Dutch-ovens.jpg",
+   "file": "dutchoven.webp"
+  }
+ ],
+ "desertboot": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A Clarks desert boot in sand suede.",
+   "date": "2014",
+   "author": "C & J Clark archive",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Clarks_Desert_Boot_in_Sand_May_14.jpg",
+   "file": "desertboot.webp"
+  }
+ ],
+ "cummerbund": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A black silk cummerbund.",
+   "date": "undated",
+   "author": "Auckland War Memorial Museum",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Cummerbund_%28AM_1967.28-3%29.jpg",
+   "file": "cummerbund.webp"
+  }
+ ],
+ "crossstitch": [
+  {
+   "w": 960,
+   "h": 986,
+   "caption": "A cross-stitch sampler made by Alberta Arnolda Sligters in 1735.",
+   "date": "1735",
+   "author": "Andreas Praefcke",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Stickmuster_1735.jpg",
+   "file": "crossstitch.webp"
+  }
+ ],
+ "andiron": [
+  {
+   "w": 960,
+   "h": 642,
+   "caption": "A pair of gilt bronze French andirons.",
+   "date": "18th century",
+   "author": "The Metropolitan Museum of Art",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Pair_of_andirons_MET_ES3175.jpg",
+   "file": "andiron.webp"
+  }
+ ],
+ "jute": [
+  {
+   "w": 960,
+   "h": 643,
+   "caption": "Jute fibre, photographed in Kolkata.",
+   "date": "2003",
+   "author": "Biswarup Ganguly",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Jute_-_Kolkata_2003-10-31_00538.JPG",
+   "file": "jute.webp"
+  }
+ ],
+ "hotwaterbottleq": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A stoneware bed warmer with its stopper, made by Timaru Potteries.",
+   "date": "undated",
+   "author": "Auckland War Memorial Museum",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bed_warmer_%28AM_16513-2%29.jpg",
+   "file": "hotwaterbottleq.webp"
+  }
+ ],
+ "kitchencabinet": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A Hoosier cabinet in its original condition.",
+   "date": "2022",
+   "author": "Kepster578",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Hoosier_Cabinet_in_original_condition.jpg",
+   "file": "kitchencabinet.webp"
+  }
+ ],
+ "necktieq": [
+  {
+   "w": 205,
+   "h": 1000,
+   "caption": "A bolo tie.",
+   "date": "2006",
+   "author": "Nathanael Moore",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Bolo_tie.jpg",
+   "file": "necktieq.webp"
+  }
+ ],
+ "oilskin": [
+  {
+   "w": 348,
+   "h": 1000,
+   "caption": "A figure in oilskins on the Amandine, a museum trawler in Ostend.",
+   "date": "2006",
+   "author": "Georges Jansoone",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Amandine04.jpg",
+   "file": "oilskin.webp"
+  }
+ ],
+ "pinkingshears": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Modern pinking shears and the zigzag edge they cut.",
+   "date": "2020",
+   "author": "Williamwhiteley1760",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:William_Whiteley_%26_Sons_Pinking_Shears.jpg",
+   "file": "pinkingshears.webp"
+  }
+ ],
+ "platformshoe": [
+  {
+   "w": 960,
+   "h": 711,
+   "caption": "A platform boot by the German company Buffalo.",
+   "date": "2005",
+   "author": "Kuchen",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Platform_boot_Buffalo_black.jpg",
+   "file": "platformshoe.webp"
+  }
+ ],
+ "speedo": [
+  {
+   "w": 960,
+   "h": 560,
+   "caption": "Swim briefs, on the right, beside longer racing shorts.",
+   "date": "2007",
+   "author": "Wpktsfs",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Jammer_and_speedo.jpg",
+   "file": "speedo.webp"
+  }
+ ],
+ "sugarbowl": [
+  {
+   "w": 960,
+   "h": 675,
+   "caption": "A sugar bowl with a lid, made for the Santa Fe railway.",
+   "date": "2007",
+   "author": "Lar",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:ATSF_Holloware_SugarBowl_Dscn0979_crop.jpg",
+   "file": "sugarbowl.webp"
   }
  ],
  "flyingboat": [

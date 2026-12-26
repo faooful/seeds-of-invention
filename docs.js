@@ -42986,6 +42986,12 @@ window.MORE={
 ],
 "cloverleaf": [
 [
+"Interchange (road)",
+"Filing date, opening day and the Canadian one. Wikipedia",
+"https://en.wikipedia.org/wiki/Interchange_(road)",
+"Wikipedia"
+],
+[
 "Wikidata record Q11075207",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q11075207",
@@ -47973,6 +47979,166 @@ window.MORE={
 "Wikidata record Q101539",
 "Structured data, free to reuse",
 "https://www.wikidata.org/wiki/Q101539",
+"Wikidata"
+]
+],
+"armchair": [
+[
+"Wikidata record Q1847455",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1847455",
+"Wikidata"
+]
+],
+"balaclava": [
+[
+"Wikidata record Q211003",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q211003",
+"Wikidata"
+]
+],
+"blazer": [
+[
+"Wikidata record Q883234",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q883234",
+"Wikidata"
+]
+],
+"coatrack": [
+[
+"Wikidata record Q4858753",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4858753",
+"Wikidata"
+]
+],
+"dressmaker": [
+[
+"Wikidata record Q855680",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q855680",
+"Wikidata"
+]
+],
+"duffel": [
+[
+"Wikidata record Q1190525",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1190525",
+"Wikidata"
+]
+],
+"dutchoven": [
+[
+"Wikidata record Q262515",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q262515",
+"Wikidata"
+]
+],
+"desertboot": [
+[
+"Wikidata record Q4352369",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4352369",
+"Wikidata"
+]
+],
+"cummerbund": [
+[
+"Wikidata record Q1192826",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1192826",
+"Wikidata"
+]
+],
+"crossstitch": [
+[
+"Wikidata record Q18282",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q18282",
+"Wikidata"
+]
+],
+"andiron": [
+[
+"Wikidata record Q262026",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q262026",
+"Wikidata"
+]
+],
+"jute": [
+[
+"Wikidata record Q107211",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q107211",
+"Wikidata"
+]
+],
+"hotwaterbottleq": [
+[
+"Wikidata record Q2631842",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2631842",
+"Wikidata"
+]
+],
+"kitchencabinet": [
+[
+"Wikidata record Q3692562",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3692562",
+"Wikidata"
+]
+],
+"necktieq": [
+[
+"Wikidata record Q785480",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q785480",
+"Wikidata"
+]
+],
+"oilskin": [
+[
+"Wikidata record Q297424",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q297424",
+"Wikidata"
+]
+],
+"pinkingshears": [
+[
+"Wikidata record Q3747917",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3747917",
+"Wikidata"
+]
+],
+"platformshoe": [
+[
+"Wikidata record Q582151",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q582151",
+"Wikidata"
+]
+],
+"speedo": [
+[
+"Wikidata record Q2010326",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2010326",
+"Wikidata"
+]
+],
+"sugarbowl": [
+[
+"Wikidata record Q2356786",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2356786",
 "Wikidata"
 ]
 ],
