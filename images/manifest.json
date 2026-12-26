@@ -81350,6 +81350,807 @@
    "file": "monstertruck.webp"
   }
  ],
+ "kindergarten": [
+  {
+   "w": 737,
+   "h": 1000,
+   "caption": "Friedrich Fröbel, who opened the first kindergarten.",
+   "date": "1897",
+   "author": "C.W. Bardeen, publisher",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Frederick-Froebel-Bardeen.jpeg",
+   "file": "kindergarten.webp"
+  }
+ ],
+ "sandbox": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A sandpit in a garden.",
+   "date": "",
+   "author": "Hyena",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Sandpit.jpg",
+   "file": "sandbox.webp"
+  }
+ ],
+ "playground": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Modern plastic playground equipment.",
+   "date": "2004",
+   "author": "Taken by Elf | Talk",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:PlayEquipComboPlastic_wb.jpg",
+   "file": "playground.webp"
+  }
+ ],
+ "slideq": [
+  {
+   "w": 960,
+   "h": 871,
+   "caption": "Two slides on a modern playground.",
+   "date": "2010",
+   "author": "Karensams",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:RevPlaygroundSlide_GeminiSlideWinder2.jpg",
+   "file": "slideq.webp"
+  }
+ ],
+ "silkroad": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Woven silk from a tomb at Mawangdui, China, from the 2nd century BC.",
+   "date": "2008",
+   "author": "drs2biz",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Silk_from_Mawangdui_2.jpg",
+   "file": "silkroad.webp"
+  },
+  {
+   "w": 960,
+   "h": 463,
+   "caption": "A map of the Silk Road and its sea routes.",
+   "date": "2010",
+   "author": "Kelvin Case",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:SeidenstrasseGMT.JPG",
+   "file": "silkroad-2.webp"
+  }
+ ],
+ "tulle": [
+  {
+   "w": 547,
+   "h": 1000,
+   "caption": "A ball gown of blue nylon tulle.",
+   "date": "2009",
+   "author": "The Children's Museum of Indianapolis",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Blue_nylon_ball_gown_2007.154.jpg",
+   "file": "tulle.webp"
+  }
+ ],
+ "gaiters": [
+  {
+   "w": 715,
+   "h": 1000,
+   "caption": "A drawing of a long gaiter and a short one.",
+   "date": "2015",
+   "author": "David Ring",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Gaiters_%28clothing%29.jpg",
+   "file": "gaiters.webp"
+  }
+ ],
+ "tiepin": [
+  {
+   "w": 653,
+   "h": 1000,
+   "caption": "Tie pins in a museum.",
+   "date": "2009",
+   "author": "user:shakko",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Tiepin_moscow.jpg",
+   "file": "tiepin.webp"
+  }
+ ],
+ "epaulette": [
+  {
+   "w": 960,
+   "h": 717,
+   "caption": "Epaulettes of the naval officer Provo Wallis.",
+   "date": "2013",
+   "author": "Hantsheroes",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:EpaulettesOfProvoWallisMaritimeCommandMuseum.JPG",
+   "file": "epaulette.webp"
+  }
+ ],
+ "crownx": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "St Edward's Crown, used to crown British kings and queens.",
+   "date": "2022",
+   "author": "Firebrace",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Saint_Edward%27s_Crown.jpg",
+   "file": "crownx.webp"
+  }
+ ],
+ "urn": [
+  {
+   "w": 830,
+   "h": 1000,
+   "caption": "A silver tea urn made in London.",
+   "date": "1773",
+   "author": "Creator:John Carter II",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Tea_urn_MET_DP104617.jpg",
+   "file": "urn.webp"
+  }
+ ],
+ "tankard": [
+  {
+   "w": 648,
+   "h": 1000,
+   "caption": "A wooden tankard from the wreck of the Gribshunden, which sank in 1495.",
+   "date": "2022",
+   "author": "Morgan Olsson, Blekinge Museum, Sweden",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Tankard_from_wreck_of_Gribshunden_%281495%29.jpg",
+   "file": "tankard.webp"
+  },
+  {
+   "w": 960,
+   "h": 696,
+   "caption": "A Norwegian tankard of burr birch, from the 19th century.",
+   "date": "2018",
+   "author": "Hardyplants",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:A_NORWEGIAN_BURR-BIRCH_TANKARD.jpg",
+   "file": "tankard-2.webp"
+  }
+ ],
+ "winegl": [
+  {
+   "w": 792,
+   "h": 1000,
+   "caption": "Two 18th-century wine glasses with twisted stems.",
+   "date": "",
+   "author": "User:Theroadislong",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Twisted_stem_glass.JPG",
+   "file": "winegl.webp"
+  }
+ ],
+ "carafe": [
+  {
+   "w": 469,
+   "h": 1000,
+   "caption": "An American decanter with its stopper.",
+   "date": "1820",
+   "author": "Los Angeles County Museum of Art",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Decanter_and_Stopper_LACMA_56.35.30a-b.jpg",
+   "file": "carafe.webp"
+  }
+ ],
+ "drinkinghorn": [
+  {
+   "w": 960,
+   "h": 750,
+   "caption": "A drinking horn from the chieftain's grave at Hochdorf, Germany.",
+   "date": "2009",
+   "author": "Chez Cåsver (Xuan Che)",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Hochdorf_drinking_horn.jpg",
+   "file": "drinkinghorn.webp"
+  }
+ ],
+ "planetarium": [
+  {
+   "w": 960,
+   "h": 891,
+   "caption": "Part of a later Zeiss projector, the Mark IV. Each lens throws a patch of stars.",
+   "date": "2015",
+   "author": "Trinidade",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Zeiss_Mark_IV_Sphere.jpg",
+   "file": "planetarium.webp"
+  }
+ ],
+ "zoo": [
+  {
+   "w": 960,
+   "h": 613,
+   "caption": "The camel house at London Zoo.",
+   "date": "1835",
+   "author": "George Scharf",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:View_of_the_Zoological_Gardens1835.jpg",
+   "file": "zoo.webp"
+  }
+ ],
+ "catflap": [
+  {
+   "w": 795,
+   "h": 1000,
+   "caption": "A cat coming through a modern cat flap.",
+   "date": "2005",
+   "author": "Andrew Dunn",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Cat_flap.jpg",
+   "file": "catflap.webp"
+  },
+  {
+   "w": 628,
+   "h": 1000,
+   "caption": "A French door with a cat hole in the bottom corner, carved between 1450 and 1500.",
+   "date": "",
+   "author": "Walters Art Museum",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:French_-_Door_with_Cat_Hole_-_Walters_64164.jpg",
+   "file": "catflap-2.webp"
+  }
+ ],
+ "eartag": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "Modern electronic ear tags for farm animals.",
+   "date": "2026",
+   "author": "Pazakui",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Livestock_electronic_identification_RFID_ear_tags_-_HDX_and_FDX.jpg",
+   "file": "eartag.webp"
+  }
+ ],
+ "filingcabinet": [
+  {
+   "w": 903,
+   "h": 1000,
+   "caption": "A modern wooden filing cabinet on rollers.",
+   "date": "2010",
+   "author": "TheLivingRoominKenmore",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Wooden_file_cabinet_with_rollers.jpg",
+   "file": "filingcabinet.webp"
+  }
+ ],
+ "staplegun": [
+  {
+   "w": 960,
+   "h": 960,
+   "caption": "A modern staple gun.",
+   "date": "2010",
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Tool-heavy-stapler.jpg",
+   "file": "staplegun.webp"
+  }
+ ],
+ "polytunnel": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Polytunnels on a farm in Angus, Scotland.",
+   "date": "2005",
+   "author": "Val Vannet",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Polytunnel_Balhungie.jpg",
+   "file": "polytunnel.webp"
+  }
+ ],
+ "milkingmachine": [
+  {
+   "w": 960,
+   "h": 689,
+   "caption": "A milking robot in the Deutsches Museum, with a model cow.",
+   "date": "",
+   "author": "User:Mattes",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Deutsches_Museum_-_Vollautomatische_Melkmaschine.JPG",
+   "file": "milkingmachine.webp"
+  }
+ ],
+ "barrelorgan": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A barrel organ player in Vienna.",
+   "date": "2002",
+   "author": "Chepry 💬 ( Andrzej Barabasz ) 📷 🇵🇱",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Austrian_BarrelOrgan.jpg",
+   "file": "barrelorgan.webp"
+  }
+ ],
+ "inkwell": [
+  {
+   "w": 960,
+   "h": 503,
+   "caption": "Travelling inkwells from the 19th century.",
+   "date": "2015",
+   "author": "Palmiped",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Travelling_Inkwells.jpg",
+   "file": "inkwell.webp"
+  }
+ ],
+ "phonebook": [
+  {
+   "w": 800,
+   "h": 1000,
+   "caption": "A New Haven telephone directory from November 1878.",
+   "date": "1878",
+   "author": "Connecticut District Telephone Company",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:New_haven_directory_1878.jpg",
+   "file": "phonebook.webp"
+  }
+ ],
+ "pasystem": [
+  {
+   "w": 687,
+   "h": 1000,
+   "caption": "An advertisement for the Automatic Enunciator.",
+   "date": "1918",
+   "author": "Automatic Electric Company",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:1918_Automatic_Enunciator_loud.JPG",
+   "file": "pasystem.webp"
+  }
+ ],
+ "satellitedish": [
+  {
+   "w": 960,
+   "h": 995,
+   "caption": "An old mesh satellite dish.",
+   "date": "2014",
+   "author": "w:User:Bmag32",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Back_of_satellite_dish.jpg",
+   "file": "satellitedish.webp"
+  }
+ ],
+ "calliope": [
+  {
+   "w": 960,
+   "h": 914,
+   "caption": "A small steam calliope with 24 whistles, built in Cincinnati in about 1901.",
+   "date": "2013",
+   "author": "Neochichiri11",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Kratz_Steam_Calliope.jpg",
+   "file": "calliope.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The calliope on the Minne-Ha-Ha, a steamer on Lake George, New York.",
+   "date": "2006",
+   "author": "Alan Dindas ( Alandindas )",
+   "licence": "CC BY-SA 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "page": "https://commons.wikimedia.org/wiki/File:Calliope_on_the_Minnie-Ha-Ha.jpg",
+   "file": "calliope-2.webp"
+  }
+ ],
+ "mute": [
+  {
+   "w": 960,
+   "h": 336,
+   "caption": "A trumpet mute in a book by Marin Mersenne.",
+   "date": "1636",
+   "author": "Marin Mersenne",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Harmonie_universelle_trumpet_mute_crop.jpg",
+   "file": "mute.webp"
+  },
+  {
+   "w": 960,
+   "h": 621,
+   "caption": "A trombone player using a straight mute.",
+   "date": "2017",
+   "author": "Petra Klawikowski",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Posaune_mit_Straight_Mute_KSG_0058_PK.jpg",
+   "file": "mute-2.webp"
+  }
+ ],
+ "taiko": [
+  {
+   "w": 960,
+   "h": 929,
+   "caption": "A miya-daiko, one of many kinds of taiko.",
+   "date": "2013",
+   "author": "Taiko-Kaiser-Drums",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Miya_Daiko_drum_-_Taiko_drums.jpg",
+   "file": "taiko.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A big taiko of the drum group Kodo on stage.",
+   "date": "2007",
+   "author": "BrianAdler",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Kodo_Taiko_Drum.JPG",
+   "file": "taiko-2.webp"
+  }
+ ],
+ "boombox": [
+  {
+   "w": 960,
+   "h": 370,
+   "caption": "A Sharp GF-7600 boombox, a later model.",
+   "date": "2023",
+   "author": "Binarysequence",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sharp_GF-7600_Boombox_Front_View_Angled.jpg",
+   "file": "boombox.webp"
+  }
+ ],
+ "noisecancel": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Bose QuietComfort 25 headphones, a later model.",
+   "date": "2016",
+   "author": "Florian Fuchs",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bose_QuietComfort_25_Acoustic_Noise_Cancelling_Headphones_with_Carry_Case.jpg",
+   "file": "noisecancel.webp"
+  }
+ ],
+ "gluestick": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "Three kinds of Pritt Stick.",
+   "date": "2009",
+   "author": "Elarkon",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Pritt_Sticks.JPG",
+   "file": "gluestick.webp"
+  }
+ ],
+ "luggagelabel": [
+  {
+   "w": 495,
+   "h": 1000,
+   "caption": "A paper bag tag for Dutch Harbor, Alaska, used in 1972.",
+   "date": "1972",
+   "author": "Piergiuliano Chesi",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Reeve_Aleutian_bag_tag_DUT_back.jpg",
+   "file": "luggagelabel.webp"
+  }
+ ],
+ "passport": [
+  {
+   "w": 960,
+   "h": 708,
+   "caption": "The first Japanese passport.",
+   "date": "1866",
+   "author": "World Imaging",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:First_Japanese_passport_1866.jpg",
+   "file": "passport.webp"
+  },
+  {
+   "w": 735,
+   "h": 1000,
+   "caption": "Passports of the Netherlands, Nepal, Poland and China.",
+   "date": "2019",
+   "author": "Normadic at English Wikipedia , User:Quistnix , बिजय पोख्रेल , and the PRC Government (as indicated in the file for the PRC passport)",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Passports-assorted.jpg",
+   "file": "passport-2.webp"
+  }
+ ],
+ "driverslicence": [
+  {
+   "w": 855,
+   "h": 1000,
+   "caption": "The permit given to Karl Benz.",
+   "date": "1888",
+   "author": "Großherzoglich Badisches Bezirksamt",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Karl_Benz_F%C3%BChrerschein.jpg",
+   "file": "driverslicence.webp"
+  }
+ ],
+ "pricetag": [
+  {
+   "w": 849,
+   "h": 1000,
+   "caption": "A tool that fixes price tags to clothes.",
+   "date": "2015",
+   "author": "GeoTrinity",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Etikettierpistole_CA.jpg",
+   "file": "pricetag.webp"
+  },
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A price tag on a sweater.",
+   "date": "2015",
+   "author": "GeoTrinity",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Pullietikett.jpg",
+   "file": "pricetag-2.webp"
+  }
+ ],
+ "coupon": [
+  {
+   "w": 960,
+   "h": 479,
+   "caption": "Coca-Cola's ticket for a free glass, believed to be the first coupon.",
+   "date": "1888",
+   "author": "Coca-Cola Company",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:19th_century_Coca-Cola_coupon.jpg",
+   "file": "coupon.webp"
+  }
+ ],
+ "giftcard": [
+  {
+   "w": 960,
+   "h": 509,
+   "caption": "A collection of gift cards.",
+   "date": "2007",
+   "author": "Tom Eppenberger Jr.",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Gift_card_assortment.jpg",
+   "file": "giftcard.webp"
+  }
+ ],
+ "catalogue": [
+  {
+   "w": 635,
+   "h": 1000,
+   "caption": "The first catalogue of Eaton's, a Canadian shop.",
+   "date": "1884",
+   "author": "T. Eaton Company",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Eatons1884catalogue.jpg",
+   "file": "catalogue.webp"
+  }
+ ],
+ "billboard": [
+  {
+   "w": 960,
+   "h": 638,
+   "caption": "A billboard in Seinäjoki, Finland.",
+   "date": "2013",
+   "author": "Mädsen",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Billboard_at_Sein%C3%A4joki.JPG",
+   "file": "billboard.webp"
+  }
+ ],
+ "poster": [
+  {
+   "w": 639,
+   "h": 1000,
+   "caption": "Henri de Toulouse-Lautrec's poster for the Moulin Rouge.",
+   "date": "1891",
+   "author": "Henri de Toulouse-Lautrec",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Lautrec_moulin_rouge%2C_la_goulue_%28poster%29_1891.jpg",
+   "file": "poster.webp"
+  },
+  {
+   "w": 690,
+   "h": 1000,
+   "caption": "A French railway poster by Louis Tauzin.",
+   "date": "1910",
+   "author": "Louis Tauzin",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Chemin_de_fer_du_Midi_-_Tauzin_Louis_%281910%29.jpg",
+   "file": "poster-2.webp"
+  }
+ ],
+ "climbingframe": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A jungle gym in a park in Montreal.",
+   "date": "2004",
+   "author": "Aarchiba at en.wikipedia",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Jungle-gym.jpg",
+   "file": "climbingframe.webp"
+  }
+ ],
+ "hauntedhouse": [
+  {
+   "w": 960,
+   "h": 719,
+   "caption": "Cars of the Spook-a-Rama ride at Coney Island, New York.",
+   "date": "",
+   "author": "Mttbme",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Spookoramacar.JPG",
+   "file": "hauntedhouse.webp"
+  }
+ ],
+ "botanicalgarden": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "The botanical garden of Pisa.",
+   "date": "2006",
+   "author": "Daderot.",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Orto_botanico_di_Pisa_-_general_view.JPG",
+   "file": "botanicalgarden.webp"
+  }
+ ],
+ "wax": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "A French wax scene of Franklin, Voltaire and Rousseau, made in about 1792.",
+   "date": "2017",
+   "author": "Milky",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Cabinet_de_cire%2C_Mus%C3%A9e_de_la_R%C3%A9volution_fran%C3%A7aise.jpg",
+   "file": "wax.webp"
+  }
+ ],
+ "litterbox": [
+  {
+   "w": 960,
+   "h": 624,
+   "caption": "Modern cat litter.",
+   "date": "",
+   "author": "DeKattenmand2",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Kattengrit-2.jpg",
+   "file": "litterbox.webp"
+  }
+ ],
+ "sheepshears": [
+  {
+   "w": 960,
+   "h": 719,
+   "caption": "Machine shearing in Queensland, Australia.",
+   "date": "1948",
+   "author": "Agriculture And Stock Department, Publicity Branch",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Queensland_State_Archives_3075_Shearing_sheep_Barcaldine_District_c_1948.png",
+   "file": "sheepshears.webp"
+  }
+ ],
+ "haystack": [
+  {
+   "w": 960,
+   "h": 275,
+   "caption": "Round hay bales, made by modern machines, in Montana.",
+   "date": "2007",
+   "author": "Montanabw",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Hayfield2.jpg",
+   "file": "haystack.webp"
+  }
+ ],
+ "lobsterpot": [
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "An old wooden lobster trap.",
+   "date": "",
+   "author": "Hartmut Inerle",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Lobster_trap.jpg",
+   "file": "lobsterpot.webp"
+  }
+ ],
+ "sonarfish": [
+  {
+   "w": 673,
+   "h": 1000,
+   "caption": "A fishfinder's screen.",
+   "date": "1995",
+   "author": "Captain Robert A. Pawlowski, NOAA Corps",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Fishfinder.jpg",
+   "file": "sonarfish.webp"
+  }
+ ],
+ "swing": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A big set of swings in a park in Griffin, Georgia.",
+   "date": "2015",
+   "author": "Michael Rivera",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Large_swing_set%2C_City_Park_%28Griffin%29.JPG",
+   "file": "swing.webp"
+  }
+ ],
+ "fishfarm": [
+  {
+   "w": 960,
+   "h": 323,
+   "caption": "A fish farm in Chile.",
+   "date": "2019",
+   "author": "Gordon Leggett",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-03-16_01_Aquaculture_in_Chile.jpg",
+   "file": "fishfarm.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,
