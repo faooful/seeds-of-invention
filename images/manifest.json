@@ -73529,6 +73529,329 @@
    "file": "rake-2.webp"
   }
  ],
+ "mattress": [
+  {
+   "w": 666,
+   "h": 1000,
+   "caption": "How to make a cotton mattress at home, from a US government leaflet.",
+   "date": "1940",
+   "author": "USDA History Collection, Special Collections, National Agricultural Library",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Old_mattress_making.jpg",
+   "file": "mattress.webp"
+  },
+  {
+   "w": 960,
+   "h": 600,
+   "caption": "A modern mattress on its base.",
+   "date": "2012",
+   "author": "Yahquinn",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Shifman_Mattress_Set.JPG",
+   "file": "mattress-2.webp"
+  }
+ ],
+ "wirestripper": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "An automatic wire stripper.",
+   "date": "2013",
+   "author": "Burningsaviour",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Automatic_wire_stripper.JPG",
+   "file": "wirestripper.webp"
+  },
+  {
+   "w": 960,
+   "h": 798,
+   "caption": "A simple hand wire stripper.",
+   "date": "2004",
+   "author": "Raul654",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Wire_stripper.jpg",
+   "file": "wirestripper-2.webp"
+  }
+ ],
+ "vegetablepeeler": [
+  {
+   "w": 960,
+   "h": 798,
+   "caption": "Two Swiss peelers, the Zena Star and the Rex.",
+   "date": "2006",
+   "author": "Peter Wiegel",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sparschaeler_Rex_Star.jpg",
+   "file": "vegetablepeeler.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A French Econome peeler.",
+   "date": "2007",
+   "author": "Fred Klein",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Couteau-econome.jpg",
+   "file": "vegetablepeeler-2.webp"
+  }
+ ],
+ "sofabed": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A modern sofa bed, opened up.",
+   "date": "2008",
+   "author": "Maniago",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Slaapbank2.JPG",
+   "file": "sofabed.webp"
+  }
+ ],
+ "sleepingbag": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A modern sleeping bag that narrows at the feet.",
+   "date": "2006",
+   "author": "Smack",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Mummy_bag.jpg",
+   "file": "sleepingbag.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A Russian sleeping bag used in space.",
+   "date": "2008",
+   "author": "Claus Ableiter",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sleeping_bag_for_space.JPG",
+   "file": "sleepingbag-2.webp"
+  }
+ ],
+ "nocturnal": [
+  {
+   "w": 731,
+   "h": 1000,
+   "caption": "A small modern nocturnal made as jewellery. It really works.",
+   "date": "2007",
+   "author": "Michael Daly",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Nocturnal_%28instrument%29.jpg",
+   "file": "nocturnal.webp"
+  },
+  {
+   "w": 667,
+   "h": 1000,
+   "caption": "A nocturnal made in Vienna in 1584.",
+   "date": "2008",
+   "author": "Johann \" nojhan \" Dréo",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Nocturlabe_Vienne_IMG_8668.jpg",
+   "file": "nocturnal-2.webp"
+  }
+ ],
+ "recordermusicalinst": [
+  {
+   "w": 960,
+   "h": 719,
+   "caption": "Recorders of several sizes.",
+   "date": "2004",
+   "author": "Mussklprozz",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:VariousRecorderFlutes.jpg",
+   "file": "recordermusicalinst.webp"
+  },
+  {
+   "w": 755,
+   "h": 1000,
+   "caption": "How to hold a recorder, from a book of 1707.",
+   "date": "1707",
+   "author": "Jacques-Martin Hotteterre",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Hotteterre_flute-a-bec_frag.jpg",
+   "file": "recordermusicalinst-2.webp"
+  }
+ ],
+ "screwfast": [
+  {
+   "w": 960,
+   "h": 634,
+   "caption": "Screws of many kinds, beside a coin.",
+   "date": "2003",
+   "author": "Brianiac",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Screws.jpg",
+   "file": "screwfast.webp"
+  },
+  {
+   "w": 960,
+   "h": 876,
+   "caption": "A machine for making screws, drawn in 1871.",
+   "date": "1871",
+   "author": "Illustrerad Teknisk Tidning",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Screw_making_machine%2C_1871.png",
+   "file": "screwfast-2.webp"
+  }
+ ],
+ "machete": [
+  {
+   "w": 960,
+   "h": 184,
+   "caption": "A Mexican machete with a horn handle, bought in 1970.",
+   "date": "2006",
+   "author": "David R. Ingham at English Wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mexican_machete.JPG",
+   "file": "machete.webp"
+  }
+ ],
+ "handlebar": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A running machine of 1818 by Niépce, with a bar to steer it.",
+   "date": "2011",
+   "author": "Daderot",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Draisienne_built_by_Ni%C3%A9pce%2C_1818_-_Mus%C3%A9e_Nic%C3%A9phore_Ni%C3%A9pce_-_DSC06041.JPG",
+   "file": "handlebar.webp"
+  },
+  {
+   "w": 960,
+   "h": 448,
+   "caption": "Curved bicycle handlebars.",
+   "date": "",
+   "author": "Andrew Dressel",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Moustache_handlebar.JPG",
+   "file": "handlebar-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 591,
+   "caption": "Flat handlebars on a mountain bike.",
+   "date": "2007",
+   "author": "The original uploader was AndrewDressel at English Wikipedia .",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mountain_bike_handlebar.JPG",
+   "file": "handlebar-3.webp"
+  }
+ ],
+ "stainedglass": [
+  {
+   "w": 597,
+   "h": 1000,
+   "caption": "A great rose window in Chartres Cathedral.",
+   "date": "2015",
+   "author": "PtrQs",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Chartres_RosetteNord_121_DSC08241.jpg",
+   "file": "stainedglass.webp"
+  },
+  {
+   "w": 960,
+   "h": 748,
+   "caption": "A German window panel of 1444.",
+   "date": "1444",
+   "author": "The Metropolitan Museum of Art",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Stained_Glass_Panel_with_the_Visitation_MET_MED700.jpg",
+   "file": "stainedglass-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 641,
+   "caption": "Bright colours in a church window at Poligny in France.",
+   "date": "2011",
+   "author": "Reinhardhauke",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Poligny_%28Jura%29_Collegiale_150223.JPG",
+   "file": "stainedglass-3.webp"
+  }
+ ],
+ "towel": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "The loops of a bath towel, close up.",
+   "date": "2006",
+   "author": "User Mike1024 on en.wikipedia",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Towel_blue_decorativepattern_closeup.jpg",
+   "file": "towel.webp"
+  },
+  {
+   "w": 960,
+   "h": 576,
+   "caption": "A gamcha, a thin towel from Bengal.",
+   "date": "",
+   "author": "Abha S Pradhan",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Gamucha.jpeg",
+   "file": "towel-2.webp"
+  }
+ ],
+ "watercolorpainting": [
+  {
+   "w": 905,
+   "h": 1000,
+   "caption": "A hare, painted in watercolour by Albrecht Dürer.",
+   "date": "1502",
+   "author": "Albrecht Dürer",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Hare%2C_1502_-_Google_Art_Project.jpg",
+   "file": "watercolorpainting.webp"
+  },
+  {
+   "w": 960,
+   "h": 654,
+   "caption": "The Blue Boat, a watercolour by Winslow Homer.",
+   "date": "1892",
+   "author": "Winslow Homer",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Blue_Boat_1892_Winslow_Homer.jpg",
+   "file": "watercolorpainting-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 726,
+   "caption": "Jedburgh Abbey, painted in watercolour by Thomas Girtin.",
+   "date": "about 1799",
+   "author": "Thomas Girtin",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Girtin_006.JPG",
+   "file": "watercolorpainting-3.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,

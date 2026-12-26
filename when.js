@@ -4350,5 +4350,18 @@ window.WHEN={
 "candleclock":{"name": "Candle clock", "year": 520, "shown": "AD 520 or earlier", "who": "Not known", "people": [], "precision": "approximate", "source": "https://en.wikipedia.org/wiki/Candle clock"},
 "chessclock":{"name": "Chess clock", "year": 1883, "shown": "1883", "who": "Thomas Bright Wilson", "people": ["Thomas Bright Wilson"], "precision": "year", "source": "https://en.wikipedia.org/wiki/Chess clock"},
 "bed":{"name": "Bed", "year": -198000, "shown": "At least 200,000 years ago", "who": "Not known", "people": [], "precision": "approximate", "source": "https://en.wikipedia.org/wiki/Bed"},
-"rake":{"name": "Rake", "year": -1100, "shown": "1100 BC or earlier", "who": "Not known", "people": [], "precision": "approximate", "source": "https://en.wikipedia.org/wiki/Rake (tool)"}
+"rake":{"name": "Rake", "year": -1100, "shown": "1100 BC or earlier", "who": "Not known", "people": [], "precision": "approximate", "source": "https://en.wikipedia.org/wiki/Rake (tool)"},
+"mattress":{"name": "Mattress", "year": -75000, "shown": "About 77,000 years ago", "who": "Not known", "people": [], "precision": "approximate", "source": "https://en.wikipedia.org/wiki/Mattress"},
+"wirestripper":{"name": "Automatic wire stripper", "year": 1915, "shown": "1915", "who": "Stuart G. Wood", "people": ["Stuart G. Wood"], "precision": "year", "source": "https://en.wikipedia.org/wiki/Wire stripper"},
+"vegetablepeeler":{"name": "Vegetable peeler", "year": 1928, "shown": "1928", "who": "Victor Pouzet; also Alfred Neweczerzal", "people": ["Victor Pouzet", "Alfred Neweczerzal"], "precision": "year", "source": "https://en.wikipedia.org/wiki/Peeler"},
+"sofabed":{"name": "Sofa bed", "year": 1899, "shown": "18 July 1899", "who": "Leonard C. Bailey", "people": ["Leonard C. Bailey"], "date": "1899-07-18", "precision": "day", "event": "first folding bed patent filed", "source": "https://en.wikipedia.org/wiki/Sofa bed"},
+"sleepingbag":{"name": "Sleeping bag", "year": 1876, "shown": "1876", "who": "Pryce Pryce-Jones", "people": ["Pryce Pryce-Jones"], "precision": "year", "source": "https://en.wikipedia.org/wiki/Sleeping bag"},
+"nocturnal":{"name": "Nocturnal", "year": 850, "shown": "800s", "who": "Pacificus of Verona", "people": ["Pacificus of Verona"], "precision": "approximate", "source": "https://en.wikipedia.org/wiki/Nocturnal (instrument)"},
+"recordermusicalinst":{"name": "Recorder", "year": 1388, "shown": "1388 or earlier", "who": "Not known", "people": [], "precision": "approximate", "source": "https://en.wikipedia.org/wiki/Recorder (musical instrument)"},
+"screwfast":{"name": "Machine-made screw", "year": 1760, "shown": "1760", "who": "Job and William Wyatt", "people": ["Job Wyatt", "William Wyatt"], "precision": "year", "source": "https://en.wikipedia.org/wiki/Screw"},
+"machete":{"name": "Machete", "year": 1845, "shown": "1845", "who": "Collins & Company sold a famous one", "people": [], "precision": "year", "source": "https://en.wikipedia.org/wiki/Machete"},
+"handlebar":{"name": "Handlebars", "year": 1817, "shown": "1817", "who": "Karl Drais", "people": ["Karl Drais"], "precision": "year", "source": "https://en.wikipedia.org/wiki/Bicycle handlebar"},
+"stainedglass":{"name": "Stained glass window", "year": 680, "shown": "Late 600s, the oldest in England", "who": "Not known", "people": [], "precision": "approximate", "source": "https://en.wikipedia.org/wiki/Stained glass"},
+"towel":{"name": "Bath towel", "year": 1650, "shown": "1600s", "who": "Weavers of Bursa", "people": [], "precision": "approximate", "source": "https://en.wikipedia.org/wiki/Towel"},
+"watercolorpainting":{"name": "Watercolour cakes", "year": 1781, "shown": "1781", "who": "William and Thomas Reeves", "people": ["William Reeves", "Thomas Reeves"], "precision": "year", "source": "https://en.wikipedia.org/wiki/Watercolor painting"}
 };

@@ -44192,6 +44192,110 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"mattress": [
+[
+"Wikidata record Q171495",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q171495",
+"Wikidata"
+]
+],
+"wirestripper": [
+[
+"Wikidata record Q321495",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q321495",
+"Wikidata"
+]
+],
+"vegetablepeeler": [
+[
+"Wikidata record Q14894",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q14894",
+"Wikidata"
+]
+],
+"sofabed": [
+[
+"Wikidata record Q19953097",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q19953097",
+"Wikidata"
+]
+],
+"sleepingbag": [
+[
+"Wikidata record Q214638",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q214638",
+"Wikidata"
+]
+],
+"nocturnal": [
+[
+"Wikidata record Q1607611",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1607611",
+"Wikidata"
+]
+],
+"recordermusicalinst": [
+[
+"Wikidata record Q187851",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q187851",
+"Wikidata"
+]
+],
+"screwfast": [
+[
+"Wikidata record Q11022",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q11022",
+"Wikidata"
+]
+],
+"machete": [
+[
+"Wikidata record Q230711",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q230711",
+"Wikidata"
+]
+],
+"handlebar": [
+[
+"Wikidata record Q1148375",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1148375",
+"Wikidata"
+]
+],
+"stainedglass": [
+[
+"Wikidata record Q1473346",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1473346",
+"Wikidata"
+]
+],
+"towel": [
+[
+"Wikidata record Q131696",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q131696",
+"Wikidata"
+]
+],
+"watercolorpainting": [
+[
+"Wikidata record Q50030",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q50030",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

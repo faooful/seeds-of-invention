@@ -4351,7 +4351,20 @@ window.NODES=[
 ["candleclock","Candle clock",520,"AD 520 or earlier","Not known","A candle with evenly spaced marks that shows time as it burns."],
 ["chessclock","Chess clock",1883,"1883","Thomas Bright Wilson","Two joined clocks, so each player's thinking time is counted."],
 ["bed","Bed",-198000,"At least 200,000 years ago","Not known","A soft place made for sleeping."],
-["rake","Rake",-1100,"1100 BC or earlier","Not known","A toothed bar on a long handle, for gathering leaves and hay."]
+["rake","Rake",-1100,"1100 BC or earlier","Not known","A toothed bar on a long handle, for gathering leaves and hay."],
+["mattress","Mattress",-75000,"About 77,000 years ago","Not known","A soft layer to lie on, now often filled with springs or foam."],
+["wirestripper","Automatic wire stripper",1915,"1915","Stuart G. Wood","A hand tool that grips a wire and pulls off its cover."],
+["vegetablepeeler","Vegetable peeler",1928,"1928","Victor Pouzet; also Alfred Neweczerzal","A small blade with a slot that takes off a thin strip of skin."],
+["sofabed","Sofa bed",1899,"18 July 1899","Leonard C. Bailey","A sofa with a folding bed hidden inside."],
+["sleepingbag","Sleeping bag",1876,"1876","Pryce Pryce-Jones","A padded bag that keeps a sleeper warm outdoors."],
+["nocturnal","Nocturnal",850,"800s","Pacificus of Verona","A dial that tells the time at night from the stars."],
+["recordermusicalinst","Recorder",1388,"1388 or earlier","Not known","A flute with a mouthpiece like a whistle."],
+["screwfast","Machine-made screw",1760,"1760","Job and William Wyatt","A pin with a spiral thread that holds things together."],
+["machete","Machete",1845,"1845","Collins & Company sold a famous one","A long, broad blade for cutting through plants."],
+["handlebar","Handlebars",1817,"1817","Karl Drais","A bar held in both hands to steer a bicycle."],
+["stainedglass","Stained glass window",680,"Late 600s, the oldest in England","Not known","Pieces of coloured glass joined with lead to make a picture."],
+["towel","Bath towel",1650,"1600s","Weavers of Bursa","A thick cloth for drying the body."],
+["watercolorpainting","Watercolour cakes",1781,"1781","William and Thomas Reeves","Small blocks of paint that work with a wet brush."]
 ].map(([id,name,year,date,who,line])=>({id,name,year,date,who,line}));
 // from, to, kind, what happened, Wikipedia page checked in Dec 2026
 window.EDGES=[
@@ -10689,7 +10702,29 @@ window.EDGES=[
 ["mechclock","chessclock","part","A chess clock is two clocks joined together.","Chess clock"],
 ["bed","waterbed","grew","A waterbed is a bed filled with water.","Waterbed"],
 ["rake","threshing","part","Threshing machines can have rakes inside them.","Rake (tool)"],
-["bed","hospitalbed","grew","A hospital bed is a bed designed for patients.","Hospital bed"]
+["bed","hospitalbed","grew","A hospital bed is a bed designed for patients.","Hospital bed"],
+["bed","mattress","part","A mattress makes a bed soft.","Mattress"],
+["mattress","waterbed","grew","A waterbed is a mattress filled with water.","Waterbed"],
+["scissors","wirestripper","idea","A simple wire stripper has two blades much like scissors.","Wire stripper"],
+["wirestripper","multitool","part","Some pocket multi-tools include a wire stripper.","Multi-tool"],
+["knife","vegetablepeeler","grew","A straight peeler looks and works like a knife.","Peeler"],
+["bed","sofabed","grew","A sofa bed hides a folding bed inside a sofa.","Bed"],
+["bed","sleepingbag","need","A sleeping bag is for people who have no bed.","Sleeping bag"],
+["sleepingbag","mir","part","A Russian sleeping bag was used on Mir.","Sleeping bag"],
+["sleepingbag","iss","part","A Russian sleeping bag was used on the space station.","Sleeping bag"],
+["sundial","nocturnal","grew","A nocturnal is related to the sundial, but uses stars.","Nocturnal (instrument)"],
+["astrolabe","nocturnal","grew","A nocturnal is related to the astrolabe.","Nocturnal (instrument)"],
+["flute","recordermusicalinst","grew","The recorder is one of the duct flutes.","Recorder (musical instrument)"],
+["screwfast","screwlathe","grew","Maudslay's lathe did for machine screws what the Wyatts had done for wood screws.","Screw"],
+["screwfast","phillipsscrew","grew","The Phillips screw is a screw with a cross-shaped slot.","List of screw drives#Phillips"],
+["knife","machete","grew","A machete can be used like a knife with a long blade.","Machete"],
+["draisine","handlebar","part","Drais's machine was steered with a bar held in both hands.","Bicycle handlebar"],
+["handlebar","bicycle","part","Safety bicycles in the 1890s had handlebars of steel or wood.","Bicycle handlebar"],
+["handlebar","pennyfarthing","part","Special bars were made to make the penny-farthing safer.","Bicycle handlebar"],
+["glass","stainedglass","made","Stained glass is made from coloured glass.","Stained glass"],
+["carpet","towel","idea","Towel makers used what they knew about weaving carpets.","Towel"],
+["towel","papertowel","grew","A paper towel is a throwaway towel made of paper.","Paper towel"],
+["paint","watercolorpainting","made","The Reeves brothers pressed watercolour paint into cakes.","Watercolor painting"]
 ].map(([from,to,kind,text,page])=>({from,to,kind,text,src:"https://en.wikipedia.org/wiki/"+page}));
 // the same kinds worded for the page of one invention ("this"), looking back or forward ("it")
 window.KIND_TEXT={
