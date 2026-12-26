@@ -67817,6 +67817,604 @@
    "file": "trangia-2.webp"
   }
  ],
+ "buckle": [
+  {
+   "w": 960,
+   "h": 512,
+   "caption": "A late Roman silver buckle, about 400 AD.",
+   "date": "",
+   "author": "The Metropolitan Museum of Art",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Belt_Buckle_MET_sf17-192-146s3.jpg",
+   "file": "buckle.webp"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Decorated belt buckles in the style of Slovak mountain people.",
+   "date": "2017",
+   "author": "Mariusz Raniszewski",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sprz%C4%85czki_pas%C3%B3w_g%C3%B3rali_karpackich.jpg",
+   "file": "buckle-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A modern clip buckle on a strap.",
+   "date": "",
+   "author": "Photograph: Frank C. Müller , Baden-Baden",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Klickschnalle_03_%28fcm%29.jpg",
+   "file": "buckle-3.webp"
+  }
+ ],
+ "calorimeter": [
+  {
+   "w": 597,
+   "h": 1000,
+   "caption": "The ice calorimeter, from Lavoisier's own book.",
+   "date": "1789",
+   "author": "Originally en:User:Sadi Carnot",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Ice-calorimeter.jpg",
+   "file": "calorimeter.webp"
+  },
+  {
+   "w": 777,
+   "h": 1000,
+   "caption": "An engraving of the calorimeter of Lavoisier and Laplace.",
+   "date": "1801",
+   "author": "Lascelles, Henry; Paas, John, 1790-1832",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Calorimeter_of_Lavoisier_and_La_Place_plate_xi_the_s1784m49j_3f462600t_dl_full_size.jpg",
+   "file": "calorimeter-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A modern calorimeter in a laboratory.",
+   "date": "2022",
+   "author": "Chico Suisse",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Kalorimeter_mit_Vorerhitzer_1.jpg",
+   "file": "calorimeter-3.webp"
+  }
+ ],
+ "electroscope": [
+  {
+   "w": 960,
+   "h": 358,
+   "caption": "A drawing of Gilbert's needle.",
+   "date": "1902",
+   "author": "Sylvanus Phillips Thompson",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Gilberts_versorium_needle_electroscope.png",
+   "file": "electroscope.webp"
+  },
+  {
+   "w": 960,
+   "h": 879,
+   "caption": "A gold leaf electroscope with its leaves spread apart.",
+   "date": "1886",
+   "author": "Silvanus Phillips Thompson",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Golden_leaf_electroscope_S_P_Thompson_1886.png",
+   "file": "electroscope-2.webp"
+  },
+  {
+   "w": 789,
+   "h": 1000,
+   "caption": "A gold leaf electroscope with metal strips beside the leaves.",
+   "date": "1910",
+   "author": "John William Moore",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Gold_leaf_electroscope_with_ground_strips.png",
+   "file": "electroscope-3.webp"
+  },
+  {
+   "w": 769,
+   "h": 1000,
+   "caption": "A homemade gold leaf electroscope.",
+   "date": "1901",
+   "author": "Harry Edwin Hadley",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Gold_leaf_electroscope_homemade.jpg",
+   "file": "electroscope-4.webp"
+  }
+ ],
+ "fishtank": [
+  {
+   "w": 960,
+   "h": 874,
+   "caption": "A home aquarium of the 1850s.",
+   "date": "1856",
+   "author": "Shirley Hibberd",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:1856aquariumfresh.png",
+   "file": "fishtank.webp"
+  },
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A modern home aquarium.",
+   "date": "2003",
+   "author": "16toki",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Aquarium_60cm.JPG",
+   "file": "fishtank-2.webp"
+  }
+ ],
+ "gasmask": [
+  {
+   "w": 666,
+   "h": 1000,
+   "caption": "A British gas hood of about 1915.",
+   "date": "2017",
+   "author": "Stephencdickson",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:A_World_War_I_British_gas_hood_c.1915.jpg",
+   "file": "gasmask.webp"
+  },
+  {
+   "w": 664,
+   "h": 1000,
+   "caption": "A Polish gas mask of the 1970s.",
+   "date": "2011",
+   "author": "Nikodem Nijaki",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Gas_mask_MUA_IMGP0157.jpg",
+   "file": "gasmask-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 716,
+   "caption": "A First World War gas mask for a horse.",
+   "date": "2018",
+   "author": "Bjørn Christian Tørrissen",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:BunkArt-Horse-Gas-Mask.jpg",
+   "file": "gasmask-3.webp"
+  }
+ ],
+ "glasscutter": [
+  {
+   "w": 960,
+   "h": 261,
+   "caption": "A common glass cutter, with its small wheel at the left.",
+   "date": "2007",
+   "author": "Scs",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Glass_cutter.jpg",
+   "file": "glasscutter.webp"
+  }
+ ],
+ "kilt": [
+  {
+   "w": 720,
+   "h": 1000,
+   "caption": "Colonel William Gordon, painted by Pompeo Batoni.",
+   "date": "1766",
+   "author": "Pompeo Batoni",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Pompeo_Batoni_%281708-1787%29_-_Colonel_William_Gordon_%281736%E2%80%931816%29_-_84.16_-_Fyvie_Castle.jpg",
+   "file": "kilt.webp"
+  },
+  {
+   "w": 379,
+   "h": 1000,
+   "caption": "A kilt and sporran worn as evening dress.",
+   "date": "2009",
+   "author": "Jongleur100",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Kilt%26Sporran.jpg",
+   "file": "kilt-2.webp"
+  }
+ ],
+ "logicanalyzer": [
+  {
+   "w": 960,
+   "h": 768,
+   "caption": "A later logic analyser by Agilent.",
+   "date": "2007",
+   "author": "Daichinger at en.wikipedia",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Logic_analyzer_Agilent_16902A.jpg",
+   "file": "logicanalyzer.webp"
+  },
+  {
+   "w": 960,
+   "h": 754,
+   "caption": "A small modern one that plugs into a computer.",
+   "date": "2021",
+   "author": "SparkFun Electronics",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:8-Channel_%28cropped%29.jpg",
+   "file": "logicanalyzer-2.webp"
+  }
+ ],
+ "manurespreader": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A modern manure spreader behind a tractor.",
+   "date": "",
+   "author": "Chatellier",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Epandeur_de_Fumier_Rolland.JPG",
+   "file": "manurespreader.webp"
+  }
+ ],
+ "mascara": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "Modern mascara with its brush.",
+   "date": "2007",
+   "author": "Jorge Barrios",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Mascara_de_pesta%C3%B1as.jpg",
+   "file": "mascara.webp"
+  },
+  {
+   "w": 960,
+   "h": 787,
+   "caption": "A box of Max Factor cake mascara, 1960.",
+   "date": "2004",
+   "author": "Mölndals stadsmuseum",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Max_Factor_cake_mascara_1960.jpg",
+   "file": "mascara-2.webp"
+  },
+  {
+   "w": 612,
+   "h": 1000,
+   "caption": "Max Factor mascara in a tube with a brush.",
+   "date": "2004",
+   "author": "Mölndals stadsmuseum",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Max_Factor_liquid_mascara_in_a_tube_with_a_brush%2C_1960.jpg",
+   "file": "mascara-3.webp"
+  }
+ ],
+ "paver": [
+  {
+   "w": 960,
+   "h": 650,
+   "caption": "An asphalt paver laying the base of a road.",
+   "date": "2011",
+   "author": "Dw1975",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:ABG.420.1-1387B.jpg",
+   "file": "paver.webp"
+  },
+  {
+   "w": 960,
+   "h": 662,
+   "caption": "A German road paver by Vögele.",
+   "date": "2011",
+   "author": "Dw1975",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:VOG..1-3621A.jpg",
+   "file": "paver-2.webp"
+  }
+ ],
+ "pictionary": [
+  {
+   "w": 941,
+   "h": 1000,
+   "caption": "The drawing board of the Pictionary Party game.",
+   "date": "",
+   "author": "User François Haffner on fr.wikipedia",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Pictionary_Party.jpg",
+   "file": "pictionary.webp"
+  }
+ ],
+ "pyrometer": [
+  {
+   "w": 595,
+   "h": 1000,
+   "caption": "A later pyrometer that measures light.",
+   "date": "2006",
+   "author": "MichiK",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Gluehfadenpyrometer.jpg",
+   "file": "pyrometer.webp"
+  }
+ ],
+ "rotavator": [
+  {
+   "w": 960,
+   "h": 700,
+   "caption": "A rotary tiller behind a tractor.",
+   "date": "2008",
+   "author": "KVDP",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:TractorWithMountedRototiller.JPG",
+   "file": "rotavator.webp"
+  }
+ ],
+ "ruler": [
+  {
+   "w": 960,
+   "h": 632,
+   "caption": "Several kinds of ruler and measure.",
+   "date": "2006",
+   "author": "Geof",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Diverse%C2%B7Ma%C3%9Fst%C3%A4be%2C15.365.jpg",
+   "file": "ruler.webp"
+  },
+  {
+   "w": 960,
+   "h": 581,
+   "caption": "A close look at a steel ruler.",
+   "date": "2008",
+   "author": "Ejay",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Steel_ruler_closeup.jpg",
+   "file": "ruler-2.webp"
+  },
+  {
+   "w": 960,
+   "h": 263,
+   "caption": "The copper alloy bar from Nippur.",
+   "date": "2015",
+   "author": "Aeroid",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Nippur-Elle_%28Top%29.jpg",
+   "file": "ruler-3.webp"
+  },
+  {
+   "w": 960,
+   "h": 788,
+   "caption": "Carpenter's tools from the Mary Rose, with a ruler.",
+   "date": "2009",
+   "author": "Peter Crossman of the Mary Rose Trust",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:MaryRose-carpentry_tools1.jpg",
+   "file": "ruler-4.webp"
+  }
+ ],
+ "sandblast": [
+  {
+   "w": 663,
+   "h": 1000,
+   "caption": "Sandblasting a stone wall.",
+   "date": "2006",
+   "author": "Stan Zurek",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sandblasting1.jpg",
+   "file": "sandblast.webp"
+  },
+  {
+   "w": 960,
+   "h": 717,
+   "caption": "Cutting a design into granite with sand, Britain.",
+   "date": "1918",
+   "author": "George P. Lewis",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Employment_of_Women_in_Britain%2C_1914-1918_Q28375.jpg",
+   "file": "sandblast-2.webp"
+  },
+  {
+   "w": 606,
+   "h": 1000,
+   "caption": "A sandblasting cabinet for small objects.",
+   "date": "2010",
+   "author": "Mab",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Cabine_de_sablage_arena.JPG",
+   "file": "sandblast-3.webp"
+  }
+ ],
+ "smokehood": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A modern smoke hood used for training.",
+   "date": "2014",
+   "author": "Slowking4",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Fluchthaube_1180064.JPG",
+   "file": "smokehood.webp"
+  }
+ ],
+ "spacehopper": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A space hopper in the Walker Art Gallery, Liverpool.",
+   "date": "2012",
+   "author": "Reptonix free Creative Commons licensed photos",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Space_hopper%2C_Walker_Art_Gallery.png",
+   "file": "spacehopper.webp"
+  },
+  {
+   "w": 697,
+   "h": 1000,
+   "caption": "The American Hoppity Horse.",
+   "date": "",
+   "author": "Sun Rubber",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Childrens_Museum_of_Indianapolis_-_Hoppity_horse.jpg",
+   "file": "spacehopper-2.webp"
+  }
+ ],
+ "spectrumanalyzer": [
+  {
+   "w": 960,
+   "h": 554,
+   "caption": "A later spectrum analyser by Rohde & Schwarz.",
+   "date": "2005",
+   "author": "Rohde & Schwarz GmbH & Co. KG, Mühldorfstraße 15, D-81671 München, https://www.rohde-schwarz.com",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Spektrumanalysator_FSL_von_Rohde_%26_Schwarz.jpg",
+   "file": "spectrumanalyzer.webp"
+  },
+  {
+   "w": 960,
+   "h": 590,
+   "caption": "A small modern one.",
+   "date": "2019",
+   "author": "Soulera",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:A_modern_real_time_spectrum_analyzer.jpg",
+   "file": "spectrumanalyzer-2.webp"
+  }
+ ],
+ "trainingwheels": [
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A training wheel beside the back wheel of a bicycle.",
+   "date": "",
+   "author": "Pieria(Uploader and Photographer)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Training_wheel.jpg",
+   "file": "trainingwheels.webp"
+  }
+ ],
+ "waterpistol": [
+  {
+   "w": 960,
+   "h": 719,
+   "caption": "Bright plastic water pistols.",
+   "date": "2013",
+   "author": "Dean Hochman from Overland Park, Kansas, U.S.",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Water_guns_%2815277272649%29.jpg",
+   "file": "waterpistol.webp"
+  }
+ ],
+ "windpump": [
+  {
+   "w": 665,
+   "h": 1000,
+   "caption": "An older wooden wind pump at Wicken Fen, England.",
+   "date": "2006",
+   "author": "Dr Paul G Tuli",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Wicken_Fen_Windpump.jpg",
+   "file": "windpump.webp"
+  },
+  {
+   "w": 923,
+   "h": 1000,
+   "caption": "A farm wind pump in Shedd, Oregon.",
+   "date": "2010",
+   "author": "Thomas Conlon, Iron Man Windmill Co. Ltd",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Wind-powered-agricultural-pump-1.jpg",
+   "file": "windpump-2.webp"
+  },
+  {
+   "w": 750,
+   "h": 1000,
+   "caption": "A patent drawing for a windmill.",
+   "date": "1889",
+   "author": "John Mills Currie",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Windmill-patent-drawing-from-1889-vintage-aged.jpg",
+   "file": "windpump-3.webp"
+  }
+ ],
+ "woodchipper": [
+  {
+   "w": 960,
+   "h": 720,
+   "caption": "A large wood chipper loaded by a crane.",
+   "date": "2017",
+   "author": "Lincoln Rogala",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Forestry_Chipper.jpg",
+   "file": "woodchipper.webp"
+  },
+  {
+   "w": 960,
+   "h": 686,
+   "caption": "A wood chipper made by Bandit.",
+   "date": "",
+   "author": "Reluskie (Commons user Reluskie )",
+   "licence": "Public domain",
+   "licence_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Bandit_Model_1290H_drum_chipper.jpg",
+   "file": "woodchipper-2.webp"
+  }
+ ],
+ "xiangqi": [
+  {
+   "w": 960,
+   "h": 625,
+   "caption": "Playing xiangqi in the street.",
+   "date": "2010",
+   "author": "Endrjuch",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Xiangqi-Chinese-chess.jpg",
+   "file": "xiangqi.webp"
+  },
+  {
+   "w": 960,
+   "h": 640,
+   "caption": "Chess pieces of the Song dynasty.",
+   "date": "2008",
+   "author": "Gary Lee Todd",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Song_Dynasty_Chinese_chess_set.JPG",
+   "file": "xiangqi-2.webp"
+  }
+ ],
  "flyingboat": [
   {
    "w": 1000,

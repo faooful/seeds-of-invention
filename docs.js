@@ -42280,6 +42280,206 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"kite2": [
+[
+"Wikidata record Q4356218",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4356218",
+"Wikidata"
+]
+],
+"pictionary": [
+[
+"Wikidata record Q565449",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q565449",
+"Wikidata"
+]
+],
+"xiangqi": [
+[
+"Wikidata record Q191448",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q191448",
+"Wikidata"
+]
+],
+"waterpistol": [
+[
+"Wikidata record Q842870",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q842870",
+"Wikidata"
+]
+],
+"rotavator": [
+[
+"Wikidata record Q1273840",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1273840",
+"Wikidata"
+]
+],
+"windpump": [
+[
+"Wikidata record Q1730505",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1730505",
+"Wikidata"
+]
+],
+"manurespreader": [
+[
+"Wikidata record Q1900941",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1900941",
+"Wikidata"
+]
+],
+"trainingwheels": [
+[
+"Wikidata record Q1424487",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1424487",
+"Wikidata"
+]
+],
+"spacehopper": [
+[
+"Wikidata record Q1652427",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1652427",
+"Wikidata"
+]
+],
+"smokehood": [
+[
+"Wikidata record Q1430544",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1430544",
+"Wikidata"
+]
+],
+"sandblast": [
+[
+"Wikidata record Q917273",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q917273",
+"Wikidata"
+]
+],
+"glasscutter": [
+[
+"Wikidata record Q1522170",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1522170",
+"Wikidata"
+]
+],
+"woodchipper": [
+[
+"Wikidata record Q1017336",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1017336",
+"Wikidata"
+]
+],
+"paver": [
+[
+"Wikidata record Q201288",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q201288",
+"Wikidata"
+]
+],
+"gasmask": [
+[
+"Wikidata record Q754396",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q754396",
+"Wikidata"
+]
+],
+"electroscope": [
+[
+"Wikidata record Q130962",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q130962",
+"Wikidata"
+]
+],
+"calorimeter": [
+[
+"Wikidata record Q189783",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q189783",
+"Wikidata"
+]
+],
+"pyrometer": [
+[
+"Wikidata record Q903715",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q903715",
+"Wikidata"
+]
+],
+"logicanalyzer": [
+[
+"Wikidata record Q1478762",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1478762",
+"Wikidata"
+]
+],
+"spectrumanalyzer": [
+[
+"Wikidata record Q1055222",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1055222",
+"Wikidata"
+]
+],
+"ruler": [
+[
+"Wikidata record Q104555",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q104555",
+"Wikidata"
+]
+],
+"buckle": [
+[
+"Wikidata record Q1135567",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1135567",
+"Wikidata"
+]
+],
+"kilt": [
+[
+"Wikidata record Q151948",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q151948",
+"Wikidata"
+]
+],
+"mascara": [
+[
+"Wikidata record Q324120",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q324120",
+"Wikidata"
+]
+],
+"fishtank": [
+[
+"Wikidata record Q45782",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q45782",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",
