@@ -6,7 +6,7 @@ document.body.append(peek);
 const card=document.getElementById("card"),byId=Object.fromEntries(NODES.map(n=>[n.id,n]));
 let peeking=null;
 const open=(id,x,y,touch)=>{if(peeking===id)return;peeking=id;const n=byId[id];
- const p=(PHOTOS[id]||[])[0]; // the size is known before the picture arrives, so the box never jumps
+ const p=((window.PHOTOS||{})[id]||[])[0]; // the size is known before the picture arrives, so the box never jumps
  peek.style.setProperty("--h",hueFor(id));
  peek.innerHTML=`${p?`<img src="images/${esc(p.file)}" alt="" style="height:${Math.round(Math.max(130,Math.min(250,236*p.h/p.w)))}px">`:""}<b>${esc(n.name)}</b><span>${esc(p?p.caption:n.line)}</span>`;
  peek.hidden=false;const w=peek.offsetWidth,h=peek.offsetHeight,gap=touch?46:22;

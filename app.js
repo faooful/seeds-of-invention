@@ -9,7 +9,11 @@ const by=Tree.by,narrow=()=>innerWidth<760;
 const CRAYON=[["#9fd0f0","#d3ecfb","#5fa5d6"],["#c3e27c","#e6f4b8","#8fbd43"],["#f3e488","#fbf4c4","#d9c145"],["#f5b39c","#fbdccf","#e07f5f"],["#cdbdea","#e8dff6","#9c84cf"],["#9adbd2","#d0f0eb","#5db5a9"],["#f7cf9a","#fcead0","#e3a455"],["#f0b7cb","#f9dde7","#d97f9f"],["#c2c6cc","#e3e5e9","#858b95"]];
 const KINDS_IN=Object.keys(FIELDS),HUES=CRAYON.map(c=>c[0]),ink=id=>CRAYON[KINDS_IN.indexOf(FIELD_OF[id])%CRAYON.length];
 const hueOf=n=>ink(n.id)[0];window.hueFor=id=>hueOf(by[id]);
-const pics=n=>PHOTOS[n.id]||[],hasPics=Object.keys(PHOTOS).length>0;
+// the card text, documents and pictures are most of the download, so they are fetched once the tree is on screen (or sooner, the moment something needs them)
+const LATER={FACTS:"facts.js",DOCS:"docs.js",PHOTOS:"photos.js"},asked={};
+const have=(...ks)=>ks.every(k=>window[k]);
+const need=(...ks)=>Promise.all(ks.map(k=>asked[k]??=new Promise((ok,no)=>{if(window[k])return ok();const s=document.createElement("script");s.src=LATER[k];s.onload=()=>ok();s.onerror=()=>{delete asked[k];s.remove();no()};document.head.append(s)})));
+const pics=n=>(window.PHOTOS||{})[n.id]||[],hasPics=true;
 const wiki=p=>"https://en.wikipedia.org/wiki/"+p;
 const initials=n=>n.name.replace(/^The game of /,"").split(/[ -]/).filter(w=>/^[A-Za-z]/.test(w)).slice(0,2).map(w=>w[0].toUpperCase()).join("");
 // a real picture where there is one, otherwise the initials
@@ -155,10 +159,12 @@ const drawAll=()=>{
  const stems=list.filter(k=>k.up&&k.r0>k.up.r0+ring+1).map(k=>{const m=(k.a+k.b)/2;return`<path class="stem" data-stem="${place.get(k)}" d="M${pt(k.up.r0+ring,m)}L${pt(k.r0,m)}"/>`}).join("");
  // far out the small names would be unreadable, so a few landmarks are named at reading size instead
  const weight=new Map(list.map(k=>[k,Tree.reach(k.id).length+Tree.before(k.id).length])),marks=[...list].sort((a,b)=>weight.get(b)-weight.get(a));let last=0;
+ // only the best known of each ring are tried, which keeps zooming quick without emptying the outer rings
+ const tally={},known=marks.filter(q=>(tally[q.band]=(tally[q.band]||0)+1)<=100);
  fan.zoomed=k=>{const svg=$("fan"),g=$("names");if(!g||Math.abs(k/last-1)<.03)return;last=k;const small=k*12<6.5,u=1/k;svg.classList.toggle("far",small);
   const f=11.5*u,boxes=[[-96,-96,96,96]],hit=(x,y,w,h)=>boxes.some(b=>x<b[2]&&x+w>b[0]&&y<b[3]&&y+h>b[1]);
   $("years").innerHTML=shown.map(b=>{const r=b.r0+b.deep*ring/2,z=Math.min(12*u,Math.max(15,b.deep*ring*.62)),w=b.label.length*z*.58+z,x=r*Math.cos(am),y=r*Math.sin(am);boxes.push([x-w/2,y-z*.8,x+w/2,y+z*.8]);return`<g><rect x="${x-w/2}" y="${y-z*.78}" width="${w}" height="${z*1.56}" rx="${z*.78}"/><text x="${x}" y="${y+z*.35}" font-size="${z}" text-anchor="middle">${b.label}</text></g>`}).join("");
-  g.innerHTML=small?marks.slice(0,700).map(q=>{const m=(q.a+q.b)/2,r=q.r0+ring/2,t=by[q.id].name,w=t.length*f*.54+f*.5,h=f*1.5,x=r*Math.cos(m)-w/2,y=r*Math.sin(m)-h/2;if(hit(x,y,w,h)||x<-out||x+w>out)return"";boxes.push([x,y,x+w,y+h]);return`<text x="${x+w/2}" y="${y+h*.68}" font-size="${f}" stroke-width="${3*u}" text-anchor="middle">${esc(t)}</text>`}).join(""):""};
+  g.innerHTML=small?known.map(q=>{const m=(q.a+q.b)/2,r=q.r0+ring/2,t=by[q.id].name,w=t.length*f*.54+f*.5,h=f*1.5,x=r*Math.cos(m)-w/2,y=r*Math.sin(m)-h/2;if(hit(x,y,w,h)||x<-out||x+w>out)return"";boxes.push([x,y,x+w,y+h]);return`<text x="${x+w/2}" y="${y+h*.68}" font-size="${f}" stroke-width="${3*u}" text-anchor="middle">${esc(t)}</text>`}).join(""):""};
  const what=field?FIELDS[field][0]:"Everything";
  view.className="fixed";
  view.innerHTML=`<svg id="fan" role="group" aria-label="${esc(what)}, ${here.length} inventions on one tree">${HATCH}<g id="cam"><g class="enter">${sheet}${stems}${list.map(wedge).join("")}<g id="arcs"></g><g id="names"></g><g id="years"></g><g class="hub"><circle r="96" fill="#fff"/><path class="loop" d="${loop(92,5)}"/><g class="seed" transform="translate(0 -34)"><path d="M0 12C-3 -2 -1 -14 6 -24" class="stalk"/><path d="M6 -24C16 -32 28 -28 30 -20C20 -12 10 -14 6 -24Z" fill="#c3e27c"/><path d="M-1 -6C-10 -16 -22 -14 -26 -8C-18 0 -8 0 -1 -6Z" fill="#c3e27c"/><path d="M-17 15C-17 6 -8 2 0 2S18 6 17 15C16 22 8 25 0 25S-17 22 -17 15Z" fill="#f7cf9a" class="husk"/></g><text text-anchor="middle" class="ini" font-size="${what.length>11?21:25}" y="24">${esc(what)}</text><text class="yr big" text-anchor="middle" y="44">${here.length} invention${here.length===1?"":"s"}</text></g></g></g></svg>`
@@ -223,6 +229,7 @@ const linkRow=(e,other,side)=>{const n=by[other];return`<div class="lk${e.kind==
 const drawCard=()=>{
  if(Past.showing()){card.hidden=false;if(card.dataset.id!==at.sel){card.innerHTML=Past.card(at.sel);card.scrollTop=0;card.dataset.id=at.sel}return}
  const n=at.sel&&by[at.sel];card.hidden=!n;if(!n){card.dataset.id="";return}
+ if(!have("FACTS","DOCS","PHOTOS")){card.dataset.id="";card.innerHTML=`<div class="bar"><button class="x" id="shut" aria-label="Close">${X}</button></div><div class="who">${mono(n)}<div><h2>${esc(n.name)}</h2><p>${esc(n.date)} · ${esc(place(n))}<br>${esc(n.who)}</p></div></div><p class="tale" role="status">Loading the story…</p>`;card.scrollTop=0;return void later().catch(()=>{const p=card.querySelector("[role=status]");if(p&&at.sel===n.id)p.textContent="The story could not be loaded. Check the connection and open it again."})}
  const same=card.dataset.id===n.id;if(!same)tab="story";card.dataset.id=n.id;
  const pre=Tree.before(n.id),post=Tree.after(n.id);
  let body="";
@@ -248,10 +255,10 @@ const plant=id=>{ // start a tree here, facing whichever way has something to sh
 
 /* ---- the other views ---- */
 const oldest=[...NODES].sort((a,b)=>a.year-b.year);
-const shots=oldest.flatMap(n=>pics(n).map(p=>({n,p})));
+let shots=oldest.flatMap(n=>pics(n).map(p=>({n,p})));
 const row=n=>`<li><button data-sel="${n.id}">${thumb(n)}<span><b>${esc(n.name)}</b><small>${esc(n.who)}</small></span><i>${esc(n.date)}</i></button></li>`;
 const pages={
- objects:()=>mode.objects==="index"?`<div class="page"><ul class="rows">${NODES.filter(ofKind).sort((a,b)=>a.name.localeCompare(b.name)).map(row).join("")}</ul></div>`
+ objects:()=>!have("PHOTOS")?(later().catch(()=>{}),`<div class="page"><p class="tale" role="status" style="padding:40px 0;text-align:center">Loading the pictures…</p></div>`):mode.objects==="index"?`<div class="page"><ul class="rows">${NODES.filter(ofKind).sort((a,b)=>a.name.localeCompare(b.name)).map(row).join("")}</ul></div>`
   :`<div class="page"><div class="wall">${shots.map((s,i)=>ofKind(s.n)?`<button data-shot="${i}">${print(s.n,s.p)}<span>${esc(s.n.name)}</span></button>`:"").join("")}</div></div>`,
  timeline:()=>mode.timeline==="all"?`<div class="page"><ul class="rows">${oldest.filter(ofKind).map(row).join("")}</ul></div>`
   :`<div class="page"><ol class="time">${STORIES.filter(s=>ofKind(by[s.edge.from])||ofKind(by[s.edge.to])).sort((a,b)=>by[a.edge.to].year-by[b.edge.to].year).map(s=>{const a=by[s.edge.from],b=by[s.edge.to];return`<li><span class="y">${b.year<0?(-b.year).toLocaleString("en-US")+" BCE":b.year<1000?b.year+" CE":b.year}</span><span class="rail" style="--c:${ink(b.id)[2]}"></span>${pics(b)[0]||pics(a)[0]?`<button class="art-b" data-box="${pics(b)[0]?b.id:a.id}" aria-label="See the picture larger">${print(pics(b)[0]?b:a)}</button>`:`<span class="art-b"></span>`}<div class="body"><h2>${esc(s.title)}</h2><p>${esc(s.edge.text)}</p>${s.edge.kind==="myth"?'<span class="un-tag">Often linked, not proven</span>':""}<div class="tags">${[a,b].map(n=>`<button data-sel="${n.id}"><span class="av">${thumb(n)}</span>${esc(n.name)}</button>`).join("")}</div></div></li>`}).join("")}</ol></div>`,
@@ -359,6 +366,11 @@ addEventListener("keydown",e=>{
 });
 Past.ready({at,go,by,esc,icon,X,ink,rings:RINGS,thumb,narrow,parts,fan:()=>fan,cam:()=>cam,remark:()=>mark(true),moved:()=>!!cam?.moved});
 addEventListener("hashchange",read);
+// when the later files land: pictures join the gallery, and whatever is open that was waiting for them is drawn again
+const landed=()=>{shots=oldest.flatMap(n=>pics(n).map(p=>({n,p})));if(at.view!=="tree"&&at.view!=="game"){const y=view.scrollTop;drawn="";render();view.scrollTop=y}else if(at.sel){card.dataset.id="";drawCard()}};
+let all=null;const later=()=>all??=need("FACTS","DOCS","PHOTOS").then(landed,e=>{all=null;throw e});
 let was=innerWidth;addEventListener("resize",()=>{if(innerWidth===was)return;was=innerWidth;drawn="";render()});
 read();
+// left until the opening has played, so that reading these big files does not make it stutter
+setTimeout(()=>later().catch(()=>{}),/^#?(tree-all)?$/.test(location.hash)?2600:0);
 }

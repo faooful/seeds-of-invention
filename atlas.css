@@ -110,7 +110,8 @@ body.has-hist #tools{bottom:calc(100% + 110px)} /* the year line starts 110 px a
 
 /* speed: dotted connector lines were nearly the whole cost of redrawing the tree (thousands of dashes on every frame).
    A solid hairline at a third of the strength reads the same from afar and costs almost nothing */
-#fan .stem{stroke-dasharray:none;stroke-linecap:butt;stroke-opacity:.34}
+#fan .stem{stroke-dasharray:none;stroke-linecap:butt;stroke-opacity:.5}
+#fan:not(.far) .stem{stroke-width:.5;stroke-opacity:.6} /* close up they stay hairlines instead of growing into bands */
 /* dimming by fill and line strength instead of whole-element opacity, which costs far more to draw across thousands of slices */
 #fan.picked .w0.off{opacity:1;fill-opacity:.28;stroke-opacity:.28}
 #fan .stem.off{opacity:1;stroke-opacity:.06}
