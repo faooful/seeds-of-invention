@@ -122,4 +122,11 @@ body.has-hist #tools{bottom:calc(100% + 110px)} /* the year line starts 110 px a
    and buried the slices and names (Joe, Dec 26: "Too many lines between each section makes it hard to read").
    They are now hidden until an invention is chosen, and then only its own line of descent is drawn */
 #fan .stem{display:none}
-#fan.picked:not(.by-event) .stem:not(.off){display:inline;vector-effect:non-scaling-stroke;stroke:var(--ox,#8e2b2b);stroke-width:1;stroke-opacity:.55}
+/* only the way back to its origin and its direct links are drawn (class near, set in app.js). Everything further on
+   that it led to keeps its colour instead: lines to hundreds of descendants merged into solid red wedges (Joe, Dec 26) */
+#fan.picked:not(.by-event) .stem.near{display:inline;vector-effect:non-scaling-stroke;stroke:var(--ox,#8e2b2b);stroke-width:1;stroke-opacity:.5}
+#fan.picked .w0.off{fill-opacity:.36;stroke-opacity:.3}
+/* the year line ends where the side panel begins, and the first two year labels never print over each other */
+@media(min-width:760px){body.has-card #hist{right:400px}}
+@media(max-width:1350px){#r-axis span:first-of-type{display:none}}
+@media(max-width:1900px){body.has-card #r-axis span:first-of-type{display:none}}

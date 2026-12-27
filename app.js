@@ -216,7 +216,7 @@ const mark=still=>{
  if(!chosen||chosen.id!==at.sel||!fan.list.includes(chosen))chosen=fan.list.find(k=>k.id===at.sel&&!k.myth)||fan.list.find(k=>k.id===at.sel)||null;
  svg.classList.toggle("picked",!!chosen);threads();if(!chosen)return;
  const key=chosen.trail.join(),kin=fan.all&&new Set([at.sel,...Tree.reach(at.sel,"before"),...Tree.reach(at.sel)]);
- const ps=parts(svg);fan.list.forEach((k,i)=>{const on=kin?kin.has(k.id):key===k.trail.join()||key.startsWith(k.trail.join()+","),p=ps[i];p.w.classList.toggle("off",!on);p.t?.classList.toggle("off",!on);p.s?.classList.toggle("off",!on)});
+ const ps=parts(svg);fan.list.forEach((k,i)=>{const on=kin?kin.has(k.id):key===k.trail.join()||key.startsWith(k.trail.join()+","),p=ps[i];p.w.classList.toggle("off",!on);p.t?.classList.toggle("off",!on);if(p.s){p.s.classList.toggle("off",!on);const kt=k.trail.join();p.s.classList.toggle("near",k.up===chosen||key===kt||key.startsWith(kt+","))}});
  if(still===true)return;
  // bring the chosen part into the space the card leaves free
  const a=(chosen.a+chosen.b)/2,r=radii(chosen)[0]+fan.ring/2,k=Math.max(cam.k,narrow()?.9:.8);
