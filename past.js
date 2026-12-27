@@ -61,7 +61,7 @@ const paint=()=>{const id=on()?now():null,e=by[id],{esc}=A,fan=document.getEleme
   if(e){const want=new Set(e.links.map(l=>l.inv));shade(fan,k=>want.has(k.id))}
   else if(was)A.remark()}
  follow()};
-const shade=(fan,test)=>{fan.classList.add("picked","by-event");const ps=A.parts(fan);A.fan().list.forEach((k,i)=>{const off=!test(k),p=ps[i];p.w.classList.toggle("off",off);p.t.classList.toggle("off",off);p.s?.classList.toggle("off",true)})};
+const shade=(fan,test)=>{fan.classList.add("picked","by-event");const ps=A.parts(fan);A.fan().list.forEach((k,i)=>{const off=!test(k),p=ps[i];p.w.classList.toggle("off",off);p.t?.classList.toggle("off",off);p.s?.classList.toggle("off",true)})};
 
 // lines, redrawn at most once a frame while the tree or the strip moves
 const follow=()=>{if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;draw()})};

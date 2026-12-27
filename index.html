@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Seeds of Invention</title>
-<meta name="description" content="See 564 inventions on one tree, what each one went on to help invent, and the historical events they shaped.">
+<meta name="description" content="See 8807 inventions on one tree, what each one went on to help invent, and the historical events they shaped.">
 <meta property="og:title" content="Seeds of Invention">
-<meta property="og:description" content="See 564 inventions on one tree, what each one went on to help invent, and the historical events they shaped.">
+<meta property="og:description" content="See 8807 inventions on one tree, what each one went on to help invent, and the historical events they shaped.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://seeds-of-invention.josephs.space/">
 <meta property="og:image" content="https://seeds-of-invention.josephs.space/share.png">
@@ -11,10 +11,24 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lexend:wght@400;500&display=swap">
-<link rel="stylesheet" href="app.css"><link rel="stylesheet" href="models3d.css">
-<script type="importmap">{"imports":{"three":"./3d/vendor/three.module.min.js"}}</script>
-<link rel="stylesheet" href="past.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;1,400&family=Alegreya+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="app.css"><link rel="stylesheet" href="peek.css">
+<link rel="stylesheet" href="past.css"><link rel="stylesheet" href="game.css">
 </head><body>
+<style id="boot-css">
+#boot{position:fixed;inset:0;z-index:50;background:#fff;display:grid;place-items:center;padding-bottom:16vh;transition:opacity .45s ease,visibility 0s .45s}
+#boot.gone{opacity:0;visibility:hidden;pointer-events:none}
+#boot svg{width:min(62vw,300px);height:auto;overflow:visible;display:block}
+#boot circle{fill:none;stroke:#b9ab97;stroke-width:.6;transform-box:fill-box;transform-origin:center;animation:boot-ring 2.8s cubic-bezier(.3,.6,.3,1) infinite both;will-change:transform,opacity}
+#boot circle:nth-of-type(2){animation-delay:.22s}#boot circle:nth-of-type(3){animation-delay:.44s}#boot circle:nth-of-type(4){animation-delay:.66s}#boot circle:nth-of-type(5){animation-delay:.88s}
+#boot .seed{fill:none;stroke:#2a2420;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;transform-box:fill-box;transform-origin:50% 100%;animation:boot-seed 2.8s cubic-bezier(.3,1.3,.5,1) infinite both;will-change:transform}
+#boot p{margin:22px 0 0;text-align:center;font:italic 400 15px/1.2 Alegreya,Georgia,serif;letter-spacing:.14em;text-transform:uppercase;font-size:11px;color:#8e2b2b;animation:boot-text 2.8s ease-in-out infinite both}
+@keyframes boot-ring{0%{transform:scale(.72);opacity:0}22%{transform:scale(1);opacity:1}70%{transform:scale(1);opacity:1}100%{transform:scale(1.03);opacity:0}}
+@keyframes boot-seed{0%{transform:scale(.55)}18%{transform:scale(1)}80%{transform:scale(1)}100%{transform:scale(.55)}}
+@keyframes boot-text{0%,100%{opacity:.45}45%{opacity:1}}
+@media(prefers-reduced-motion:reduce){#boot circle,#boot .seed,#boot p{animation:none}}
+</style>
+<div id="boot" role="status" aria-label="Loading Seeds of Invention"><div><svg viewBox="-100 -100 200 200" aria-hidden="true"><circle r="24"/><circle r="42"/><circle r="60"/><circle r="78"/><circle r="96"/><g transform="translate(-9 -10) scale(.75)"><g class="seed"><path d="M12 21V11.5"/><path d="M12 12.5C12 7.5 8.5 4.5 3.5 4.5c0 4.5 3 8 8.5 8z"/><path d="M12 15c0-4 3-6.5 8.5-6.5 0 4-3 7-8.5 6.5z"/><path d="M6.5 21h11"/></g></g></svg><p>Gathering inventions</p></div></div>
 <main id="view" tabindex="-1"></main>
 <div class="fade" aria-hidden="true"></div>
 <header>
@@ -39,5 +53,13 @@
 <p>A tree started from one invention repeats a name when more than one route reaches it.</p>
 <p><a href="paths/" style="color:inherit">Try the Paths and Trails preview</a></p>
 <button class="dark" data-close>Close</button></dialog>
-<script src="data.js"></script><script src="core.js"></script><script src="fields.js"></script><script src="facts.js"></script><script src="docs.js"></script><script src="photos.js"></script><script src="places.js"></script><script src="stories.js"></script><script src="models.js"></script><script src="models3d.js"></script><script src="when.js"></script><script src="events.js"></script><script src="past.js"></script><script src="app.js"></script>
+<dialog id="how" aria-labelledby="how-h"><h2 id="how-h">How to play</h2>
+<p>Every day there are two inventions, and one led to the other in five steps. Four inventions are missing in between.</p>
+<div class="demo" aria-hidden="true"><u class="pic"></u><i>1</i><i>2</i><i>3</i><i>4</i><u class="pic"></u></div>
+<p>Tap the tiles to fill the gaps in order, then check. The words in each gap say how it follows from the one before.</p>
+<ul><li><i class="yes"></i><span><b>Green</b> is the right invention in the right step.</span></li><li><i class="near"></i><span><b>Yellow</b> is on the path, but in another step.</span></li><li><i class="no"></i><span><b>Grey</b> is not on the path today.</span></li></ul>
+<p>You have five tries. The path always runs forward in time, so “Show years” is a real help. It is noted in your result.</p>
+<button class="dark" data-close>Play</button></dialog>
+<script src="data.js"></script><script src="core.js"></script><script src="fields.js"></script><script src="places.js"></script><script src="stories.js"></script><script src="peek.js"></script><script src="when.js"></script><script src="events.js"></script><script src="past.js"></script><script src="puzzles.js"></script><script src="game.js"></script><script src="app.js"></script>
+<link rel="stylesheet" href="atlas.css"><script src="atlas.js"></script>
 </body></html>
