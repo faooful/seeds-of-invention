@@ -89,7 +89,7 @@ body #hist-lines rect{fill:#fff;fill-opacity:.94;stroke:var(--ox);stroke-width:.
 @keyframes in-wipe{from{transform:scaleX(1)}to{transform:scaleX(0)}}@keyframes in-head{from{translate:calc(-1*var(--tw,0px)) 0}}@keyframes in-pop{from{transform:scale(0);opacity:0}55%{transform:scale(1.7)}}@keyframes in-fade{from{opacity:0}}
 .in-cv{position:fixed;z-index:1;pointer-events:none}
 body.intro #fan .w0,body.intro #fan .enter>text,body.intro #fan .stem,body.intro #fan #names{visibility:hidden}
-body.outro #fan .enter>text,body.outro #fan .stem,body.outro #fan #names{animation:in-fade .4s both}
+body.outro #fan #names{animation:in-fade .4s both} /* only the names fade in: fading thousands of lines one by one froze the page for seconds */
 body.intro #r-track::after{content:"";position:absolute;z-index:1;inset:0 -4px -4px 0;background:var(--bg);transform-origin:100% 50%;pointer-events:none;animation:in-wipe 1.7s cubic-bezier(.65,0,.35,1) both;will-change:transform}body.intro #r-head{z-index:2;animation:in-head 1.7s cubic-bezier(.65,0,.35,1) both;will-change:translate}
 body.intro.wait #r-track::after,body.intro.wait #r-head,body.intro.wait #hist li button{animation-play-state:paused}
 body.intro #hist li button{animation:in-pop .4s calc(.3s + var(--d,0)*1.15s) cubic-bezier(.3,1.4,.5,1) both}
@@ -107,3 +107,12 @@ body.has-hist #tools{bottom:calc(100% + 110px)} /* the year line starts 110 px a
 
 /* thousands of slices fading at once froze the tree for a second or two after a tap, so they dim straight away */
 #fan .w0,#fan text,#fan .stem{transition:none}
+
+/* speed: dotted connector lines were nearly the whole cost of redrawing the tree (thousands of dashes on every frame).
+   A solid hairline at a third of the strength reads the same from afar and costs almost nothing */
+#fan .stem{stroke-dasharray:none;stroke-linecap:butt;stroke-opacity:.34}
+/* dimming by fill and line strength instead of whole-element opacity, which costs far more to draw across thousands of slices */
+#fan.picked .w0.off{opacity:1;fill-opacity:.28;stroke-opacity:.28}
+#fan .stem.off{opacity:1;stroke-opacity:.06}
+#fan .w0.later{opacity:1!important;fill-opacity:.08!important;stroke-opacity:.08!important}
+#fan .stem.later{opacity:1!important;stroke-opacity:.03!important}

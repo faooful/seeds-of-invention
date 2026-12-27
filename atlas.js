@@ -9,9 +9,9 @@ const xs=Object.values(WHEN).map(w=>X(w.year)).sort((a,b)=>a-b);
 let at=1,playing=0,flash=0,track,head,chart,tiles=[],cut=0,svgNow=null;
 const say=y=>y<0?`${(-y).toLocaleString("en")}<small>BCE</small>`:String(y);
 // the tiles of the tree in year order, so moving the ruler only touches the ones that change
-const gather=()=>{const svg=document.getElementById("fan");svgNow=svg;tiles=svg?[...svg.querySelectorAll(".w0[data-id]")].map(w=>({w,t:w.nextElementSibling,x:X((WHEN[w.dataset.id]||{}).year??0)})).sort((a,b)=>a.x-b.x):[];cut=tiles.length;apply()};
+const gather=()=>{const svg=document.getElementById("fan");svgNow=svg;tiles=svg?[...svg.querySelectorAll(".w0[data-id]")].map(w=>({w,x:X((WHEN[w.dataset.id]||{}).year??0)})).sort((a,b)=>a.x-b.x):[];cut=tiles.length;apply()};
 const apply=()=>{let n=0;if(at>=1)n=tiles.length;else{let lo=0,hi=tiles.length;while(lo<hi){const m=lo+hi>>1;tiles[m].x<=at?lo=m+1:hi=m}n=lo}
- for(let i=Math.min(n,cut);i<Math.max(n,cut);i++){const off=i>=n;tiles[i].w.classList.toggle("later",off);tiles[i].t?.classList.toggle("later",off)}cut=n};
+ for(let i=Math.min(n,cut);i<Math.max(n,cut);i++){const off=i>=n;const w=tiles[i].w,t=w.nextElementSibling;w.classList.toggle("later",off);if(t&&t.tagName==="text")t.classList.toggle("later",off)}cut=n};
 // the landmark names over the far view follow the ruler too
 const yearOf=Object.fromEntries(Object.values(WHEN).map(w=>[w.name,w.year]));let namesSeen=null;
 const names=()=>{const g=document.getElementById("names");if(!g)return;if(g!==namesSeen){namesSeen=g;new MutationObserver(names).observe(g,{childList:true})}
