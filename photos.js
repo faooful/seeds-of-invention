@@ -118060,6 +118060,3009 @@ window.PHOTOS={
 "file": "citationx.webp"
 }
 ],
+"aw609": [
+{
+"w": 960,
+"h": 659,
+"caption": "An AW609 at the Dubai Airshow.",
+"date": "2021",
+"author": "Mztourist",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:AW609_at_Dubai_Airshow_2021.jpg",
+"file": "aw609.webp"
+}
+],
+"br103": [
+{
+"w": 960,
+"h": 618,
+"caption": "Class 103 locomotives in Bremen.",
+"date": "1984",
+"author": "Fotograf: Benedikt Dohmen (user Benedictus), Archiv-Nr. 60/12",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Drei_Elektrolokomotiven_der_Baureihe_103_im_Bahnhof_Bremen-Hemelingen.jpg",
+"file": "br103.webp"
+}
+],
+"class37": [
+{
+"w": 960,
+"h": 625,
+"caption": "A Class 37 at Eastleigh, England.",
+"date": "1995",
+"author": "Murgatroyd49",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:37891_British_Rail_class_37_diesel_loco.jpg",
+"file": "class37.webp"
+}
+],
+"dash8ge": [
+{
+"w": 960,
+"h": 721,
+"caption": "A GE Dash 8 leading Amtrak's Sunset Limited through Louisiana.",
+"date": "2010",
+"author": "Leo W. Persick Jr.",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:GE_Dash_8-32BWH.jpg",
+"file": "dash8ge.webp"
+}
+],
+"desiro": [
+{
+"w": 960,
+"h": 640,
+"caption": "An Austrian Desiro at Graz.",
+"date": "2007",
+"author": "Herbert Ortner , Vienna, Austria",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:5022007_graz.jpg",
+"file": "desiro.webp"
+}
+],
+"duchess": [
+{
+"w": 960,
+"h": 656,
+"caption": "Duchess of Hamilton at the National Railway Museum in York.",
+"date": "2009",
+"author": "cooldudeandy01",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:6229_Duchess_of_Hamilton_at_the_National_Railway_Museum.jpg",
+"file": "duchess.webp"
+}
+],
+"emde": [
+{
+"w": 960,
+"h": 429,
+"caption": "An EMD E5 kept in a railway museum in Illinois.",
+"date": "2004",
+"author": "The original uploader was Slambo at English Wikipedia .",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:EMD_E5_at_IRM.jpg",
+"file": "emde.webp"
+}
+],
+"emdgp7": [
+{
+"w": 960,
+"h": 644,
+"caption": "EMD GP7 locomotives.",
+"date": "1967",
+"author": "Marty Bernard from U.S.A.",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:ATSF_2673_with_Train_26%2C_the_Pecos_Valley_Streamliner_headed_by_one_of_two_boiler_equipped_Geeps_departing_from_Roswell%2C_NM_station_on_March_22%2C_1967_%2830834360374%29.jpg",
+"file": "emdgp7.webp"
+}
+],
+"extra300": [
+{
+"w": 960,
+"h": 640,
+"caption": "An Extra EA-300L in flight.",
+"date": "2007",
+"author": "Ausextra at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:EA-300L_%28VH-TWA%29_operated_by_Attitude_Aerobatics%2C_Perth%2C_Western_Australia.jpg",
+"file": "extra300.webp"
+}
+],
+"gegenesis": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Genesis locomotive pulling Amtrak's Capitol Limited.",
+"date": "2016",
+"author": "Mark Levisay from Ruckersville, VA, USA",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Amtrak_Capitol_Limited_Point_of_Rocks_MD_2016-01-03_%28cropped%29.jpg",
+"file": "gegenesis.webp"
+}
+],
+"glacierexp": [
+{
+"w": 960,
+"h": 638,
+"caption": "The Glacier Express on the Landwasser Viaduct.",
+"date": "2006",
+"author": "Champer",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:GlacierLandwasser.jpg",
+"file": "glacierexp.webp"
+}
+],
+"icona5": [
+{
+"w": 960,
+"h": 482,
+"caption": "An Icon A5 on the water at an air show in the United States.",
+"date": "2010",
+"author": "H. Michael Miley",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Icon_A5_in_the_water.jpg",
+"file": "icona5.webp"
+}
+],
+"indianpac": [
+{
+"w": 960,
+"h": 626,
+"caption": "The Indian Pacific leaving Perth.",
+"date": "2005",
+"author": "Nachoman-au",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Indian_Pacific_Perth%2C_Western_Australia.jpg",
+"file": "indianpac.webp"
+}
+],
+"kmax": [
+{
+"w": 960,
+"h": 607,
+"caption": "A K-MAX of the United States Marine Corps, with its two crossing rotors.",
+"date": "2016",
+"author": "George Melendez",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Kaman_K-MAX_-_Marine_Corps_Air_Station_Yuma_%28cropped%29.jpg",
+"file": "kmax.webp"
+}
+],
+"mi26": [
+{
+"w": 960,
+"h": 631,
+"caption": "An Mi-26 at an air show near Moscow.",
+"date": "2013",
+"author": "Vitaly V. Kuzmin",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:MAKS_Airshow_2013_%28Ramenskoye_Airport%2C_Russia%29_%28cropped%29%29.jpg",
+"file": "mi26.webp"
+}
+],
+"nilgiri": [
+{
+"w": 960,
+"h": 616,
+"caption": "A steam locomotive of the Nilgiri Mountain Railway.",
+"date": "2012",
+"author": "Santoshvatrapu",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Nilgiri_Steam_Engine.jpg",
+"file": "nilgiri.webp"
+}
+],
+"panamarail": [
+{
+"w": 960,
+"h": 525,
+"caption": "The summit station of the Panama Railroad, drawn in 1854.",
+"date": "1854",
+"author": "Fessendon Nott Otis, Colored lithograph by Charles Parsons",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:CulebraSummit.jpg",
+"file": "panamarail.webp"
+}
+],
+"powerchute": [
+{
+"w": 960,
+"h": 720,
+"caption": "A powered parachute in flight.",
+"date": "2005",
+"author": "Tysto",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Powered-parachute-flying.jpg",
+"file": "powerchute.webp"
+}
+],
+"sd40": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Santa Fe SD40-type locomotive in Chicago.",
+"date": "1990",
+"author": "Gary Todd from Xinzheng, China",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Santa_Fe_ATSF_5179_%28SD40-2%29_%2810582612795%29.jpg",
+"file": "sd40.webp"
+}
+],
+"taurus": [
+{
+"w": 960,
+"h": 546,
+"caption": "An Austrian Taurus locomotive.",
+"date": "2011",
+"author": "Murdockcrc",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:OEBB_1016_LCD.jpg",
+"file": "taurus.webp"
+}
+],
+"ugandarail": [
+{
+"w": 673,
+"h": 1000,
+"caption": "A poster for the Uganda Railway.",
+"date": "",
+"author": "Rod Waddington from Kergunyah, Australia",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Uganda_Railway_Poster_%2815069546274%29.jpg",
+"file": "ugandarail.webp"
+}
+],
+"v200": [
+{
+"w": 960,
+"h": 640,
+"caption": "A V 200 in the German Museum of Technology, Berlin.",
+"date": "2008",
+"author": "Matthew Black",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:V_200_Technikmuseum_Berlin.jpg",
+"file": "v200.webp"
+}
+],
+"velaro": [
+{
+"w": 960,
+"h": 695,
+"caption": "A Velaro at a railway fair in Berlin.",
+"date": "2010",
+"author": "Spookster67",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:SiemensVelaroD-InnoTrans2010.jpg",
+"file": "velaro.webp"
+}
+],
+"x2000": [
+{
+"w": 960,
+"h": 679,
+"caption": "An X 2000 train in the snow at Jonsered, Sweden.",
+"date": "2007",
+"author": "Stefan Nilsson/SJ",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:SJ_X2_in_snow_Jonsered_2007-01.jpg",
+"file": "x2000.webp"
+}
+],
+"blitzenbenz": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Blitzen Benz from 1909 at a show in Paris.",
+"date": "2013",
+"author": "Thesupermat",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Paris_-_Retromobile_2013_-_Blitzen_Benz_-_1909_-_006.jpg",
+"file": "blitzenbenz.webp"
+}
+],
+"bluebird1": [
+{
+"w": 960,
+"h": 720,
+"caption": "A copy of the Campbell-Railton Blue Bird at Lakeland Motor Museum.",
+"date": "2008",
+"author": "Nimbus227",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Campbell_Railton_Blue_Bird_Replica.JPG",
+"file": "bluebird1.webp"
+}
+],
+"bostonsub": [
+{
+"w": 960,
+"h": 540,
+"caption": "Tracks of the Tremont Street Subway at Boylston station.",
+"date": "2026",
+"author": "Fluffy89502",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tremont_Street_Subway_in_2026.jpg",
+"file": "bostonsub.webp"
+}
+],
+"class08": [
+{
+"w": 960,
+"h": 689,
+"caption": "A Class 08 at the North Tyneside Steam Railway.",
+"date": "2016",
+"author": "Paulrowland2007 at English Wikipedia",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:08915_North_Tyneside_Steam_Railway.jpg",
+"file": "class08.webp"
+}
+],
+"croissant2": [
+{
+"w": 960,
+"h": 769,
+"caption": "A Danish pastry with custard in the middle.",
+"date": "2008",
+"author": "Nillerdk",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Spandauer_med_creme.JPG",
+"file": "croissant2.webp"
+}
+],
+"encyclopedie": [
+{
+"w": 612,
+"h": 1000,
+"caption": "The title page of the first volume.",
+"date": "1751",
+"author": "Long List of Contributors to the Encyclopédie",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Encyclopedie_de_D%27Alembert_et_Diderot_-_Premiere_Page_-_ENC_1-NA5.jpg",
+"file": "encyclopedie.webp"
+}
+],
+"goldenarrow": [
+{
+"w": 960,
+"h": 720,
+"caption": "The Golden Arrow at the National Motor Museum, Beaulieu.",
+"date": "2008",
+"author": "This photo was taken by Przemysław Jahr Autorem zdjęcia jest Przemysław Jahr Wykorzystując zdjęcie proszę podać jako autora: Przemysław Jahr / Wikimedia Commons",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:1929_Golden_Arrow.JPG",
+"file": "goldenarrow.webp"
+}
+],
+"goldenbird": [
+{
+"w": 960,
+"h": 447,
+"caption": "The Railton Mobil Special at the Thinktank museum in Birmingham.",
+"date": "2015",
+"author": "Geni",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Railton_Special_with_the_shell_lifted_march_2015.JPG",
+"file": "goldenbird.webp"
+}
+],
+"horlicks": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A mug of Horlicks.",
+"date": "2006",
+"author": "Duncan Verrall from Innerleithen, United Kingdom",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mug_of_Horlicks.jpg",
+"file": "horlicks.webp"
+}
+],
+"kariba": [
+{
+"w": 960,
+"h": 552,
+"caption": "The Kariba Dam on the Zambezi.",
+"date": "2005",
+"author": "Benbbb (Ben Bird)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Kariba_dam.jpg",
+"file": "kariba.webp"
+}
+],
+"ladaniva": [
+{
+"w": 960,
+"h": 534,
+"caption": "A Lada Niva.",
+"date": "2015",
+"author": "TTTNIS",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:1987_Lada_Niva_1600.jpg",
+"file": "ladaniva.webp"
+}
+],
+"lambda": [
+{
+"w": 960,
+"h": 735,
+"caption": "A Lancia Lambda from 1923 in a museum.",
+"date": "2007",
+"author": "MartinHansV",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:MHV_Lancia_Lambda_1923_01.jpg",
+"file": "lambda.webp"
+}
+],
+"montblanc": [
+{
+"w": 960,
+"h": 718,
+"caption": "The Italian end of the Mont Blanc Tunnel.",
+"date": "2004",
+"author": "Photo prise par François Trazzi",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tunnel_du_mont-blanc_cot%C3%A9_italien.jpg",
+"file": "montblanc.webp"
+}
+],
+"norge": [
+{
+"w": 960,
+"h": 643,
+"caption": "The airship Norge in flight.",
+"date": "1926",
+"author": "Bain News Service",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Norge_airship_in_flight_1926.jpg",
+"file": "norge.webp"
+}
+],
+"pccstreetcar": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Toronto PCC streetcar beside one from The Hague.",
+"date": "2018",
+"author": "Educator Intel",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Toronto_PCC_streetcar_4602_and_Haagsche_Tramweg-Maatschappij_%28HTM%29_1329_at_the_National_Capital_Trolley_Museum..jpg",
+"file": "pccstreetcar.webp"
+}
+],
+"quebecbridge": [
+{
+"w": 960,
+"h": 600,
+"caption": "The Quebec Bridge over the icy Saint Lawrence.",
+"date": "2026",
+"author": "Quintin Soloviev",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pont_de_Qu%C3%A9bec_2026.jpg",
+"file": "quebecbridge.webp"
+}
+],
+"rivian": [
+{
+"w": 960,
+"h": 607,
+"caption": "A Rivian R1T in Pittsburgh.",
+"date": "2022",
+"author": "Cutlass",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2022_Rivian_R1T_in_Launch_Green%2C_rear_left%2C_05-20-2022.jpg",
+"file": "rivian.webp"
+}
+],
+"seattlemono": [
+{
+"w": 960,
+"h": 685,
+"caption": "A Seattle monorail train.",
+"date": "2008",
+"author": "Klaus with K",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Seattle_monorail01_2008-02-25.jpg",
+"file": "seattlemono.webp"
+}
+],
+"sihwa": [
+{
+"w": 960,
+"h": 720,
+"caption": "The Sihwa Lake Tidal Power Station from its viewing tower.",
+"date": "2025",
+"author": "Kimhs5400",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sihwatidal.jpg",
+"file": "sihwa.webp"
+}
+],
+"macscience": [
+{
+"w": 960,
+"h": 720,
+"caption": "A turbine hall of the Snowy Mountains Scheme.",
+"date": "",
+"author": "Ear1grey at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Snowy_hydro_murray_1_machine_hall_floor.jpg",
+"file": "macscience.webp"
+}
+],
+"sydneymono": [
+{
+"w": 960,
+"h": 632,
+"caption": "The Sydney Monorail crossing Darling Harbour.",
+"date": "1990",
+"author": "Tony 1212",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Darling_Harbour_monorail_1990.jpg",
+"file": "sydneymono.webp"
+}
+],
+"thamesbarrier": [
+{
+"w": 960,
+"h": 720,
+"caption": "The Thames Barrier.",
+"date": "2004",
+"author": "Andy Roberts from East London, England",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Thames_Barrier_03.jpg",
+"file": "thamesbarrier.webp"
+}
+],
+"general": [
+{
+"w": 960,
+"h": 640,
+"caption": "The General at the Southern Museum in Kennesaw, Georgia.",
+"date": "2012",
+"author": "Gary Todd from Xinzheng, China",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:The_General%2C_Western_%26_Atlantic_RR_Locomotive_Stolen_in_Andrews_Raid%2C_1862.jpg",
+"file": "general.webp"
+}
+],
+"bonneville": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Triumph Bonneville T120 from 1962 in a German museum.",
+"date": "2006",
+"author": "Joachim Köhler",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:ZweiRadMuseumNSU_Triumph_Bonneville.JPG",
+"file": "bonneville.webp"
+}
+],
+"bagger": [
+{
+"w": 960,
+"h": 642,
+"caption": "A bucket-wheel excavator at the Welzow-Süd mine in Germany.",
+"date": "2010",
+"author": "Stefan Fussan",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Schaufelradbagger_bei_Gut_Geisendorf_0001.jpg",
+"file": "bagger.webp"
+}
+],
+"berlinradiotower": [
+{
+"w": 442,
+"h": 1000,
+"caption": "The Berlin TV Tower seen from the Neptune Fountain.",
+"date": "2015",
+"author": "Christian Wolf ( www.c-w-design.de )",
+"licence": "CC BY-SA 3.0 de",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+"page": "https://commons.wikimedia.org/wiki/File:Berliner_Fernsehturm%2C_Sicht_vom_Neptunbrunnen_-_Berlin_Mitte.jpg",
+"file": "berlinradiotower.webp"
+}
+],
+"sappertontunnel": [
+{
+"w": 960,
+"h": 720,
+"caption": "Inside the Standedge canal tunnel.",
+"date": "2015",
+"author": "G-13114",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Inside_Standedge_canal_tunnel_%281%29.JPG",
+"file": "sappertontunnel.webp"
+}
+],
+"chicagopizza": [
+{
+"w": 960,
+"h": 720,
+"caption": "A deep-dish pizza from Lou Malnati's in Chicago.",
+"date": "2013",
+"author": "Mad Mod Smith",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Chicago-style-pizza-03.jpg",
+"file": "chicagopizza.webp"
+}
+],
+"hydrofoilb": [
+{
+"w": 960,
+"h": 621,
+"caption": "The Jetfoil Cacilhas in Hong Kong harbour.",
+"date": "2013",
+"author": "Daniel Case",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:TurboJet_hydrofoil_Cacilhas_in_Hong_Kong_harbor.jpg",
+"file": "hydrofoilb.webp"
+}
+],
+"gornergrat": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Gornergrat Railway train.",
+"date": "",
+"author": "trams aux fils.",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Trains_du_Gornergrat_4.jpg",
+"file": "gornergrat.webp"
+}
+],
+"beneshnot": [
+{
+"w": 960,
+"h": 285,
+"caption": "A few steps written in Benesh notation.",
+"date": "1975",
+"author": "JulietteKando",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Benesh.jpg",
+"file": "beneshnot.webp"
+}
+],
+"jellyshoe": [
+{
+"w": 960,
+"h": 643,
+"caption": "Blue plastic beach sandals in the Museum Rotterdam.",
+"date": "1988",
+"author": "Museum Rotterdam",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Blauwe_plastic_strandsandaaltjes_met_witte_gespsluiting_en_vlechtwerk_op_de_neus%2C_objectnr_68085-1-2.JPG",
+"file": "jellyshoe.webp"
+}
+],
+"abalone": [
+{
+"w": 960,
+"h": 720,
+"caption": "A game of Abalone.",
+"date": "2004",
+"author": "Stefan Kühn",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Abalone_Boardgame.jpg",
+"file": "abalone.webp"
+}
+],
+"airbnb": [
+{
+"w": 960,
+"h": 353,
+"caption": "A building in San Francisco with the company's offices.",
+"date": "2016",
+"author": "Dllu",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:888_Brannan%2C_San_Francisco%2C_2016.jpg",
+"file": "airbnb.webp"
+}
+],
+"yamahar1": [
+{
+"w": 960,
+"h": 643,
+"caption": "A YZF-R1 from 1998 in Yamaha's own museum.",
+"date": "2011",
+"author": "Rainmaker47",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1998_Yamaha_YZF-R1_in_the_Yamaha_Communication_Plaza.JPG",
+"file": "yamahar1.webp"
+}
+],
+"ibc": [
+{
+"w": 960,
+"h": 720,
+"caption": "Caged bulk containers stacked in Bulacan, the Philippines.",
+"date": "2019",
+"author": "Judgefloro",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:8205Plastic_containers_03.jpg",
+"file": "ibc.webp"
+}
+],
+"cortensteel": [
+{
+"w": 750,
+"h": 1000,
+"caption": "Broadcasting Tower in Leeds, covered in weathering steel.",
+"date": "2009",
+"author": "Mtaylor848",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Broadcasting_Tower_002.jpg",
+"file": "cortensteel.webp"
+}
+],
+"flyingflea": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Flying Flea at MOTAT in Auckland, New Zealand.",
+"date": "2012",
+"author": "Nick-D",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Flying_Flea_at_MOTAT.JPG",
+"file": "flyingflea.webp"
+}
+],
+"tokyoginza": [
+{
+"w": 960,
+"h": 641,
+"caption": "A Ginza Line train between Shibuya and Omotesando.",
+"date": "2017",
+"author": "MaedaAkihiko",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ginza-Line-Series1031.jpg",
+"file": "tokyoginza.webp"
+}
+],
+"curitiba": [
+{
+"w": 960,
+"h": 381,
+"caption": "Tube-shaped bus stations on Curitiba's Green Line.",
+"date": "2013",
+"author": "Mariordo (Mario Roberto Duran Ortiz)",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Linha_Verde_Curitiba_BRT_02_2013_Est_Marechal_Floriano_5970.JPG",
+"file": "curitiba.webp"
+}
+],
+"transmilenio": [
+{
+"w": 960,
+"h": 720,
+"caption": "A long TransMilenio bus in Bogotá.",
+"date": "2012",
+"author": "Felipe Restrepo Acosta",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Articulado_de_Transmilenio_en_el_Eje_Ambiental.JPG",
+"file": "transmilenio.webp"
+}
+],
+"angelsflight": [
+{
+"w": 960,
+"h": 682,
+"caption": "Angels Flight at Third and Hill Streets.",
+"date": "1960",
+"author": "Jack Boucher",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:AngelsFlight.jpg",
+"file": "angelsflight.webp"
+}
+],
+"lisbonbica": [
+{
+"w": 960,
+"h": 720,
+"caption": "The lower station of the Bica Funicular.",
+"date": "2013",
+"author": "BKP",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ascensor_da_Bica_01.JPG",
+"file": "lisbonbica.webp"
+}
+],
+"jeepneyx": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Philippine jeepney.",
+"date": "2007",
+"author": "Bukang-liwayway",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Philippine_jeepney.jpg",
+"file": "jeepneyx.webp"
+}
+],
+"checkercab": [
+{
+"w": 960,
+"h": 581,
+"caption": "A Checker Marathon in Maryland.",
+"date": "2007",
+"author": "IFCAR",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Checker-Marathon-2.jpg",
+"file": "checkercab.webp"
+}
+],
+"fx4": [
+{
+"w": 960,
+"h": 674,
+"caption": "An early Austin FX4.",
+"date": "2009",
+"author": "MunBill",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1962_Austin_FX4_London_taxi.jpg",
+"file": "fx4.webp"
+}
+],
+"sorryg": [
+{
+"w": 960,
+"h": 786,
+"caption": "An older Sorry! board.",
+"date": "2006",
+"author": "myguitarzz on Flickr",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sorry_diamond_edit.jpg",
+"file": "sorryg.webp"
+}
+],
+"kenken": [
+{
+"w": 960,
+"h": 960,
+"caption": "A small puzzle of this kind, solved.",
+"date": "2009",
+"author": "Sunny.arky",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Kendoku_ans.jpg",
+"file": "kenken.webp"
+}
+],
+"newlook": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Toronto New Look bus built in 1981.",
+"date": "2008",
+"author": "GTD Aquitaine",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:TTC_T6H_5307N_Bus_2284.jpg",
+"file": "newlook.webp"
+}
+],
+"milkfloat": [
+{
+"w": 960,
+"h": 568,
+"caption": "A Dairy Crest milk float.",
+"date": "2007",
+"author": "Brian Snelson (Changes made by Ubcule )",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Dairy_Crest_milk_float_%28modified%29.jpg",
+"file": "milkfloat.webp"
+}
+],
+"onewheel": [
+{
+"w": 960,
+"h": 960,
+"caption": "Riding a Onewheel across sand.",
+"date": "2023",
+"author": "Maxey",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Onewheel.jpg",
+"file": "onewheel.webp"
+}
+],
+"moleskin": [
+{
+"w": 960,
+"h": 640,
+"caption": "A red Moleskine notebook with its elastic band.",
+"date": "2009",
+"author": "Zedlik",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Moleskine_-_01.jpg",
+"file": "moleskin.webp"
+}
+],
+"baginbox": [
+{
+"w": 960,
+"h": 719,
+"caption": "An Australian wine cask with its tap at the bottom.",
+"date": "2008",
+"author": "MichaelGG at English Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:A_4_Litre_Cask_of_Australian_White_Wine.jpg",
+"file": "baginbox.webp"
+}
+],
+"betacloth": [
+{
+"w": 960,
+"h": 721,
+"caption": "A scrap of beta cloth from Apollo 16, with Moon dust still on it.",
+"date": "2020",
+"author": "Meteoriten-Deutschlands",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:03_Apollo_16_lunar_surface_flown_strap_-_lunar_dust_coated.jpg",
+"file": "betacloth.webp"
+}
+],
+"hourmeter": [
+{
+"w": 960,
+"h": 970,
+"caption": "A Hobbs hour meter made by General Electric, about 1970.",
+"date": "2010",
+"author": "Phrontis",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:BetriebsstundenzaehlerGE_mod03_res.jpg",
+"file": "hourmeter.webp"
+}
+],
+"lemmings": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A statue of the lemmings in Dundee, where the game was made.",
+"date": "2019",
+"author": "Graham Hogg",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:%27Lemmings%27_%28geograph_6299611%29.jpg",
+"file": "lemmings.webp"
+}
+],
+"swingride": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Chair-O-Planes ride in full swing.",
+"date": "2007",
+"author": "Wilfried Wittkowsky",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Kettenkarussel.jpg",
+"file": "swingride.webp"
+}
+],
+"panavisionx": [
+{
+"w": 960,
+"h": 840,
+"caption": "A Panavision film camera.",
+"date": "2015",
+"author": "Bubba73 (Jud McCranie)",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Panavision_movie_camera.JPG",
+"file": "panavisionx.webp"
+}
+],
+"preussen": [
+{
+"w": 960,
+"h": 565,
+"caption": "The Preussen under full sail, on an old postcard.",
+"date": "",
+"author": "Allan C. Green 1878 - 1954",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Preussen_-_StateLibQld_70_73320.jpg",
+"file": "preussen.webp"
+}
+],
+"earthsim": [
+{
+"w": 960,
+"h": 631,
+"caption": "Rows of cabinets of the Earth Simulator in Japan.",
+"date": "2007",
+"author": "Manatee_tw",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:EarthSimulator.jpg",
+"file": "earthsim.webp"
+}
+],
+"cablemodem": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A modern cable modem.",
+"date": "2024",
+"author": "Kuohuanhuan",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:CBN_CG3368_cable_modem.jpg",
+"file": "cablemodem.webp"
+}
+],
+"speedgraphic": [
+{
+"w": 960,
+"h": 921,
+"caption": "A Speed Graphic press camera from about 1939 to 1946.",
+"date": "2009",
+"author": "David",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Graflex_speedgraphic_medium_format%2C_1.jpg",
+"file": "speedgraphic.webp"
+}
+],
+"vgaconn": [
+{
+"w": 960,
+"h": 688,
+"caption": "The blue plug of a VGA cable.",
+"date": "2010",
+"author": "Evan-Amos",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Vga-cable.jpg",
+"file": "vgaconn.webp"
+}
+],
+"santamaria": [
+{
+"w": 960,
+"h": 780,
+"caption": "A replica of the Santa María, photographed about 1904.",
+"date": "1904",
+"author": "Possibly by Edward H. Hart.",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Kolumbus-Santa-Maria.jpg",
+"file": "santamaria.webp"
+}
+],
+"hornby": [
+{
+"w": 960,
+"h": 705,
+"caption": "A Hornby toy station and train set in a museum in Lancaster.",
+"date": "2014",
+"author": "Photograph by Clem Rutter, Rochester, Kent. ( www.clemrutter.net ).",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:JLL_Childhood_Collection-_Model_Trains-_station_2753c.JPG",
+"file": "hornby.webp"
+}
+],
+"eltx": [
+{
+"w": 960,
+"h": 540,
+"caption": "The Extremely Large Telescope being built in Chile.",
+"date": "2026",
+"author": "ESO/G. Vecchia",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Drone_image_of_the_partially_open_ELT%E2%80%99s_dome_%28DJI_0733%29.jpg",
+"file": "eltx.webp"
+}
+],
+"snowcat": [
+{
+"w": 960,
+"h": 535,
+"caption": "A Ford Model AA with a tipping body, 1929.",
+"date": "1929",
+"author": "Ford",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ford_Model_AA_Dump_Truck.jpg",
+"file": "snowcat.webp"
+}
+],
+"cityofparis": [
+{
+"w": 960,
+"h": 699,
+"caption": "The steamship City of New York in a painting from the late 1800s.",
+"date": "",
+"author": "H McKlown",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:The_steamship_City_of_New_York_RMG_BHC3261.jpg",
+"file": "cityofparis.webp"
+}
+],
+"kdka": [
+{
+"w": 960,
+"h": 509,
+"caption": "Operators in an early KDKA transmitting room, about 1921.",
+"date": "1921",
+"author": "Austin C. Lescarboura",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:KDKA_-_Early_studio_-_circa_1921.jpg",
+"file": "kdka.webp"
+}
+],
+"yak40": [
+{
+"w": 960,
+"h": 621,
+"caption": "The built-in stairs at the tail of a Yak-40.",
+"date": "2014",
+"author": "Aleksandr Markin",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Airstairs_on_Yak-40_RA-87500.jpg",
+"file": "yak40.webp"
+}
+],
+"pc12": [
+{
+"w": 960,
+"h": 641,
+"caption": "A Pilatus PC-12 landing on a dirt strip.",
+"date": "",
+"author": "Air Force Special Operations Command",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:PC-12_take_off.jpg",
+"file": "pc12.webp"
+}
+],
+"korfball": [
+{
+"w": 960,
+"h": 732,
+"caption": "A korfball match at the 1928 Olympic Games in Amsterdam.",
+"date": "1928",
+"author": "the Netherlands Olympic Committee",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Korfbal_1928_actie.jpg",
+"file": "korfball.webp"
+}
+],
+"futsal": [
+{
+"w": 960,
+"h": 640,
+"caption": "A futsal match in an indoor arena in Guatemala City.",
+"date": "2011",
+"author": "CDAG",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Futsal_at_Domo_Polideportivo%2C_Guatemala_City.jpg",
+"file": "futsal.webp"
+}
+],
+"detroitpm": [
+{
+"w": 960,
+"h": 614,
+"caption": "A Detroit People Mover train crossing Jefferson Avenue.",
+"date": "2003",
+"author": "Hikki Nagasaki",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Detroit_People_Mover_crossing_Jefferson_Avenue%2C_July_2003.jpg",
+"file": "detroitpm.webp"
+}
+],
+"sandiapeak": [
+{
+"w": 960,
+"h": 897,
+"caption": "A car of the Sandia Peak Tramway above the mountainside.",
+"date": "2020",
+"author": "AnnaCummingsPhotography",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sandia_Peak_Tramway_Car_by_Anna_Cummings_Photography_cropped.jpg",
+"file": "sandiapeak.webp"
+}
+],
+"bell222": [
+{
+"w": 960,
+"h": 614,
+"caption": "A Bell 222 helicopter.",
+"date": "2008",
+"author": "Pete Markham",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bell_222_Lifelink.jpg",
+"file": "bell222.webp"
+}
+],
+"f7": [
+{
+"w": 960,
+"h": 650,
+"caption": "A Santa Fe F7 locomotive with the Grand Canyon train in New Mexico.",
+"date": "1967",
+"author": "Roger Puta",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:ATSF_309_%28Flickr_22322834666%29.jpg",
+"file": "f7.webp"
+}
+],
+"flirt": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Stadler FLIRT train in the Netherlands.",
+"date": "2017",
+"author": "Roel Hemkes from Amersfoort, Netherlands",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Keolis_FLIRT_7407_te_Amersfoort_%2838748360521%29.jpg",
+"file": "flirt.webp"
+}
+],
+"citaro": [
+{
+"w": 960,
+"h": 685,
+"caption": "A Mercedes-Benz Citaro bus.",
+"date": "2018",
+"author": "Antonio Vera",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1039_Nobina_-_Flickr_-_antoniovera1.jpg",
+"file": "citaro.webp"
+}
+],
+"amsterdamtram": [
+{
+"w": 960,
+"h": 591,
+"caption": "Combino trams on line 1 in Amsterdam.",
+"date": "2009",
+"author": "Mauritsvink",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Combino_lijn_1_Spui_Amsterdam.jpg",
+"file": "amsterdamtram.webp"
+}
+],
+"br52": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Class 52 locomotive in steam at Darmstadt-Kranichstein.",
+"date": "2005",
+"author": "Hans-Peter Scholz Ulenspiegel",
+"licence": "CC BY-SA 2.0 de",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/de/",
+"page": "https://commons.wikimedia.org/wiki/File:Steam_locomotive_RN_52_4867.JPG",
+"file": "br52.webp"
+}
+],
+"sodaacid": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A soda-acid extinguisher for use in buildings.",
+"date": "2009",
+"author": "Firetech117",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Childs_soda-acid.JPG",
+"file": "sodaacid.webp"
+}
+],
+"foamext": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A chemical foam extinguisher with its inner tube and powders.",
+"date": "2009",
+"author": "Firetech117",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Foam_extinguisher.jpg",
+"file": "foamext.webp"
+}
+],
+"electriceraser": [
+{
+"w": 960,
+"h": 720,
+"caption": "An electric eraser with spare tips.",
+"date": "2010",
+"author": "Weiq",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Electric_eraser.jpg",
+"file": "electriceraser.webp"
+}
+],
+"tbarlift": [
+{
+"w": 960,
+"h": 640,
+"caption": "Skiers riding a T-bar lift.",
+"date": "2007",
+"author": "Jag, cropped by Ludmiła Pilecka",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:T-bar_lift.JPG",
+"file": "tbarlift.webp"
+}
+],
+"glasspen": [
+{
+"w": 960,
+"h": 869,
+"caption": "Glass nibs and dip pens.",
+"date": "2011",
+"author": "Aganippe",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:GlassNibDipPens.jpg",
+"file": "glasspen.webp"
+}
+],
+"butanelighter": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A butane lighter taken apart.",
+"date": "2025",
+"author": "Suyash Dwivedi",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Disassembled_butane_lighter_%285%29.jpg",
+"file": "butanelighter.webp"
+}
+],
+"mckaystitch": [
+{
+"w": 960,
+"h": 618,
+"caption": "The room where soles were sewn on at a shoe factory in Lynn, Massachusetts, 1872.",
+"date": "1872",
+"author": "B. F. Spinney & Co (Life time: NA)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Bottoming_room.jpeg",
+"file": "mckaystitch.webp"
+}
+],
+"duplexrule": [
+{
+"w": 960,
+"h": 528,
+"caption": "The back of a Keuffel and Esser duplex slide rule.",
+"date": "2023",
+"author": "User:ArnoldReinhold",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Slide_rule_scales_back.jpg",
+"file": "duplexrule.webp"
+}
+],
+"mixertap": [
+{
+"w": 960,
+"h": 378,
+"caption": "A mixer tap cut open, with a whole one in the middle.",
+"date": "2018",
+"author": "ChristophRoser . Please credit \" Christoph Roser at AllAboutLean.com \".",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Undercut_Sand_Cast_Shower_Mixer_for_a_shower_or_bath_Tap.jpg",
+"file": "mixertap.webp"
+}
+],
+"helicalturb": [
+{
+"w": 523,
+"h": 1000,
+"caption": "A small wind turbine with twisted blades on Heligoland.",
+"date": "2012",
+"author": "Sozialutopist",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2012-08-12_Heligoland_Ausflug%2C_b_Unterland_039.JPG",
+"file": "helicalturb.webp"
+}
+],
+"pozidriv": [
+{
+"w": 960,
+"h": 641,
+"caption": "A Pozidriv screw and its screwdriver.",
+"date": "2015",
+"author": "This photo was taken by Arkadiusz Zarzecki Autorem zdjęcia jest Arkadiusz Zarzecki",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:POZIDRIV_screw_and_screwdriver.jpg",
+"file": "pozidriv.webp"
+}
+],
+"ultrasonicbrush": [
+{
+"w": 466,
+"h": 1000,
+"caption": "A Megasonex ultrasonic toothbrush.",
+"date": "2013",
+"author": "Caltechphd",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Megasonex.jpg",
+"file": "ultrasonicbrush.webp"
+}
+],
+"duplexesc": [
+{
+"w": 882,
+"h": 1000,
+"caption": "A drawing of the duplex escapement from 1873.",
+"date": "1873",
+"author": "Harry Leonard Nelthropp",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Duplex_Escapement.png",
+"file": "duplexesc.webp"
+}
+],
+"sauriamatch": [
+{
+"w": 960,
+"h": 625,
+"caption": "A tin box for Congreve matches, from 1832 or later.",
+"date": "",
+"author": "Anonymous",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Congreve_matchbox.jpg",
+"file": "sauriamatch.webp"
+}
+],
+"uhligconc": [
+{
+"w": 960,
+"h": 565,
+"caption": "A German concertina drawn in 1852.",
+"date": "1852",
+"author": "C. Coule",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:2rowearlygermanconcertina.png",
+"file": "uhligconc.webp"
+}
+],
+"girolle": [
+{
+"w": 960,
+"h": 960,
+"caption": "Shaving a Tête de Moine cheese with a girolle.",
+"date": "2006",
+"author": "Mike Lehmann, Mike Switzerland 09:38, 12 November 2006 (UTC)",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Girolle_7910.jpg",
+"file": "girolle.webp"
+}
+],
+"scaddive": [
+{
+"w": 751,
+"h": 1000,
+"caption": "A SCAD drop hanging from a crane.",
+"date": "2016",
+"author": "Scad Diver",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:SCADcloud7mb.jpg",
+"file": "scaddive.webp"
+}
+],
+"shutoffnozzle": [
+{
+"w": 750,
+"h": 1000,
+"caption": "Filling up with a self-stopping nozzle in Wisconsin.",
+"date": "2019",
+"author": "Henrywingra",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Fuel_dispenser_in_use.jpg",
+"file": "shutoffnozzle.webp"
+}
+],
+"corvair": [
+{
+"w": 960,
+"h": 650,
+"caption": "A 1964 Chevrolet Corvair Monza.",
+"date": "1964",
+"author": "Greg Gjerdingen from Willmar, USA",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Flickr_-_DVS1mn_-_64_Chevrolet_Corvair_Monza_%283%29_%28cropped%29.jpg",
+"file": "corvair.webp"
+}
+],
+"tucker": [
+{
+"w": 960,
+"h": 864,
+"caption": "Tucker 48 number 1019, one of only 51 built.",
+"date": "",
+"author": "Thomas",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tucker.jpg",
+"file": "tucker.webp"
+}
+],
+"duesenbergj": [
+{
+"w": 960,
+"h": 535,
+"caption": "A 1931 Duesenberg Model J with a body by Rollston.",
+"date": "1931",
+"author": "Mr.choppers",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1931_Duesenberg_Model_J_Convertible_Victoria_by_Rollston%2C_front_left_side.jpg",
+"file": "duesenbergj.webp"
+}
+],
+"stutzbearcat": [
+{
+"w": 960,
+"h": 678,
+"caption": "A 1914 Stutz Bearcat.",
+"date": "1914",
+"author": "Autoworldmobilia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Stutz_Bearcat.jpeg",
+"file": "stutzbearcat.webp"
+}
+],
+"fordf": [
+{
+"w": 960,
+"h": 496,
+"caption": "A 1949 Ford F-3 pickup.",
+"date": "1949",
+"author": "Vauxford",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1949_Ford_F-3_3.9_Front.jpg",
+"file": "fordf.webp"
+}
+],
+"lanciastratos": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Lancia Stratos HF at Goodwood in 2008.",
+"date": "",
+"author": "estoril",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Lancia_Stratos_HF_-_Goodwood_2008.jpg",
+"file": "lanciastratos.webp"
+}
+],
+"morrisminor": [
+{
+"w": 960,
+"h": 692,
+"caption": "A 1950 Morris Minor of the first type, with low headlamps.",
+"date": "1950",
+"author": "Charles01",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Morris_Minor_MM_%28low-lights%29_1950_moving.JPG",
+"file": "morrisminor.webp"
+}
+],
+"bondbug": [
+{
+"w": 960,
+"h": 576,
+"caption": "A Bond Bug of about 1970.",
+"date": "",
+"author": "Charles01",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bond_Bug_ca_1970.jpg",
+"file": "bondbug.webp"
+}
+],
+"amphicar": [
+{
+"w": 960,
+"h": 448,
+"caption": "A 1963 Amphicar on dry land.",
+"date": "1963",
+"author": "Lars-Göran Lindgren Sweden",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Amphicar_Cabriolet_1963.jpg",
+"file": "amphicar.webp"
+}
+],
+"simca1100": [
+{
+"w": 960,
+"h": 634,
+"caption": "A 1974 Simca 1100 LS.",
+"date": "1974",
+"author": "FaceMePLS from The Hague, The Netherlands",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Simca_1100_LS_%281974%29.jpg",
+"file": "simca1100.webp"
+}
+],
+"landcruiser": [
+{
+"w": 960,
+"h": 678,
+"caption": "A 1957 Toyota Land Cruiser, model FJ25L.",
+"date": "1957",
+"author": "Rikita",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Toyota_Landcruiser_model_FJ25L.jpg",
+"file": "landcruiser.webp"
+}
+],
+"mazdamx5": [
+{
+"w": 960,
+"h": 569,
+"caption": "A later Mazda MX-5, photographed in 2016.",
+"date": "2016",
+"author": "根川大橋 (Negawa Ohashi)",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Mazda_Roadster_%28MX-5%29_by_Negawa_Bridge_%28cropped%29.jpg",
+"file": "mazdamx5.webp"
+}
+],
+"rx7": [
+{
+"w": 960,
+"h": 533,
+"caption": "A 1983 Mazda RX-7.",
+"date": "1983",
+"author": "Mr.choppers",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1983_Mazda_RX-7_GSL%2C_front_left.jpg",
+"file": "rx7.webp"
+}
+],
+"subaru360": [
+{
+"w": 960,
+"h": 660,
+"caption": "A Subaru 360, model K111.",
+"date": "",
+"author": "Mytho88",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1958_Subaru_360_01.jpg",
+"file": "subaru360.webp"
+}
+],
+"suzukijimny": [
+{
+"w": 960,
+"h": 615,
+"caption": "A Suzuki Jimny LJ10 with an air-cooled 360 cc engine.",
+"date": "",
+"author": "Tennen-Gas",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Suzuki_Jimny_LJ10_001.JPG",
+"file": "suzukijimny.webp"
+}
+],
+"hondas500": [
+{
+"w": 960,
+"h": 480,
+"caption": "A Honda S500, model AS280.",
+"date": "",
+"author": "Mytho88",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1963_Honda_S500_01.jpg",
+"file": "hondas500.webp"
+}
+],
+"hondansx": [
+{
+"w": 960,
+"h": 576,
+"caption": "A Honda NSX of about 1993.",
+"date": "",
+"author": "Charles01",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Honda_NSX_1993_Castle_Hedingham_2008.JPG",
+"file": "hondansx.webp"
+}
+],
+"mitsubishiimiev": [
+{
+"w": 960,
+"h": 642,
+"caption": "A 2010 Mitsubishi i-MiEV.",
+"date": "2010",
+"author": "OSX",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:2010_Mitsubishi_i-MiEV_%28GA_MY10%29_hatchback_%282015-11-11%29_01.jpg",
+"file": "mitsubishiimiev.webp"
+}
+],
+"volkswagenxl1": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Volkswagen XL1 at the 2013 Frankfurt Motor Show.",
+"date": "2013",
+"author": "Thomas Wolf , www.foto-tw.de",
+"licence": "CC BY-SA 3.0 de",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+"page": "https://commons.wikimedia.org/wiki/File:Volkswagen_XL1.jpg",
+"file": "volkswagenxl1.webp"
+}
+],
+"jeepwagoneer": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Jeep Wagoneer, sold from 1963 to 1991.",
+"date": "",
+"author": "Sicnag",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1964_Jeep_Grand_Wagoneer_%2812670036305%29.jpg",
+"file": "jeepwagoneer.webp"
+}
+],
+"elcamino": [
+{
+"w": 960,
+"h": 768,
+"caption": "A 1959 Chevrolet El Camino in a company photograph.",
+"date": "1959",
+"author": "Chevrolet pre-1978",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:59_El_Camino.jpg",
+"file": "elcamino.webp"
+}
+],
+"suburban": [
+{
+"w": 960,
+"h": 641,
+"caption": "An early Chevrolet Suburban at a car show in 2014.",
+"date": "",
+"author": "Mustang Joe",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1936_Chevrolet_Suburban_%2815019443381%29.jpg",
+"file": "suburban.webp"
+}
+],
+"fordtransit": [
+{
+"w": 960,
+"h": 657,
+"caption": "A 1966 Ford Transit made into a camper.",
+"date": "1966",
+"author": "Vauxford",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1966_Ford_Transit_Camper_1.7_Front.jpg",
+"file": "fordtransit.webp"
+}
+],
+"porsche956": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Porsche 956 hung upside down at the Porsche Museum, to show how hard its shape pressed it to the road.",
+"date": "",
+"author": "Deane",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Porsche_956_at_the_Porsche_Museum_in_Stuttgart%2C_Germany.jpg",
+"file": "porsche956.webp"
+}
+],
+"audir18": [
+{
+"w": 960,
+"h": 638,
+"caption": "An Audi R18 at the 2012 Le Mans 24 Hours.",
+"date": "2012",
+"author": "David Merrett from Daventry, England",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Audi_R18_e-tron_quattro.jpg",
+"file": "audir18.webp"
+}
+],
+"lotus72": [
+{
+"w": 960,
+"h": 746,
+"caption": "A Lotus 72E raced by Ronnie Peterson.",
+"date": "",
+"author": "John Chapman ( Pyrope )",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Lotus_72_JPS.jpg",
+"file": "lotus72.webp"
+}
+],
+"tyrrellp34": [
+{
+"w": 960,
+"h": 524,
+"caption": "The six-wheeled Tyrrell P34 at Silverstone in 2008.",
+"date": "",
+"author": "Russell Whitworth",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tyrrell_P34_2008_Silverstone_Classic.jpg",
+"file": "tyrrellp34.webp"
+}
+],
+"williamsfw14": [
+{
+"w": 960,
+"h": 652,
+"caption": "A Williams FW14B on show in London in 2006.",
+"date": "",
+"author": "taken by Mikelo",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Williams_FW14B.jpg",
+"file": "williamsfw14.webp"
+}
+],
+"w196": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Mercedes-Benz W196 at the Indianapolis Motor Speedway museum.",
+"date": "",
+"author": "Doug4422",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:A_1954_Mercedes_W196_on_display_at_the_Indianapolis_Motor_Speedway_Hall_of_Fame_and_Museum.jpg",
+"file": "w196.webp"
+}
+],
+"goggomobil": [
+{
+"w": 960,
+"h": 845,
+"caption": "A Goggomobil 250 saloon.",
+"date": "",
+"author": "Pujanak",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Goggomobil_250_Limousine.jpg",
+"file": "goggomobil.webp"
+}
+],
+"flattop": [
+{
+"w": 960,
+"h": 879,
+"caption": "A bifocal lens with a flat-topped reading window.",
+"date": "2006",
+"author": "Photograph: Frank C. Müller , Baden-Baden",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bifokalbrille_%28fcm%29.jpg",
+"file": "flattop.webp"
+}
+],
+"walkdragline": [
+{
+"w": 960,
+"h": 720,
+"caption": "The walking gear of a dragline in Britain.",
+"date": "2008",
+"author": "BulldozerD11",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Dragline_Walking_Mechanism.JPG",
+"file": "walkdragline.webp"
+}
+],
+"diplock": [
+{
+"w": 960,
+"h": 653,
+"caption": "Diplock's patent drawing of a steam engine driven on four wheels.",
+"date": "1893",
+"author": "Bramah Joseph Diplock",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:1893_VERSION_OF_4WD_BY_BRAMAH_JOSEPH_DIPLOCK.png",
+"file": "diplock.webp"
+}
+],
+"bookwheelx": [
+{
+"w": 695,
+"h": 1000,
+"caption": "The bookwheel in Ramelli's own book of machines.",
+"date": "1588",
+"author": "Agostino Ramelli",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Le_diverse_et_artificiose_machine_del_Capitano_Agostino_Ramelli_Figure_CLXXXVIII.jpg",
+"file": "bookwheelx.webp"
+}
+],
+"plimptonskate": [
+{
+"w": 960,
+"h": 583,
+"caption": "A Plimpton skate prototype, made between 1863 and 1866.",
+"date": "",
+"author": "Bruce McArthur DDS",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Plimpton_Roller_Skate_prototype-between_1863_and_1866-at_National_Museum_of_Roller_Skating-by_Bruce_McArthur.jpg",
+"file": "plimptonskate.webp"
+}
+],
+"lipmancard": [
+{
+"w": 960,
+"h": 573,
+"caption": "A Lipman's Postal Card.",
+"date": "",
+"author": "John P. Charlton, Philadelphia, USA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Lipmancard.jpg",
+"file": "lipmancard.webp"
+}
+],
+"tippetop": [
+{
+"w": 960,
+"h": 791,
+"caption": "The physicists Wolfgang Pauli and Niels Bohr watch a tippe top spin at Lund, Sweden.",
+"date": "1954",
+"author": "Erik Gustafson",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Pauli_wolfgang_c4.jpg",
+"file": "tippetop.webp"
+}
+],
+"muselet": [
+{
+"w": 664,
+"h": 1000,
+"caption": "A champagne cork caught by a high-speed flash as it bursts out, which is what the cage prevents.",
+"date": "2012",
+"author": "Niels Noordhoek",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Champagne_uncorking_photographed_with_a_high_speed_air-gap_flash.jpg",
+"file": "muselet.webp"
+}
+],
+"pvbglass": [
+{
+"w": 960,
+"h": 466,
+"caption": "A laminated windscreen, cracked but still in one piece.",
+"date": "2005",
+"author": "Tysto",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Windshield-spiderweb.jpg",
+"file": "pvbglass.webp"
+}
+],
+"snowmaker": [
+{
+"w": 960,
+"h": 642,
+"caption": "Shaved ice with syrup, sold in Hakone, Japan.",
+"date": "2007",
+"author": "zenjiro from Hakone Sekisho (Hakone Checkpoint) [2] , Hakone, Kanagawa",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Kakigoori_by_zenjiro_Hakone%2C_Kanagawa.jpg",
+"file": "snowmaker.webp"
+}
+],
+"dartnumbers": [
+{
+"w": 960,
+"h": 638,
+"caption": "Darts in a board.",
+"date": "",
+"author": "PeterPan23",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Darts_in_a_dartboard.jpg",
+"file": "dartnumbers.webp"
+}
+],
+"panoramica": [
+{
+"w": 960,
+"h": 640,
+"caption": "A strip of 70 mm film, the width Panoramica used.",
+"date": "2012",
+"author": "Zigmej",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:70mm_cinema_film_stripe.jpg",
+"file": "panoramica.webp"
+}
+],
+"triobinder": [
+{
+"w": 718,
+"h": 1000,
+"caption": "The ring mechanism of a modern office binder.",
+"date": "2016",
+"author": "Photograph: Frank C. Müller , Frankfurt am Main",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ringmechanik_01_%28fcm%29.jpg",
+"file": "triobinder.webp"
+}
+],
+"akinslab": [
+{
+"w": 960,
+"h": 637,
+"caption": "The Schindler House in West Hollywood, built with tilted-up concrete slabs.",
+"date": "2001",
+"author": "Allan Ferguson",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Schindler-Chase_house_%28Rudolf_Schindler%29%2C_1922_c.jpg",
+"file": "akinslab.webp"
+}
+],
+"butantanserum": [
+{
+"w": 960,
+"h": 720,
+"caption": "Taking venom from a snake to make antivenom.",
+"date": "2007",
+"author": "Barry Rogge",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Snake_Milking.jpg",
+"file": "butantanserum.webp"
+}
+],
+"heleshaw": [
+{
+"w": 960,
+"h": 720,
+"caption": "A cutaway hub of a later constant-speed propeller, in the Finnish Aviation Museum.",
+"date": "2010",
+"author": "MKFI",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Cutaway_constant_speed_propeller_hub.JPG",
+"file": "heleshaw.webp"
+}
+],
+"palisekpad": [
+{
+"w": 749,
+"h": 1000,
+"caption": "A drawing from Palisek's patent.",
+"date": "1981",
+"author": "William F. Palisek",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Palisek%27s_D-pad_patent.jpg",
+"file": "palisekpad.webp"
+}
+],
+"parelloemoji": [
+{
+"w": 960,
+"h": 720,
+"caption": "A PLATO terminal in use, around 1978 to 1980.",
+"date": "",
+"author": "Mabu2",
+"licence": "CC BY 1.0",
+"licence_url": "https://creativecommons.org/licenses/by/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Plato_ist2_terminal.jpg",
+"file": "parelloemoji.webp"
+}
+],
+"ratchettorque": [
+{
+"w": 960,
+"h": 479,
+"caption": "A later click torque wrench with a ratchet.",
+"date": "2006",
+"author": "No machine-readable author provided. Heron2 assumed (based on copyright claims).",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Click-torque-wrench.jpg",
+"file": "ratchettorque.webp"
+}
+],
+"rouxnickel": [
+{
+"w": 800,
+"h": 1000,
+"caption": "Metal parts nickel-plated without electricity.",
+"date": "2003",
+"author": "AliceLr",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:15.electroless.nickel.jpg",
+"file": "rouxnickel.webp"
+}
+],
+"sternwheel": [
+{
+"w": 960,
+"h": 709,
+"caption": "The stern-wheeler Far West on the Missouri River, around 1880.",
+"date": "",
+"author": "David Francis Barry",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Far_West_%28steamship%29.jpg",
+"file": "sternwheel.webp"
+}
+],
+"waitersfriend": [
+{
+"w": 960,
+"h": 640,
+"caption": "A modern waiter's friend.",
+"date": "2025",
+"author": "Ivar Leidus",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Corkscrew_-_sommelier_knife.jpg",
+"file": "waitersfriend.webp"
+}
+],
+"swingblade": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Peterson sawmill cutting a pine log where it lies.",
+"date": "2025",
+"author": "Liempdma",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Peterson_WPF_12_1-2%22_cut_contractors_mill.png",
+"file": "swingblade.webp"
+}
+],
+"conliecard": [
+{
+"w": 960,
+"h": 649,
+"caption": "Besnardeau's card for Camp Conlie.",
+"date": "1870",
+"author": "Leon Besnardeau, died 1914",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Conlie_postcard.jpg",
+"file": "conliecard.webp"
+}
+],
+"petibledskate": [
+{
+"w": 960,
+"h": 389,
+"caption": "A Petibled skate of 1819, in the National Museum of Roller Skating.",
+"date": "1819",
+"author": "Bruce McArthur DDS",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Petibled-1819_wheeled_skate-at_National_Museum_of_Roller_Skating-by_Bruce_McArthur-landscape.jpg",
+"file": "petibledskate.webp"
+}
+],
+"matahari": [
+{
+"w": 960,
+"h": 558,
+"caption": "A Finnish Air Force black box in a museum in Tampere.",
+"date": "",
+"author": "Museokeskus Vapriikki",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Lentokoneen_musta_laatikko._Ollut_k%C3%A4yt%C3%B6ss%C3%A4_1940-70._Valtion_lentokonetehdas%2C_1940-luku._Tampereen_museot._Kuva_Marika_Tamminen%2C_Vapriikin_kuva-arkisto._%2816271443869%29.jpg",
+"file": "matahari.webp"
+}
+],
+"deshazopen": [
+{
+"w": 960,
+"h": 523,
+"caption": "A later autopen, the Model 50.",
+"date": "",
+"author": "Benjamin Olding, International Autopen Company",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Autopen_Model_50_from_the_International_Autopen_Company.jpg",
+"file": "deshazopen.webp"
+}
+],
+"newtsuitx": [
+{
+"w": 664,
+"h": 1000,
+"caption": "A Newtsuit at the Vancouver Maritime Museum.",
+"date": "2011",
+"author": "superwebdeveloper",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Newtsuit_atmospheric_diving_suit.jpg",
+"file": "newtsuitx.webp"
+}
+],
+"ruffopiston": [
+{
+"w": 960,
+"h": 891,
+"caption": "European fire pistons drawn by Henry Balfour, most from the early 1800s.",
+"date": "1908",
+"author": "Henry Balfour",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Fire_pistons_from_Europe.png",
+"file": "ruffopiston.webp"
+}
+],
+"micromate": [
+{
+"w": 960,
+"h": 720,
+"caption": "A later digital chess clock.",
+"date": "2013",
+"author": "Ajepbah",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:DGT_2010_digital_chess_clock.ajb.jpg",
+"file": "micromate.webp"
+}
+],
+"monetapress": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A modern coffee press.",
+"date": "",
+"author": "KoeppiK",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:French_press_2020.jpg",
+"file": "monetapress.webp"
+}
+],
+"flyingtourb": [
+{
+"w": 960,
+"h": 720,
+"caption": "A tourbillon cage, close up.",
+"date": "2006",
+"author": "Simon Schaller (Benutzer: simusch, eigenes Bild)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Tourbillon.jpg",
+"file": "flyingtourb.webp"
+}
+],
+"hoodstaff": [
+{
+"w": 960,
+"h": 739,
+"caption": "Hood's cross-staff, drawn in a book by Thomas Blundeville.",
+"date": "1638",
+"author": "Thomas Blundeville",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Hood-cross_staff.png",
+"file": "hoodstaff.webp"
+}
+],
+"marinersbow": [
+{
+"w": 960,
+"h": 768,
+"caption": "How a mariner's bow was held: the shadow of B falls on the sight at A.",
+"date": "",
+"author": "Michael Daly",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cross-bow-quadrant.png",
+"file": "marinersbow.webp"
+}
+],
+"leroydetent": [
+{
+"w": 960,
+"h": 681,
+"caption": "Pierre Le Roy's chronometer, with its large balance wheel.",
+"date": "1766",
+"author": "PHGCOM",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pierre_Le_Roy_chronometer_1766.jpg",
+"file": "leroydetent.webp"
+}
+],
+"coddbottle": [
+{
+"w": 807,
+"h": 1000,
+"caption": "The pinched neck of a Codd bottle, with the marble that seals it.",
+"date": "",
+"author": "Moriori",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Image-Codd_bottle.jpg",
+"file": "coddbottle.webp"
+}
+],
+"goodrichperc": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A later electric percolator, taken apart.",
+"date": "",
+"author": "Andreaze",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Perkulator2.jpg",
+"file": "goodrichperc.webp"
+}
+],
+"teslavalve": [
+{
+"w": 960,
+"h": 160,
+"caption": "Tesla's own patent drawing of the valve.",
+"date": "1920",
+"author": "Nikola Tesla",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Tesla_valve_cross-section.png",
+"file": "teslavalve.webp"
+}
+],
+"fiskcase": [
+{
+"w": 624,
+"h": 1000,
+"caption": "The patent drawing of Fisk's iron coffin.",
+"date": "1848",
+"author": "H. Peters",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Fisk_coffin_US_Patent_5920.png",
+"file": "fiskcase.webp"
+}
+],
+"destdispatch": [
+{
+"w": 562,
+"h": 1000,
+"caption": "A Miconic 10 call panel, where riders type in their floor.",
+"date": "2011",
+"author": "Dieselducy",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Destination_Dispatch.jpg",
+"file": "destdispatch.webp"
+}
+],
+"serruriertruss": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A telescope near Warsaw with the same kind of truss.",
+"date": "2007",
+"author": "Krzysztof Ulaczyk (more work on Wikimedia Commons: Kszulogaleria )",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:0.6m_telescope_in_Ostrowik.jpg",
+"file": "serruriertruss.webp"
+}
+],
+"sherrinball": [
+{
+"w": 960,
+"h": 717,
+"caption": "A Sherrin football.",
+"date": "2014",
+"author": "Joshua Ryan",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sherrin_Lyrebird_Full_Size_ball%2C_taken_2014.jpg",
+"file": "sherrinball.webp"
+}
+],
+"klecksography": [
+{
+"w": 960,
+"h": 801,
+"caption": "A blot picture and lines in Justinus Kerner's own hand.",
+"date": "",
+"author": "Justinus Kerner",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:KernerKlecksographie.png",
+"file": "klecksography.webp"
+}
+],
+"katerpend": [
+{
+"w": 736,
+"h": 1000,
+"caption": "Kater's pendulum being timed against a clock.",
+"date": "1818",
+"author": "Henry Kater",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Kater_pendulum_use.png",
+"file": "katerpend.webp"
+}
+],
+"heliochron": [
+{
+"w": 887,
+"h": 1000,
+"caption": "Philipp Matthäus Hahn, drawn by Johann Philipp Weisbrod.",
+"date": "1773",
+"author": "Johann Philipp Weisbrod",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Portr%C3%A4t_des_Philipp_Matth%C3%A4us_Hahn.jpg",
+"file": "heliochron.webp"
+}
+],
+"doubletea": [
+{
+"w": 960,
+"h": 696,
+"caption": "An old Teefix tea bag with two chambers.",
+"date": "",
+"author": "El chu",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Teekanne_2_chamber_tea_bag.jpg",
+"file": "doubletea.webp"
+}
+],
+"eldeciron": [
+{
+"w": 960,
+"h": 565,
+"caption": "A modern electric steam iron.",
+"date": "2026",
+"author": "Sokolikmawwer0",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Teal_and_white_electric_steam_iron_-_side_view.jpg",
+"file": "eldeciron.webp"
+}
+],
+"romweg": [
+{
+"w": 689,
+"h": 1000,
+"caption": "Etzlaub's map, drawn with south at the top and Rome near it.",
+"date": "1500",
+"author": "Erhard Etzlaub",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Rompilger-Karte_%28Erhard_Etzlaub%29.jpg",
+"file": "romweg.webp"
+}
+],
+"cantonball": [
+{
+"w": 960,
+"h": 960,
+"caption": "A pith-ball electroscope in an old drawing.",
+"date": "",
+"author": "Morten Bisgaard",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Opfindelsernes_bog3_fig282.png",
+"file": "cantonball.webp"
+}
+],
+"stripetooth": [
+{
+"w": 960,
+"h": 904,
+"caption": "Striped toothpaste coming out of its tube.",
+"date": "2016",
+"author": "Sergio Boscaino from Busseto, Italy",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Stripes_%2827542155522%29.jpg",
+"file": "stripetooth.webp"
+}
+],
+"ppdtest": [
+{
+"w": 740,
+"h": 1000,
+"caption": "Florence Seibert.",
+"date": "",
+"author": "Smithsonian Institution",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Florence_Barbara_Seibert_%281897-1991%29.jpg",
+"file": "ppdtest.webp"
+}
+],
+"alcortsail": [
+{
+"w": 874,
+"h": 1000,
+"caption": "A restored Sailfish on the shore.",
+"date": "2006",
+"author": "Sailfish&Sunfish",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sailfish_c1960.jpg",
+"file": "alcortsail.webp"
+}
+],
+"lethbridgeeng": [
+{
+"w": 960,
+"h": 720,
+"caption": "A copy of Lethbridge's barrel in the Cité de la Mer museum.",
+"date": "2008",
+"author": "Ji-Elle",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:LethbridgeTonneau.jpg",
+"file": "lethbridgeeng.webp"
+}
+],
+"kennerbelt": [
+{
+"w": 726,
+"h": 1000,
+"caption": "An earlier sanitary belt in an American advert.",
+"date": "1920",
+"author": "Beltx",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sanitary_napkin_belt_advertisement_1920.jpg",
+"file": "kennerbelt.webp"
+}
+],
+"stocklessanchor": [
+{
+"w": 960,
+"h": 587,
+"caption": "How a stockless anchor breaks free as its chain is pulled up.",
+"date": "",
+"author": "Tosaka",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Stockless_anchor_2_NT.PNG",
+"file": "stocklessanchor.webp"
+}
+],
+"duckpinx": [
+{
+"w": 805,
+"h": 1000,
+"caption": "A plan of the short pins and small ball on the lane.",
+"date": "2019",
+"author": "RCraig09",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:20190510_Duckpin_ball_and_pins_on_lane.png",
+"file": "duckpinx.webp"
+}
+],
+"estivaux": [
+{
+"w": 960,
+"h": 640,
+"caption": "A modern hand-held sharpener of the same kind.",
+"date": "2010",
+"author": "Alexander Klink",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sharpener_with_Pencil.jpg",
+"file": "estivaux.webp"
+}
+],
+"gianduiotto": [
+{
+"w": 960,
+"h": 517,
+"caption": "Two gianduiotti from Turin.",
+"date": "2009",
+"author": "Clop",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Gianduiotti.jpg",
+"file": "gianduiotto.webp"
+}
+],
+"sideloader": [
+{
+"w": 960,
+"h": 676,
+"caption": "A later automated side loader in Canberra, Australia.",
+"date": "2008",
+"author": "Angelo T.",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Canberra_ASL-08.jpg",
+"file": "sideloader.webp"
+}
+],
+"bucksfizz": [
+{
+"w": 664,
+"h": 1000,
+"caption": "Glasses of sparkling wine and orange juice.",
+"date": "2012",
+"author": "vxla",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Pool-side_Mimosas_at_The_Standard_Hotel.jpg",
+"file": "bucksfizz.webp"
+}
+],
+"turninglight": [
+{
+"w": 737,
+"h": 1000,
+"caption": "The Cordouan lighthouse before it was raised, in an early engraving.",
+"date": "",
+"author": "Claude Chastillon / Jacques Poinssart",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Cordouanchastillon.jpg",
+"file": "turninglight.webp"
+}
+],
+"joneswheel": [
+{
+"w": 960,
+"h": 731,
+"caption": "Jones's iron suspension wheel, drawn from the front and at an angle.",
+"date": "1828",
+"author": "Luke Hebert",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Jones_Suspension_Wheels_1826.jpg",
+"file": "joneswheel.webp"
+}
+],
+"plungerouter": [
+{
+"w": 960,
+"h": 642,
+"caption": "A modern plunge router with a tube to carry off the dust.",
+"date": "2014",
+"author": "AussieLegend",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Modern_plunge_router.jpg",
+"file": "plungerouter.webp"
+}
+],
+"elecmetronome": [
+{
+"w": 960,
+"h": 638,
+"caption": "An electric metronome made by Frederick Franz, about 1970.",
+"date": "2010",
+"author": "Jackie M. Barr",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Franz_metronome.jpg",
+"file": "elecmetronome.webp"
+}
+],
+"rumphcar": [
+{
+"w": 960,
+"h": 359,
+"caption": "An early refrigerated rail car design from about 1870.",
+"date": "",
+"author": "Lordkinbote",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Early_refrigerator_car_design_circa_1870.jpg",
+"file": "rumphcar.webp"
+}
+],
+"bifacial": [
+{
+"w": 960,
+"h": 713,
+"caption": "A solar plant with two-sided cells at Noto, Senegal.",
+"date": "1988",
+"author": "Mateo Flecha",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Noto_Bifacial_Plant.png",
+"file": "bifacial.webp"
+}
+],
+"marblescissors": [
+{
+"w": 960,
+"h": 720,
+"caption": "A glass marble.",
+"date": "2013",
+"author": "Aravind Sivaraj",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Marble_%28toy%29.jpg",
+"file": "marblescissors.webp"
+}
+],
+"icecutter": [
+{
+"w": 960,
+"h": 534,
+"caption": "Horses and workers cutting ice in New York.",
+"date": "1852",
+"author": "Anonymous",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Cutting_ice%2C_New_York_1852.JPG",
+"file": "icecutter.webp"
+}
+],
+"fulfloat": [
+{
+"w": 960,
+"h": 640,
+"caption": "A 1913 Harley-Davidson from the years of the spring seat.",
+"date": "2016",
+"author": "DrReload",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1913_Harley-Davdson_Model_9-B.jpg",
+"file": "fulfloat.webp"
+}
+],
+"slipjack": [
+{
+"w": 960,
+"h": 692,
+"caption": "Star-shaped blocks going up by slip forming in Västertorp, Sweden.",
+"date": "",
+"author": "Sune Sundahl",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:V%C3%A4stertorp%2C_bebyggelse_med_glidform_1950.jpg",
+"file": "slipjack.webp"
+}
+],
+"jaffleiron": [
+{
+"w": 960,
+"h": 720,
+"caption": "A pie iron, the American kind, over a fire.",
+"date": "2006",
+"author": "J Wynia",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sealed_pie_iron.jpg",
+"file": "jaffleiron.webp"
+}
+],
+"grangerext": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A copper soda-acid extinguisher made for buildings.",
+"date": "2009",
+"author": "Firetech117",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Childs_soda-acid.JPG",
+"file": "grangerext.webp"
+}
+],
+"lifenet": [
+{
+"w": 661,
+"h": 1000,
+"caption": "A Browder life net in the firefighters' museum at Napa, California.",
+"date": "2014",
+"author": "Cullen328",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Life_net_Napa.jpg",
+"file": "lifenet.webp"
+}
+],
+"closecanard": [
+{
+"w": 960,
+"h": 640,
+"caption": "A Saab Viggen from above, with its small front wings close to the big one.",
+"date": "2013",
+"author": "Alan Wilson",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Saab_AJS-37_Viggen_37098_52_%28SE-DXN%29_%289256079273%29.jpg",
+"file": "closecanard.webp"
+}
+],
+"adtape": [
+{
+"w": 960,
+"h": 742,
+"caption": "A Studer J37, a four-track tape recorder of the 1960s.",
+"date": "2009",
+"author": "Josephenus P. Riley",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Studer_J37_4-track_tape_recorder_%281964-1972%29%2C_Abbey_Road_Studios.jpg",
+"file": "adtape.webp"
+}
+],
+"jolbertpress": [
+{
+"w": 667,
+"h": 1000,
+"caption": "A modern French press with its filter pushed part of the way down.",
+"date": "",
+"author": "KoeppiK",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:French_press_2020.jpg",
+"file": "jolbertpress.webp"
+}
+],
+"roserail": [
+{
+"w": 750,
+"h": 1000,
+"caption": "Early kinds of barbed wire, the fencing that Rose's rail led to.",
+"date": "2021",
+"author": "Nothyself",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Historicbarbedwire.jpg",
+"file": "roserail.webp"
+}
+],
+"knabusch": [
+{
+"w": 960,
+"h": 960,
+"caption": "A modern padded recliner.",
+"date": "2006",
+"author": "User:PayPalHelper",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Black_Recliner.jpg",
+"file": "knabusch.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
