@@ -80534,6 +80534,524 @@ window.MORE={
 "Wikidata"
 ]
 ],
+"newyearsglasses": [
+[
+"Wikidata record Q16933125",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q16933125",
+"Wikidata"
+]
+],
+"oculusquest": [
+[
+"Wikidata record Q63777286",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q63777286",
+"Wikidata"
+]
+],
+"oralbglide": [
+[
+"Wikidata record Q7099351",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7099351",
+"Wikidata"
+]
+],
+"panoram": [
+[
+"Wikidata record Q2108426",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2108426",
+"Wikidata"
+]
+],
+"patternplayback": [
+[
+"Wikidata record Q7148386",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7148386",
+"Wikidata"
+]
+],
+"peakprogrammemeter": [
+[
+"Wikidata record Q3024449",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3024449",
+"Wikidata"
+]
+],
+"peoplemeter": [
+[
+"Wikidata record Q3780321",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3780321",
+"Wikidata"
+]
+],
+"novena": [
+[
+"Wikidata record Q17018603",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q17018603",
+"Wikidata"
+]
+],
+"phonomotor": [
+[
+"Wikidata record Q17085503",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q17085503",
+"Wikidata"
+]
+],
+"photosensitiveglass": [
+[
+"Wikidata record Q7187902",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7187902",
+"Wikidata"
+]
+],
+"plankalkul": [
+[
+"Wikidata record Q34280",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q34280",
+"Wikidata"
+]
+],
+"portablepeoplemeter": [
+[
+"Wikidata record Q2104916",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2104916",
+"Wikidata"
+]
+],
+"portlandloo": [
+[
+"Wikidata record Q48797419",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q48797419",
+"Wikidata"
+]
+],
+"ralcolourstandard": [
+[
+"Wikidata record Q369074",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q369074",
+"Wikidata"
+]
+],
+"rampress": [
+[
+"Wikidata record Q7275765",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7275765",
+"Wikidata"
+]
+],
+"rcatk4041": [
+[
+"Wikidata record Q7276061",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7276061",
+"Wikidata"
+]
+],
+"raytheonlectron": [
+[
+"Wikidata record Q7299395",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7299395",
+"Wikidata"
+]
+],
+"recaptcha": [
+[
+"Wikidata record Q188054",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q188054",
+"Wikidata"
+]
+],
+"remoteandvirtualtower": [
+[
+"Wikidata record Q7312131",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7312131",
+"Wikidata"
+]
+],
+"resinidentificationcod": [
+[
+"Wikidata record Q5609621",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q5609621",
+"Wikidata"
+]
+],
+"rotaryhook": [
+[
+"Wikidata record Q7370268",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7370268",
+"Wikidata"
+]
+],
+"smptecolorbars": [
+[
+"Wikidata record Q2539941",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2539941",
+"Wikidata"
+]
+],
+"scanimate": [
+[
+"Wikidata record Q4386296",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4386296",
+"Wikidata"
+]
+],
+"scimitarantenna": [
+[
+"Wikidata record Q7433909",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7433909",
+"Wikidata"
+]
+],
+"selectivelasersinterin": [
+[
+"Wikidata record Q428412",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q428412",
+"Wikidata"
+]
+],
+"selectivelasermelting": [
+[
+"Wikidata record Q2267983",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2267983",
+"Wikidata"
+]
+],
+"strandkorb": [
+[
+"Wikidata record Q766217",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q766217",
+"Wikidata"
+]
+],
+"stereopak": [
+[
+"Wikidata record Q7611194",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7611194",
+"Wikidata"
+]
+],
+"fordpinto": [
+[
+"Wikidata record Q1059377",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1059377",
+"Wikidata"
+]
+],
+"mgb": [
+[
+"Wikidata record Q1538551",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1538551",
+"Wikidata"
+]
+],
+"jeepcherokee": [
+[
+"Wikidata record Q8271454",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q8271454",
+"Wikidata"
+]
+],
+"bmwm1": [
+[
+"Wikidata record Q796574",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q796574",
+"Wikidata"
+]
+],
+"sprinter": [
+[
+"Wikidata record Q930495",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q930495",
+"Wikidata"
+]
+],
+"wartburg": [
+[
+"Wikidata record Q2536748",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q2536748",
+"Wikidata"
+]
+],
+"astondb5": [
+[
+"Wikidata record Q749871",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q749871",
+"Wikidata"
+]
+],
+"cadillacv16": [
+[
+"Wikidata record Q1025245",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1025245",
+"Wikidata"
+]
+],
+"testarossa": [
+[
+"Wikidata record Q830375",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q830375",
+"Wikidata"
+]
+],
+"maserati250f": [
+[
+"Wikidata record Q173741",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q173741",
+"Wikidata"
+]
+],
+"fiatmultipla": [
+[
+"Wikidata record Q223621",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q223621",
+"Wikidata"
+]
+],
+"tommyjohnsurgery": [
+[
+"Wikidata record Q948562",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q948562",
+"Wikidata"
+]
+],
+"trafficators": [
+[
+"Wikidata record Q1406960",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1406960",
+"Wikidata"
+]
+],
+"turtleexcluderdevice": [
+[
+"Wikidata record Q3030577",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3030577",
+"Wikidata"
+]
+],
+"typographer": [
+[
+"Wikidata record Q7861398",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7861398",
+"Wikidata"
+]
+],
+"teleidoscope": [
+[
+"Wikidata record Q3981555",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3981555",
+"Wikidata"
+]
+],
+"telecommunicationsdevi": [
+[
+"Wikidata record Q354147",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q354147",
+"Wikidata"
+]
+],
+"megalethoscope": [
+[
+"Wikidata record Q6808424",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6808424",
+"Wikidata"
+]
+],
+"physionotrace": [
+[
+"Wikidata record Q666588",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q666588",
+"Wikidata"
+]
+],
+"polygraphdup": [
+[
+"Physiognotrace",
+"Where its inventor lived. Wikipedia",
+"https://en.wikipedia.org/wiki/Physiognotrace",
+"Wikipedia"
+],
+[
+"Wikidata record Q1686381",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1686381",
+"Wikidata"
+]
+],
+"tefifon": [
+[
+"Wikidata record Q1676393",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1676393",
+"Wikidata"
+]
+],
+"phonovision": [
+[
+"Wikidata record Q7187314",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7187314",
+"Wikidata"
+]
+],
+"stratovision": [
+[
+"Wikidata record Q7622250",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7622250",
+"Wikidata"
+]
+],
+"zograscope": [
+[
+"Wikidata record Q1553000",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1553000",
+"Wikidata"
+]
+],
+"kamal": [
+[
+"Wikidata record Q674415",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q674415",
+"Wikidata"
+]
+],
+"soundmirror": [
+[
+"Wikidata record Q444789",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q444789",
+"Wikidata"
+]
+],
+"anaglypta": [
+[
+"Wikidata record Q4750835",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q4750835",
+"Wikidata"
+]
+],
+"vulcanfibre": [
+[
+"Wikidata record Q906675",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q906675",
+"Wikidata"
+]
+],
+"parian": [
+[
+"Wikidata record Q7137013",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q7137013",
+"Wikidata"
+]
+],
+"mushet": [
+[
+"Wikidata record Q6941250",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q6941250",
+"Wikidata"
+]
+],
+"flageolet": [
+[
+"Wikidata record Q1001877",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1001877",
+"Wikidata"
+]
+],
+"marxophone": [
+[
+"Wikidata record Q3296114",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3296114",
+"Wikidata"
+]
+],
+"dulcitone": [
+[
+"Wikidata record Q1264755",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q1264755",
+"Wikidata"
+]
+],
+"orchestrion": [
+[
+"Wikidata record Q977922",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q977922",
+"Wikidata"
+]
+],
+"violano": [
+[
+"Wikidata record Q3314378",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q3314378",
+"Wikidata"
+]
+],
+"soundingmach": [
+[
+"Wikidata record Q115691024",
+"Structured data, free to reuse",
+"https://www.wikidata.org/wiki/Q115691024",
+"Wikidata"
+]
+],
 "crt": [
 [
 "Braun-type CRT with external field",

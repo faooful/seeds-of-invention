@@ -123065,6 +123065,617 @@ window.PHOTOS={
 "file": "lilienthalnormalsegela.webp"
 }
 ],
+"novena": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A Novena laptop laid open on a table.",
+"date": "2013",
+"author": "Kai Hendry from Singapore, Malaysia",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bunnie%27s_Novena.jpg",
+"file": "novena.webp"
+}
+],
+"oculusquest": [
+{
+"w": 960,
+"h": 720,
+"caption": "An Oculus Quest headset.",
+"date": "2019",
+"author": "Syced",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Oculus_Quest.jpeg",
+"file": "oculusquest.webp"
+}
+],
+"panoram": [
+{
+"w": 744,
+"h": 1000,
+"caption": "A Mills Panoram film jukebox.",
+"date": "",
+"author": "Lbell101",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Panoram2.jpg",
+"file": "panoram.webp"
+}
+],
+"peakprogrammemeter": [
+{
+"w": 960,
+"h": 773,
+"caption": "The dial of a peak programme meter, marked 1 to 7.",
+"date": "",
+"author": "Original uploaded by Harumphy (Transfered by Harumphy )",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sifam.type34A.British.ppm.jpg",
+"file": "peakprogrammemeter.webp"
+}
+],
+"photosensitiveglass": [
+{
+"w": 552,
+"h": 1000,
+"caption": "A vase made of photosensitive glass.",
+"date": "2012",
+"author": "Flickr: John Penman https://www.flickr.com/photos/johnpenman/",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Photosensitive_glass_vase.jpg",
+"file": "photosensitiveglass.webp"
+}
+],
+"portablepeoplemeter": [
+{
+"w": 960,
+"h": 925,
+"caption": "A Portable People Meter, small enough to clip to a belt.",
+"date": "2014",
+"author": "ArbitronPanelMember",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Arbitron_Portable_People_Meter.jpg",
+"file": "portablepeoplemeter.webp"
+}
+],
+"portlandloo": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A Portland Loo in Cambridge, Massachusetts.",
+"date": "2022",
+"author": "Mattsjc",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Portland_Loo_in_Cambridge%2C_Massachusetts.jpg",
+"file": "portlandloo.webp"
+}
+],
+"ralcolourstandard": [
+{
+"w": 902,
+"h": 1000,
+"caption": "A fan of RAL colour cards.",
+"date": "2009",
+"author": "Colourfeeling",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:RAL_K5_F%C3%A4cher_RGB.jpg",
+"file": "ralcolourstandard.webp"
+}
+],
+"raytheonlectron": [
+{
+"w": 960,
+"h": 783,
+"caption": "Lectron blocks joined into a circuit.",
+"date": "2010",
+"author": "Konrad Conrad at German Wikipedia",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Egger-Lectron.jpg",
+"file": "raytheonlectron.webp"
+}
+],
+"rotaryhook": [
+{
+"w": 500,
+"h": 545,
+"caption": "A rotary hook from a Singer sewing machine.",
+"date": "1914",
+"author": "Singer Sewing Machine Company",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:BobbinDrivers.RotaryHook.hook.jpg",
+"file": "rotaryhook.webp"
+}
+],
+"scimitarantenna": [
+{
+"w": 960,
+"h": 696,
+"caption": "A NASA drawing of the antenna on the Apollo spacecraft.",
+"date": "1969",
+"author": "NASA",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Apollo_CSM_scimitar_antenna.PNG",
+"file": "scimitarantenna.webp"
+}
+],
+"selectivelasersinterin": [
+{
+"w": 960,
+"h": 732,
+"caption": "A laser sintering machine at work in Brazil.",
+"date": "",
+"author": "Rsabbatini at English Wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:3dprinter.jpg",
+"file": "selectivelasersinterin.webp"
+}
+],
+"resinidentificationcod": [
+{
+"w": 960,
+"h": 639,
+"caption": "Everyday things made of different plastics.",
+"date": "2006",
+"author": "ImGz",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Plastic_household_items.jpg",
+"file": "resinidentificationcod.webp"
+}
+],
+"strandkorb": [
+{
+"w": 960,
+"h": 720,
+"caption": "A row of beach chairs at Zingst, Germany.",
+"date": "2006",
+"author": "indeedous",
+"licence": "Free to use with credit",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Strand_Zingst_2006_1.jpg",
+"file": "strandkorb.webp"
+}
+],
+"stereopak": [
+{
+"w": 960,
+"h": 540,
+"caption": "Inside a 4-track cartridge player.",
+"date": "2020",
+"author": "4tracksrfine",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:4_track_close_up_1.jpg",
+"file": "stereopak.webp"
+}
+],
+"fordpinto": [
+{
+"w": 960,
+"h": 616,
+"caption": "A restored Ford Pinto.",
+"date": "2004",
+"author": "User Morven on en.wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ford_Pinto.jpg",
+"file": "fordpinto.webp"
+}
+],
+"mgb": [
+{
+"w": 960,
+"h": 531,
+"caption": "An MGB roadster.",
+"date": "2022",
+"author": "Calreyn88",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1967_MG_B_Roadster_1.jpg",
+"file": "mgb.webp"
+}
+],
+"jeepcherokee": [
+{
+"w": 960,
+"h": 661,
+"caption": "A 1996 two-door Jeep Cherokee.",
+"date": "2008",
+"author": "IFCAR",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Jeep_Cherokee_2-door.jpg",
+"file": "jeepcherokee.webp"
+}
+],
+"bmwm1": [
+{
+"w": 960,
+"h": 582,
+"caption": "A BMW M1.",
+"date": "2019",
+"author": "Mr.choppers",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:BMW_M1%2C_front_right_%28Brooklyn%29.jpg",
+"file": "bmwm1.webp"
+}
+],
+"sprinter": [
+{
+"w": 960,
+"h": 647,
+"caption": "A 2019 Mercedes-Benz Sprinter.",
+"date": "2019",
+"author": "Vauxford",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2019_Mercedes-Benz_Sprinter_314_CDi_2.1.jpg",
+"file": "sprinter.webp"
+}
+],
+"wartburg": [
+{
+"w": 960,
+"h": 517,
+"caption": "A Wartburg 353.",
+"date": "2025",
+"author": "MumblesToad01",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Wartburg_353_declared_first_registered_January_1988_encine_capacity_993_cc.jpg",
+"file": "wartburg.webp"
+}
+],
+"astondb5": [
+{
+"w": 960,
+"h": 609,
+"caption": "One of the Aston Martin DB5s used in the Bond film Skyfall.",
+"date": "2015",
+"author": "DeFacto",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Aston_Martin_DB5_%28Skyfall%29.jpg",
+"file": "astondb5.webp"
+}
+],
+"testarossa": [
+{
+"w": 960,
+"h": 524,
+"caption": "A Ferrari Testarossa.",
+"date": "2025",
+"author": "Alexander Migl",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Ferrari_Testarossa_IMG_3043.jpg",
+"file": "testarossa.webp"
+}
+],
+"maserati250f": [
+{
+"w": 960,
+"h": 639,
+"caption": "A Maserati 250F from 1957 on the track.",
+"date": "1977",
+"author": "Spurzem - Lothar Spurzem",
+"licence": "CC BY-SA 2.0 de",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/de/",
+"page": "https://commons.wikimedia.org/wiki/File:Maserati_250_F%2C_Bj._1957_%281977-08-14%29_S%C3%BCdkehre.jpg",
+"file": "maserati250f.webp"
+}
+],
+"fiatmultipla": [
+{
+"w": 960,
+"h": 690,
+"caption": "A first-generation Fiat Multipla.",
+"date": "2008",
+"author": "Rudolf Stricker",
+"licence": "Free to use with credit",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Fiat_Multipla_front_20080825.jpg",
+"file": "fiatmultipla.webp"
+}
+],
+"cadillacv16": [
+{
+"w": 960,
+"h": 637,
+"caption": "The Cadillac Sixteen at the 2003 Detroit motor show.",
+"date": "2003",
+"author": "That Hartford Guy from Hartford, Connecticut, USA",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:2003_Cadillac_Sixteen_concept.png",
+"file": "cadillacv16.webp"
+}
+],
+"trafficators": [
+{
+"w": 750,
+"h": 1000,
+"caption": "A trafficator sticking out from a 1930s car.",
+"date": "2006",
+"author": "Malcolma",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Trafficator.jpg",
+"file": "trafficators.webp"
+}
+],
+"typographer": [
+{
+"w": 606,
+"h": 1000,
+"caption": "The typographer, drawn for its 1829 patent.",
+"date": "1829",
+"author": "United States Patent Office",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Typographer_patent_1829.jpg",
+"file": "typographer.webp"
+}
+],
+"teleidoscope": [
+{
+"w": 960,
+"h": 720,
+"caption": "Cherry blossom in Toronto seen through a home-made teleidoscope.",
+"date": "2012",
+"author": "Luke Loughead",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Sakura_Teleidoscope_1_%286959695112%29.jpg",
+"file": "teleidoscope.webp"
+}
+],
+"telecommunicationsdevi": [
+{
+"w": 960,
+"h": 720,
+"caption": "An AT&T text telephone. The handset sits in the two cups.",
+"date": "",
+"author": "Jesper Rautell Balle",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Jrb_20080809_att_tdd_2700.jpg",
+"file": "telecommunicationsdevi.webp"
+}
+],
+"megalethoscope": [
+{
+"w": 960,
+"h": 771,
+"caption": "A megalethoscope made by Carlo Ponti.",
+"date": "1862",
+"author": "Carlo Ponti",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Carlo_Ponti%27s_Megalethoscope.jpg",
+"file": "megalethoscope.webp"
+}
+],
+"physionotrace": [
+{
+"w": 373,
+"h": 1000,
+"caption": "A drawing of the physionotrace by Edmé Quenedey.",
+"date": "",
+"author": "E. Quenedey (+1830)",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Physionotracequenedey_schmal.jpg",
+"file": "physionotrace.webp"
+}
+],
+"tefifon": [
+{
+"w": 960,
+"h": 817,
+"caption": "A Tefi Holiday Super II, a radio with a Tefifon player.",
+"date": "2005",
+"author": "Norbert Schnitzler",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tefi_Holiday_Super_II_v.jpg",
+"file": "tefifon.webp"
+}
+],
+"phonovision": [
+{
+"w": 960,
+"h": 969,
+"caption": "A Phonovision record from 1928.",
+"date": "2025",
+"author": "Geni",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Phonovision_record_1928.JPG",
+"file": "phonovision.webp"
+}
+],
+"stratovision": [
+{
+"w": 960,
+"h": 841,
+"caption": "The Stratovision team in front of their B-29.",
+"date": "1948",
+"author": "Andrew Koontz",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Stratovision.jpg",
+"file": "stratovision.webp"
+}
+],
+"zograscope": [
+{
+"w": 435,
+"h": 1000,
+"caption": "A zograscope from the late 1700s.",
+"date": "2006",
+"author": "Susan B Price",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Zograscope.jpg",
+"file": "zograscope.webp"
+}
+],
+"kamal": [
+{
+"w": 960,
+"h": 720,
+"caption": "A simple wooden kamal with its string.",
+"date": "2015",
+"author": "Bordwall",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Simple_Wooden_Kamal_%28Navigation%29.jpg",
+"file": "kamal.webp"
+}
+],
+"soundmirror": [
+{
+"w": 960,
+"h": 720,
+"caption": "The listening ears near Greatstone-on-Sea, Kent.",
+"date": "2005",
+"author": "Paul Russon",
+"licence": "CC BY-SA 2.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Denge_acoustic_mirrors_-March2005.jpg",
+"file": "soundmirror.webp"
+}
+],
+"polygraphdup": [
+{
+"w": 960,
+"h": 673,
+"caption": "Hawkins's patent polygraph, in an old engraving.",
+"date": "",
+"author": "John Farey, Jr. / Wilson Lowry",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Rees%27s_Cyclopaedia_Polygraph.png",
+"file": "polygraphdup.webp"
+}
+],
+"turtleexcluderdevice": [
+{
+"w": 960,
+"h": 783,
+"caption": "A loggerhead turtle getting out of a trawl net.",
+"date": "2007",
+"author": "U.S. National Oceanic and Atmospheric Administration",
+"licence": "Public domain",
+"licence_url": "",
+"page": "https://commons.wikimedia.org/wiki/File:Logger_ted_01.jpg",
+"file": "turtleexcluderdevice.webp"
+}
+],
+"vulcanfibre": [
+{
+"w": 960,
+"h": 818,
+"caption": "A shield of vulcanised fibre from a teleprinter's power supply.",
+"date": "2014",
+"author": "Douglas W. Jones",
+"licence": "CC0",
+"licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:FishPaper.jpg",
+"file": "vulcanfibre.webp"
+}
+],
+"parian": [
+{
+"w": 650,
+"h": 1000,
+"caption": "The Nelson Jug, made of Parian ware by Samuel Alcock & Co.",
+"date": "1851",
+"author": "The original uploader was VAwebteam at English Wikipedia .",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Alcock_Nelson_Jug.jpg",
+"file": "parian.webp"
+}
+],
+"flageolet": [
+{
+"w": 637,
+"h": 1000,
+"caption": "French flageolets on the left, English on the right.",
+"date": "2015",
+"author": "Elemtilas",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:French_and_english_flageolets.jpg",
+"file": "flageolet.webp"
+}
+],
+"marxophone": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Marxophone being played.",
+"date": "2008",
+"author": "Badagnani at en.wikipedia",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Marxophone.JPG",
+"file": "marxophone.webp"
+}
+],
+"dulcitone": [
+{
+"w": 960,
+"h": 643,
+"caption": "A dulcitone in the Palace of Cortés, Cuernavaca, Mexico.",
+"date": "2010",
+"author": "AlejandroLinaresGarcia",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:DulcitonePalacioCV.JPG",
+"file": "dulcitone.webp"
+}
+],
+"orchestrion": [
+{
+"w": 960,
+"h": 720,
+"caption": "A Seeburg orchestrion in New Hampshire.",
+"date": "1918",
+"author": "Jayron32",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:1918_Seeburg_Orchestrion.jpg",
+"file": "orchestrion.webp"
+}
+],
+"violano": [
+{
+"w": 800,
+"h": 1000,
+"caption": "A Mills De Luxe Violano-Virtuoso.",
+"date": "2016",
+"author": "Rauantiques",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+"page": "https://commons.wikimedia.org/wiki/File:The_Mills_Double_DeLuxe_Violano_Virtuoso.jpg",
+"file": "violano.webp"
+}
+],
 "flyingboat": [
 {
 "w": 1000,
